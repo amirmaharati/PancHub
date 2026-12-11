@@ -1,0 +1,77 @@
+name: Submit a missing dataset
+description: Tell us about a pancreatic cancer single-cell, spatial or chromatin dataset that PancHub does not list.
+title: "[Missing dataset] "
+labels: ["missing dataset"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for helping PancHub grow. Please search PancHub first, by accession and by paper, to check that the dataset is not already listed.
+        We check every submission against its repository record and paper before we add it.
+  - type: input
+    id: accession
+    attributes:
+      label: Accession
+      description: The dataset's ID in its repository, for example GSE123456, E-MTAB-1234, PRJNA123456, HRA001234, EGAS00001001234 or a Zenodo DOI.
+      placeholder: GSE123456
+    validations:
+      required: true
+  - type: input
+    id: link
+    attributes:
+      label: Link to the dataset
+      placeholder: https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE123456
+    validations:
+      required: true
+  - type: input
+    id: paper
+    attributes:
+      label: Paper (DOI or PMID), if there is one
+      placeholder: 10.1038/s41586-0xx-xxxxx-x or PMID 12345678
+  - type: dropdown
+    id: assay
+    attributes:
+      label: Assay
+      multiple: true
+      options:
+        - scRNA-seq
+        - snRNA-seq
+        - Spatial transcriptomics (Visium, Xenium, CosMx, GeoMx, Stereo-seq or other)
+        - scATAC-seq or snATAC-seq
+        - Multiome (RNA + ATAC)
+        - Other or not sure
+    validations:
+      required: true
+  - type: dropdown
+    id: material
+    attributes:
+      label: Material
+      multiple: true
+      options:
+        - Patient tissue
+        - Mouse model
+        - Organoid
+        - Cell line
+        - PDX or xenograft
+        - Other or not sure
+  - type: dropdown
+    id: access
+    attributes:
+      label: Data access
+      options:
+        - Open
+        - Controlled (application needed)
+        - Restricted or embargoed
+        - Not sure
+  - type: textarea
+    id: notes
+    attributes:
+      label: Anything else
+      description: For example the number of samples, tissue sites, treatment, or where the processed files are.
+  - type: checkboxes
+    id: checked
+    attributes:
+      label: Check
+      options:
+        - label: I searched PancHub for this accession and its paper, and it is not listed.
+          required: true

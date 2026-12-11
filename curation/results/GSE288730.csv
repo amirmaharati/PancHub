@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE288730,char~tissue: pancreas,tissue_group,Non-malignant tissue,,tissue: pancreas,GEO sample characteristics,GEO sample,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288730,Normal WT aging mice,high,GEO series and sample records (data/geo_raw),Claude,2026-12-07,ChatGPT,2026-12-11,[A6 pass]

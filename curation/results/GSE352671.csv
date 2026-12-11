@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE352671,ALL,tissue_group,Not reported,,tissue: KPC tumor tissue,GEO sample characteristics,GEO sample,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE352671,"Tissue rule of 5 Dec (Amir): KPC tumors after sgRNA knockout (likely implanted cells), but GEO does not say where they grew; no linked paper.",medium,GEO series; GEO samples; no linked paper,Claude,2026-12-05,ChatGPT,2026-12-11,

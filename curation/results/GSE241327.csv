@@ -1,0 +1,4 @@
+﻿series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE241327,ALL,patient_therapy,Not reported by authors,,pancreas,GEO; paper gives no therapy for the patient tissues,GEO sample,https://doi.org/10.1038/s41388-023-02817-0,Rule T4.,high,curation/papers/GSE241327 and GSE241331 PDFs,Claude,2026-12-04,ChatGPT,2026-12-04,
+GSE241327,title~_T_,tissue_group,Primary PDAC,,pancreas,GEO tissue; T = tumor,GEO sample,https://doi.org/10.1038/s41388-023-02817-0,Rule C: GEO tissue pancreas on PDAC tumor (T) samples.,medium,saved GEO; paper,Claude,2026-12-04,ChatGPT,2026-12-04,
+GSE241327,title~_N_,tissue_group,Non-malignant tissue,,pancreas,GEO tissue; N = adjacent normal,GEO sample,https://doi.org/10.1038/s41388-023-02817-0,Paired normal (N) pancreas of the same patients.,medium,saved GEO; paper,Claude,2026-12-04,ChatGPT,2026-12-04,

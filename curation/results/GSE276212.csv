@@ -1,0 +1,2 @@
+﻿series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE276212,title~^Human PDAC,tissue_group,Not reported,,tissue: human pancreatic ductal adenocarcinoma,GEO sample characteristics,GEO sample,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276212,Tissue rule of 5 Dec (Amir): GEO names the disease but not the site (primary or metastasis); no linked paper.,medium,GEO series; GEO samples; no linked paper,Claude,2026-12-05,,,

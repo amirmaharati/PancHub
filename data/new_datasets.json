@@ -1,0 +1,4883 @@
+[
+ {
+  "accession": "GSE300595",
+  "fit": "Core",
+  "assay": "Multiome (RNA+ATAC)",
+  "note": "Single-nucleus multiome (RNA+ATAC). Same paper as catalog GSE337859"
+ },
+ {
+  "accession": "GSE347847",
+  "fit": "Core",
+  "assay": "scATAC-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE318412",
+  "fit": "Core",
+  "assay": "scATAC-seq",
+  "note": "scATAC arm of the study in catalog entry GSE318413"
+ },
+ {
+  "accession": "GSE296818",
+  "fit": "Core",
+  "assay": "scATAC-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE296809",
+  "fit": "Core",
+  "assay": "scATAC-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE147726",
+  "fit": "Core",
+  "assay": "scATAC-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE348038",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE342309",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE316796",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Precursor lesion"
+ },
+ {
+  "accession": "GSE315716",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE312209",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE311788",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE311783"
+ },
+ {
+  "accession": "GSE310925",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE310584",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE270117, GSE312315"
+ },
+ {
+  "accession": "GSE307914",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE306853",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE304841",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE301398",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE300154",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE299970"
+ },
+ {
+  "accession": "GSE296813",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE296811",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE292513",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE292402",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE270117, GSE312315"
+ },
+ {
+  "accession": "GSE288533",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE288067",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE285264",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE284392",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE278477",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE276061",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE275488",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE272796",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE268441",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE270117, GSE312315"
+ },
+ {
+  "accession": "GSE268388",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE270117, GSE312315"
+ },
+ {
+  "accession": "GSE268229",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE270117, GSE312315"
+ },
+ {
+  "accession": "GSE268077",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE270117, GSE312315"
+ },
+ {
+  "accession": "GSE267814",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE267243",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE267209",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE266034",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE270117, GSE312315"
+ },
+ {
+  "accession": "GSE254250",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE253559",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE249670",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE241563",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE238163",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE235449",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE194247, GSE235315",
+  "links": [
+   [
+    "Processed companion data (figshare 26726560)",
+    "https://doi.org/10.6084/m9.figshare.26726560"
+   ]
+  ]
+ },
+ {
+  "accession": "GSE226762",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Single-cell on 1 tissue only; the rest is bulk"
+ },
+ {
+  "accession": "GSE223858",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE223135",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Immune cells from tumor spheroids"
+ },
+ {
+  "accession": "GSE210199",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE202742",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE191193",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE184871",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE173433",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE166571",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE165399",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE160977",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE270117, GSE312315"
+ },
+ {
+  "accession": "GSE159921",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE270117, GSE312315"
+ },
+ {
+  "accession": "GSE114704",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE113616",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Micromanipulated single cells"
+ },
+ {
+  "accession": "GSE99305",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE60407",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE300435",
+  "fit": "Core",
+  "assay": "scTCR-seq",
+  "note": "T-cell receptor data from blood, tumor and normal tissue. Same paper as catalog GSE278687, GSE278688, GSE278689"
+ },
+ {
+  "accession": "GSE316195",
+  "fit": "Core",
+  "assay": "snRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE311574",
+  "fit": "Core",
+  "assay": "snRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE269521",
+  "fit": "Core",
+  "assay": "snRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE229006",
+  "fit": "Core",
+  "assay": "snRNA-seq",
+  "note": "snRNA of organoid, PDX and primary tumor"
+ },
+ {
+  "accession": "GSE343070",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE336517",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE333985",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE327056",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE322767",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE316003",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": "Precursor lesion"
+ },
+ {
+  "accession": "GSE313748",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE310433",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": "Same paper as catalog GSE270117, GSE312315"
+ },
+ {
+  "accession": "GSE306617",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE297144",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE293800",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE281288",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE280634",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE278670",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": "Precursor lesion"
+ },
+ {
+  "accession": "GSE262245",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE237846",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": "Same paper as catalog GSE217845"
+ },
+ {
+  "accession": "GSE233293",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": "Precursor lesion"
+ },
+ {
+  "accession": "GSE229877",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE229752",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE224411",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE202740",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE271300",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE141017",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Precursor lesion"
+ },
+ {
+  "accession": "GSE245126",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE286008",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": "Hamster tumors"
+ },
+ {
+  "accession": "GSE292094",
+  "fit": "Core",
+  "assay": "Multiome (RNA+ATAC)",
+  "note": "Same paper as catalog GSE292095"
+ },
+ {
+  "accession": "GSE245826",
+  "fit": "Core",
+  "assay": "Multiome (RNA+ATAC)",
+  "note": ""
+ },
+ {
+  "accession": "GSE315670",
+  "fit": "Core",
+  "assay": "Multiome (RNA+ATAC) + scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE337211",
+  "fit": "Core",
+  "assay": "scATAC-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE271509",
+  "fit": "Core",
+  "assay": "scATAC-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE253597",
+  "fit": "Core",
+  "assay": "scATAC-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE235542",
+  "fit": "Core",
+  "assay": "scATAC-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE207698",
+  "fit": "Core",
+  "assay": "scATAC-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE137069",
+  "fit": "Core",
+  "assay": "scATAC-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE272095",
+  "fit": "Core",
+  "assay": "scATAC-seq + snRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE210804",
+  "fit": "Core",
+  "assay": "scNMT-seq (accessibility)",
+  "note": ""
+ },
+ {
+  "accession": "GSE352671",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE351631",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE348746",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE337208",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE335281",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE334294",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE334205",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE334159",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE330430",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE330011",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE325195",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE317073",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE316305",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE315796",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE315242",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE315241",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE315131",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE315053",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE314765",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE313718",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE313383",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE313305",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE312138",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE310710",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE307934",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE307192",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE306321",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE305316",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE304604",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE304231",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE304184",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE303616",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE303102",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE299487",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE299485",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE298318",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE297922",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE297798",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE297618",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE297058",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE297031",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE296677",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE295070",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE294749",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE294507",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE293456",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE292490",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE291254",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE291120",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE290081",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE289815",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE289401",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE289400",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE289138",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE288555",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE285902",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE284696",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE281518",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE281284",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE281084",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE280808",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE279485",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE278983",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE278961",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE278162",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE276754",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE276238",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE275876",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE275858",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE275840",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE275785",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE275404",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Precursor lesion"
+ },
+ {
+  "accession": "GSE274618",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Precursor lesion"
+ },
+ {
+  "accession": "GSE274516",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE271510",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE270228",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE269888",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE269679",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE269602",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE268899",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE266613",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE264527",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE264054",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE262879",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE262878",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE259357",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE259356",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE255832",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE254921",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE254624",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE254189",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE254041",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE252834",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE249540",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE248584",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE248003",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE247072",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE246458",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE274665"
+ },
+ {
+  "accession": "GSE245736",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE244992",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE243466",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE242111",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE241231",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE239360",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE237848",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE217845"
+ },
+ {
+  "accession": "GSE233915",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE233663",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE233171",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE233067",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE232335",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE228836",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE228502",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE225990",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE224688",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE220687",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE217846",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE217845"
+ },
+ {
+  "accession": "GSE217121",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE215388",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE215118",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE214497",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE213607",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE212446",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE209629",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE209599",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE207946",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE207938",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE207352",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE207111",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE206668",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE203016",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE202651",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE202004",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE200903",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE199436",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE198815",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE197908",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE195914",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE193416",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE190103",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE189753",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE188946",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE180859",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE179846",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE179273",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE176011",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE173958",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE173365",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE171602",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE169618",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE166298",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE165534",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE163059",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE162791",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE156438",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE156210",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE149165",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE140628",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE136720",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE129455",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE128794",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE126539",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE126388",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE125588",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE108811",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE108287",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE51372",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE329665",
+  "fit": "Core",
+  "assay": "snRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE317919",
+  "fit": "Core",
+  "assay": "snRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE275596",
+  "fit": "Core",
+  "assay": "snRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE244142",
+  "fit": "Core",
+  "assay": "snRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE341984",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE335927",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE334315",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE329811",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE315644",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE311362",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE303279",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE284695",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE281083",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE275405",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": "Precursor lesion"
+ },
+ {
+  "accession": "GSE274617",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": "Precursor lesion"
+ },
+ {
+  "accession": "GSE263536",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE249538",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE249121",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE244534",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE233317",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": "Precursor lesion"
+ },
+ {
+  "accession": "GSE217843",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": "Same paper as catalog GSE217845"
+ },
+ {
+  "accession": "GSE335777",
+  "fit": "Core",
+  "assay": "Spatial + scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE343774",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": "Zebrafish"
+ },
+ {
+  "accession": "GSE330681",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE316466",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE310807",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE285080",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE284390",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE272459",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE271731",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE255698",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE244326",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE193411",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE191203",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE165946",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE164974",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE160440",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE149103",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE144833",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE143563",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE97008",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE248942",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE245730",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE347353",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE330482",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE326671",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE304605",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE299635",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE299489",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE288553",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE279088",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE278100",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE254919",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE250099",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE249366",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE248583",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE245821",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE244531",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE242080",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE239357",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE229051",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE222223",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE202526",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE190900",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE166510",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE162368",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE162367",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE155751",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE155674",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE148335",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE138451",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE137520",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE134230",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE132440",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE114263",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE99275",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE329420",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE309663",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE308337",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE207607",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE202437",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE202304",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE179059",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE170824",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE161018",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE153769",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE341062",
+  "fit": "Partial",
+  "assay": "scATAC-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE309537",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": "Human cell line xenografts; mostly other GI tissues"
+ },
+ {
+  "accession": "GSE283141",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE282350",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE281048",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE270300",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": "PDAC liver metastasis is only one part"
+ },
+ {
+  "accession": "GSE247635",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": "Spleens from PDAC patients and controls"
+ },
+ {
+  "accession": "GSE224941",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE220536",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": "CAR-T cells stimulated with a PDAC cell line"
+ },
+ {
+  "accession": "GSE212890",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE112845",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE297148",
+  "fit": "Partial",
+  "assay": "snRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE344730",
+  "fit": "Partial",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE309560",
+  "fit": "Partial",
+  "assay": "Spatial",
+  "note": "Human cell line xenografts; mostly other GI tissues"
+ },
+ {
+  "accession": "GSE174226",
+  "fit": "Partial",
+  "assay": "scATAC-seq",
+  "note": "Method study; includes PDAC primary cultures"
+ },
+ {
+  "accession": "GSE179705",
+  "fit": "Partial",
+  "assay": "scATAC-seq + scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE248800",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": "Skeletal muscle in PDAC"
+ },
+ {
+  "accession": "GSE199515",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE207878",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE118765",
+  "fit": "Partial",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE267584",
+  "fit": "Partial",
+  "assay": "Bulk ATAC + snRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE315708",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE313761",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE312466",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE310560",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE307143",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE292712",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": "iKRAS model, includes lung samples"
+ },
+ {
+  "accession": "GSE274609",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": "Same paper as catalog GSE274673"
+ },
+ {
+  "accession": "GSE270793",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE266518",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE245453",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": "Liver metastasis study; also covers colorectal cancer"
+ },
+ {
+  "accession": "GSE237375",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE235126",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE231348",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE221357",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": "Liver metastasis study; also covers colorectal cancer"
+ },
+ {
+  "accession": "GSE210818",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE201887",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE193121",
+  "fit": "Partial",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE350432",
+  "fit": "Partial",
+  "assay": "snRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE274979",
+  "fit": "Partial",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE221359",
+  "fit": "Partial",
+  "assay": "Spatial",
+  "note": "Liver metastasis study; also covers colorectal cancer"
+ },
+ {
+  "accession": "GSE306178",
+  "fit": "Related",
+  "assay": "scRNA-seq",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE305278",
+  "fit": "Related",
+  "assay": "scRNA-seq",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE158035",
+  "fit": "Related",
+  "assay": "scRNA-seq",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE169008",
+  "fit": "Related",
+  "assay": "snRNA-seq",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE320290",
+  "fit": "Related",
+  "assay": "Spatial",
+  "note": "Rhabdoid carcinoma, not PDAC"
+ },
+ {
+  "accession": "GSE320284",
+  "fit": "Related",
+  "assay": "Spatial",
+  "note": "Rhabdoid carcinoma, not PDAC"
+ },
+ {
+  "accession": "GSE226829",
+  "fit": "Related",
+  "assay": "Spatial",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE180192",
+  "fit": "Related",
+  "assay": "Bulk ATAC",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE285582",
+  "fit": "Related",
+  "assay": "scATAC-seq",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE308872",
+  "fit": "Related",
+  "assay": "scRNA-seq",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE305530",
+  "fit": "Related",
+  "assay": "scRNA-seq",
+  "note": "Acinar cell carcinoma, not PDAC"
+ },
+ {
+  "accession": "GSE262292",
+  "fit": "Related",
+  "assay": "scRNA-seq",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE235809",
+  "fit": "Related",
+  "assay": "scRNA-seq",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE181276",
+  "fit": "Related",
+  "assay": "scRNA-seq",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE172380",
+  "fit": "Related",
+  "assay": "scRNA-seq",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE159844",
+  "fit": "Related",
+  "assay": "scRNA-seq",
+  "note": "Mouse islets, not PDAC"
+ },
+ {
+  "accession": "GSE288278",
+  "fit": "Related",
+  "assay": "snRNA-seq",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE296582",
+  "fit": "Related",
+  "assay": "Spatial",
+  "note": "Acute pancreatitis"
+ },
+ {
+  "accession": "GSE269256",
+  "fit": "Related",
+  "assay": "Spatial",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE235874",
+  "fit": "Related",
+  "assay": "Spatial",
+  "note": "Normal pancreas, injury or inflammation; not PDAC"
+ },
+ {
+  "accession": "GSE293004",
+  "fit": "Check",
+  "assay": "scRNA-seq",
+  "note": "GEO record is vague; confirm the tissue"
+ },
+ {
+  "accession": "GSE309596",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE303105",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE303104",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE232696",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE197329",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE150176",
+  "fit": "Core",
+  "assay": "scRNA-seq",
+  "note": ""
+ },
+ {
+  "accession": "GSE269680",
+  "fit": "Core",
+  "assay": "Spatial",
+  "note": ""
+ },
+ {
+  "accession": "GSE214190",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": "The series also holds ChIP-seq and bulk RNA-seq"
+ },
+ {
+  "accession": "GSE128100",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE90918",
+  "fit": "Core (bulk ATAC)",
+  "assay": "Bulk ATAC",
+  "note": ""
+ },
+ {
+  "accession": "GSE276211",
+  "fit": "Partial",
+  "assay": "Spatial",
+  "note": "Several tumor and tissue types; includes human PDAC"
+ },
+ {
+  "accession": "GSE276212",
+  "fit": "Partial",
+  "assay": "Spatial",
+  "note": "Spatial DNA libraries of the same study as GSE276211; includes human PDAC"
+ },
+ {
+  "accession": "GSE222988",
+  "fit": "Related",
+  "assay": "Bulk ATAC",
+  "note": "Normal human pancreatic acinar and ductal cells"
+ },
+ {
+  "accession": "GSE109935",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group 10.5281/zenodo.7950967); same group as GSE109972; The paper names accessions of new dataset(s) 10.17632/kx6b69n3cb: maybe the same study; The paper also names GSE199102 (entry GSE199102), GSE202051 (entry GSE199102), GSE277783 (entry GSE274557), MENDELEY:kx6b69n3cb (entry kx6b69n3cb.1), which is in the catalog (check whether it is this study's own data or a cited one); Same paper as catalog entry kx6b69n3cb.1",
+  "links": [
+   [
+    "BioProject PRJNA432376",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA432376"
+   ],
+   [
+    "STOmicsDB STDS0000150",
+    "https://db.genomics.cn/stomics/datasets/STDS0000150"
+   ],
+   [
+    "Zenodo 7950968",
+    "https://zenodo.org/records/7950968"
+   ],
+   [
+    "Zenodo 7963531",
+    "https://zenodo.org/records/7963531"
+   ],
+   [
+    "Zenodo 10.5281/zenodo.7950967",
+    "https://doi.org/10.5281/zenodo.7950967"
+   ],
+   [
+    "PubMed 42784801",
+    "https://pubmed.ncbi.nlm.nih.gov/42784801/"
+   ],
+   [
+    "PubMed 39227743",
+    "https://pubmed.ncbi.nlm.nih.gov/39227743/"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE109972",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group 10.5281/zenodo.7950967); same group as GSE109935; The paper names accessions of new dataset(s) 10.17632/kx6b69n3cb: maybe the same study; The paper also names GSE199102 (entry GSE199102), GSE202051 (entry GSE199102), GSE277783 (entry GSE274557), MENDELEY:kx6b69n3cb (entry kx6b69n3cb.1), which is in the catalog (check whether it is this study's own data or a cited one); Same paper as catalog entry kx6b69n3cb.1; SuperSeries: its 15 single-cell, spatial and ATAC samples are all in GSE109935, so it has no entry of its own and is not counted twice",
+  "links": [
+   [
+    "BioProject PRJNA432376",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA432376"
+   ],
+   [
+    "STOmicsDB STDS0000150",
+    "https://db.genomics.cn/stomics/datasets/STDS0000150"
+   ],
+   [
+    "Zenodo 7950968",
+    "https://zenodo.org/records/7950968"
+   ],
+   [
+    "Zenodo 7963531",
+    "https://zenodo.org/records/7963531"
+   ],
+   [
+    "Zenodo 10.5281/zenodo.7950967",
+    "https://doi.org/10.5281/zenodo.7950967"
+   ],
+   [
+    "PubMed 42784801",
+    "https://pubmed.ncbi.nlm.nih.gov/42784801/"
+   ],
+   [
+    "PubMed 39227743",
+    "https://pubmed.ncbi.nlm.nih.gov/39227743/"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE195790",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group 10.6084/m9.figshare.19152839)",
+  "links": [
+   [
+    "figshare 10.6084/m9.figshare.19152839",
+    "https://doi.org/10.6084/m9.figshare.19152839"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE188819",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group 42208763)",
+  "links": [
+   [
+    "BioProject PRJNA1331519",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1331519"
+   ],
+   [
+    "PubMed 42208763",
+    "https://pubmed.ncbi.nlm.nih.gov/42208763/"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE278383",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group 43009796)",
+  "links": [
+   [
+    "PubMed 43009796",
+    "https://pubmed.ncbi.nlm.nih.gov/43009796/"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE108097",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE108097)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE109774",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE109774)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE110283",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE110283)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE112940",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE112940)",
+  "links": [
+   [
+    "BioProject PRJNA449540",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA449540"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE114417",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE114417)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE119656",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE119656)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE120017",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE120017); Shares GSE120017 with catalog entry GSE128100; SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE128100, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE124232",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE124232); SuperSeries: its 80 single-cell, spatial and ATAC samples are all in GSE124229, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE128793",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE128793)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE132042",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE132042)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE132330",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE132330); Shares GSE132330 with catalog entry GSE162368; SuperSeries: its 36 single-cell, spatial and ATAC samples are all in GSE132440, GSE137069, GSE162367, GSE162368, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE132582",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE132582)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE134236",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE134236); Shares GSE134236 with catalog entry GSE147726; SuperSeries: its 32 single-cell, spatial and ATAC samples are all in GSE134230, GSE147726, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE134355",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE134355)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE134864",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE134864)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE142233",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE142233)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE145905",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE145905)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE150011",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE150011)",
+  "links": [
+   [
+    "BioProject PRJNA630891",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA630891"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE150271",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE150271); same group as GSE150272",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE150272",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE150271); same group as GSE150271; SuperSeries: its 2 single-cell, spatial and ATAC samples are all in GSE150271, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE151434",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE151434)",
+  "links": [
+   [
+    "BioProject PRJNA635814",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA635814"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE198832",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE153562); same group as GSE153562",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE153562",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE153562); same group as GSE198832",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE153779",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE153779); Shares GSE153779 with catalog entry GSE153769; SuperSeries: its 2 single-cell, spatial and ATAC samples are all in GSE153769, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE154259",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE154259)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE154763",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE154763)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE155753",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE155753); Shares GSE155753 with catalog entry GSE155751; SuperSeries: its 2 single-cell, spatial and ATAC samples are all in GSE155751, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE156867",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE156867); Shares GSE156867 with catalog entry GSE156438; SuperSeries: its 1 single-cell, spatial and ATAC samples are all in GSE156438, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE159343",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE159343)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE160444",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE160444); Shares GSE160444 with catalog entry GSE160440",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE161019",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE161019); Shares GSE161019 with catalog entry GSE161018; SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE161018, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE162708",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE162708)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE165045",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE165045)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE165659",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE165659)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE165950",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE165950); Shares GSE165950 with catalog entry GSE165946; SuperSeries: its 4 single-cell, spatial and ATAC samples are all in GSE165946, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE166332",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE166332)",
+  "links": [
+   [
+    "BioProject PRJNA700532",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA700532"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE166511",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE166511); Shares GSE166511 with catalog entry GSE166510; SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE166510, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE169451",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE169451)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE170016",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE170016)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE170023",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE170023)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE170216",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE170216)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE170507",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE170507)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE171603",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE171603); Shares GSE171603 with catalog entry GSE171602",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE171731",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE171731)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE172605",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE172605)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE172607",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE172607)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE172855",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE172855)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE175837",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE175837)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE176015",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE176015); Shares GSE176015 with catalog entry GSE176011; SuperSeries: its 16 single-cell, spatial and ATAC samples are all in GSE176011, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE176311",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE176311)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE179064",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE179064); same group as GSE207612; Shares GSE179064 with catalog entry GSE179059; Shares GSE207612 with catalog entry GSE207607; SuperSeries: its 30 single-cell, spatial and ATAC samples are all in GSE179059, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE207612",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE179064); same group as GSE179064; Shares GSE179064 with catalog entry GSE179059; Shares GSE207612 with catalog entry GSE207607; SuperSeries: its 16 single-cell, spatial and ATAC samples are all in GSE207607, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE179249",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE179249)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE180212",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE180212); Shares GSE180212 with catalog entry GSE181276; SuperSeries: its 11 single-cell, spatial and ATAC samples are all in GSE180192, GSE181276, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE181408",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE181408); same group as GSE182396, GSE241233; Shares GSE241233 with catalog entry GSE241231",
+  "links": [
+   [
+    "BioProject PRJNA751901",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA751901"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE182396",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE181408); same group as GSE181408, GSE241233; Shares GSE241233 with catalog entry GSE241231",
+  "links": [
+   [
+    "BioProject PRJNA751901",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA751901"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE241233",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE181408); same group as GSE181408, GSE182396; Shares GSE241233 with catalog entry GSE241231; SuperSeries: its 3 single-cell, spatial and ATAC samples are all in GSE241231, so it has no entry of its own and is not counted twice",
+  "links": [
+   [
+    "BioProject PRJNA751901",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA751901"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE182971",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE182971)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE184462",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE184462)",
+  "links": [
+   [
+    "BioProject PRJNA764714",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA764714"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE191204",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE191204); Shares GSE191204 with catalog entry GSE191203; SuperSeries: its 4 single-cell, spatial and ATAC samples are all in GSE191193, GSE191203, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE193093",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE193093)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE196778",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE196778)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE197854",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE197854)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE198183",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE198183); same group as GSE198184, GSE198563, GSE250485, GSE250486, GSE198564",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE198184",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE198183); same group as GSE198183, GSE198563, GSE250485, GSE250486, GSE198564",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE198563",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE198183); same group as GSE198183, GSE198184, GSE250485, GSE250486, GSE198564",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE250485",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE198183); same group as GSE198183, GSE198184, GSE198563, GSE250486, GSE198564",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE250486",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE198183); same group as GSE198183, GSE198184, GSE198563, GSE250485, GSE198564",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE198564",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE198183); same group as GSE198183, GSE198184, GSE198563, GSE250485, GSE250486; SuperSeries: its 38 single-cell, spatial and ATAC samples are all in GSE198183, GSE198184, GSE198563, GSE250485, GSE250486, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE201446",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE201446)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE202305",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE202305); Shares GSE202305 with catalog entry GSE202304; SuperSeries: its 16 single-cell, spatial and ATAC samples are all in GSE202304, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE202438",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE202438); Shares GSE202438 with catalog entry GSE202437",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE202534",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE202534); Shares GSE202534 with catalog entry GSE202526; SuperSeries: its 2 single-cell, spatial and ATAC samples are all in GSE202526, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE203026",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE203026)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE203612",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE203612)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE204844",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE204844)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE206256",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE206256)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE207718",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE207536); same group as GSE207536; Shares GSE207718 with catalog entry GSE207111; SuperSeries: its 10 single-cell, spatial and ATAC samples are all in GSE207111, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE207536",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE207536); same group as GSE207718; Shares GSE207718 with catalog entry GSE207111",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE207644",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE207644)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE207843",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE207843)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE207920",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE207920); same group as GSE207943; Shares GSE207943 with catalog entry GSE207938",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE207943",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE207920); same group as GSE207920; Shares GSE207943 with catalog entry GSE207938; SuperSeries: its 59 single-cell, spatial and ATAC samples are all in GSE207698, GSE207920, GSE207938, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE207947",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE207947); Shares GSE207947 with catalog entry GSE207946; SuperSeries: its 2 single-cell, spatial and ATAC samples are all in GSE207946, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE210805",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE210805)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE210806",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE210806); Shares GSE210806 with catalog entry GSE210804",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE211589",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE211589); SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE211581, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE212461",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE212461); same group as GSE212482",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE212482",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE212461); same group as GSE212461",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE214191",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE214191); Shares GSE214191 with catalog entry GSE214190; SuperSeries: its 4 single-cell, spatial and ATAC samples are all in GSE214190, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE215389",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE215389); Shares GSE215389 with catalog entry GSE215388; SuperSeries: its 2 single-cell, spatial and ATAC samples are all in GSE215388, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE217661",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE217661); same group as GSE217662, GSE217664",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE217662",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE217661); same group as GSE217661, GSE217664",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE217664",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE217661); same group as GSE217661, GSE217662",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE218310",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE218310)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE220959",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE220959)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE222011",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE222011)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE222952",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE222952)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE223154",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE223154); SuperSeries: its 4 single-cell, spatial and ATAC samples are all in GSE223133, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE224744",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE224744)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE228837",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE228837); Shares GSE228837 with catalog entry GSE228836; SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE228836, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE229007",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE229007); Shares GSE229007 with catalog entry GSE229006; SuperSeries: its 10 single-cell, spatial and ATAC samples are all in GSE229006, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE229413",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE229413)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE229878",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE229878); Shares GSE229878 with catalog entry GSE229877; SuperSeries: its 84 single-cell, spatial and ATAC samples are all in GSE229752, GSE229877, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE232701",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE232701); Shares GSE232701 with catalog entry GSE232696; SuperSeries: its 4 single-cell, spatial and ATAC samples are all in GSE232696, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE232897",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE232897)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE233068",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE233068); Shares GSE233068 with catalog entry GSE233067; SuperSeries: its 4 single-cell, spatial and ATAC samples are all in GSE233067, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE233254",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE233254); Shares GSE233254 with catalog entry GSE233317; SuperSeries: its 15 single-cell, spatial and ATAC samples are all in GSE233293, GSE233317, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE233285",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE233285)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE233785",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE233785); same group as GSE233786",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE233786",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE233785); same group as GSE233785; SuperSeries: its 4 single-cell, spatial and ATAC samples are all in GSE233785, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE235247",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE235247)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE235318",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE235318); Shares GSE235318 with catalog entry GSE235126",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE235452",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE235452); Shares GSE235452 with catalog entry GSE235449; SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE235315, GSE235449, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE235543",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE235543); Shares GSE235543 with catalog entry GSE235542; SuperSeries: its 4 single-cell, spatial and ATAC samples are all in GSE235542, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE236377",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE236377)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE237378",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE237378); Shares GSE237378 with catalog entry GSE237375",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE239365",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE239365); Shares GSE239365 with catalog entry GSE239360; SuperSeries: its 7 single-cell, spatial and ATAC samples are all in GSE239357, GSE239360, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE241626",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE241626)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE243616",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE243616)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE243651",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE243651); SuperSeries: its 2 single-cell, spatial and ATAC samples are all in GSE243649, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE243892",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE243892); Shares GSE243892 with catalog entry GSE244142; SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE244142, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE244327",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE244327); Shares GSE244327 with catalog entry GSE244326; SuperSeries: its 6 single-cell, spatial and ATAC samples are all in GSE244326, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE244536",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE244536); Shares GSE244536 with catalog entry GSE244534; SuperSeries: its 34 single-cell, spatial and ATAC samples are all in GSE243466, GSE244531, GSE244534, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE245249",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE245238); same group as GSE245238, GSE245241, GSE245242, GSE245243, GSE245246, GSE245247, GSE245248; SuperSeries: its 34 single-cell, spatial and ATAC samples are all in GSE245238, GSE245241, GSE245242, GSE245243, GSE245246, GSE245247, GSE245248, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE245238",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE245238); same group as GSE245249, GSE245241, GSE245242, GSE245243, GSE245246, GSE245247, GSE245248",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE245241",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE245238); same group as GSE245249, GSE245238, GSE245242, GSE245243, GSE245246, GSE245247, GSE245248",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE245242",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE245238); same group as GSE245249, GSE245238, GSE245241, GSE245243, GSE245246, GSE245247, GSE245248",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE245243",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE245238); same group as GSE245249, GSE245238, GSE245241, GSE245242, GSE245246, GSE245247, GSE245248",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE245246",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE245238); same group as GSE245249, GSE245238, GSE245241, GSE245242, GSE245243, GSE245247, GSE245248",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE245247",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE245238); same group as GSE245249, GSE245238, GSE245241, GSE245242, GSE245243, GSE245246, GSE245248",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE245248",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE245238); same group as GSE245249, GSE245238, GSE245241, GSE245242, GSE245243, GSE245246, GSE245247",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE245479",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE245479); same group as GSE245484",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE245484",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE245479); same group as GSE245479; SuperSeries: its 37 single-cell, spatial and ATAC samples are all in GSE245479, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE245827",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE245827); Shares GSE245827 with catalog entry GSE299635; SuperSeries: its 32 single-cell, spatial and ATAC samples are all in GSE245821, GSE245826, GSE297031, GSE299635, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE246459",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE246459); Shares GSE246459 with catalog entry GSE246458; SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE246458, GSE274665, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE247169",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE247169); SuperSeries: its 2 single-cell, spatial and ATAC samples are all in GSE251994, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE247430",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE247430)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE247513",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE247513)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE247547",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE247547)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE248386",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE248385); same group as GSE248385, GSE248387; Shares GSE248387 with catalog entry GSE308872",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE248385",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE248385); same group as GSE248386, GSE248387; Shares GSE248387 with catalog entry GSE308872",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE248387",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE248385); same group as GSE248386, GSE248385; Shares GSE248387 with catalog entry GSE308872; SuperSeries: its 13 single-cell, spatial and ATAC samples are all in GSE248385, GSE248386, GSE308872, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE248586",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE248586); Shares GSE248586 with catalog entry GSE248584; SuperSeries: its 11 single-cell, spatial and ATAC samples are all in GSE248583, GSE248584, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE248948",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE248948); Shares GSE248948 with catalog entry GSE248942; SuperSeries: its 123 single-cell, spatial and ATAC samples are all in GSE248942, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE249077",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249077); same group as GSE251954, GSE254159, GSE255228, GSE264229, GSE273356, GSE284189",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE251954",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249077); same group as GSE249077, GSE254159, GSE255228, GSE264229, GSE273356, GSE284189",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE254159",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249077); same group as GSE249077, GSE251954, GSE255228, GSE264229, GSE273356, GSE284189",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE255228",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249077); same group as GSE249077, GSE251954, GSE254159, GSE264229, GSE273356, GSE284189",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE264229",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249077); same group as GSE249077, GSE251954, GSE254159, GSE255228, GSE273356, GSE284189",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE273356",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249077); same group as GSE249077, GSE251954, GSE254159, GSE255228, GSE264229, GSE284189",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE284189",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249077); same group as GSE249077, GSE251954, GSE254159, GSE255228, GSE264229, GSE273356; SuperSeries: its 143 single-cell, spatial and ATAC samples are all in GSE249077, GSE251954, GSE254159, GSE255228, GSE264229, GSE273356, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE249084",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249084)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE249143",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249143); Shares GSE249143 with catalog entry GSE249121; SuperSeries: its 20 single-cell, spatial and ATAC samples are all in GSE249121, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE249349",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249349)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE249367",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249367); Shares GSE249367 with catalog entry GSE249366; SuperSeries: its 2 single-cell, spatial and ATAC samples are all in GSE249366, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE249541",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249541); Shares GSE249541 with catalog entry GSE249540; SuperSeries: its 25 single-cell, spatial and ATAC samples are all in GSE249538, GSE249540, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE249673",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE249673); Shares GSE249673 with catalog entry GSE249670; SuperSeries: its 1 single-cell, spatial and ATAC samples are all in GSE249670, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE252684",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE252684)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE252839",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE252839); Shares GSE252839 with catalog entry GSE252834; SuperSeries: its 5 single-cell, spatial and ATAC samples are all in GSE252834, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE253561",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE253561); Shares GSE253561 with catalog entry GSE253559; SuperSeries: its 3 single-cell, spatial and ATAC samples are all in GSE253559, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE253600",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE253600); Shares GSE253600 with catalog entry GSE253597; SuperSeries: its 12 single-cell, spatial and ATAC samples are all in GSE253597, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE254384",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE254384); same group as GSE255978",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE255978",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE254384); same group as GSE254384",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE255701",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE255701); Shares GSE255701 with catalog entry GSE255698; SuperSeries: its 27 single-cell, spatial and ATAC samples are all in GSE255698, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE256014",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE256014)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE256025",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE256025)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE256136",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE256136)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE260964",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE260964)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE261694",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE261694)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE261936",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE261936)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE263364",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE263364)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE263780",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE263780)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE267982",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE267982)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE269182",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE269182)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE269313",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE269313); same group as GSE353716",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE353716",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE269313); same group as GSE269313; SuperSeries: its 17 single-cell, spatial and ATAC samples are all in GSE269313, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE271287",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE271287)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE271508",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE271508)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE272463",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE272463); same group as GSE273073; Shares GSE273073 with catalog entry GSE272459",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE273073",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE272463); same group as GSE272463; Shares GSE273073 with catalog entry GSE272459; SuperSeries: its 30 single-cell, spatial and ATAC samples are all in GSE272459, GSE272463, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE273209",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE273209)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE273491",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE273491)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE274621",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE274621); Shares GSE274621 with catalog entry GSE274618; SuperSeries: its 2 single-cell, spatial and ATAC samples are all in GSE274617, GSE274618, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE275406",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE275406); Shares GSE275406 with catalog entry GSE275405; SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE275404, GSE275405, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE276051",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE276051)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE276213",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE276213); Shares GSE276213 with catalog entry GSE276212",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE277080",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE277080)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE278694",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE278694); Shares GSE278694 with catalog entry GSE300435; SuperSeries: its 58 single-cell, spatial and ATAC samples are all in GSE278687, GSE278688, GSE278689, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE278990",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE278990); Shares GSE278990 with catalog entry GSE313761",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE279805",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE279805)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE279876",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE279876)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE282101",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE282101)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE283198",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE283198); same group as GSE283206",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE283206",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE283198); same group as GSE283198",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE283335",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE283335); Shares GSE283335 with catalog entry GSE283141",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE283992",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE283992)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE284573",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE284573)",
+  "links": [
+   [
+    "BioProject PRJNA1199559",
+    "https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1199559"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE286264",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE286264)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE286329",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE286329)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE286657",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE286657); same group as GSE286664, GSE286716, GSE286782",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE286664",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE286657); same group as GSE286657, GSE286716, GSE286782",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE286716",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE286657); same group as GSE286657, GSE286664, GSE286782",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE286782",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE286657); same group as GSE286657, GSE286664, GSE286716",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE288279",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE288279); Shares GSE288279 with catalog entry GSE288278; SuperSeries: its 18 single-cell, spatial and ATAC samples are all in GSE285582, GSE288278, so it has no entry of its own and is not counted twice",
+  "links": [
+   [
+    "ENA PRJEB57065",
+    "https://www.ebi.ac.uk/ena/browser/view/PRJEB57065"
+   ]
+  ],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE288730",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE288730)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE288830",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE288830)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE290082",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE290082); Shares GSE290082 with catalog entry GSE290081; SuperSeries: its 24 single-cell, spatial and ATAC samples are all in GSE267584, GSE290081, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE290526",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE290526)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE291121",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE291121); Shares GSE291121 with catalog entry GSE291120; SuperSeries: its 2 single-cell, spatial and ATAC samples are all in GSE291120, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE291816",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE291816)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE292093",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE292093); same group as GSE292096",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE292096",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE292093); same group as GSE292093",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE293701",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE293701)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE295600",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE295600)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE296820",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE296820); Shares GSE296820 with catalog entry GSE296818; SuperSeries: its 22 single-cell, spatial and ATAC samples are all in GSE296809, GSE296811, GSE296813, GSE296818, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE300217",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE300217)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE300473",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE300473)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE301075",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE301075)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE301305",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE301305)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE302413",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE302413)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE303767",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE303767); Shares GSE303767 with catalog entry GSE278961; SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE278961, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE304813",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE304813)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE306755",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE306755)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE307148",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE307148); same group as GSE307295",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE307295",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE307148); same group as GSE307148",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE307209",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE307209)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE309230",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE309230)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE311279",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE311279)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE311521",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE311521)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE311531",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE311531)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE311611",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE311611)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE311616",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE311616)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE311789",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE311789); Shares GSE311789 with catalog entry GSE311788; SuperSeries: its 13 single-cell, spatial and ATAC samples are all in GSE311783, GSE311788, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE315243",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE315243); Shares GSE315243 with catalog entry GSE317073; SuperSeries: its 69 single-cell, spatial and ATAC samples are all in GSE313305, GSE315241, GSE315242, GSE315644, GSE315670, GSE317073, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE316257",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE316257)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE326447",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE326447); same group as GSE326455, GSE326458, GSE326466, GSE327169",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE326455",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE326447); same group as GSE326447, GSE326458, GSE326466, GSE327169",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE326458",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE326447); same group as GSE326447, GSE326455, GSE326466, GSE327169",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE326466",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE326447); same group as GSE326447, GSE326455, GSE326458, GSE327169",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE327169",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE326447); same group as GSE326447, GSE326455, GSE326458, GSE326466; SuperSeries: its 14 single-cell, spatial and ATAC samples are all in GSE326447, GSE326455, GSE326458, GSE326466, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE327617",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE327617)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE330472",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE330472)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE330483",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE330483); Shares GSE330483 with catalog entry GSE330482; SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE330011, GSE330482, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE331488",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE331488)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE333027",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE333027)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE333029",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE333029)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE333127",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE333127)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE333135",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE333135)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE334158",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE334158)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE339664",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE339664)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE339805",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE339805)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE340012",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE340012)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE340330",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE340330)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE340359",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE340359)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE340918",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE340918)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE345774",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE345774)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE348275",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE348275); Shares GSE348275 with catalog entry GSE348038",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE350430",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE350430)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE76268",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE76268)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE79468",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE79468)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE80032",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE80032)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE81547",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE81547)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE85183",
+  "fit": "Core",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE85183)",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE90825",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE90825); Shares GSE90825 with catalog entry GSE90918; SuperSeries: its 8 single-cell, spatial and ATAC samples are all in GSE90918, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE99311",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "Added by the search 2026-12-06 (dataset group GSE99311); Shares GSE99311 with catalog entry GSE99275; SuperSeries: its 10 single-cell, spatial and ATAC samples are all in GSE99275, so it has no entry of its own and is not counted twice",
+  "links": [],
+  "origin": "Search of 6 Dec 2026 (GEO, auto-imported)"
+ },
+ {
+  "accession": "GSE277783",
+  "fit": "SuperSeries",
+  "assay": "",
+  "note": "GEO SuperSeries linking the Visium and CosMx subseries (GSE274557, GSE277782); was a hand-curated 'Parent series' entry until 11 Dec 2026"
+ }
+]

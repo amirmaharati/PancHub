@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE79468,ALL,patient_therapy,Not a cancer patient (donor or control),,we purified primary human pancreatic cells from several donors,GEO series overall design,GEO series,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE79468,Purified primary pancreatic cells of organ donors (juvenile and adult); all samples,high,GEO series and sample records (data/geo_raw),Claude,2026-12-07,ChatGPT,2026-12-11,[A6 pass]

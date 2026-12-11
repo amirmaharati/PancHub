@@ -1,0 +1,2 @@
+﻿series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE60407,ALL,patient_therapy,Not reported by authors,,we isolated single CTCs from patients with pancreatic,Results; supplements 1-6 are gene lists,paper,https://pmc.ncbi.nlm.nih.gov/articles/PMC4230325/,Rule T4: no treatment history for the CTC donors.,high,curation/papers/GSE60407 paper and supplements,Claude,2026-12-04,ChatGPT,2026-12-04,

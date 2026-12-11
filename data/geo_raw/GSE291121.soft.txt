@@ -1,0 +1,8890 @@
+^SERIES = GSE291121
+!Series_title = Macropinocytosis maintains CAF subtype identity under metabolic stress in pancreatic cancer
+!Series_geo_accession = GSE291121
+!Series_status = Public on May 16 2025
+!Series_submission_date = Mar 05 2025
+!Series_last_update_date = Aug 15 2025
+!Series_pubmed_id = 40712568
+!Series_summary = This SuperSeries is composed of the SubSeries listed below.
+!Series_overall_design = Refer to individual Series
+!Series_type = Expression profiling by high throughput sequencing
+!Series_contributor = Yijuan,,Zhang
+!Series_contributor = Cosimo,,Commisso
+!Series_sample_id = GSM8829385
+!Series_sample_id = GSM8829386
+!Series_sample_id = GSM8829387
+!Series_sample_id = GSM8829388
+!Series_sample_id = GSM8829389
+!Series_sample_id = GSM8829390
+!Series_sample_id = GSM8829391
+!Series_sample_id = GSM8829392
+!Series_sample_id = GSM8829393
+!Series_sample_id = GSM8829394
+!Series_sample_id = GSM8829395
+!Series_sample_id = GSM8829396
+!Series_sample_id = GSM8829397
+!Series_sample_id = GSM8829398
+!Series_sample_id = GSM8829399
+!Series_sample_id = GSM8829400
+!Series_sample_id = GSM8829401
+!Series_sample_id = GSM8829402
+!Series_sample_id = GSM8829403
+!Series_sample_id = GSM8829404
+!Series_sample_id = GSM8829411
+!Series_sample_id = GSM8829412
+!Series_sample_id = GSM9073704
+!Series_sample_id = GSM9073705
+!Series_sample_id = GSM9073706
+!Series_sample_id = GSM9073707
+!Series_sample_id = GSM9073708
+!Series_sample_id = GSM9073709
+!Series_sample_id = GSM9073710
+!Series_sample_id = GSM9073711
+!Series_sample_id = GSM9073712
+!Series_sample_id = GSM9073713
+!Series_contact_name = Cosimo,,Commisso
+!Series_contact_department = Cancer Metabolism and Microenvironment Program
+!Series_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Series_contact_country = USA
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE291nnn/GSE291121/suppl/GSE291121_RAW.tar
+!Series_platform_id = GPL22364
+!Series_platform_id = GPL34475
+!Series_platform_organism = Mus musculus
+!Series_platform_taxid = 10090
+!Series_sample_organism = Mus musculus
+!Series_sample_taxid = 10090
+!Series_relation = SuperSeries of: GSE291118
+!Series_relation = SuperSeries of: GSE291120
+!Series_relation = SuperSeries of: GSE301021
+!Series_relation = BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1232025
+^SAMPLE = GSM8829385
+!Sample_title = Murine CAFs treated with 0.2 mM glutamine + 25 uM EIPA, Rep1
+!Sample_geo_accession = GSM8829385
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 0.2 mM glutamine + 25 uM EIPA
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 02Qeipa01
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224335
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883723
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829386
+!Sample_title = Murine CAFs treated with 0.2 mM glutamine + 25 uM EIPA, Rep2
+!Sample_geo_accession = GSM8829386
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 0.2 mM glutamine + 25 uM EIPA
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 02Qeipa02
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224334
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883724
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829387
+!Sample_title = Murine CAFs treated with 0.2 mM glutamine + 25 uM EIPA, Rep3
+!Sample_geo_accession = GSM8829387
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 0.2 mM glutamine + 25 uM EIPA
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 02Qeipa03
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224333
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883725
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829388
+!Sample_title = Murine CAFs treated with 0.2 mM glutamine + 25 uM EIPA, Rep4
+!Sample_geo_accession = GSM8829388
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 0.2 mM glutamine + 25 uM EIPA
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 02Qeipa04
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224332
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883726
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829389
+!Sample_title = Murine CAFs treated with 0.2 mM glutamine + 25 uM EIPA, Rep5
+!Sample_geo_accession = GSM8829389
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 0.2 mM glutamine + 25 uM EIPA
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 02Qeipa05
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224331
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883727
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829390
+!Sample_title = Murine CAFs treated with 0.2 mM glutamine + DMSO, Rep1
+!Sample_geo_accession = GSM8829390
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 0.2 mM glutamine + DMSO
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 02Qveh01
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224330
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883728
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829391
+!Sample_title = Murine CAFs treated with 0.2 mM glutamine + DMSO, Rep2
+!Sample_geo_accession = GSM8829391
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 0.2 mM glutamine + DMSO
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 02Qveh02
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224329
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883729
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829392
+!Sample_title = Murine CAFs treated with 0.2 mM glutamine + DMSO, Rep3
+!Sample_geo_accession = GSM8829392
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 0.2 mM glutamine + DMSO
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 02Qveh03
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224328
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883730
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829393
+!Sample_title = Murine CAFs treated with 0.2 mM glutamine + DMSO, Rep4
+!Sample_geo_accession = GSM8829393
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 0.2 mM glutamine + DMSO
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 02Qveh04
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224327
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883731
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829394
+!Sample_title = Murine CAFs treated with 0.2 mM glutamine + DMSO, Rep5
+!Sample_geo_accession = GSM8829394
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 0.2 mM glutamine + DMSO
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 02Qveh05
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224326
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883732
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829395
+!Sample_title = Murine CAFs treated with 4 mM glutamine + DMSO + 25 pg/mL IL1a, Rep1
+!Sample_geo_accession = GSM8829395
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 4 mM glutamine + DMSO + 25 pg/mL IL1a
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 4Qil1a01
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224325
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883733
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829396
+!Sample_title = Murine CAFs treated with 4 mM glutamine + DMSO + 25 pg/mL IL1a, Rep2
+!Sample_geo_accession = GSM8829396
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 4 mM glutamine + DMSO + 25 pg/mL IL1a
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 4Qil1a02
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224324
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883734
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829397
+!Sample_title = Murine CAFs treated with 4 mM glutamine + DMSO + 25 pg/mL IL1a, Rep3
+!Sample_geo_accession = GSM8829397
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 4 mM glutamine + DMSO + 25 pg/mL IL1a
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 4Qil1a03
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224323
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883735
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829398
+!Sample_title = Murine CAFs treated with 4 mM glutamine + DMSO + 25 pg/mL IL1a, Rep4
+!Sample_geo_accession = GSM8829398
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 4 mM glutamine + DMSO + 25 pg/mL IL1a
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 4Qil1a04
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224322
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883736
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829399
+!Sample_title = Murine CAFs treated with 4 mM glutamine + DMSO + 25 pg/mL IL1a, Rep5
+!Sample_geo_accession = GSM8829399
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 4 mM glutamine + DMSO + 25 pg/mL IL1a
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 4Qil1a05
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224321
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883737
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829400
+!Sample_title = Murine CAFs treated with 4 mM glutamine + DMSO, Rep1
+!Sample_geo_accession = GSM8829400
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 4 mM glutamine + DMSO
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 4Qveh01
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224320
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883738
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829401
+!Sample_title = Murine CAFs treated with 4 mM glutamine + DMSO, Rep2
+!Sample_geo_accession = GSM8829401
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 4 mM glutamine + DMSO
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 4Qveh02
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224319
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883739
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829402
+!Sample_title = Murine CAFs treated with 4 mM glutamine + DMSO, Rep3
+!Sample_geo_accession = GSM8829402
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 4 mM glutamine + DMSO
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 4Qveh03
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224318
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883740
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829403
+!Sample_title = Murine CAFs treated with 4 mM glutamine + DMSO, Rep4
+!Sample_geo_accession = GSM8829403
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 4 mM glutamine + DMSO
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 4Qveh04
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224317
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883741
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829404
+!Sample_title = Murine CAFs treated with 4 mM glutamine + DMSO, Rep5
+!Sample_geo_accession = GSM8829404
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Immortalized primary CAFs
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = cell type: Immortalized primary CAFs
+!Sample_characteristics_ch1 = treatment: 4 mM glutamine + DMSO
+!Sample_treatment_protocol_ch1 = Murine CAFs were treated with or without 25 mM EIPA in 0.2 mM glutamine, or treated with or without 25 pg/mL IL-1a in 4 mM glutamine, for 32 hours. DMSO was used as the vehicle for EIPA and added to each treatment to maintain consistency across all conditions.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Total RNA was extracted using a PureLink RNA Mini Kit (Invitrogen).
+!Sample_extract_protocol_ch1 = PolyA RNA isolation and library preparation was performed with the Watchmaker mRNA Library Prep Kit (Watchmaker Genomics: 7BK0001) with xGEN Stubby adaptors (IDT, Cat# 336338420) and xGEN 10nt UDIs (IDT, Cat# 336338436). Libraries were sequenced (2x75bp) with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences, Cat# 860-00015).
+!Sample_description = Library name: 4Qveh05
+!Sample_data_processing = Bulk RNA-seq samples were processed using nf-core rnaseq pipeline v3.14.090 using parameters “--aligner star_rsem” to perform read trimming, quality control, alignment, gene quantification and normalization. We used mouse mm10 genome sequence and gene annotations provided by 10X Genomics (refdata-gex-mm10-2020-A) with the nf-core pipeline. Differential expression and gene set enrichment analysis (GSEA) were performed using nf-core differential abundance pipeline v1.5.0 with parameters ‘--filtering_min_abundance 4 --filtering_min_proportion 0.50 --differential_min_fold_change 1.5 --gsea_run true --gsea_permute "gene_set" --gsea_nperm 1000’ and mouse gene sets v2023.2.Mm from MSigDB.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited Transcripts Per Million (TPM)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224316
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883742
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291118
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829411
+!Sample_title = scRNA-seq of KPC orthotopic tumor treated with DMSO
+!Sample_geo_accession = GSM8829411
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = tissue: Pancreatic tumor
+!Sample_characteristics_ch1 = treatment: DMSO
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Fixed, single cell suspension was prepared from flash frozen KPC orthotopic tumors treated with DMSO or 10 mg/kg EIPA (4 tumors pooled for each sample) using the Chromium Next GEM Single Cell Fixed RNA Preparation kit (10x Genomics) according to the user guide (CG000553, Rev B). Cell dissociation was performed using the gentleMACS Octo Dissociator (Miltenyi).
+!Sample_extract_protocol_ch1 = Libraries were constructed using the single-plex Chromium Fixed RNA Profiling kit (CG000477, Rev C). Probes were incubated for 20 hours at 42 oC and 12 cycles were performed for the indexing PCR. Libraries were sequenced with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences).
+!Sample_description = Library name: KPC_DMSO_scRNAseq
+!Sample_data_processing = Raw sequencing data from scRNA-seq samples were processed using cellranger multi from 10X Genomics Cellranger v8.0.0 using mouse mm10 reference genome (refdata-gex-mm10-2020-A) and mouse transcriptome probe set v1.0 (mm10-2020-A). Cellranger outputs for the samples were aggregated and normalized for sequencing depth using cellranger aggr with parameter “--normalize=mapped”. Cell barcodes with suffix "-1" and "-2" are from DMSO and EIPA treated samples respectively.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited aggregated cell barcodes, features, and counts matrix (cell barcodes with "-1" = DMSO, "-2" = EIPA)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224362
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883775
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291120
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM8829412
+!Sample_title = scRNA-seq of KPC orthotopic tumor treated with 10 mg/Kg EIPA
+!Sample_geo_accession = GSM8829412
+!Sample_status = Public on May 16 2025
+!Sample_submission_date = Mar 05 2025
+!Sample_last_update_date = May 16 2025
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = tissue: Pancreatic tumor
+!Sample_characteristics_ch1 = treatment: 10 mg/Kg EIPA
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Fixed, single cell suspension was prepared from flash frozen KPC orthotopic tumors treated with DMSO or 10 mg/kg EIPA (4 tumors pooled for each sample) using the Chromium Next GEM Single Cell Fixed RNA Preparation kit (10x Genomics) according to the user guide (CG000553, Rev B). Cell dissociation was performed using the gentleMACS Octo Dissociator (Miltenyi).
+!Sample_extract_protocol_ch1 = Libraries were constructed using the single-plex Chromium Fixed RNA Profiling kit (CG000477, Rev C). Probes were incubated for 20 hours at 42 oC and 12 cycles were performed for the indexing PCR. Libraries were sequenced with the Element Biosciences AVITI Sequencing platform using the AVITI 2x75 High Output Cloudbreak Freestyle Kit (Element Biosciences).
+!Sample_description = Library name: KPC_EIPA_scRNAseq
+!Sample_data_processing = Raw sequencing data from scRNA-seq samples were processed using cellranger multi from 10X Genomics Cellranger v8.0.0 using mouse mm10 reference genome (refdata-gex-mm10-2020-A) and mouse transcriptome probe set v1.0 (mm10-2020-A). Cellranger outputs for the samples were aggregated and normalized for sequencing depth using cellranger aggr with parameter “--normalize=mapped”. Cell barcodes with suffix "-1" and "-2" are from DMSO and EIPA treated samples respectively.
+!Sample_data_processing = Assembly: mm10
+!Sample_data_processing = Supplementary files format and content: Tab-delimited aggregated cell barcodes, features, and counts matrix (cell barcodes with "-1" = DMSO, "-2" = EIPA)
+!Sample_platform_id = GPL34475
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_instrument_model = Element AVITI
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN47224361
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX27883776
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE291120
+!Sample_series_id = GSE291121
+!Sample_data_row_count = 0
+^SAMPLE = GSM9073704
+!Sample_title = KPC subcutaneous tumor, treated with DMSO, rep1
+!Sample_geo_accession = GSM9073704
+!Sample_status = Public on Jun 27 2025
+!Sample_submission_date = Jun 27 2025
+!Sample_last_update_date = Jun 27 2025
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = KPC subcutaneous tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = treatment: DMSO
+!Sample_treatment_protocol_ch1 = Portions of heterotopic KPC.4662 tumors treated with vehicle or EIPA-filled osmotic pumps over 6 days were snap frozen in liquid nitrogen immediately after harvest.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Frozen tumor portions were lysed on ice in the lysis buffer provided in the PureLink RNA Mini Kit (Thermo Fisher Scientific) using a Kimble pellet pestle motor, and total RNA was isolated using the kit.
+!Sample_label_ch1 = n/a
+!Sample_label_protocol_ch1 = n/a
+!Sample_hyb_protocol = 50 ng RNA of each sample was hybridized using the NanoString PanCancer Immune CodeSet (Cat# XT-CSO-MIP1-12) according to the manufacturer's instructions.
+!Sample_scan_protocol = Absolute read counts were quantified by the nCounter digital analyzer (nanoString).
+!Sample_data_processing = Data normalization was performed in nSolver analysis software version 3.0 using default settings. Normalized counts for sample EIPA_Rep5 are average values from normalized counts of two tumor samples from the same mouse.
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9073nnn/GSM9073704/suppl/GSM9073704_20170928_30102026570818-01_5L_03.RCC.gz
+!Sample_series_id = GSE291121
+!Sample_series_id = GSE301021
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = Normalized counts
+!sample_table_begin
+ID_REF	VALUE
+A2m	1.1
+Abca1	452.09
+Abcb1a	1003.86
+Abcg1	169.07
+Abl1	264.51
+Ada	166.88
+Adora2a	17.69
+Aicda	1.1
+Aire	10.01
+Akt3	237.08
+Alcam	2363
+Ambp	72.54
+Amica1	131.77
+Angpt1	8.91
+Angpt2	106.54
+Anp32b	2888.44
+Anxa1	4128.01
+Apoe	10204.09
+App	3972.24
+Arg1	275.47
+Arg2	4.52
+Atf1	146.03
+Atf2	458.67
+Atg10	98.86
+Atg12	278.77
+Atg16l1	177.85
+Atg5	51.69
+Atg7	186.62
+Atm	138.35
+Axl	820.67
+Batf	5.62
+Bax	151.52
+Bcl10	352.26
+Bcl2	81.31
+Bcl2l1	780.08
+Bcl6	80.22
+Bid	198.69
+Birc5	137.26
+Blk	4.52
+Blnk	34.14
+Bmi1	188.81
+Bst1	75.83
+Bst2	280.96
+Btk	25.37
+Btla	10.01
+C1qa	1111.36
+C1qb	1691.65
+C1qbp	1488.72
+C1ra	103.25
+C1s1	184.43
+C2	61.57
+C3	712.07
+C3ar1	185.52
+C4b	562.88
+C5ar1	181.14
+C6	14.4
+C7	1.1
+C8a	6.72
+C8b	15.49
+C8g	1.1
+C9	1.1
+CD209e	14.4
+Camp	4.52
+Card11	19.88
+Card9	1.1
+Casp1	103.25
+Casp3	1637.9
+Casp8	457.57
+Ccl1	12.2
+Ccl11	109.83
+Ccl12	57.18
+Ccl17	170.17
+Ccl19	15.49
+Ccl2	101.06
+Ccl20	39.63
+Ccl21a	68.15
+Ccl22	80.22
+Ccl24	20.98
+Ccl25	5.62
+Ccl26	5.62
+Ccl27a	23.17
+Ccl28	1.1
+Ccl3	7.82
+Ccl4	1.1
+Ccl5	5.62
+Ccl6	169.07
+Ccl7	13.3
+Ccl8	876.61
+Ccl9	746.07
+Ccnd3	170.17
+Ccr1	96.67
+Ccr2	157
+Ccr3	1.1
+Ccr4	1.23
+Ccr5	800.92
+Ccr6	1.1
+Ccr7	27.56
+Ccr8	23.17
+Ccr9	1.1
+Ccrl2	7.82
+Cd14	606.76
+Cd160	4.52
+Cd163	71.44
+Cd164	1478.84
+Cd180	33.05
+Cd19	1.1
+Cd1d1	75.83
+Cd1d2	1.1
+Cd2	1.1
+Cd200	127.38
+Cd200r1	22.08
+Cd207	35.24
+Cd22	3.43
+Cd244	34.14
+Cd247	1.23
+Cd27	1.1
+Cd274	58.28
+Cd276	380.78
+Cd28	37.43
+Cd33	65.95
+Cd34	233.79
+Cd36	201.98
+Cd37	23.17
+Cd38	716.45
+Cd3d	15.49
+Cd3e	15.49
+Cd3eap	36.34
+Cd3g	56.08
+Cd4	18.79
+Cd40	11.11
+Cd40lg	1.23
+Cd44	18.79
+Cd46	1.1
+Cd47	1413.03
+Cd48	74.73
+Cd5	1.1
+Cd53	14.4
+Cd55	80.22
+Cd59b	15.49
+Cd6	1.1
+Cd63	2787.52
+Cd68	289.74
+Cd69	1.1
+Cd7	19.88
+Cd70	13.3
+Cd74	6219.92
+Cd79a	1.1
+Cd79b	1.1
+Cd80	18.79
+Cd81	4398.96
+Cd83	80.22
+Cd84	138.35
+Cd86	58.28
+Cd8a	1.1
+Cd8b1	1.1
+Cd9	3476.41
+Cd96	1.1
+Cd97	706.58
+Cd99	456.47
+Cdh1	3334.91
+Cdh5	80.22
+Cdk1	2.33
+Cdkn1a	187.72
+Ceacam1	126.29
+Cebpb	372.01
+Cfb	759.24
+Cfd	2553.87
+Cfh	485
+Cfi	2250.01
+Cfp	209.66
+Chil3	4.52
+Chit1	5.62
+Chuk	539.84
+Ciita	37.43
+Cklf	16.59
+Clec4a2	33.05
+Clec4n	347.87
+Clec5a	52.79
+Clec7a	143.84
+Clu	107580.45
+Cma1	56.08
+Cmah	26.46
+Cmklr1	180.04
+Cmpk2	24.27
+Col1a1	7113.95
+Col3a1	7749.09
+Col4a1	663.8
+Colec12	86.8
+Cr2	1.1
+Creb1	171.26
+Creb5	65.95
+Crebbp	760.33
+Crp	47.31
+Csf1	243.66
+Csf1r	569.46
+Csf2	22.08
+Csf2rb	162.49
+Csf3	65.95
+Csf3r	37.43
+Cspg4	75.83
+Ctla4	36.34
+Ctsg	1.1
+Ctsh	1688.36
+Ctsl	930.36
+Ctss	1864.98
+Ctsw	45.11
+Cx3cl1	222.82
+Cx3cr1	230.5
+Cxcl1	1.1
+Cxcl10	22.08
+Cxcl11	1.1
+Cxcl12	246.95
+Cxcl13	1.1
+Cxcl14	617.73
+Cxcl15	3.43
+Cxcl16	1295.65
+Cxcl2	7.82
+Cxcl3	24.27
+Cxcl5	929.27
+Cxcl9	69.25
+Cxcr1	1.1
+Cxcr2	25.37
+Cxcr3	15.49
+Cxcr4	54.99
+Cxcr5	1.1
+Cxcr6	1.23
+Cybb	167.97
+Cyfip2	2.33
+Cyld	276.57
+Ddx58	130.68
+Ddx60	7.82
+Defb1	1.1
+Dll4	61.57
+Dmbt1	29153.04
+Dock9	146.03
+Dpp4	31.95
+Dusp4	857.96
+Dusp6	1398.77
+Ebi3	18.79
+Ecsit	45.11
+Egfr	126.29
+Egr1	191.01
+Egr2	1.1
+Egr3	12.2
+Elane	1.1
+Elk1	7.82
+Emr1	278.77
+Eng	94.48
+Entpd1	126.29
+Eomes	13.3
+Ep300	334.71
+Epcam	3838.41
+Epsti1	1.1
+Erbb2	264.51
+Ets1	343.49
+Ewsr1	1388.89
+F12	1.1
+F13a1	178.94
+F2rl1	538.75
+Fadd	52.79
+Fap	113.12
+Fas	101.06
+Fasl	1.1
+Fcer1a	23.17
+Fcer1g	264.51
+Fcer2a	1.1
+Fcgr1	144.94
+Fcgr2b	928.17
+Fcgr3	204.17
+Fcgr4	197.59
+Fez1	5.62
+Flt3	6.72
+Flt3l	5.62
+Fn1	10408.13
+Fos	254.63
+Foxj1	1.1
+Foxp3	1.1
+Fpr2	22.08
+Fut7	4.52
+Fyn	144.94
+Gata3	48.4
+Gbp2b	1.1
+Gbp5	35.24
+Gfi1	1.1
+Glycam1	1.1
+Gpi1	2107.4
+Gpr183	11.11
+Gpr44	7.82
+Gtf3c1	209.66
+Gzma	19.88
+Gzmb	1.1
+Gzmk	1.1
+Gzmm	11.11
+H2-Aa	4013.93
+H2-Ab1	2101.92
+H2-D1	1787.09
+H2-DMb1	181.14
+H2-DMb2	86.8
+H2-Dma	169.07
+H2-Ea-ps	1.23
+H2-Eb1	774.59
+H2-K1	542.04
+H2-M3	81.31
+H2-Ob	81.31
+H2-Q1	1.1
+H2-Q10	37.43
+H2-Q2	2.33
+H2-T23	591.4
+H60a	3.43
+Hamp	1.1
+Havcr2	41.82
+Hc	1.1
+Hck	69.25
+Hcst	14.4
+Herc6	59.37
+Hif1a	2271.95
+Hmgb1	899.65
+Hras	7.82
+Hsd11b1	20.98
+Hspb2	4.52
+Icam1	285.35
+Icam2	27.56
+Icam4	1.1
+Icos	5.62
+Icosl	59.37
+Ido1	14.4
+Ifi27	592.5
+Ifi35	181.14
+Ifi44	26.46
+Ifi44l	1.1
+Ifih1	117.51
+Ifit1	23.17
+Ifit2	24.27
+Ifit3	19.88
+Ifitm1	407.11
+Ifitm2	3895.45
+Ifna1	1.23
+Ifna2	14.4
+Ifna4	13.3
+Ifnar1	670.38
+Ifnar2	421.37
+Ifnb1	1.23
+Ifng	1.1
+Ifngr1	1950.54
+Ifnl2	1.1
+Igf1r	335.81
+Igf2r	301.8
+Igll1	1.1
+Ikbkb	873.32
+Ikbke	71.44
+Ikbkg	105.45
+Ikzf1	2.33
+Ikzf2	65.95
+Il10	1.1
+Il10ra	46.21
+Il11	1.1
+Il11ra1	37.43
+Il12a	1.1
+Il12b	4.52
+Il12rb1	1.1
+Il12rb2	1.1
+Il13	8.91
+Il13ra1	743.88
+Il13ra2	1.1
+Il15	26.46
+Il15ra	7.82
+Il16	6.72
+Il17a	1.1
+Il17b	1.1
+Il17f	1.1
+Il17ra	84.6
+Il17rb	1.1
+Il18	237.08
+Il18r1	255.73
+Il18rap	113.12
+Il19	1.1
+Il1a	44.02
+Il1b	135.06
+Il1r1	350.07
+Il1r2	63.76
+Il1rap	35.24
+Il1rapl2	10.01
+Il1rl1	1.1
+Il1rl2	39.63
+Il1rn	810.79
+Il2	1.1
+Il21	1.23
+Il21r	13.3
+Il22	12.2
+Il22ra1	46.21
+Il22ra2	1.1
+Il23a	6.72
+Il23r	1.1
+Il24	1.1
+Il25	2.33
+Il27	1.1
+Il2ra	7.82
+Il2rb	17.69
+Il2rg	26.46
+Il3	1.1
+Il34	275.47
+Il3ra	143.84
+Il4	1.1
+Il4ra	523.39
+Il5	1.1
+Il5ra	102.15
+Il6	1.1
+Il6ra	59.37
+Il6st	358.84
+Il7	13.3
+Il7r	25.37
+Il9	1.1
+Ilf3	237.08
+Inpp5d	27.56
+Irak1	183.33
+Irak2	197.59
+Irak3	36.34
+Irak4	203.08
+Irf1	665.99
+Irf2	313.87
+Irf3	268.89
+Irf4	1.1
+Irf5	137.26
+Irf7	17.69
+Irf8	93.38
+Irgm2	117.51
+Isg15	19.88
+Isg20	529.97
+Itch	614.44
+Itga1	727.42
+Itga2	1240.8
+Itga2b	1.1
+Itga4	57.18
+Itga5	114.22
+Itga6	2683.31
+Itgae	67.05
+Itgal	51.69
+Itgam	97.77
+Itgax	72.54
+Itgb1	5135.02
+Itgb2	200.88
+Itgb3	52.79
+Itgb4	657.22
+Itk	7.82
+Jak1	709.87
+Jak2	876.61
+Jak3	239.28
+Jam3	24.27
+Jun	422.47
+Kdr	58.28
+Kit	155.91
+Klra1	12.2
+Klra15	1.1
+Klra17	6.72
+Klra2	67.05
+Klra20	1.1
+Klra21	8.91
+Klra27	1.1
+Klra3	1.1
+Klra4	54.99
+Klra5	1.1
+Klra6	1031.28
+Klra7	1.1
+Klrb1	8.91
+Klrb1c	1.1
+Klrc1	257.92
+Klrc2	52.79
+Klrd1	13.3
+Klrg1	1.1
+Klrk1	1.1
+Lag3	16.59
+Lamp1	3026.66
+Lamp2	2320.22
+Lamp3	1.1
+Lbp	850.28
+Lck	5.62
+Lcn2	1216.67
+Lcp1	476.22
+Lgals3	1368.05
+Lif	138.35
+Lilra5	29.76
+Litaf	900.74
+Lrp1	1120.14
+Lrrn3	1.1
+Lta	1.1
+Ltb	13.3
+Ltbr	714.26
+Ltf	1.23
+Ltk	4.52
+Ly86	290.83
+Ly9	10.01
+Ly96	238.18
+Lyn	257.92
+Lyve1	20.98
+Lyz2	5190.97
+Maf	35.24
+Map2k1	742.78
+Map2k2	458.67
+Map2k4	368.72
+Map3k1	294.12
+Map3k5	295.22
+Map3k7	341.29
+Map4k2	59.37
+Mapk1	1305.52
+Mapk11	28.66
+Mapk14	724.13
+Mapk3	1145.37
+Mapk8	133.97
+Mapkapk2	251.34
+Marco	1.1
+Masp1	2.33
+Masp2	1.1
+Mavs	169.07
+Mbl2	1.1
+Mcam	324.84
+Mef2c	53.89
+Mefv	76.92
+Mertk	41.82
+Mfge8	385.17
+Mif	1734.44
+Mill2	12.2
+Mme	5.62
+Mmp9	120.8
+Mnx1	1.1
+Mpo	1.1
+Mpped1	1.1
+Mr1	4.52
+Mrc1	64.86
+Ms4a1	1.1
+Ms4a2	19.88
+Msln	4358.37
+Msr1	167.97
+Mst1r	31.95
+Muc1	5104.31
+Mx1	1.1
+Mx2	5.62
+Myc	1420.7
+Myd88	266.7
+Ncam1	393.95
+Ncf4	130.68
+Ncr1	1.1
+Nefl	1.1
+Nfatc1	76.92
+Nfatc2	17.69
+Nfatc3	227.21
+Nfatc4	92.28
+Nfkb1	385.17
+Nfkb2	488.29
+Nfkbia	63.76
+Nlrc5	42.92
+Nlrp3	3.43
+Nod1	101.06
+Nod2	1.1
+Nos2	1.1
+Notch1	260.12
+Nrp1	649.54
+Nt5e	717.55
+Nup107	216.24
+Oas2	38.53
+Oas3	1.23
+Oasl1	62.66
+Osm	12.2
+Pax5	1.1
+Pdcd1	1.1
+Pdcd1lg2	22.08
+Pdgfc	883.19
+Pdgfrb	64.86
+Pecam1	178.94
+Pik3cd	34.14
+Pik3cg	29.76
+Pin1	11.11
+Pla2g1b	1.1
+Pla2g6	163.58
+Plau	296.32
+Plaur	1694.95
+Pmch	1.1
+Pml	302.9
+Pnma1	1.1
+Pou2af1	1.1
+Pou2f2	13.3
+Pparg	137.26
+Ppbp	46.21
+Prdm1	1.1
+Prf1	1.1
+Prg2	1.1
+Prkcd	492.67
+Prkce	41.82
+Psen1	366.52
+Psen2	80.22
+Psma2	1727.85
+Psmb10	90.09
+Psmb7	1474.46
+Psmb8	321.55
+Psmb9	81.31
+Psmd7	1342.82
+Ptgdr2	10.01
+Ptgs2	112.03
+Ptprc	218.43
+Pvr	223.92
+Pvrl2	449.89
+Pycard	1.1
+Raet1	167.97
+Rag1	7.82
+Rel	82.41
+Rela	453.18
+Relb	265.6
+Reps1	121.9
+Ripk2	80.22
+Rora	40.72
+Rorc	85.7
+Rps6	363.23
+Rrad	10.01
+Rsad2	4.52
+Runx1	1413.03
+Runx3	1.23
+S100a8	611.15
+S100b	7.82
+Saa1	5.62
+Sbno2	302.9
+Sele	1.1
+Sell	12.2
+Selplg	81.31
+Serpinb2	7.82
+Serping1	479.51
+Sh2b2	4.52
+Sh2d1a	14.4
+Sh2d1b1	19.88
+Sigirr	379.69
+Siglec1	42.92
+Slamf1	1.1
+Slamf6	1.1
+Slamf7	22.08
+Slc11a1	13.3
+Slc7a11	112.03
+Smad2	260.12
+Smad3	952.3
+Smad4	611.15
+Smn1	363.23
+Smpd3	1318.69
+Snai1	1.1
+Socs1	52.79
+Socs3	74.73
+Spink5	1.1
+Spn	15.49
+Spp1	74947.98
+St6gal1	1003.86
+Stat1	183.33
+Stat2	147.13
+Stat3	1097.1
+Stat4	1.1
+Stat5b	127.38
+Stat6	345.68
+Syk	73.63
+Syt17	44.02
+Tab1	312.77
+Tal1	1.1
+Tank	127.38
+Tap1	116.42
+Tap2	46.21
+Tapbp	346.78
+Tbk1	115.32
+Tbx21	4.52
+Tcf7	209.66
+Tdo2	1.1
+Tek	46.21
+Tfe3	152.62
+Tfeb	98.86
+Tfrc	456.47
+Tgfb1	1162.92
+Tgfb2	60.47
+Tgfb3	249.15
+Tgfbr1	855.77
+Tgfbr2	739.49
+Thbd	69.25
+Thbs1	1440.45
+Thy1	522.29
+Ticam1	11.11
+Ticam2	8.91
+Tie1	95.57
+Tigit	30.85
+Timd4	1.1
+Tirap	101.06
+Tlr1	49.5
+Tlr2	61.57
+Tlr3	76.92
+Tlr4	321.55
+Tlr5	1.1
+Tlr6	25.37
+Tlr7	11.11
+Tlr8	36.34
+Tlr9	33.05
+Tmed1	139.45
+Tmem173	76.92
+Tnf	30.85
+Tnfaip3	291.93
+Tnfrsf10b	141.65
+Tnfrsf11a	80.22
+Tnfrsf11b	15.49
+Tnfrsf12a	2805.07
+Tnfrsf13b	22.08
+Tnfrsf13c	6.72
+Tnfrsf14	58.28
+Tnfrsf17	70.34
+Tnfrsf18	1.1
+Tnfrsf1a	672.58
+Tnfrsf1b	196.49
+Tnfrsf4	1.1
+Tnfrsf8	1.1
+Tnfrsf9	1.1
+Tnfsf10	47.31
+Tnfsf11	1.1
+Tnfsf12	49.5
+Tnfsf13	2.33
+Tnfsf13b	10.01
+Tnfsf14	11.11
+Tnfsf15	7.82
+Tnfsf18	1.1
+Tnfsf4	1.1
+Tnfsf8	1.1
+Tollip	305.09
+Tpsab1	10.01
+Traf2	256.83
+Traf3	161.39
+Traf6	148.23
+Trem1	24.27
+Trem2	57.18
+Trp53	385.17
+Twist1	30.85
+Txk	123
+Txnip	796.53
+Tyk2	47.31
+Ubc	5596.85
+Ulbp1	59.37
+Usp18	26.46
+Usp9y	1.1
+Vcam1	503.64
+Vegfa	1156.34
+Vegfc	154.81
+Vhl	51.69
+Vim	4720.37
+Vwf	126.29
+Xaf1	64.86
+Xbp1	1864.98
+Xcl1	3.43
+Xcr1	7.82
+Ythdf2	286.44
+Yy1	1149.75
+Zap70	13.3
+Zbp1	95.57
+Zfp13	20.98
+Abcf1	260.12
+Alas1	137.26
+Edc3	76.92
+Eef1g	4085.23
+Eif2b4	133.97
+G6pdx	347.87
+Gusb	600.18
+Hdac3	512.42
+Hprt	1849.62
+Nubp1	198.69
+Oaz1	1762.96
+Polr1b	90.09
+Polr2a	721.94
+Ppia	8929.42
+Rpl19	13903.05
+Sap130	174.55
+Sdha	322.64
+Sf3a3	228.31
+Tbp	242.57
+Tubb5	1543.56
+!sample_table_end
+^SAMPLE = GSM9073705
+!Sample_title = KPC subcutaneous tumor, treated with DMSO, rep2
+!Sample_geo_accession = GSM9073705
+!Sample_status = Public on Jun 27 2025
+!Sample_submission_date = Jun 27 2025
+!Sample_last_update_date = Jun 27 2025
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = KPC subcutaneous tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = treatment: DMSO
+!Sample_treatment_protocol_ch1 = Portions of heterotopic KPC.4662 tumors treated with vehicle or EIPA-filled osmotic pumps over 6 days were snap frozen in liquid nitrogen immediately after harvest.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Frozen tumor portions were lysed on ice in the lysis buffer provided in the PureLink RNA Mini Kit (Thermo Fisher Scientific) using a Kimble pellet pestle motor, and total RNA was isolated using the kit.
+!Sample_label_ch1 = n/a
+!Sample_label_protocol_ch1 = n/a
+!Sample_hyb_protocol = 50 ng RNA of each sample was hybridized using the NanoString PanCancer Immune CodeSet (Cat# XT-CSO-MIP1-12) according to the manufacturer's instructions.
+!Sample_scan_protocol = Absolute read counts were quantified by the nCounter digital analyzer (nanoString).
+!Sample_data_processing = Data normalization was performed in nSolver analysis software version 3.0 using default settings. Normalized counts for sample EIPA_Rep5 are average values from normalized counts of two tumor samples from the same mouse.
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9073nnn/GSM9073705/suppl/GSM9073705_20170928_30102026570818-01_8L_07.RCC.gz
+!Sample_series_id = GSE291121
+!Sample_series_id = GSE301021
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = Normalized counts
+!sample_table_begin
+ID_REF	VALUE
+A2m	17.05
+Abca1	271.76
+Abcb1a	841.36
+Abcg1	97.27
+Abl1	297.84
+Ada	172.48
+Adora2a	39.11
+Aicda	1
+Aire	17.05
+Akt3	243.68
+Alcam	2444.87
+Ambp	44.12
+Amica1	126.35
+Angpt1	1
+Angpt2	111.31
+Anp32b	3056.58
+Anxa1	4578.86
+Apoe	7936.29
+App	4003.24
+Arg1	503.41
+Arg2	3.01
+Atf1	116.33
+Atf2	539.52
+Atg10	76.21
+Atg12	267.75
+Atg16l1	192.54
+Atg5	50.14
+Atg7	139.39
+Atm	123.35
+Axl	802.25
+Batf	1
+Bax	134.38
+Bcl10	377.06
+Bcl2	78.22
+Bcl2l1	623.75
+Bcl6	89.25
+Bid	226.64
+Birc5	154.43
+Blk	18.05
+Blnk	30.08
+Bmi1	154.43
+Bst1	100.28
+Bst2	277.78
+Btk	15.04
+Btla	2.01
+C1qa	849.39
+C1qb	1300.65
+C1qbp	1421.99
+C1ra	50.14
+C1s1	86.24
+C2	42.12
+C3	350.99
+C3ar1	202.57
+C4b	166.47
+C5ar1	103.29
+C6	3.01
+C7	1
+C8a	1
+C8b	5.01
+C8g	1
+C9	1
+CD209e	1
+Camp	5.01
+Card11	37.1
+Card9	1
+Casp1	60.17
+Casp3	1611.53
+Casp8	526.48
+Ccl1	24.07
+Ccl11	72.2
+Ccl12	45.13
+Ccl17	162.46
+Ccl19	1
+Ccl2	106.3
+Ccl20	46.13
+Ccl21a	32.09
+Ccl22	84.24
+Ccl24	67.19
+Ccl25	3.01
+Ccl26	7.02
+Ccl27a	12.03
+Ccl28	1
+Ccl3	9.03
+Ccl4	1
+Ccl5	19.05
+Ccl6	100.28
+Ccl7	21.06
+Ccl8	383.08
+Ccl9	308.87
+Ccnd3	134.38
+Ccr1	95.27
+Ccr2	115.32
+Ccr3	1
+Ccr4	1
+Ccr5	1
+Ccr6	1
+Ccr7	24.07
+Ccr8	30.08
+Ccr9	1
+Ccrl2	9.03
+Cd14	622.75
+Cd160	2.01
+Cd163	14.04
+Cd164	1389.9
+Cd180	22.06
+Cd19	1
+Cd1d1	27.08
+Cd1d2	1
+Cd2	1
+Cd200	104.29
+Cd200r1	25.07
+Cd207	51.14
+Cd22	7.02
+Cd244	26.07
+Cd247	5.01
+Cd27	1
+Cd274	66.19
+Cd276	449.26
+Cd28	15.04
+Cd33	72.2
+Cd34	227.64
+Cd36	22.06
+Cd37	10.03
+Cd38	691.94
+Cd3d	12.03
+Cd3e	12.03
+Cd3eap	29.08
+Cd3g	5.01
+Cd4	1
+Cd40	24.07
+Cd40lg	1
+Cd44	6.02
+Cd46	1
+Cd47	1658.66
+Cd48	47.13
+Cd5	1
+Cd53	15.04
+Cd55	100.28
+Cd59b	13.04
+Cd6	3.01
+Cd63	2701.59
+Cd68	251.71
+Cd69	1
+Cd7	1
+Cd70	17.05
+Cd74	7089.91
+Cd79a	1
+Cd79b	6.02
+Cd80	24.07
+Cd81	4409.38
+Cd83	86.24
+Cd84	118.33
+Cd86	55.15
+Cd8a	5.01
+Cd8b1	10.03
+Cd9	3178.93
+Cd96	7.02
+Cd97	829.33
+Cd99	547.54
+Cdh1	3645.24
+Cdh5	118.33
+Cdk1	1
+Cdkn1a	185.52
+Ceacam1	108.3
+Cebpb	385.08
+Cfb	973.73
+Cfd	6.02
+Cfh	405.14
+Cfi	1407.95
+Cfp	122.34
+Chil3	11.03
+Chit1	3.01
+Chuk	501.41
+Ciita	29.08
+Cklf	10.03
+Clec4a2	32.09
+Clec4n	259.73
+Clec5a	53.15
+Clec7a	147.41
+Clu	82522.74
+Cma1	7.02
+Cmah	5.01
+Cmklr1	134.38
+Cmpk2	5.01
+Col1a1	6318.74
+Col3a1	5195.59
+Col4a1	693.95
+Colec12	77.22
+Cr2	1
+Creb1	159.45
+Creb5	56.16
+Crebbp	951.67
+Crp	34.1
+Csf1	248.7
+Csf1r	465.31
+Csf2	24.07
+Csf2rb	150.42
+Csf3	81.23
+Csf3r	45.13
+Cspg4	45.13
+Ctla4	2.01
+Ctsg	1
+Ctsh	1850.2
+Ctsl	879.47
+Ctss	1753.93
+Ctsw	55.15
+Cx3cl1	228.64
+Cx3cr1	212.6
+Cxcl1	1
+Cxcl10	40.11
+Cxcl11	5.01
+Cxcl12	43.12
+Cxcl13	1
+Cxcl14	311.88
+Cxcl15	1
+Cxcl16	1297.64
+Cxcl2	11.03
+Cxcl3	19.05
+Cxcl5	1584.45
+Cxcl9	145.41
+Cxcr1	1
+Cxcr2	58.16
+Cxcr3	12.03
+Cxcr4	74.21
+Cxcr5	1
+Cxcr6	1
+Cybb	155.44
+Cyfip2	7.02
+Cyld	235.66
+Ddx58	120.34
+Ddx60	6.02
+Defb1	1
+Dll4	84.24
+Dmbt1	31853.45
+Dock9	122.34
+Dpp4	10.03
+Dusp4	853.4
+Dusp6	1393.91
+Ebi3	11.03
+Ecsit	23.06
+Egfr	125.35
+Egr1	160.45
+Egr2	3.01
+Egr3	9.03
+Elane	1
+Elk1	14.04
+Emr1	158.44
+Eng	125.35
+Entpd1	113.32
+Eomes	7.02
+Ep300	377.06
+Epcam	3821.73
+Epsti1	1
+Erbb2	256.72
+Ets1	391.1
+Ewsr1	1182.32
+F12	1
+F13a1	45.13
+F2rl1	558.57
+Fadd	33.09
+Fap	67.19
+Fas	59.17
+Fasl	1
+Fcer1a	19.05
+Fcer1g	203.57
+Fcer2a	1
+Fcgr1	106.3
+Fcgr2b	631.77
+Fcgr3	174.49
+Fcgr4	201.57
+Fez1	1
+Flt3	9.03
+Flt3l	1
+Fn1	11217.5
+Fos	258.73
+Foxj1	1
+Foxp3	1
+Fpr2	23.06
+Fut7	2.01
+Fyn	138.39
+Gata3	7.02
+Gbp2b	1
+Gbp5	36.1
+Gfi1	2.01
+Glycam1	1
+Gpi1	2231.27
+Gpr183	12.03
+Gpr44	1
+Gtf3c1	212.6
+Gzma	51.14
+Gzmb	1
+Gzmk	1
+Gzmm	1
+H2-Aa	4412.39
+H2-Ab1	2391.72
+H2-D1	1917.38
+H2-DMb1	178.5
+H2-DMb2	94.26
+H2-Dma	226.64
+H2-Ea-ps	1
+H2-Eb1	853.4
+H2-K1	661.86
+H2-M3	64.18
+H2-Ob	77.22
+H2-Q1	1
+H2-Q10	33.09
+H2-Q2	6.02
+H2-T23	726.04
+H60a	1
+Hamp	1
+Havcr2	47.13
+Hc	3.01
+Hck	30.08
+Hcst	8.02
+Herc6	59.17
+Hif1a	2002.62
+Hmgb1	842.37
+Hras	1
+Hsd11b1	20.06
+Hspb2	16.05
+Icam1	224.63
+Icam2	44.12
+Icam4	1
+Icos	3.01
+Icosl	35.1
+Ido1	17.05
+Ifi27	365.03
+Ifi35	148.42
+Ifi44	10.03
+Ifi44l	1
+Ifih1	125.35
+Ifit1	22.06
+Ifit2	20.06
+Ifit3	14.04
+Ifitm1	384.08
+Ifitm2	3471.75
+Ifna1	1
+Ifna2	5.01
+Ifna4	6.02
+Ifnar1	718.02
+Ifnar2	498.4
+Ifnb1	1
+Ifng	1
+Ifngr1	1871.25
+Ifnl2	1
+Igf1r	323.91
+Igf2r	336.95
+Igll1	1
+Ikbkb	827.32
+Ikbke	79.22
+Ikbkg	140.39
+Ikzf1	14.04
+Ikzf2	74.21
+Il10	1
+Il10ra	24.07
+Il11	2.01
+Il11ra1	21.06
+Il12a	1
+Il12b	1
+Il12rb1	1
+Il12rb2	1
+Il13	2.01
+Il13ra1	714.01
+Il13ra2	1
+Il15	29.08
+Il15ra	6.02
+Il16	20.06
+Il17a	1
+Il17b	1
+Il17f	1
+Il17ra	71.2
+Il17rb	1
+Il18	170.48
+Il18r1	304.86
+Il18rap	153.43
+Il19	1
+Il1a	25.07
+Il1b	125.35
+Il1r1	434.22
+Il1r2	63.18
+Il1rap	31.09
+Il1rapl2	9.03
+Il1rl1	11.03
+Il1rl2	20.06
+Il1rn	779.19
+Il2	4.01
+Il21	1
+Il21r	11.03
+Il22	1
+Il22ra1	98.28
+Il22ra2	5.01
+Il23a	8.02
+Il23r	1
+Il24	4.01
+Il25	1
+Il27	1
+Il2ra	9.03
+Il2rb	35.1
+Il2rg	15.04
+Il3	1
+Il34	262.74
+Il3ra	153.43
+Il4	1
+Il4ra	382.07
+Il5	7.02
+Il5ra	139.39
+Il6	1
+Il6ra	59.17
+Il6st	201.57
+Il7	1
+Il7r	14.04
+Il9	1
+Ilf3	249.7
+Inpp5d	28.08
+Irak1	177.5
+Irak2	227.64
+Irak3	27.08
+Irak4	178.5
+Irf1	575.62
+Irf2	286.81
+Irf3	210.59
+Irf4	1
+Irf5	109.31
+Irf7	20.06
+Irf8	71.2
+Irgm2	53.15
+Isg15	22.06
+Isg20	545.53
+Itch	555.56
+Itga1	893.51
+Itga2	1446.06
+Itga2b	1
+Itga4	36.1
+Itga5	132.37
+Itga6	2894.13
+Itgae	76.21
+Itgal	41.12
+Itgam	88.25
+Itgax	41.12
+Itgb1	5543.57
+Itgb2	163.46
+Itgb3	100.28
+Itgb4	641.8
+Itk	1
+Jak1	717.01
+Jak2	899.53
+Jak3	217.61
+Jam3	8.02
+Jun	344.97
+Kdr	86.24
+Kit	1
+Klra1	1
+Klra15	1
+Klra17	17.05
+Klra2	86.24
+Klra20	1
+Klra21	2.01
+Klra27	1
+Klra3	1
+Klra4	19.05
+Klra5	4.01
+Klra6	1
+Klra7	1
+Klrb1	1
+Klrb1c	1
+Klrc1	335.94
+Klrc2	58.16
+Klrd1	15.04
+Klrg1	22.06
+Klrk1	1
+Lag3	22.06
+Lamp1	3081.65
+Lamp2	2231.27
+Lamp3	1
+Lbp	879.47
+Lck	5.01
+Lcn2	2131.99
+Lcp1	452.27
+Lgals3	1890.31
+Lif	128.36
+Lilra5	29.08
+Litaf	973.73
+Lrp1	1089.06
+Lrrn3	1
+Lta	1
+Ltb	15.04
+Ltbr	793.23
+Ltf	19.05
+Ltk	1
+Ly86	277.78
+Ly9	1
+Ly96	321.9
+Lyn	258.73
+Lyve1	1
+Lyz2	4401.36
+Maf	32.09
+Map2k1	798.24
+Map2k2	397.12
+Map2k4	328.92
+Map3k1	368.03
+Map3k5	266.75
+Map3k7	273.77
+Map4k2	61.17
+Mapk1	1396.92
+Mapk11	37.1
+Mapk14	644.81
+Mapk3	1102.09
+Mapk8	151.43
+Mapkapk2	268.75
+Marco	6.02
+Masp1	30.08
+Masp2	1
+Mavs	187.53
+Mbl2	1
+Mcam	440.24
+Mef2c	168.47
+Mefv	3.01
+Mertk	32.09
+Mfge8	269.76
+Mif	1966.52
+Mill2	2.01
+Mme	1
+Mmp9	171.48
+Mnx1	1
+Mpo	1
+Mpped1	1
+Mr1	12.03
+Mrc1	56.16
+Ms4a1	8.02
+Ms4a2	1
+Msln	4672.12
+Msr1	169.48
+Mst1r	9.03
+Muc1	5446.29
+Mx1	1
+Mx2	1
+Myc	1700.78
+Myd88	148.42
+Ncam1	410.15
+Ncf4	91.26
+Ncr1	22.06
+Nefl	1
+Nfatc1	86.24
+Nfatc2	48.14
+Nfatc3	247.7
+Nfatc4	62.17
+Nfkb1	320.9
+Nfkb2	503.41
+Nfkbia	72.2
+Nlrc5	46.13
+Nlrp3	17.05
+Nod1	63.18
+Nod2	1
+Nos2	1
+Notch1	245.69
+Nrp1	506.42
+Nt5e	898.52
+Nup107	186.52
+Oas2	27.08
+Oas3	2.01
+Oasl1	99.28
+Osm	15.04
+Pax5	1
+Pdcd1	2.01
+Pdcd1lg2	19.05
+Pdgfc	996.8
+Pdgfrb	44.12
+Pecam1	213.6
+Pik3cd	61.17
+Pik3cg	38.11
+Pin1	8.02
+Pla2g1b	1
+Pla2g6	150.42
+Plau	420.18
+Plaur	1844.18
+Pmch	3.01
+Pml	286.81
+Pnma1	1
+Pou2af1	1
+Pou2f2	16.05
+Pparg	113.32
+Ppbp	39.11
+Prdm1	11.03
+Prf1	1
+Prg2	1
+Prkcd	455.28
+Prkce	57.16
+Psen1	343.97
+Psen2	57.16
+Psma2	1606.51
+Psmb10	96.27
+Psmb7	1558.38
+Psmb8	384.08
+Psmb9	91.26
+Psmd7	1354.8
+Ptgdr2	1
+Ptgs2	179.5
+Ptprc	194.55
+Pvr	177.5
+Pvrl2	452.27
+Pycard	2.01
+Raet1	169.48
+Rag1	6.02
+Rel	95.27
+Rela	471.32
+Relb	231.65
+Reps1	92.26
+Ripk2	44.12
+Rora	68.19
+Rorc	123.35
+Rps6	342.96
+Rrad	59.17
+Rsad2	9.03
+Runx1	1429.01
+Runx3	3.01
+S100a8	487.37
+S100b	13.04
+Saa1	1
+Sbno2	258.73
+Sele	1
+Sell	1
+Selplg	110.31
+Serpinb2	5.01
+Serping1	162.46
+Sh2b2	1
+Sh2d1a	17.05
+Sh2d1b1	34.1
+Sigirr	250.7
+Siglec1	15.04
+Slamf1	1
+Slamf6	1
+Slamf7	9.03
+Slc11a1	13.04
+Slc7a11	66.19
+Smad2	264.74
+Smad3	949.67
+Smad4	588.65
+Smn1	365.03
+Smpd3	1653.64
+Snai1	1
+Socs1	72.2
+Socs3	62.17
+Spink5	1
+Spn	25.07
+Spp1	61381.37
+St6gal1	1241.49
+Stat1	231.65
+Stat2	83.23
+Stat3	925.6
+Stat4	2.01
+Stat5b	124.35
+Stat6	337.95
+Syk	70.2
+Syt17	30.08
+Tab1	287.81
+Tal1	1
+Tank	132.37
+Tap1	136.38
+Tap2	36.1
+Tapbp	422.19
+Tbk1	105.3
+Tbx21	6.02
+Tcf7	188.53
+Tdo2	1
+Tek	27.08
+Tfe3	121.34
+Tfeb	84.24
+Tfrc	646.82
+Tgfb1	1167.28
+Tgfb2	83.23
+Tgfb3	253.71
+Tgfbr1	855.4
+Tgfbr2	615.73
+Thbd	60.17
+Thbs1	1430.02
+Thy1	537.51
+Ticam1	25.07
+Ticam2	20.06
+Tie1	129.36
+Tigit	76.21
+Timd4	1
+Tirap	120.34
+Tlr1	30.08
+Tlr2	36.1
+Tlr3	69.19
+Tlr4	361.01
+Tlr5	1
+Tlr6	18.05
+Tlr7	9.03
+Tlr8	39.11
+Tlr9	30.08
+Tmed1	97.27
+Tmem173	37.1
+Tnf	28.08
+Tnfaip3	284.8
+Tnfrsf10b	143.4
+Tnfrsf11a	84.24
+Tnfrsf11b	27.08
+Tnfrsf12a	2977.36
+Tnfrsf13b	1
+Tnfrsf13c	1
+Tnfrsf14	64.18
+Tnfrsf17	1
+Tnfrsf18	1
+Tnfrsf1a	747.1
+Tnfrsf1b	225.63
+Tnfrsf4	1
+Tnfrsf8	1
+Tnfrsf9	1
+Tnfsf10	1
+Tnfsf11	1
+Tnfsf12	51.14
+Tnfsf13	1
+Tnfsf13b	1
+Tnfsf14	19.05
+Tnfsf15	10.03
+Tnfsf18	4.01
+Tnfsf4	1
+Tnfsf8	5.01
+Tollip	262.74
+Tpsab1	3.01
+Traf2	288.81
+Traf3	200.56
+Traf6	117.33
+Trem1	7.02
+Trem2	30.08
+Trp53	319.9
+Twist1	56.16
+Txk	1
+Txnip	799.24
+Tyk2	58.16
+Ubc	5601.73
+Ulbp1	82.23
+Usp18	20.06
+Usp9y	1
+Vcam1	449.26
+Vegfa	1177.31
+Vegfc	180.51
+Vhl	73.21
+Vim	6584.49
+Vwf	116.33
+Xaf1	72.2
+Xbp1	1480.16
+Xcl1	35.1
+Xcr1	7.02
+Ythdf2	263.74
+Yy1	1088.06
+Zap70	6.02
+Zbp1	63.18
+Zfp13	34.1
+Abcf1	295.83
+Alas1	118.33
+Edc3	63.18
+Eef1g	4572.84
+Eif2b4	120.34
+G6pdx	317.89
+Gusb	640.8
+Hdac3	627.76
+Hprt	1902.34
+Nubp1	188.53
+Oaz1	1949.47
+Polr1b	91.26
+Polr2a	719.02
+Ppia	7911.22
+Rpl19	13204.08
+Sap130	158.44
+Sdha	305.86
+Sf3a3	234.66
+Tbp	224.63
+Tubb5	1753.93
+!sample_table_end
+^SAMPLE = GSM9073706
+!Sample_title = KPC subcutaneous tumor, treated with DMSO, rep3
+!Sample_geo_accession = GSM9073706
+!Sample_status = Public on Jun 27 2025
+!Sample_submission_date = Jun 27 2025
+!Sample_last_update_date = Jun 27 2025
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = KPC subcutaneous tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = treatment: DMSO
+!Sample_treatment_protocol_ch1 = Portions of heterotopic KPC.4662 tumors treated with vehicle or EIPA-filled osmotic pumps over 6 days were snap frozen in liquid nitrogen immediately after harvest.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Frozen tumor portions were lysed on ice in the lysis buffer provided in the PureLink RNA Mini Kit (Thermo Fisher Scientific) using a Kimble pellet pestle motor, and total RNA was isolated using the kit.
+!Sample_label_ch1 = n/a
+!Sample_label_protocol_ch1 = n/a
+!Sample_hyb_protocol = 50 ng RNA of each sample was hybridized using the NanoString PanCancer Immune CodeSet (Cat# XT-CSO-MIP1-12) according to the manufacturer's instructions.
+!Sample_scan_protocol = Absolute read counts were quantified by the nCounter digital analyzer (nanoString).
+!Sample_data_processing = Data normalization was performed in nSolver analysis software version 3.0 using default settings. Normalized counts for sample EIPA_Rep5 are average values from normalized counts of two tumor samples from the same mouse.
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9073nnn/GSM9073706/suppl/GSM9073706_20170928_30102026570818-01_8R_08.RCC.gz
+!Sample_series_id = GSE291121
+!Sample_series_id = GSE301021
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = Normalized counts
+!sample_table_begin
+ID_REF	VALUE
+A2m	1
+Abca1	291.38
+Abcb1a	979.89
+Abcg1	145.27
+Abl1	203.52
+Ada	159.59
+Adora2a	37.36
+Aicda	1
+Aire	18.26
+Akt3	211.16
+Alcam	2370.28
+Ambp	83.2
+Amica1	89.88
+Angpt1	1
+Angpt2	129.99
+Anp32b	2830.57
+Anxa1	4474.02
+Apoe	4649.73
+App	3902.01
+Arg1	348.67
+Arg2	5.85
+Atf1	206.39
+Atf2	474.73
+Atg10	60.28
+Atg12	310.48
+Atg16l1	137.63
+Atg5	46.91
+Atg7	174.87
+Atm	131.9
+Axl	608.42
+Batf	1
+Bax	134.77
+Bcl10	398.33
+Bcl2	46.91
+Bcl2l1	574.04
+Bcl6	121.4
+Bid	175.83
+Birc5	154.82
+Blk	1
+Blnk	11.58
+Bmi1	164.37
+Bst1	98.48
+Bst2	331.48
+Btk	23.04
+Btla	1
+C1qa	505.28
+C1qb	812.77
+C1qbp	1667.45
+C1ra	48.82
+C1s1	63.15
+C2	40.23
+C3	330.53
+C3ar1	122.35
+C4b	220.71
+C5ar1	63.15
+C6	2.98
+C7	1
+C8a	1
+C8b	1
+C8g	1
+C9	1
+CD209e	1
+Camp	1
+Card11	9.67
+Card9	1
+Casp1	65.06
+Casp3	1683.68
+Casp8	457.54
+Ccl1	16.35
+Ccl11	55.51
+Ccl12	27.81
+Ccl17	208.3
+Ccl19	1
+Ccl2	39.27
+Ccl20	45.96
+Ccl21a	25.9
+Ccl22	59.33
+Ccl24	45
+Ccl25	1
+Ccl26	11.58
+Ccl27a	11.58
+Ccl28	1
+Ccl3	14.44
+Ccl4	1
+Ccl5	13.49
+Ccl6	59.33
+Ccl7	1.07
+Ccl8	210.21
+Ccl9	208.3
+Ccnd3	137.63
+Ccr1	54.55
+Ccr2	47.87
+Ccr3	1
+Ccr4	1
+Ccr5	1.07
+Ccr6	1
+Ccr7	23.04
+Ccr8	27.81
+Ccr9	1
+Ccrl2	12.53
+Cd14	692.45
+Cd160	1.07
+Cd163	7.76
+Cd164	1508.93
+Cd180	10.62
+Cd19	1
+Cd1d1	21.13
+Cd1d2	1
+Cd2	1
+Cd200	124.26
+Cd200r1	7.76
+Cd207	92.75
+Cd22	6.8
+Cd244	20.17
+Cd247	7.76
+Cd27	1
+Cd274	79.38
+Cd276	434.62
+Cd28	18.26
+Cd33	61.24
+Cd34	157.68
+Cd36	12.53
+Cd37	8.71
+Cd38	576.9
+Cd3d	23.04
+Cd3e	5.85
+Cd3eap	18.26
+Cd3g	18.26
+Cd4	2.03
+Cd40	4.89
+Cd40lg	11.58
+Cd44	11.58
+Cd46	1
+Cd47	1673.18
+Cd48	23.04
+Cd5	8.71
+Cd53	5.85
+Cd55	99.43
+Cd59b	6.8
+Cd6	1
+Cd63	2668.23
+Cd68	142.41
+Cd69	1
+Cd7	1
+Cd70	8.71
+Cd74	5893.06
+Cd79a	1
+Cd79b	1
+Cd80	18.26
+Cd81	4429.14
+Cd83	63.15
+Cd84	76.51
+Cd86	48.82
+Cd8a	3.94
+Cd8b1	1
+Cd9	3963.13
+Cd96	4.89
+Cd97	781.26
+Cd99	383.05
+Cdh1	4053.84
+Cdh5	95.61
+Cdk1	1
+Cdkn1a	215.94
+Ceacam1	137.63
+Cebpb	314.3
+Cfb	1011.4
+Cfd	1.07
+Cfh	349.63
+Cfi	2367.42
+Cfp	78.42
+Chil3	16.35
+Chit1	3.94
+Chuk	533.93
+Ciita	25.9
+Cklf	13.49
+Clec4a2	13.49
+Clec4n	161.5
+Clec5a	51.69
+Clec7a	179.65
+Clu	109962.55
+Cma1	2.98
+Cmah	8.71
+Cmklr1	93.7
+Cmpk2	23.04
+Col1a1	2486.79
+Col3a1	2288.16
+Col4a1	437.48
+Colec12	41.18
+Cr2	1
+Creb1	172.01
+Creb5	66.01
+Crebbp	791.77
+Crp	75.56
+Csf1	183.47
+Csf1r	291.38
+Csf2	13.49
+Csf2rb	89.88
+Csf3	36.41
+Csf3r	23.99
+Cspg4	15.4
+Ctla4	5.85
+Ctsg	1
+Ctsh	1798.27
+Ctsl	747.84
+Ctss	1234.86
+Ctsw	41.18
+Cx3cl1	251.27
+Cx3cr1	107.07
+Cxcl1	1
+Cxcl10	83.2
+Cxcl11	3.94
+Cxcl12	32.59
+Cxcl13	1
+Cxcl14	220.71
+Cxcl15	1
+Cxcl16	1394.33
+Cxcl2	2.03
+Cxcl3	12.53
+Cxcl5	1854.62
+Cxcl9	281.83
+Cxcr1	1
+Cxcr2	36.41
+Cxcr3	2.98
+Cxcr4	77.47
+Cxcr5	1
+Cxcr6	2.98
+Cybb	103.25
+Cyfip2	1
+Cyld	248.4
+Ddx58	150.05
+Ddx60	11.58
+Defb1	1
+Dll4	47.87
+Dmbt1	58064.37
+Dock9	124.26
+Dpp4	23.04
+Dusp4	909.22
+Dusp6	1342.77
+Ebi3	2.03
+Ecsit	19.22
+Egfr	158.64
+Egr1	170.1
+Egr2	1
+Egr3	1
+Elane	1
+Elk1	1
+Emr1	97.52
+Eng	58.37
+Entpd1	74.6
+Eomes	19.22
+Ep300	357.27
+Epcam	4790.1
+Epsti1	3.94
+Erbb2	303.79
+Ets1	402.15
+Ewsr1	1166.1
+F12	1
+F13a1	7.76
+F2rl1	617.97
+Fadd	25.9
+Fap	44.05
+Fas	37.36
+Fasl	1
+Fcer1a	28.77
+Fcer1g	129.04
+Fcer2a	1
+Fcgr1	75.56
+Fcgr2b	412.65
+Fcgr3	116.62
+Fcgr4	129.04
+Fez1	1
+Flt3	8.71
+Flt3l	1
+Fn1	7486.86
+Fos	282.78
+Foxj1	3.94
+Foxp3	1
+Fpr2	3.94
+Fut7	2.98
+Fyn	108.98
+Gata3	23.04
+Gbp2b	1
+Gbp5	44.05
+Gfi1	11.58
+Glycam1	1
+Gpi1	2821.97
+Gpr183	6.8
+Gpr44	2.03
+Gtf3c1	206.39
+Gzma	46.91
+Gzmb	4.89
+Gzmk	1
+Gzmm	1
+H2-Aa	3367.24
+H2-Ab1	1788.72
+H2-D1	3048.29
+H2-DMb1	214.03
+H2-DMb2	59.33
+H2-Dma	180.6
+H2-Ea-ps	2.03
+H2-Eb1	606.51
+H2-K1	1142.23
+H2-M3	65.06
+H2-Ob	72.69
+H2-Q1	1
+H2-Q10	23.04
+H2-Q2	7.76
+H2-T23	836.65
+H60a	1
+Hamp	1
+Havcr2	43.09
+Hc	1
+Hck	16.35
+Hcst	8.71
+Herc6	64.1
+Hif1a	1921.46
+Hmgb1	815.64
+Hras	7.76
+Hsd11b1	9.67
+Hspb2	20.17
+Icam1	280.87
+Icam2	21.13
+Icam4	1
+Icos	1
+Icosl	56.46
+Ido1	15.4
+Ifi27	373.5
+Ifi35	197.79
+Ifi44	45
+Ifi44l	1
+Ifih1	168.19
+Ifit1	49.78
+Ifit2	28.77
+Ifit3	59.33
+Ifitm1	279.92
+Ifitm2	4016.6
+Ifna1	2.03
+Ifna2	1
+Ifna4	1
+Ifnar1	622.74
+Ifnar2	431.75
+Ifnb1	4.89
+Ifng	1
+Ifngr1	2147.78
+Ifnl2	1
+Igf1r	277.05
+Igf2r	303.79
+Igll1	1
+Ikbkb	747.84
+Ikbke	55.51
+Ikbkg	104.21
+Ikzf1	1
+Ikzf2	62.19
+Il10	1
+Il10ra	28.77
+Il11	1
+Il11ra1	10.62
+Il12a	1
+Il12b	1
+Il12rb1	1
+Il12rb2	1
+Il13	2.98
+Il13ra1	876.76
+Il13ra2	1
+Il15	17.31
+Il15ra	4.89
+Il16	1
+Il17a	1
+Il17b	1
+Il17f	1
+Il17ra	69.83
+Il17rb	1
+Il18	201.61
+Il18r1	268.46
+Il18rap	115.67
+Il19	1
+Il1a	24.95
+Il1b	94.66
+Il1r1	303.79
+Il1r2	65.06
+Il1rap	22.08
+Il1rapl2	11.58
+Il1rl1	1
+Il1rl2	13.49
+Il1rn	980.84
+Il2	13.49
+Il21	1
+Il21r	13.49
+Il22	1.07
+Il22ra1	73.65
+Il22ra2	8.71
+Il23a	9.67
+Il23r	1
+Il24	1
+Il25	2.98
+Il27	1
+Il2ra	1
+Il2rb	21.13
+Il2rg	1
+Il3	1
+Il34	170.1
+Il3ra	113.76
+Il4	1
+Il4ra	430.8
+Il5	1.07
+Il5ra	176.78
+Il6	1
+Il6ra	46.91
+Il6st	162.46
+Il7	15.4
+Il7r	12.53
+Il9	1
+Ilf3	261.77
+Inpp5d	2.03
+Irak1	164.37
+Irak2	226.44
+Irak3	36.41
+Irak4	182.51
+Irf1	658.07
+Irf2	327.66
+Irf3	253.18
+Irf4	1
+Irf5	53.6
+Irf7	77.47
+Irf8	61.24
+Irgm2	92.75
+Isg15	18.26
+Isg20	667.62
+Itch	534.89
+Itga1	721.1
+Itga2	1571
+Itga2b	1
+Itga4	27.81
+Itga5	92.75
+Itga6	3055.93
+Itgae	72.69
+Itgal	46.91
+Itgam	35.45
+Itgax	26.86
+Itgb1	4826.39
+Itgb2	108.03
+Itgb3	58.37
+Itgb4	781.26
+Itk	1
+Jak1	723.96
+Jak2	829.96
+Jak3	163.41
+Jam3	10.62
+Jun	455.63
+Kdr	52.64
+Kit	4.89
+Klra1	1
+Klra15	1
+Klra17	13.49
+Klra2	54.55
+Klra20	1
+Klra21	14.44
+Klra27	1
+Klra3	1
+Klra4	25.9
+Klra5	2.98
+Klra6	1
+Klra7	1
+Klrb1	2.03
+Klrb1c	1
+Klrc1	307.61
+Klrc2	53.6
+Klrd1	23.04
+Klrg1	15.4
+Klrk1	1
+Lag3	4.89
+Lamp1	2802.87
+Lamp2	2162.11
+Lamp3	21.13
+Lbp	764.07
+Lck	14.44
+Lcn2	2419.94
+Lcp1	337.21
+Lgals3	2160.2
+Lif	102.3
+Lilra5	13.49
+Litaf	976.07
+Lrp1	804.18
+Lrrn3	1
+Lta	1
+Ltb	26.86
+Ltbr	744.97
+Ltf	24.95
+Ltk	1
+Ly86	146.23
+Ly9	3.94
+Ly96	278.01
+Lyn	146.23
+Lyve1	1
+Lyz2	2312.99
+Maf	9.67
+Map2k1	948.38
+Map2k2	420.29
+Map2k4	384.96
+Map3k1	323.84
+Map3k5	262.73
+Map3k7	332.44
+Map4k2	67.92
+Mapk1	1290.24
+Mapk11	21.13
+Mapk14	613.19
+Mapk3	1301.7
+Mapk8	154.82
+Mapkapk2	255.09
+Marco	2.03
+Masp1	10.62
+Masp2	1
+Mavs	132.86
+Mbl2	1
+Mcam	283.74
+Mef2c	48.82
+Mefv	5.85
+Mertk	9.67
+Mfge8	313.34
+Mif	1982.58
+Mill2	13.49
+Mme	1
+Mmp9	117.58
+Mnx1	1
+Mpo	1
+Mpped1	1
+Mr1	1
+Mrc1	44.05
+Ms4a1	2.98
+Ms4a2	2.03
+Msln	5464.29
+Msr1	89.88
+Mst1r	19.22
+Muc1	6570.11
+Mx1	1
+Mx2	5.85
+Myc	1592.01
+Myd88	159.59
+Ncam1	366.82
+Ncf4	71.74
+Ncr1	1
+Nefl	1
+Nfatc1	91.79
+Nfatc2	54.55
+Nfatc3	221.67
+Nfatc4	62.19
+Nfkb1	305.7
+Nfkb2	490.96
+Nfkbia	59.33
+Nlrc5	45.96
+Nlrp3	1
+Nod1	82.24
+Nod2	6.8
+Nos2	1
+Notch1	238.85
+Nrp1	442.26
+Nt5e	923.55
+Nup107	195.88
+Oas2	23.99
+Oas3	9.67
+Oasl1	136.68
+Osm	1
+Pax5	1
+Pdcd1	1
+Pdcd1lg2	17.31
+Pdgfc	952.2
+Pdgfrb	6.8
+Pecam1	140.5
+Pik3cd	8.71
+Pik3cg	20.17
+Pin1	9.67
+Pla2g1b	1
+Pla2g6	134.77
+Plau	231.22
+Plaur	1893.77
+Pmch	1
+Pml	297.11
+Pnma1	1
+Pou2af1	1
+Pou2f2	13.49
+Pparg	214.98
+Ppbp	62.19
+Prdm1	13.49
+Prf1	1
+Prg2	1
+Prkcd	432.71
+Prkce	36.41
+Psen1	376.37
+Psen2	83.2
+Psma2	1781.08
+Psmb10	139.54
+Psmb7	1590.1
+Psmb8	575.95
+Psmb9	131.9
+Psmd7	1222.44
+Ptgdr2	4.89
+Ptgs2	181.56
+Ptprc	125.22
+Pvr	216.89
+Pvrl2	546.35
+Pycard	1
+Raet1	200.66
+Rag1	17.31
+Rel	81.29
+Rela	463.27
+Relb	294.24
+Reps1	115.67
+Ripk2	48.82
+Rora	61.24
+Rorc	89.88
+Rps6	378.28
+Rrad	23.99
+Rsad2	4.89
+Runx1	1211.94
+Runx3	2.98
+S100a8	326.71
+S100b	12.53
+Saa1	1
+Sbno2	217.85
+Sele	1
+Sell	1.07
+Selplg	65.06
+Serpinb2	11.58
+Serping1	102.3
+Sh2b2	1
+Sh2d1a	5.85
+Sh2d1b1	24.95
+Sigirr	282.78
+Siglec1	1
+Slamf1	1
+Slamf6	1
+Slamf7	4.89
+Slc11a1	14.44
+Slc7a11	64.1
+Smad2	266.55
+Smad3	925.46
+Smad4	674.31
+Smn1	333.39
+Smpd3	1684.64
+Snai1	1
+Socs1	53.6
+Socs3	61.24
+Spink5	1
+Spn	14.44
+Spp1	58769.11
+St6gal1	1131.72
+Stat1	342.94
+Stat2	110.89
+Stat3	993.26
+Stat4	1
+Stat5b	94.66
+Stat6	371.59
+Syk	57.42
+Syt17	32.59
+Tab1	321.93
+Tal1	1
+Tank	119.49
+Tap1	280.87
+Tap2	30.68
+Tapbp	464.22
+Tbk1	126.17
+Tbx21	1
+Tcf7	173.92
+Tdo2	1
+Tek	1.07
+Tfe3	131.9
+Tfeb	87.97
+Tfrc	679.08
+Tgfb1	1158.46
+Tgfb2	54.55
+Tgfb3	194.93
+Tgfbr1	708.69
+Tgfbr2	572.13
+Thbd	40.23
+Thbs1	771.71
+Thy1	411.7
+Ticam1	7.76
+Ticam2	1
+Tie1	87.02
+Tigit	56.46
+Timd4	1
+Tirap	121.4
+Tlr1	19.22
+Tlr2	50.73
+Tlr3	75.56
+Tlr4	388.78
+Tlr5	1
+Tlr6	2.98
+Tlr7	7.76
+Tlr8	15.4
+Tlr9	19.22
+Tmed1	105.16
+Tmem173	55.51
+Tnf	41.18
+Tnfaip3	270.37
+Tnfrsf10b	143.36
+Tnfrsf11a	54.55
+Tnfrsf11b	39.27
+Tnfrsf12a	3188.67
+Tnfrsf13b	6.8
+Tnfrsf13c	1
+Tnfrsf14	31.63
+Tnfrsf17	1
+Tnfrsf18	1.07
+Tnfrsf1a	631.34
+Tnfrsf1b	168.19
+Tnfrsf4	1
+Tnfrsf8	1
+Tnfrsf9	21.13
+Tnfsf10	13.49
+Tnfsf11	1
+Tnfsf12	31.63
+Tnfsf13	1
+Tnfsf13b	1
+Tnfsf14	21.13
+Tnfsf15	7.76
+Tnfsf18	1
+Tnfsf4	1
+Tnfsf8	1
+Tollip	314.3
+Tpsab1	13.49
+Traf2	282.78
+Traf3	138.59
+Traf6	149.09
+Trem1	13.49
+Trem2	28.77
+Trp53	341.99
+Twist1	23.04
+Txk	1
+Txnip	1183.29
+Tyk2	43.09
+Ubc	6021.98
+Ulbp1	42.14
+Usp18	28.77
+Usp9y	1
+Vcam1	476.64
+Vegfa	1458.31
+Vegfc	163.41
+Vhl	75.56
+Vim	4900.88
+Vwf	131.9
+Xaf1	123.31
+Xbp1	1737.16
+Xcl1	29.72
+Xcr1	11.58
+Ythdf2	271.32
+Yy1	1237.72
+Zap70	6.8
+Zbp1	162.46
+Zfp13	33.54
+Abcf1	266.55
+Alas1	115.67
+Edc3	63.15
+Eef1g	4966.77
+Eif2b4	148.14
+G6pdx	396.42
+Gusb	551.12
+Hdac3	628.47
+Hprt	1828.83
+Nubp1	201.61
+Oaz1	2048.47
+Polr1b	58.37
+Polr2a	704.87
+Ppia	8774.12
+Rpl19	16935.05
+Sap130	182.51
+Sdha	347.72
+Sf3a3	193.02
+Tbp	215.94
+Tubb5	1448.77
+!sample_table_end
+^SAMPLE = GSM9073707
+!Sample_title = KPC subcutaneous tumor, treated with DMSO, rep4
+!Sample_geo_accession = GSM9073707
+!Sample_status = Public on Jun 27 2025
+!Sample_submission_date = Jun 27 2025
+!Sample_last_update_date = Jun 27 2025
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = KPC subcutaneous tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = treatment: DMSO
+!Sample_treatment_protocol_ch1 = Portions of heterotopic KPC.4662 tumors treated with vehicle or EIPA-filled osmotic pumps over 6 days were snap frozen in liquid nitrogen immediately after harvest.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Frozen tumor portions were lysed on ice in the lysis buffer provided in the PureLink RNA Mini Kit (Thermo Fisher Scientific) using a Kimble pellet pestle motor, and total RNA was isolated using the kit.
+!Sample_label_ch1 = n/a
+!Sample_label_protocol_ch1 = n/a
+!Sample_hyb_protocol = 50 ng RNA of each sample was hybridized using the NanoString PanCancer Immune CodeSet (Cat# XT-CSO-MIP1-12) according to the manufacturer's instructions.
+!Sample_scan_protocol = Absolute read counts were quantified by the nCounter digital analyzer (nanoString).
+!Sample_data_processing = Data normalization was performed in nSolver analysis software version 3.0 using default settings. Normalized counts for sample EIPA_Rep5 are average values from normalized counts of two tumor samples from the same mouse.
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9073nnn/GSM9073707/suppl/GSM9073707_20170928_30102026570818-01_9L_09.RCC.gz
+!Sample_series_id = GSE291121
+!Sample_series_id = GSE301021
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = Normalized counts
+!sample_table_begin
+ID_REF	VALUE
+A2m	6.77
+Abca1	309.47
+Abcb1a	976.03
+Abcg1	141.08
+Abl1	284.41
+Ada	244.32
+Adora2a	45.86
+Aicda	1
+Aire	4.76
+Akt3	215.25
+Alcam	2288.09
+Ambp	186.18
+Amica1	100.99
+Angpt1	1
+Angpt2	99.98
+Anp32b	2822.34
+Anxa1	4128.38
+Apoe	6688.36
+App	4091.3
+Arg1	474.86
+Arg2	1
+Atf1	130.05
+Atf2	466.84
+Atg10	84.95
+Atg12	312.48
+Atg16l1	158.12
+Atg5	59.89
+Atg7	195.21
+Atm	156.11
+Axl	823.67
+Batf	1
+Bax	121.03
+Bcl10	374.62
+Bcl2	58.89
+Bcl2l1	743.48
+Bcl6	72.92
+Bid	245.32
+Birc5	103.99
+Blk	1
+Blnk	22.8
+Bmi1	163.13
+Bst1	86.95
+Bst2	228.28
+Btk	27.81
+Btla	7.77
+C1qa	769.55
+C1qb	1017.12
+C1qbp	1680.67
+C1ra	51.87
+C1s1	74.92
+C2	50.87
+C3	170.15
+C3ar1	143.08
+C4b	196.21
+C5ar1	63.9
+C6	1
+C7	1
+C8a	1
+C8b	1
+C8g	1.75
+C9	1
+CD209e	1
+Camp	6.77
+Card11	22.8
+Card9	1.75
+Casp1	52.87
+Casp3	1718.76
+Casp8	484.88
+Ccl1	8.77
+Ccl11	53.88
+Ccl12	38.84
+Ccl17	311.48
+Ccl19	1
+Ccl2	82.94
+Ccl20	34.83
+Ccl21a	17.79
+Ccl22	122.03
+Ccl24	43.85
+Ccl25	1
+Ccl26	10.78
+Ccl27a	2.76
+Ccl28	1
+Ccl3	5.76
+Ccl4	1
+Ccl5	46.86
+Ccl6	98.98
+Ccl7	2.76
+Ccl8	221.27
+Ccl9	262.36
+Ccnd3	128.05
+Ccr1	86.95
+Ccr2	102.99
+Ccr3	1
+Ccr4	1
+Ccr5	1
+Ccr6	1
+Ccr7	19.8
+Ccr8	21.8
+Ccr9	1
+Ccrl2	1
+Cd14	601.15
+Cd160	1.75
+Cd163	6.77
+Cd164	1465.17
+Cd180	33.83
+Cd19	1
+Cd1d1	29.82
+Cd1d2	5.76
+Cd2	1
+Cd200	66.91
+Cd200r1	14.78
+Cd207	63.9
+Cd22	5.76
+Cd244	30.82
+Cd247	6.77
+Cd27	1
+Cd274	59.89
+Cd276	520.97
+Cd28	26.81
+Cd33	62.9
+Cd34	249.33
+Cd36	37.84
+Cd37	19.8
+Cd38	713.41
+Cd3d	19.8
+Cd3e	8.77
+Cd3eap	36.84
+Cd3g	4.76
+Cd4	5.76
+Cd40	24.81
+Cd40lg	1
+Cd44	7.77
+Cd46	1
+Cd47	1621.53
+Cd48	43.85
+Cd5	1
+Cd53	5.76
+Cd55	117.02
+Cd59b	13.78
+Cd6	1
+Cd63	2796.28
+Cd68	215.25
+Cd69	1
+Cd7	1
+Cd70	11.78
+Cd74	5244.99
+Cd79a	1
+Cd79b	2.76
+Cd80	24.81
+Cd81	4711.75
+Cd83	76.93
+Cd84	101.99
+Cd86	63.9
+Cd8a	1
+Cd8b1	1
+Cd9	3557.05
+Cd96	1
+Cd97	711.41
+Cd99	457.82
+Cdh1	4221.6
+Cdh5	96.98
+Cdk1	1
+Cdkn1a	216.25
+Ceacam1	103.99
+Cebpb	301.45
+Cfb	996.07
+Cfd	5.76
+Cfh	323.5
+Cfi	1422.07
+Cfp	88.96
+Chil3	22.8
+Chit1	1
+Chuk	653.27
+Ciita	26.81
+Cklf	8.77
+Clec4a2	6.77
+Clec4n	211.24
+Clec5a	50.87
+Clec7a	149.1
+Clu	99333.55
+Cma1	10.78
+Cmah	12.78
+Cmklr1	147.09
+Cmpk2	3.76
+Col1a1	6942.95
+Col3a1	4790.93
+Col4a1	561.06
+Colec12	98.98
+Cr2	1
+Creb1	158.12
+Creb5	56.88
+Crebbp	865.77
+Crp	45.86
+Csf1	151.1
+Csf1r	414.72
+Csf2	37.84
+Csf2rb	140.08
+Csf3	47.86
+Csf3r	17.79
+Cspg4	31.82
+Ctla4	8.77
+Ctsg	1
+Ctsh	1847.06
+Ctsl	910.88
+Ctss	1581.44
+Ctsw	52.87
+Cx3cl1	287.42
+Cx3cr1	192.2
+Cxcl1	1
+Cxcl10	55.88
+Cxcl11	4.76
+Cxcl12	53.88
+Cxcl13	1
+Cxcl14	270.38
+Cxcl15	1
+Cxcl16	1148.43
+Cxcl2	3.76
+Cxcl3	9.77
+Cxcl5	866.77
+Cxcl9	141.08
+Cxcr1	1
+Cxcr2	29.82
+Cxcr3	4.76
+Cxcr4	36.84
+Cxcr5	1
+Cxcr6	1.75
+Cybb	130.05
+Cyfip2	1
+Cyld	289.43
+Ddx58	123.04
+Ddx60	5.76
+Defb1	1
+Dll4	68.91
+Dmbt1	35592.81
+Dock9	113.01
+Dpp4	10.78
+Dusp4	753.51
+Dusp6	1303.79
+Ebi3	5.76
+Ecsit	37.84
+Egfr	129.05
+Egr1	108
+Egr2	2.76
+Egr3	1
+Elane	1
+Elk1	6.77
+Emr1	122.03
+Eng	84.95
+Entpd1	105
+Eomes	5.76
+Ep300	357.58
+Epcam	3946.96
+Epsti1	1
+Erbb2	279.4
+Ets1	348.56
+Ewsr1	1180.5
+F12	1
+F13a1	23.81
+F2rl1	577.1
+Fadd	23.81
+Fap	72.92
+Fas	70.92
+Fasl	1
+Fcer1a	6.77
+Fcer1g	157.12
+Fcer2a	1
+Fcgr1	98.98
+Fcgr2b	648.26
+Fcgr3	146.09
+Fcgr4	163.13
+Fez1	1
+Flt3	6.77
+Flt3l	12.78
+Fn1	11135.74
+Fos	231.29
+Foxj1	1
+Foxp3	1
+Fpr2	8.77
+Fut7	1
+Fyn	136.07
+Gata3	32.83
+Gbp2b	1
+Gbp5	29.82
+Gfi1	1.75
+Glycam1	1
+Gpi1	2351.24
+Gpr183	9.77
+Gpr44	1
+Gtf3c1	217.26
+Gzma	27.81
+Gzmb	1.75
+Gzmk	1
+Gzmm	4.76
+H2-Aa	3617.19
+H2-Ab1	1778.9
+H2-D1	1981.37
+H2-DMb1	164.13
+H2-DMb2	53.88
+H2-Dma	199.21
+H2-Ea-ps	1
+H2-Eb1	718.43
+H2-K1	544.02
+H2-M3	54.88
+H2-Ob	44.85
+H2-Q1	1
+H2-Q10	22.8
+H2-Q2	1
+H2-T23	731.46
+H60a	1
+Hamp	1
+Havcr2	45.86
+Hc	1
+Hck	20.8
+Hcst	2.76
+Herc6	60.89
+Hif1a	1674.66
+Hmgb1	759.52
+Hras	4.76
+Hsd11b1	9.77
+Hspb2	17.79
+Icam1	285.42
+Icam2	34.83
+Icam4	1
+Icos	4.76
+Icosl	54.88
+Ido1	15.79
+Ifi27	346.56
+Ifi35	184.18
+Ifi44	2.76
+Ifi44l	1
+Ifih1	163.13
+Ifit1	26.81
+Ifit2	9.77
+Ifit3	12.78
+Ifitm1	307.47
+Ifitm2	3525.98
+Ifna1	1
+Ifna2	1
+Ifna4	6.77
+Ifnar1	836.7
+Ifnar2	465.84
+Ifnb1	1.75
+Ifng	1
+Ifngr1	2204.9
+Ifnl2	1
+Igf1r	338.54
+Igf2r	334.53
+Igll1	1
+Ikbkb	894.84
+Ikbke	83.95
+Ikbkg	141.08
+Ikzf1	3.76
+Ikzf2	58.89
+Il10	1
+Il10ra	41.85
+Il11	1
+Il11ra1	15.79
+Il12a	2.76
+Il12b	1
+Il12rb1	1
+Il12rb2	1
+Il13	1.75
+Il13ra1	712.41
+Il13ra2	1
+Il15	16.79
+Il15ra	8.77
+Il16	14.78
+Il17a	1
+Il17b	2.76
+Il17f	1
+Il17ra	66.91
+Il17rb	1
+Il18	228.28
+Il18r1	267.37
+Il18rap	114.02
+Il19	1
+Il1a	24.81
+Il1b	81.94
+Il1r1	387.65
+Il1r2	55.88
+Il1rap	20.8
+Il1rapl2	13.78
+Il1rl1	6.77
+Il1rl2	27.81
+Il1rn	556.05
+Il2	2.76
+Il21	1
+Il21r	2.76
+Il22	7.77
+Il22ra1	112.01
+Il22ra2	3.76
+Il23a	10.78
+Il23r	1
+Il24	10.78
+Il25	1
+Il27	1
+Il2ra	13.78
+Il2rb	39.84
+Il2rg	1
+Il3	1
+Il34	220.26
+Il3ra	146.09
+Il4	1
+Il4ra	404.69
+Il5	1
+Il5ra	140.08
+Il6	1
+Il6ra	83.95
+Il6st	188.19
+Il7	1
+Il7r	7.77
+Il9	1
+Ilf3	262.36
+Inpp5d	6.77
+Irak1	157.12
+Irak2	193.2
+Irak3	44.85
+Irak4	212.25
+Irf1	627.21
+Irf2	302.46
+Irf3	194.2
+Irf4	1
+Irf5	78.93
+Irf7	23.81
+Irf8	61.89
+Irgm2	80.94
+Isg15	10.78
+Isg20	490.9
+Itch	581.11
+Itga1	708.4
+Itga2	1173.49
+Itga2b	1
+Itga4	37.84
+Itga5	109
+Itga6	3020.8
+Itgae	46.86
+Itgal	44.85
+Itgam	70.92
+Itgax	36.84
+Itgb1	5341.21
+Itgb2	161.13
+Itgb3	78.93
+Itgb4	598.15
+Itk	1
+Jak1	708.4
+Jak2	963
+Jak3	202.22
+Jam3	27.81
+Jun	470.85
+Kdr	70.92
+Kit	2.76
+Klra1	10.78
+Klra15	1
+Klra17	1
+Klra2	51.87
+Klra20	1
+Klra21	7.77
+Klra27	1
+Klra3	1
+Klra4	45.86
+Klra5	1
+Klra6	1
+Klra7	1
+Klrb1	1
+Klrb1c	1
+Klrc1	314.48
+Klrc2	48.86
+Klrd1	3.76
+Klrg1	22.8
+Klrk1	1
+Lag3	11.78
+Lamp1	3176.16
+Lamp2	1914.22
+Lamp3	1
+Lbp	813.65
+Lck	12.78
+Lcn2	890.83
+Lcp1	358.59
+Lgals3	1588.46
+Lif	93.97
+Lilra5	26.81
+Litaf	988.06
+Lrp1	1133.39
+Lrrn3	1
+Lta	1
+Ltb	10.78
+Ltbr	946.96
+Ltf	7.77
+Ltk	1
+Ly86	213.25
+Ly9	1
+Ly96	263.36
+Lyn	223.27
+Lyve1	1
+Lyz2	3487.89
+Maf	23.81
+Map2k1	896.84
+Map2k2	420.73
+Map2k4	313.48
+Map3k1	247.33
+Map3k5	235.3
+Map3k7	331.52
+Map4k2	91.96
+Mapk1	1417.06
+Mapk11	26.81
+Mapk14	637.24
+Mapk3	1147.43
+Mapk8	173.15
+Mapkapk2	261.36
+Marco	9.77
+Masp1	10.78
+Masp2	1
+Mavs	152.1
+Mbl2	1
+Mcam	406.7
+Mef2c	52.87
+Mefv	1
+Mertk	7.77
+Mfge8	375.63
+Mif	2021.47
+Mill2	8.77
+Mme	8.77
+Mmp9	360.59
+Mnx1	1
+Mpo	1
+Mpped1	1
+Mr1	23.81
+Mrc1	74.92
+Ms4a1	1
+Ms4a2	1
+Msln	6815.66
+Msr1	107
+Mst1r	3.76
+Muc1	5858.42
+Mx1	1
+Mx2	1
+Myc	1236.64
+Myd88	116.02
+Ncam1	436.77
+Ncf4	83.95
+Ncr1	17.79
+Nefl	1
+Nfatc1	80.94
+Nfatc2	40.85
+Nfatc3	208.24
+Nfatc4	80.94
+Nfkb1	327.51
+Nfkb2	434.76
+Nfkbia	68.91
+Nlrc5	28.82
+Nlrp3	1
+Nod1	86.95
+Nod2	5.76
+Nos2	1
+Notch1	229.29
+Nrp1	547.03
+Nt5e	1134.4
+Nup107	207.23
+Oas2	16.79
+Oas3	4.76
+Oasl1	148.1
+Osm	12.78
+Pax5	1
+Pdcd1	2.76
+Pdcd1lg2	25.81
+Pdgfc	1054.21
+Pdgfrb	66.91
+Pecam1	189.19
+Pik3cd	24.81
+Pik3cg	27.81
+Pin1	8.77
+Pla2g1b	1
+Pla2g6	131.06
+Plau	365.6
+Plaur	1620.53
+Pmch	1
+Pml	249.33
+Pnma1	1
+Pou2af1	1
+Pou2f2	11.78
+Pparg	177.16
+Ppbp	61.89
+Prdm1	7.77
+Prf1	1
+Prg2	1
+Prkcd	550.03
+Prkce	36.84
+Psen1	349.57
+Psen2	100.99
+Psma2	1838.04
+Psmb10	121.03
+Psmb7	1636.57
+Psmb8	396.68
+Psmb9	81.94
+Psmd7	1346.89
+Ptgdr2	7.77
+Ptgs2	80.94
+Ptprc	129.05
+Pvr	171.15
+Pvrl2	535
+Pycard	1
+Raet1	204.23
+Rag1	15.79
+Rel	106
+Rela	419.73
+Relb	227.28
+Reps1	121.03
+Ripk2	26.81
+Rora	58.89
+Rorc	103.99
+Rps6	343.55
+Rrad	16.79
+Rsad2	2.76
+Runx1	1403.02
+Runx3	1
+S100a8	442.78
+S100b	32.83
+Saa1	3.76
+Sbno2	199.21
+Sele	1
+Sell	1
+Selplg	83.95
+Serpinb2	1
+Serping1	154.11
+Sh2b2	1
+Sh2d1a	6.77
+Sh2d1b1	17.79
+Sigirr	270.38
+Siglec1	22.8
+Slamf1	1
+Slamf6	1
+Slamf7	13.78
+Slc11a1	23.81
+Slc7a11	87.96
+Smad2	308.47
+Smad3	943.95
+Smad4	701.39
+Smn1	375.63
+Smpd3	1893.17
+Snai1	1
+Socs1	45.86
+Socs3	71.92
+Spink5	1
+Spn	6.77
+Spp1	38354.25
+St6gal1	1259.69
+Stat1	238.31
+Stat2	74.92
+Stat3	867.78
+Stat4	3.76
+Stat5b	106
+Stat6	357.58
+Syk	58.89
+Syt17	22.8
+Tab1	309.47
+Tal1	1
+Tank	115.02
+Tap1	141.08
+Tap2	6.77
+Tapbp	387.65
+Tbk1	95.97
+Tbx21	1
+Tcf7	183.18
+Tdo2	1
+Tek	24.81
+Tfe3	141.08
+Tfeb	89.96
+Tfrc	616.19
+Tgfb1	1163.47
+Tgfb2	92.97
+Tgfb3	206.23
+Tgfbr1	834.7
+Tgfbr2	780.57
+Thbd	56.88
+Thbs1	1175.49
+Thy1	795.61
+Ticam1	2.76
+Ticam2	2.76
+Tie1	134.06
+Tigit	50.87
+Timd4	1
+Tirap	102.99
+Tlr1	11.78
+Tlr2	60.89
+Tlr3	64.9
+Tlr4	309.47
+Tlr5	1
+Tlr6	11.78
+Tlr7	6.77
+Tlr8	36.84
+Tlr9	29.82
+Tmed1	125.04
+Tmem173	46.86
+Tnf	17.79
+Tnfaip3	255.35
+Tnfrsf10b	148.1
+Tnfrsf11a	69.91
+Tnfrsf11b	13.78
+Tnfrsf12a	3134.06
+Tnfrsf13b	16.79
+Tnfrsf13c	1
+Tnfrsf14	55.88
+Tnfrsf17	7.77
+Tnfrsf18	2.76
+Tnfrsf1a	684.35
+Tnfrsf1b	164.13
+Tnfrsf4	1
+Tnfrsf8	1
+Tnfrsf9	9.77
+Tnfsf10	1
+Tnfsf11	1
+Tnfsf12	43.85
+Tnfsf13	5.76
+Tnfsf13b	1
+Tnfsf14	17.79
+Tnfsf15	6.77
+Tnfsf18	1.75
+Tnfsf4	1
+Tnfsf8	1
+Tollip	296.44
+Tpsab1	1.75
+Traf2	294.44
+Traf3	160.12
+Traf6	168.14
+Trem1	30.82
+Trem2	42.85
+Trp53	318.49
+Twist1	50.87
+Txk	1
+Txnip	1132.39
+Tyk2	43.85
+Ubc	6135.07
+Ulbp1	60.89
+Usp18	4.76
+Usp9y	1
+Vcam1	378.63
+Vegfa	1014.12
+Vegfc	134.06
+Vhl	83.95
+Vim	6273.39
+Vwf	131.06
+Xaf1	67.91
+Xbp1	1638.57
+Xcl1	8.77
+Xcr1	14.78
+Ythdf2	254.34
+Yy1	1175.49
+Zap70	8.77
+Zbp1	59.89
+Zfp13	22.8
+Abcf1	284.41
+Alas1	144.09
+Edc3	59.89
+Eef1g	4887.15
+Eif2b4	129.05
+G6pdx	364.6
+Gusb	653.27
+Hdac3	661.29
+Hprt	2177.83
+Nubp1	239.31
+Oaz1	2098.65
+Polr1b	90.96
+Polr2a	704.39
+Ppia	8645.93
+Rpl19	15962
+Sap130	158.12
+Sdha	351.57
+Sf3a3	237.3
+Tbp	195.21
+Tubb5	1699.72
+!sample_table_end
+^SAMPLE = GSM9073708
+!Sample_title = KPC subcutaneous tumor, treated with DMSO, rep5
+!Sample_geo_accession = GSM9073708
+!Sample_status = Public on Jun 27 2025
+!Sample_submission_date = Jun 27 2025
+!Sample_last_update_date = Jun 27 2025
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = KPC subcutaneous tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = treatment: DMSO
+!Sample_treatment_protocol_ch1 = Portions of heterotopic KPC.4662 tumors treated with vehicle or EIPA-filled osmotic pumps over 6 days were snap frozen in liquid nitrogen immediately after harvest.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Frozen tumor portions were lysed on ice in the lysis buffer provided in the PureLink RNA Mini Kit (Thermo Fisher Scientific) using a Kimble pellet pestle motor, and total RNA was isolated using the kit.
+!Sample_label_ch1 = n/a
+!Sample_label_protocol_ch1 = n/a
+!Sample_hyb_protocol = 50 ng RNA of each sample was hybridized using the NanoString PanCancer Immune CodeSet (Cat# XT-CSO-MIP1-12) according to the manufacturer's instructions.
+!Sample_scan_protocol = Absolute read counts were quantified by the nCounter digital analyzer (nanoString).
+!Sample_data_processing = Data normalization was performed in nSolver analysis software version 3.0 using default settings. Normalized counts for sample EIPA_Rep5 are average values from normalized counts of two tumor samples from the same mouse.
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9073nnn/GSM9073708/suppl/GSM9073708_20170928_30102026570818-01_9R_10.RCC.gz
+!Sample_series_id = GSE291121
+!Sample_series_id = GSE301021
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = Normalized counts
+!sample_table_begin
+ID_REF	VALUE
+A2m	7.93
+Abca1	537.62
+Abcb1a	700.44
+Abcg1	200.35
+Abl1	227.84
+Ada	239.47
+Adora2a	52.33
+Aicda	1.06
+Aire	12.16
+Akt3	240.53
+Alcam	3199.81
+Ambp	95.68
+Amica1	84.05
+Angpt1	14.27
+Angpt2	131.63
+Anp32b	2714.52
+Anxa1	3308.7
+Apoe	7604.36
+App	4482.27
+Arg1	269.07
+Arg2	2.64
+Atf1	246.87
+Atf2	524.93
+Atg10	88.28
+Atg12	317.71
+Atg16l1	173.92
+Atg5	53.39
+Atg7	242.64
+Atm	155.95
+Axl	709.95
+Batf	1.06
+Bax	161.23
+Bcl10	319.82
+Bcl2	96.74
+Bcl2l1	713.12
+Bcl6	110.48
+Bid	255.33
+Birc5	114.71
+Blk	13.22
+Blnk	17.44
+Bmi1	186.61
+Bst1	60.79
+Bst2	366.34
+Btk	25.9
+Btla	11.1
+C1qa	682.46
+C1qb	951.01
+C1qbp	1566.33
+C1ra	113.66
+C1s1	111.54
+C2	74.54
+C3	321.94
+C3ar1	145.37
+C4b	462.55
+C5ar1	76.65
+C6	15.33
+C7	1.06
+C8a	1.06
+C8b	1.06
+C8g	6.87
+C9	1.06
+CD209e	1.06
+Camp	22.73
+Card11	16.39
+Card9	1.06
+Casp1	96.74
+Casp3	1440.52
+Casp8	477.35
+Ccl1	19.56
+Ccl11	33.3
+Ccl12	24.85
+Ccl17	161.23
+Ccl19	6.87
+Ccl2	40.7
+Ccl20	34.36
+Ccl21a	47.05
+Ccl22	124.23
+Ccl24	13.22
+Ccl25	1.06
+Ccl26	20.62
+Ccl27a	11.1
+Ccl28	1.59
+Ccl3	3.7
+Ccl4	1.06
+Ccl5	34.36
+Ccl6	45.99
+Ccl7	11.1
+Ccl8	139.03
+Ccl9	223.61
+Ccnd3	135.86
+Ccr1	55.51
+Ccr2	86.17
+Ccr3	1.06
+Ccr4	1.06
+Ccr5	1.06
+Ccr6	1.06
+Ccr7	38.59
+Ccr8	35.42
+Ccr9	1.06
+Ccrl2	1.59
+Cd14	745.9
+Cd160	1.06
+Cd163	13.22
+Cd164	1557.88
+Cd180	17.44
+Cd19	5.81
+Cd1d1	39.65
+Cd1d2	13.22
+Cd2	5.81
+Cd200	133.74
+Cd200r1	12.16
+Cd207	149.6
+Cd22	1.06
+Cd244	30.13
+Cd247	10.04
+Cd27	1.06
+Cd274	62.91
+Cd276	496.38
+Cd28	31.19
+Cd33	56.56
+Cd34	167.58
+Cd36	33.3
+Cd37	22.73
+Cd38	629.6
+Cd3d	33.3
+Cd3e	19.56
+Cd3eap	50.22
+Cd3g	36.48
+Cd4	1.06
+Cd40	29.07
+Cd40lg	6.87
+Cd44	13.22
+Cd46	1.06
+Cd47	1687.92
+Cd48	25.9
+Cd5	1.06
+Cd53	19.56
+Cd55	109.43
+Cd59b	17.44
+Cd6	1.06
+Cd63	2701.83
+Cd68	216.21
+Cd69	1.06
+Cd7	1.06
+Cd70	12.16
+Cd74	7483.83
+Cd79a	1.06
+Cd79b	5.81
+Cd80	17.44
+Cd81	5190.63
+Cd83	87.22
+Cd84	86.17
+Cd86	60.79
+Cd8a	17.44
+Cd8b1	4.76
+Cd9	3680.86
+Cd96	1.06
+Cd97	685.63
+Cd99	427.66
+Cdh1	4242.27
+Cdh5	86.17
+Cdk1	1.06
+Cdkn1a	148.55
+Ceacam1	136.92
+Cebpb	348.37
+Cfb	1060.96
+Cfd	1.06
+Cfh	475.24
+Cfi	3493.72
+Cfp	80.88
+Chil3	10.04
+Chit1	2.64
+Chuk	609.51
+Ciita	29.07
+Cklf	5.81
+Clec4a2	36.48
+Clec4n	157
+Clec5a	36.48
+Clec7a	132.69
+Clu	127373.19
+Cma1	15.33
+Cmah	19.56
+Cmklr1	117.88
+Cmpk2	35.42
+Col1a1	6144.28
+Col3a1	4324.73
+Col4a1	558.76
+Colec12	88.28
+Cr2	13.22
+Creb1	190.84
+Creb5	42.82
+Crebbp	877
+Crp	110.48
+Csf1	164.4
+Csf1r	374.8
+Csf2	4.76
+Csf2rb	102.03
+Csf3	52.33
+Csf3r	17.44
+Cspg4	15.33
+Ctla4	11.1
+Ctsg	1.06
+Ctsh	1919.46
+Ctsl	819.91
+Ctss	1546.25
+Ctsw	39.65
+Cx3cl1	271.19
+Cx3cr1	240.53
+Cxcl1	1.06
+Cxcl10	81.94
+Cxcl11	11.1
+Cxcl12	66.08
+Cxcl13	1.06
+Cxcl14	496.38
+Cxcl15	10.04
+Cxcl16	1143.43
+Cxcl2	5.81
+Cxcl3	14.27
+Cxcl5	945.72
+Cxcl9	336.74
+Cxcr1	1.06
+Cxcr2	25.9
+Cxcr3	10.04
+Cxcr4	60.79
+Cxcr5	1.06
+Cxcr6	1.59
+Cybb	136.92
+Cyfip2	1.06
+Cyld	235.24
+Ddx58	227.84
+Ddx60	18.5
+Defb1	1.06
+Dll4	57.62
+Dmbt1	79963.41
+Dock9	126.34
+Dpp4	21.67
+Dusp4	696.21
+Dusp6	1134.97
+Ebi3	23.79
+Ecsit	33.3
+Egfr	129.51
+Egr1	115.77
+Egr2	1.06
+Egr3	1.06
+Elane	6.87
+Elk1	6.87
+Emr1	125.29
+Eng	89.34
+Entpd1	91.45
+Eomes	3.7
+Ep300	387.49
+Epcam	5498.29
+Epsti1	4.76
+Erbb2	335.68
+Ets1	314.54
+Ewsr1	1240.7
+F12	2.64
+F13a1	13.22
+F2rl1	485.81
+Fadd	62.91
+Fap	62.91
+Fas	88.28
+Fasl	1.06
+Fcer1a	22.73
+Fcer1g	185.55
+Fcer2a	7.93
+Fcgr1	102.03
+Fcgr2b	478.41
+Fcgr3	120
+Fcgr4	158.06
+Fez1	15.33
+Flt3	11.1
+Flt3l	11.1
+Fn1	7618.11
+Fos	182.38
+Foxj1	10.04
+Foxp3	1.06
+Fpr2	17.44
+Fut7	3.7
+Fyn	145.37
+Gata3	29.07
+Gbp2b	1.06
+Gbp5	67.14
+Gfi1	10.04
+Glycam1	1.06
+Gpi1	2680.69
+Gpr183	17.44
+Gpr44	1.06
+Gtf3c1	217.27
+Gzma	37.53
+Gzmb	6.87
+Gzmk	1.06
+Gzmm	18.5
+H2-Aa	4110.11
+H2-Ab1	2341.31
+H2-D1	3780.24
+H2-DMb1	296.56
+H2-DMb2	69.25
+H2-Dma	192.95
+H2-Ea-ps	1.59
+H2-Eb1	855.85
+H2-K1	1365.45
+H2-M3	88.28
+H2-Ob	110.48
+H2-Q1	1.06
+H2-Q10	23.79
+H2-Q2	1.59
+H2-T23	1112.77
+H60a	11.1
+Hamp	1.06
+Havcr2	31.19
+Hc	13.22
+Hck	23.79
+Hcst	7.93
+Herc6	92.51
+Hif1a	1635.06
+Hmgb1	875.94
+Hras	8.99
+Hsd11b1	30.13
+Hspb2	15.33
+Icam1	350.48
+Icam2	28.02
+Icam4	8.99
+Icos	1.06
+Icosl	74.54
+Ido1	20.62
+Ifi27	437.18
+Ifi35	259.56
+Ifi44	89.34
+Ifi44l	1.06
+Ifih1	231.01
+Ifit1	88.28
+Ifit2	50.22
+Ifit3	81.94
+Ifitm1	401.23
+Ifitm2	4544.64
+Ifna1	1.06
+Ifna2	1.06
+Ifna4	1.06
+Ifnar1	787.13
+Ifnar2	564.05
+Ifnb1	1.06
+Ifng	1.06
+Ifngr1	2342.37
+Ifnl2	1.06
+Igf1r	340.97
+Igf2r	320.88
+Igll1	1.06
+Ikbkb	756.47
+Ikbke	76.65
+Ikbkg	136.92
+Ikzf1	6.87
+Ikzf2	80.88
+Il10	1.06
+Il10ra	32.25
+Il11	1.06
+Il11ra1	20.62
+Il12a	3.7
+Il12b	7.93
+Il12rb1	2.64
+Il12rb2	1.06
+Il13	10.04
+Il13ra1	906.6
+Il13ra2	1.06
+Il15	41.76
+Il15ra	6.87
+Il16	13.22
+Il17a	1.06
+Il17b	14.27
+Il17f	1.06
+Il17ra	78.77
+Il17rb	1.06
+Il18	379.03
+Il18r1	263.79
+Il18rap	122.11
+Il19	1.06
+Il1a	22.73
+Il1b	71.37
+Il1r1	298.68
+Il1r2	37.53
+Il1rap	32.25
+Il1rapl2	6.87
+Il1rl1	16.39
+Il1rl2	23.79
+Il1rn	571.45
+Il2	5.81
+Il21	1.59
+Il21r	8.99
+Il22	14.27
+Il22ra1	66.08
+Il22ra2	1.06
+Il23a	1.06
+Il23r	1.06
+Il24	1.06
+Il25	5.81
+Il27	1.06
+Il2ra	12.16
+Il2rb	39.65
+Il2rg	12.16
+Il3	1.06
+Il34	221.5
+Il3ra	137.97
+Il4	3.7
+Il4ra	439.29
+Il5	3.7
+Il5ra	47.05
+Il6	13.22
+Il6ra	63.96
+Il6st	197.18
+Il7	18.5
+Il7r	11.1
+Il9	1.59
+Ilf3	275.42
+Inpp5d	28.02
+Irak1	155.95
+Irak2	237.36
+Irak3	48.11
+Irak4	261.67
+Irf1	808.28
+Irf2	346.25
+Irf3	254.27
+Irf4	1.06
+Irf5	98.85
+Irf7	122.11
+Irf8	77.71
+Irgm2	148.55
+Isg15	57.62
+Isg20	592.6
+Itch	646.52
+Itga1	817.79
+Itga2	1260.79
+Itga2b	1.06
+Itga4	47.05
+Itga5	120
+Itga6	2953.46
+Itgae	67.14
+Itgal	54.45
+Itgam	48.11
+Itgax	35.42
+Itgb1	4714.86
+Itgb2	128.46
+Itgb3	49.16
+Itgb4	688.81
+Itk	11.1
+Jak1	700.44
+Jak2	783.96
+Jak3	182.38
+Jam3	21.67
+Jun	614.8
+Kdr	77.71
+Kit	20.62
+Klra1	3.7
+Klra15	1.06
+Klra17	1.06
+Klra2	85.11
+Klra20	1.06
+Klra21	4.76
+Klra27	1.06
+Klra3	1.06
+Klra4	23.79
+Klra5	1.06
+Klra6	1.06
+Klra7	1.06
+Klrb1	1.06
+Klrb1c	1.06
+Klrc1	266.96
+Klrc2	40.7
+Klrd1	15.33
+Klrg1	13.22
+Klrk1	3.7
+Lag3	15.33
+Lamp1	2873.11
+Lamp2	2268.36
+Lamp3	25.9
+Lbp	1049.33
+Lck	5.81
+Lcn2	1229.07
+Lcp1	322.99
+Lgals3	1347.48
+Lif	71.37
+Lilra5	19.56
+Litaf	984.84
+Lrp1	1125.46
+Lrrn3	1.06
+Lta	3.7
+Ltb	1.59
+Ltbr	956.29
+Ltf	20.62
+Ltk	8.99
+Ly86	227.84
+Ly9	4.76
+Ly96	322.99
+Lyn	189.78
+Lyve1	1.06
+Lyz2	3058.13
+Maf	5.81
+Map2k1	796.65
+Map2k2	400.17
+Map2k4	374.8
+Map3k1	315.59
+Map3k5	268.02
+Map3k7	343.08
+Map4k2	66.08
+Mapk1	1425.72
+Mapk11	34.36
+Mapk14	695.15
+Mapk3	1363.34
+Mapk8	145.37
+Mapkapk2	211.98
+Marco	1.06
+Masp1	29.07
+Masp2	1.06
+Mavs	160.18
+Mbl2	1.06
+Mcam	248.99
+Mef2c	71.37
+Mefv	3.7
+Mertk	12.16
+Mfge8	416.03
+Mif	1742.9
+Mill2	21.67
+Mme	1.06
+Mmp9	131.63
+Mnx1	1.06
+Mpo	1.06
+Mpped1	1.06
+Mr1	10.04
+Mrc1	59.74
+Ms4a1	13.22
+Ms4a2	6.87
+Msln	5927.54
+Msr1	125.29
+Mst1r	44.93
+Muc1	7365.42
+Mx1	1.59
+Mx2	23.79
+Myc	1357
+Myd88	203.52
+Ncam1	442.46
+Ncf4	63.96
+Ncr1	23.79
+Nefl	1.06
+Nfatc1	73.48
+Nfatc2	39.65
+Nfatc3	278.59
+Nfatc4	85.11
+Nfkb1	355.77
+Nfkb2	438.24
+Nfkbia	65.02
+Nlrc5	66.08
+Nlrp3	3.7
+Nod1	109.43
+Nod2	5.81
+Nos2	1.06
+Notch1	272.25
+Nrp1	543.96
+Nt5e	1040.88
+Nup107	210.92
+Oas2	88.28
+Oas3	15.33
+Oasl1	153.83
+Osm	12.16
+Pax5	1.59
+Pdcd1	5.81
+Pdcd1lg2	18.5
+Pdgfc	1280.87
+Pdgfrb	59.74
+Pecam1	187.66
+Pik3cd	23.79
+Pik3cg	41.76
+Pin1	21.67
+Pla2g1b	2.64
+Pla2g6	149.6
+Plau	150.66
+Plaur	1423.6
+Pmch	1.06
+Pml	316.65
+Pnma1	1.06
+Pou2af1	5.81
+Pou2f2	13.22
+Pparg	192.95
+Ppbp	44.93
+Prdm1	16.39
+Prf1	3.7
+Prg2	1.06
+Prkcd	462.55
+Prkce	41.76
+Psen1	377.97
+Psen2	76.65
+Psma2	1750.3
+Psmb10	139.03
+Psmb7	1418.32
+Psmb8	775.5
+Psmb9	153.83
+Psmd7	1220.61
+Ptgdr2	12.16
+Ptgs2	63.96
+Ptprc	153.83
+Pvr	187.66
+Pvrl2	602.11
+Pycard	1.06
+Raet1	178.15
+Rag1	34.36
+Rel	84.05
+Rela	517.53
+Relb	234.18
+Reps1	112.6
+Ripk2	29.07
+Rora	36.48
+Rorc	146.43
+Rps6	361.06
+Rrad	38.59
+Rsad2	5.81
+Runx1	1294.62
+Runx3	5.81
+S100a8	484.75
+S100b	16.39
+Saa1	6.87
+Sbno2	207.75
+Sele	1.06
+Sell	1.59
+Selplg	94.62
+Serpinb2	19.56
+Serping1	183.44
+Sh2b2	5.81
+Sh2d1a	14.27
+Sh2d1b1	18.5
+Sigirr	343.08
+Siglec1	2.64
+Slamf1	1.06
+Slamf6	1.06
+Slamf7	17.44
+Slc11a1	24.85
+Slc7a11	73.48
+Smad2	308.19
+Smad3	866.43
+Smad4	756.47
+Smn1	345.2
+Smpd3	2174.26
+Snai1	1.06
+Socs1	73.48
+Socs3	70.31
+Spink5	1.06
+Spn	28.02
+Spp1	59004.24
+St6gal1	1175.15
+Stat1	446.69
+Stat2	131.63
+Stat3	1082.11
+Stat4	2.64
+Stat5b	113.66
+Stat6	383.26
+Syk	69.25
+Syt17	34.36
+Tab1	401.23
+Tal1	1.06
+Tank	118.94
+Tap1	298.68
+Tap2	34.36
+Tapbp	537.62
+Tbk1	100.97
+Tbx21	8.99
+Tcf7	184.49
+Tdo2	1.06
+Tek	6.87
+Tfe3	118.94
+Tfeb	87.22
+Tfrc	553.48
+Tgfb1	985.9
+Tgfb2	67.14
+Tgfb3	256.39
+Tgfbr1	727.93
+Tgfbr2	787.13
+Thbd	41.76
+Thbs1	1064.13
+Thy1	742.73
+Ticam1	15.33
+Ticam2	1.06
+Tie1	116.83
+Tigit	35.42
+Timd4	1.06
+Tirap	137.97
+Tlr1	32.25
+Tlr2	51.28
+Tlr3	84.05
+Tlr4	403.35
+Tlr5	1.06
+Tlr6	1.06
+Tlr7	2.64
+Tlr8	22.73
+Tlr9	32.25
+Tmed1	128.46
+Tmem173	65.02
+Tnf	42.82
+Tnfaip3	195.06
+Tnfrsf10b	140.09
+Tnfrsf11a	93.57
+Tnfrsf11b	25.9
+Tnfrsf12a	2438.58
+Tnfrsf13b	5.81
+Tnfrsf13c	4.76
+Tnfrsf14	66.08
+Tnfrsf17	8.99
+Tnfrsf18	6.87
+Tnfrsf1a	796.65
+Tnfrsf1b	167.58
+Tnfrsf4	11.1
+Tnfrsf8	6.87
+Tnfrsf9	16.39
+Tnfsf10	31.19
+Tnfsf11	1.06
+Tnfsf12	66.08
+Tnfsf13	1.59
+Tnfsf13b	1.06
+Tnfsf14	6.87
+Tnfsf15	19.56
+Tnfsf18	7.93
+Tnfsf4	1.06
+Tnfsf8	1.06
+Tollip	371.63
+Tpsab1	28.02
+Traf2	289.16
+Traf3	152.77
+Traf6	157
+Trem1	22.73
+Trem2	45.99
+Trp53	335.68
+Twist1	36.48
+Txk	1.06
+Txnip	1711.18
+Tyk2	57.62
+Ubc	6079.79
+Ulbp1	51.28
+Usp18	21.67
+Usp9y	1.06
+Vcam1	464.67
+Vegfa	1018.67
+Vegfc	185.55
+Vhl	94.62
+Vim	4534.07
+Vwf	186.61
+Xaf1	177.09
+Xbp1	2245.1
+Xcl1	22.73
+Xcr1	21.67
+Ythdf2	270.13
+Yy1	1134.97
+Zap70	3.7
+Zbp1	199.29
+Zfp13	40.7
+Abcf1	265.9
+Alas1	137.97
+Edc3	79.82
+Eef1g	5023.58
+Eif2b4	155.95
+G6pdx	383.26
+Gusb	573.56
+Hdac3	586.25
+Hprt	1676.29
+Nubp1	201.41
+Oaz1	2014.61
+Polr1b	87.22
+Polr2a	767.04
+Ppia	8435.37
+Rpl19	17099.64
+Sap130	186.61
+Sdha	381.14
+Sf3a3	242.64
+Tbp	215.15
+Tubb5	1531.44
+!sample_table_end
+^SAMPLE = GSM9073709
+!Sample_title = KPC subcutaneous tumor, treated with EIPA, rep1
+!Sample_geo_accession = GSM9073709
+!Sample_status = Public on Jun 27 2025
+!Sample_submission_date = Jun 27 2025
+!Sample_last_update_date = Jun 27 2025
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = KPC subcutaneous tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = treatment: EIPA
+!Sample_treatment_protocol_ch1 = Portions of heterotopic KPC.4662 tumors treated with vehicle or EIPA-filled osmotic pumps over 6 days were snap frozen in liquid nitrogen immediately after harvest.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Frozen tumor portions were lysed on ice in the lysis buffer provided in the PureLink RNA Mini Kit (Thermo Fisher Scientific) using a Kimble pellet pestle motor, and total RNA was isolated using the kit.
+!Sample_label_ch1 = n/a
+!Sample_label_protocol_ch1 = n/a
+!Sample_hyb_protocol = 50 ng RNA of each sample was hybridized using the NanoString PanCancer Immune CodeSet (Cat# XT-CSO-MIP1-12) according to the manufacturer's instructions.
+!Sample_scan_protocol = Absolute read counts were quantified by the nCounter digital analyzer (nanoString).
+!Sample_data_processing = Data normalization was performed in nSolver analysis software version 3.0 using default settings. Normalized counts for sample EIPA_Rep5 are average values from normalized counts of two tumor samples from the same mouse.
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9073nnn/GSM9073709/suppl/GSM9073709_20170928_30102026570818-01_10L_11.RCC.gz
+!Sample_series_id = GSE291121
+!Sample_series_id = GSE301021
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = Normalized counts
+!sample_table_begin
+ID_REF	VALUE
+A2m	13.14
+Abca1	270.48
+Abcb1a	989.41
+Abcg1	104.26
+Abl1	235.43
+Ada	177.36
+Adora2a	46.19
+Aicda	1
+Aire	23.16
+Akt3	204.39
+Alcam	2401.25
+Ambp	75.22
+Amica1	70.22
+Angpt1	1
+Angpt2	109.27
+Anp32b	2791.76
+Anxa1	3836.12
+Apoe	5128.8
+App	3680.91
+Arg1	297.51
+Arg2	10.14
+Atf1	215.41
+Atf2	510.79
+Atg10	54.2
+Atg12	254.46
+Atg16l1	161.33
+Atg5	66.21
+Atg7	227.42
+Atm	160.33
+Axl	723.07
+Batf	5.13
+Bax	120.28
+Bcl10	363.6
+Bcl2	82.23
+Bcl2l1	775.13
+Bcl6	103.26
+Bid	182.36
+Birc5	154.33
+Blk	13.14
+Blnk	29.16
+Bmi1	150.32
+Bst1	196.38
+Bst2	317.54
+Btk	32.17
+Btla	7.13
+C1qa	498.77
+C1qb	660.98
+C1qbp	1483.05
+C1ra	90.24
+C1s1	79.23
+C2	40.18
+C3	478.75
+C3ar1	146.32
+C4b	257.46
+C5ar1	66.21
+C6	5.13
+C7	1
+C8a	1
+C8b	7.13
+C8g	4.13
+C9	1
+CD209e	1
+Camp	1
+Card11	18.15
+Card9	2.13
+Casp1	38.17
+Casp3	1456.02
+Casp8	508.79
+Ccl1	44.18
+Ccl11	52.19
+Ccl12	26.16
+Ccl17	150.32
+Ccl19	3.13
+Ccl2	49.19
+Ccl20	48.19
+Ccl21a	18.15
+Ccl22	76.22
+Ccl24	34.17
+Ccl25	3.13
+Ccl26	31.17
+Ccl27a	25.16
+Ccl28	4.13
+Ccl3	23.16
+Ccl4	1
+Ccl5	15.14
+Ccl6	58.2
+Ccl7	14.14
+Ccl8	210.4
+Ccl9	348.58
+Ccnd3	150.32
+Ccr1	76.22
+Ccr2	40.18
+Ccr3	1
+Ccr4	1
+Ccr5	15.14
+Ccr6	1
+Ccr7	16.15
+Ccr8	37.17
+Ccr9	3.13
+Ccrl2	12.14
+Cd14	724.07
+Cd160	6.13
+Cd163	24.16
+Cd164	1295.81
+Cd180	24.16
+Cd19	1
+Cd1d1	30.16
+Cd1d2	14.14
+Cd2	2.13
+Cd200	153.32
+Cd200r1	11.14
+Cd207	128.29
+Cd22	1
+Cd244	45.18
+Cd247	11.14
+Cd27	7.13
+Cd274	104.26
+Cd276	442.7
+Cd28	42.18
+Cd33	64.21
+Cd34	190.37
+Cd36	23.16
+Cd37	16.15
+Cd38	567.86
+Cd3d	23.16
+Cd3e	3.13
+Cd3eap	40.18
+Cd3g	28.16
+Cd4	1
+Cd40	19.15
+Cd40lg	12.14
+Cd44	7.13
+Cd46	1.13
+Cd47	1405.95
+Cd48	18.15
+Cd5	5.13
+Cd53	30.16
+Cd55	89.24
+Cd59b	24.16
+Cd6	5.13
+Cd63	2447.31
+Cd68	166.34
+Cd69	1
+Cd7	8.14
+Cd70	15.14
+Cd74	4627.14
+Cd79a	1
+Cd79b	6.13
+Cd80	23.16
+Cd81	4371.81
+Cd83	56.2
+Cd84	88.24
+Cd86	32.17
+Cd8a	12.14
+Cd8b1	15.14
+Cd9	3573.77
+Cd96	1
+Cd97	822.19
+Cd99	425.68
+Cdh1	3379.52
+Cdh5	76.22
+Cdk1	1
+Cdkn1a	265.47
+Ceacam1	176.35
+Cebpb	419.67
+Cfb	645.97
+Cfd	1
+Cfh	301.52
+Cfi	2213
+Cfp	71.22
+Chil3	6.13
+Chit1	1
+Chuk	548.84
+Ciita	26.16
+Cklf	4.13
+Clec4a2	29.16
+Clec4n	169.35
+Clec5a	62.21
+Clec7a	132.3
+Clu	120104.37
+Cma1	16.15
+Cmah	17.15
+Cmklr1	99.25
+Cmpk2	47.19
+Col1a1	4026.36
+Col3a1	3829.11
+Col4a1	570.87
+Colec12	48.19
+Cr2	16.15
+Creb1	159.33
+Creb5	71.22
+Crebbp	923.33
+Crp	92.24
+Csf1	183.36
+Csf1r	270.48
+Csf2	38.17
+Csf2rb	115.27
+Csf3	90.24
+Csf3r	24.16
+Cspg4	24.16
+Ctla4	3.13
+Ctsg	1
+Ctsh	1567.16
+Ctsl	765.12
+Ctss	1041.48
+Ctsw	41.18
+Cx3cl1	207.39
+Cx3cr1	153.32
+Cxcl1	1
+Cxcl10	48.19
+Cxcl11	19.15
+Cxcl12	29.16
+Cxcl13	1
+Cxcl14	285.5
+Cxcl15	10.14
+Cxcl16	1157.63
+Cxcl2	16.15
+Cxcl3	18.15
+Cxcl5	1681.31
+Cxcl9	115.27
+Cxcr1	1
+Cxcr2	21.15
+Cxcr3	15.14
+Cxcr4	64.21
+Cxcr5	1
+Cxcr6	12.14
+Cybb	66.21
+Cyfip2	1
+Cyld	213.4
+Ddx58	144.31
+Ddx60	15.14
+Defb1	1
+Dll4	98.25
+Dmbt1	46534.66
+Dock9	162.34
+Dpp4	23.16
+Dusp4	946.36
+Dusp6	1494.07
+Ebi3	5.13
+Ecsit	54.2
+Egfr	175.35
+Egr1	135.3
+Egr2	2.13
+Egr3	15.14
+Elane	1
+Elk1	10.14
+Emr1	90.24
+Eng	85.24
+Entpd1	96.25
+Eomes	30.16
+Ep300	367.6
+Epcam	3702.94
+Epsti1	7.13
+Erbb2	319.54
+Ets1	384.63
+Ewsr1	1128.59
+F12	1
+F13a1	31.17
+F2rl1	558.85
+Fadd	47.19
+Fap	49.19
+Fas	67.21
+Fasl	1
+Fcer1a	23.16
+Fcer1g	154.33
+Fcer2a	2.13
+Fcgr1	92.24
+Fcgr2b	424.68
+Fcgr3	98.25
+Fcgr4	116.28
+Fez1	7.13
+Flt3	13.14
+Flt3l	16.15
+Fn1	11376.92
+Fos	322.54
+Foxj1	1
+Foxp3	1
+Fpr2	13.14
+Fut7	4.13
+Fyn	124.29
+Gata3	34.17
+Gbp2b	6.13
+Gbp5	26.16
+Gfi1	7.13
+Glycam1	1
+Gpi1	2498.38
+Gpr183	14.14
+Gpr44	10.14
+Gtf3c1	232.43
+Gzma	69.22
+Gzmb	1
+Gzmk	11.14
+Gzmm	4.13
+H2-Aa	2250.05
+H2-Ab1	1375.91
+H2-D1	1890.58
+H2-DMb1	141.31
+H2-DMb2	55.2
+H2-Dma	120.28
+H2-Ea-ps	12.14
+H2-Eb1	501.78
+H2-K1	756.11
+H2-M3	52.19
+H2-Ob	147.32
+H2-Q1	5.13
+H2-Q10	29.16
+H2-Q2	8.14
+H2-T23	684.01
+H60a	13.14
+Hamp	1
+Havcr2	28.16
+Hc	8.14
+Hck	30.16
+Hcst	10.14
+Herc6	73.22
+Hif1a	2190.98
+Hmgb1	813.18
+Hras	9.14
+Hsd11b1	7.13
+Hspb2	17.15
+Icam1	258.46
+Icam2	23.16
+Icam4	5.13
+Icos	8.14
+Icosl	59.2
+Ido1	12.14
+Ifi27	506.78
+Ifi35	208.4
+Ifi44	63.21
+Ifi44l	1
+Ifih1	143.31
+Ifit1	53.19
+Ifit2	15.14
+Ifit3	33.17
+Ifitm1	598.9
+Ifitm2	4827.4
+Ifna1	1
+Ifna2	1
+Ifna4	1
+Ifnar1	690.02
+Ifnar2	470.74
+Ifnb1	9.14
+Ifng	1
+Ifngr1	2045.79
+Ifnl2	1
+Igf1r	324.55
+Igf2r	367.6
+Igll1	1.13
+Ikbkb	849.23
+Ikbke	107.26
+Ikbkg	127.29
+Ikzf1	11.14
+Ikzf2	77.23
+Il10	1
+Il10ra	28.16
+Il11	3.13
+Il11ra1	22.15
+Il12a	1
+Il12b	9.14
+Il12rb1	1
+Il12rb2	1
+Il13	12.14
+Il13ra1	906.3
+Il13ra2	1
+Il15	40.18
+Il15ra	4.13
+Il16	20.15
+Il17a	6.13
+Il17b	1
+Il17f	4.13
+Il17ra	71.22
+Il17rb	3.13
+Il18	164.34
+Il18r1	258.46
+Il18rap	164.34
+Il19	1
+Il1a	48.19
+Il1b	109.27
+Il1r1	306.52
+Il1r2	64.21
+Il1rap	43.18
+Il1rapl2	16.15
+Il1rl1	17.15
+Il1rl2	6.13
+Il1rn	1068.52
+Il2	10.14
+Il21	10.14
+Il21r	1.13
+Il22	1.13
+Il22ra1	80.23
+Il22ra2	7.13
+Il23a	27.16
+Il23r	1
+Il24	4.13
+Il25	1
+Il27	1
+Il2ra	15.14
+Il2rb	22.15
+Il2rg	20.15
+Il3	1
+Il34	263.47
+Il3ra	171.35
+Il4	1.13
+Il4ra	473.74
+Il5	15.14
+Il5ra	114.27
+Il6	1.13
+Il6ra	47.19
+Il6st	208.4
+Il7	3.13
+Il7r	13.14
+Il9	1
+Ilf3	284.5
+Inpp5d	18.15
+Irak1	147.32
+Irak2	206.39
+Irak3	26.16
+Irak4	188.37
+Irf1	577.88
+Irf2	372.61
+Irf3	272.48
+Irf4	11.14
+Irf5	62.21
+Irf7	53.19
+Irf8	56.2
+Irgm2	73.22
+Isg15	53.19
+Isg20	616.93
+Itch	664.99
+Itga1	591.89
+Itga2	1345.88
+Itga2b	1.13
+Itga4	31.17
+Itga5	123.29
+Itga6	2780.74
+Itgae	36.17
+Itgal	38.17
+Itgam	40.18
+Itgax	41.18
+Itgb1	4290.71
+Itgb2	126.29
+Itgb3	40.18
+Itgb4	776.13
+Itk	9.14
+Jak1	605.91
+Jak2	685.02
+Jak3	233.43
+Jam3	14.14
+Jun	368.6
+Kdr	68.21
+Kit	18.15
+Klra1	9.14
+Klra15	5.13
+Klra17	5.13
+Klra2	45.18
+Klra20	3.13
+Klra21	16.15
+Klra27	3.13
+Klra3	2.13
+Klra4	39.18
+Klra5	8.14
+Klra6	1
+Klra7	1
+Klrb1	10.14
+Klrb1c	1
+Klrc1	340.57
+Klrc2	57.2
+Klrd1	24.16
+Klrg1	17.15
+Klrk1	1
+Lag3	12.14
+Lamp1	2683.62
+Lamp2	2002.73
+Lamp3	21.15
+Lbp	810.18
+Lck	9.14
+Lcn2	3423.58
+Lcp1	324.55
+Lgals3	1752.4
+Lif	189.37
+Lilra5	20.15
+Litaf	904.3
+Lrp1	853.23
+Lrrn3	4.13
+Lta	5.13
+Ltb	29.16
+Ltbr	816.19
+Ltf	28.16
+Ltk	12.14
+Ly86	156.33
+Ly9	1
+Ly96	305.52
+Lyn	194.38
+Lyve1	5.13
+Lyz2	2917.92
+Maf	19.15
+Map2k1	899.29
+Map2k2	410.66
+Map2k4	375.61
+Map3k1	341.57
+Map3k5	292.51
+Map3k7	368.6
+Map4k2	51.19
+Mapk1	1356.89
+Mapk11	34.17
+Mapk14	577.88
+Mapk3	1284.8
+Mapk8	137.3
+Mapkapk2	203.39
+Marco	14.14
+Masp1	9.14
+Masp2	3.13
+Mavs	162.34
+Mbl2	13.14
+Mcam	250.45
+Mef2c	35.17
+Mefv	9.14
+Mertk	29.16
+Mfge8	285.5
+Mif	2960.98
+Mill2	17.15
+Mme	2.13
+Mmp9	111.27
+Mnx1	1
+Mpo	1
+Mpped1	1
+Mr1	11.14
+Mrc1	43.18
+Ms4a1	10.14
+Ms4a2	1
+Msln	4168.55
+Msr1	109.27
+Mst1r	25.16
+Muc1	5025.66
+Mx1	1.13
+Mx2	20.15
+Myc	1672.3
+Myd88	140.31
+Ncam1	400.65
+Ncf4	79.23
+Ncr1	1.13
+Nefl	1.13
+Nfatc1	97.25
+Nfatc2	31.17
+Nfatc3	210.4
+Nfatc4	93.25
+Nfkb1	309.53
+Nfkb2	388.63
+Nfkbia	65.21
+Nlrc5	32.17
+Nlrp3	9.14
+Nod1	109.27
+Nod2	14.14
+Nos2	1.13
+Notch1	225.42
+Nrp1	538.83
+Nt5e	614.92
+Nup107	197.38
+Oas2	44.18
+Oas3	5.13
+Oasl1	103.26
+Osm	13.14
+Pax5	1
+Pdcd1	7.13
+Pdcd1lg2	26.16
+Pdgfc	843.22
+Pdgfrb	25.16
+Pecam1	115.27
+Pik3cd	40.18
+Pik3cg	28.16
+Pin1	20.15
+Pla2g1b	2.13
+Pla2g6	174.35
+Plau	275.48
+Plaur	2211
+Pmch	1.13
+Pml	336.56
+Pnma1	1
+Pou2af1	1
+Pou2f2	31.17
+Pparg	146.32
+Ppbp	48.19
+Prdm1	17.15
+Prf1	1.13
+Prg2	1
+Prkcd	491.76
+Prkce	46.19
+Psen1	318.54
+Psen2	63.21
+Psma2	1574.17
+Psmb10	88.24
+Psmb7	1259.76
+Psmb8	374.61
+Psmb9	79.23
+Psmd7	1225.72
+Ptgdr2	15.14
+Ptgs2	245.44
+Ptprc	114.27
+Pvr	275.48
+Pvrl2	412.66
+Pycard	1
+Raet1	223.42
+Rag1	27.16
+Rel	70.22
+Rela	495.77
+Relb	189.37
+Reps1	82.23
+Ripk2	50.19
+Rora	70.22
+Rorc	97.25
+Rps6	348.58
+Rrad	32.17
+Rsad2	12.14
+Runx1	1294.81
+Runx3	1
+S100a8	442.7
+S100b	12.14
+Saa1	13.14
+Sbno2	265.47
+Sele	1
+Sell	6.13
+Selplg	69.22
+Serpinb2	20.15
+Serping1	215.41
+Sh2b2	3.13
+Sh2d1a	23.16
+Sh2d1b1	27.16
+Sigirr	356.59
+Siglec1	14.14
+Slamf1	1
+Slamf6	1.13
+Slamf7	9.14
+Slc11a1	17.15
+Slc7a11	77.23
+Smad2	225.42
+Smad3	955.37
+Smad4	639.96
+Smn1	309.53
+Smpd3	1366.9
+Snai1	8.14
+Socs1	38.17
+Socs3	95.25
+Spink5	3.13
+Spn	26.16
+Spp1	67496.93
+St6gal1	1084.54
+Stat1	248.45
+Stat2	107.26
+Stat3	883.27
+Stat4	1
+Stat5b	92.24
+Stat6	355.59
+Syk	68.21
+Syt17	46.19
+Tab1	345.57
+Tal1	1
+Tank	146.32
+Tap1	146.32
+Tap2	16.15
+Tapbp	391.63
+Tbk1	110.27
+Tbx21	6.13
+Tcf7	165.34
+Tdo2	4.13
+Tek	24.16
+Tfe3	124.29
+Tfeb	85.24
+Tfrc	659.98
+Tgfb1	1160.63
+Tgfb2	56.2
+Tgfb3	232.43
+Tgfbr1	690.02
+Tgfbr2	614.92
+Thbd	48.19
+Thbs1	1411.96
+Thy1	296.51
+Ticam1	18.15
+Ticam2	12.14
+Tie1	105.26
+Tigit	51.19
+Timd4	1
+Tirap	108.27
+Tlr1	24.16
+Tlr2	52.19
+Tlr3	85.24
+Tlr4	321.54
+Tlr5	1
+Tlr6	22.15
+Tlr7	5.13
+Tlr8	26.16
+Tlr9	23.16
+Tmed1	120.28
+Tmem173	42.18
+Tnf	45.18
+Tnfaip3	280.49
+Tnfrsf10b	148.32
+Tnfrsf11a	68.21
+Tnfrsf11b	33.17
+Tnfrsf12a	2752.71
+Tnfrsf13b	9.14
+Tnfrsf13c	2.13
+Tnfrsf14	48.19
+Tnfrsf17	10.14
+Tnfrsf18	7.13
+Tnfrsf1a	655.98
+Tnfrsf1b	169.35
+Tnfrsf4	1.13
+Tnfrsf8	1
+Tnfrsf9	19.15
+Tnfsf10	21.15
+Tnfsf11	1
+Tnfsf12	28.16
+Tnfsf13	1
+Tnfsf13b	1
+Tnfsf14	25.16
+Tnfsf15	14.14
+Tnfsf18	3.13
+Tnfsf4	1
+Tnfsf8	4.13
+Tollip	348.58
+Tpsab1	10.14
+Traf2	273.48
+Traf3	125.29
+Traf6	156.33
+Trem1	17.15
+Trem2	29.16
+Trp53	361.6
+Twist1	34.17
+Txk	1
+Txnip	845.22
+Tyk2	68.21
+Ubc	5022.66
+Ulbp1	67.21
+Usp18	18.15
+Usp9y	1
+Vcam1	514.79
+Vegfa	1640.26
+Vegfc	169.35
+Vhl	78.23
+Vim	4491.97
+Vwf	133.3
+Xaf1	114.27
+Xbp1	1756.41
+Xcl1	57.2
+Xcr1	18.15
+Ythdf2	255.46
+Yy1	1103.56
+Zap70	16.15
+Zbp1	94.25
+Zfp13	23.16
+Abcf1	315.54
+Alas1	150.32
+Edc3	60.2
+Eef1g	4045.39
+Eif2b4	128.29
+G6pdx	331.56
+Gusb	505.78
+Hdac3	497.77
+Hprt	1664.29
+Nubp1	184.36
+Oaz1	1888.58
+Polr1b	75.22
+Polr2a	744.09
+Ppia	9691.73
+Rpl19	16574.69
+Sap130	157.33
+Sdha	267.47
+Sf3a3	192.38
+Tbp	226.42
+Tubb5	1489.06
+!sample_table_end
+^SAMPLE = GSM9073710
+!Sample_title = KPC subcutaneous tumor, treated with EIPA, rep2
+!Sample_geo_accession = GSM9073710
+!Sample_status = Public on Jun 27 2025
+!Sample_submission_date = Jun 27 2025
+!Sample_last_update_date = Jun 27 2025
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = KPC subcutaneous tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = treatment: EIPA
+!Sample_treatment_protocol_ch1 = Portions of heterotopic KPC.4662 tumors treated with vehicle or EIPA-filled osmotic pumps over 6 days were snap frozen in liquid nitrogen immediately after harvest.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Frozen tumor portions were lysed on ice in the lysis buffer provided in the PureLink RNA Mini Kit (Thermo Fisher Scientific) using a Kimble pellet pestle motor, and total RNA was isolated using the kit.
+!Sample_label_ch1 = n/a
+!Sample_label_protocol_ch1 = n/a
+!Sample_hyb_protocol = 50 ng RNA of each sample was hybridized using the NanoString PanCancer Immune CodeSet (Cat# XT-CSO-MIP1-12) according to the manufacturer's instructions.
+!Sample_scan_protocol = Absolute read counts were quantified by the nCounter digital analyzer (nanoString).
+!Sample_data_processing = Data normalization was performed in nSolver analysis software version 3.0 using default settings. Normalized counts for sample EIPA_Rep5 are average values from normalized counts of two tumor samples from the same mouse.
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9073nnn/GSM9073710/suppl/GSM9073710_20170928_30102026570818-01_10R_12.RCC.gz
+!Sample_series_id = GSE291121
+!Sample_series_id = GSE301021
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = Normalized counts
+!sample_table_begin
+ID_REF	VALUE
+A2m	41.32
+Abca1	513.35
+Abcb1a	1447.73
+Abcg1	226.45
+Abl1	294.3
+Ada	166.35
+Adora2a	26.78
+Aicda	1
+Aire	19.99
+Akt3	217.72
+Alcam	2471.29
+Ambp	283.63
+Amica1	121.77
+Angpt1	1
+Angpt2	214.82
+Anp32b	2980.16
+Anxa1	4540.69
+Apoe	7437.86
+App	3992.08
+Arg1	1516.55
+Arg2	16.11
+Atf1	146.97
+Atf2	490.09
+Atg10	94.63
+Atg12	309.8
+Atg16l1	177.01
+Atg5	65.55
+Atg7	158.6
+Atm	169.26
+Axl	875.86
+Batf	10.3
+Bax	166.35
+Bcl10	425.15
+Bcl2	95.59
+Bcl2l1	737.26
+Bcl6	90.75
+Bid	156.66
+Birc5	98.5
+Blk	11.27
+Blnk	45.19
+Bmi1	187.68
+Bst1	325.31
+Bst2	465.86
+Btk	52.95
+Btla	7.39
+C1qa	870.05
+C1qb	1258.73
+C1qbp	1370.19
+C1ra	150.84
+C1s1	204.15
+C2	61.67
+C3	506.57
+C3ar1	346.64
+C4b	371.84
+C5ar1	177.98
+C6	14.18
+C7	1
+C8a	1
+C8b	12.24
+C8g	5.45
+C9	1
+CD209e	4.48
+Camp	3.51
+Card11	16.11
+Card9	4.48
+Casp1	69.42
+Casp3	1534.97
+Casp8	509.48
+Ccl1	22.9
+Ccl11	74.27
+Ccl12	61.67
+Ccl17	136.3
+Ccl19	2.54
+Ccl2	262.31
+Ccl20	40.35
+Ccl21a	8.36
+Ccl22	65.55
+Ccl24	52.95
+Ccl25	13.21
+Ccl26	12.24
+Ccl27a	28.71
+Ccl28	1.58
+Ccl3	58.76
+Ccl4	1
+Ccl5	32.59
+Ccl6	288.48
+Ccl7	55.85
+Ccl8	676.19
+Ccl9	847.75
+Ccnd3	177.98
+Ccr1	118.86
+Ccr2	146
+Ccr3	1
+Ccr4	4.48
+Ccr5	40.35
+Ccr6	1
+Ccr7	36.47
+Ccr8	47.13
+Ccr9	1
+Ccrl2	28.71
+Cd14	700.42
+Cd160	1
+Cd163	36.47
+Cd164	1721.07
+Cd180	55.85
+Cd19	3.51
+Cd1d1	53.92
+Cd1d2	1.58
+Cd2	1
+Cd200	182.83
+Cd200r1	45.19
+Cd207	57.79
+Cd22	16.11
+Cd244	46.16
+Cd247	1.58
+Cd27	1
+Cd274	158.6
+Cd276	500.75
+Cd28	35.5
+Cd33	94.63
+Cd34	496.87
+Cd36	84.93
+Cd37	44.22
+Cd38	755.67
+Cd3d	28.71
+Cd3e	14.18
+Cd3eap	57.79
+Cd3g	29.68
+Cd4	12.24
+Cd40	16.11
+Cd40lg	1.58
+Cd44	13.21
+Cd46	1
+Cd47	1507.83
+Cd48	51.98
+Cd5	2.54
+Cd53	39.38
+Cd55	77.18
+Cd59b	26.78
+Cd6	3.51
+Cd63	3340.73
+Cd68	395.1
+Cd69	11.27
+Cd7	1
+Cd70	17.08
+Cd74	4899.32
+Cd79a	1
+Cd79b	4.48
+Cd80	31.62
+Cd81	4751.99
+Cd83	85.9
+Cd84	148.9
+Cd86	61.67
+Cd8a	8.36
+Cd8b1	2.54
+Cd9	3477.4
+Cd96	1
+Cd97	851.63
+Cd99	544.37
+Cdh1	3500.66
+Cdh5	351.48
+Cdk1	1
+Cdkn1a	507.54
+Ceacam1	129.52
+Cebpb	511.41
+Cfb	723.69
+Cfd	15.14
+Cfh	472.64
+Cfi	1659.04
+Cfp	177.98
+Chil3	75.24
+Chit1	1
+Chuk	576.36
+Ciita	26.78
+Cklf	16.11
+Clec4a2	47.13
+Clec4n	374.75
+Clec5a	115.95
+Clec7a	181.86
+Clu	109066.38
+Cma1	20.96
+Cmah	39.38
+Cmklr1	176.04
+Cmpk2	34.53
+Col1a1	10682.02
+Col3a1	8317.96
+Col4a1	1497.17
+Colec12	138.24
+Cr2	5.45
+Creb1	210.94
+Creb5	79.12
+Crebbp	949.53
+Crp	77.18
+Csf1	302.05
+Csf1r	475.55
+Csf2	41.32
+Csf2rb	218.69
+Csf3	85.9
+Csf3r	71.36
+Cspg4	96.56
+Ctla4	7.39
+Ctsg	1
+Ctsh	1806.37
+Ctsl	1106.55
+Ctss	1763.72
+Ctsw	60.7
+Cx3cl1	224.51
+Cx3cr1	197.37
+Cxcl1	1
+Cxcl10	61.67
+Cxcl11	12.24
+Cxcl12	425.15
+Cxcl13	1
+Cxcl14	691.7
+Cxcl15	1
+Cxcl16	1173.43
+Cxcl2	29.68
+Cxcl3	35.5
+Cxcl5	1780.2
+Cxcl9	145.03
+Cxcr1	1
+Cxcr2	52.95
+Cxcr3	13.21
+Cxcr4	140.18
+Cxcr5	1
+Cxcr6	3.51
+Cybb	143.09
+Cyfip2	8.36
+Cyld	243.89
+Ddx58	198.34
+Ddx60	17.08
+Defb1	1
+Dll4	162.47
+Dmbt1	37564.88
+Dock9	159.57
+Dpp4	21.93
+Dusp4	1128.84
+Dusp6	1623.17
+Ebi3	22.9
+Ecsit	46.16
+Egfr	152.78
+Egr1	225.48
+Egr2	3.51
+Egr3	27.75
+Elane	1
+Elk1	1.58
+Emr1	190.58
+Eng	269.1
+Entpd1	205.12
+Eomes	26.78
+Ep300	469.74
+Epcam	3903.88
+Epsti1	2.54
+Erbb2	297.2
+Ets1	602.53
+Ewsr1	1226.74
+F12	1
+F13a1	170.23
+F2rl1	595.74
+Fadd	49.07
+Fap	93.66
+Fas	109.16
+Fasl	1
+Fcer1a	23.87
+Fcer1g	315.62
+Fcer2a	9.33
+Fcgr1	128.55
+Fcgr2b	906.88
+Fcgr3	272.97
+Fcgr4	177.01
+Fez1	14.18
+Flt3	9.33
+Flt3l	8.36
+Fn1	16697.34
+Fos	303.99
+Foxj1	1
+Foxp3	1
+Fpr2	24.84
+Fut7	7.39
+Fyn	184.77
+Gata3	55.85
+Gbp2b	1
+Gbp5	26.78
+Gfi1	10.3
+Glycam1	1.58
+Gpi1	2850.28
+Gpr183	12.24
+Gpr44	1
+Gtf3c1	242.92
+Gzma	59.73
+Gzmb	3.51
+Gzmk	1
+Gzmm	6.42
+H2-Aa	2833.8
+H2-Ab1	1629.96
+H2-D1	2036.08
+H2-DMb1	139.21
+H2-DMb2	48.1
+H2-Dma	165.38
+H2-Ea-ps	6.42
+H2-Eb1	599.62
+H2-K1	713.99
+H2-M3	101.41
+H2-Ob	107.23
+H2-Q1	1
+H2-Q10	38.41
+H2-Q2	7.39
+H2-T23	649.05
+H60a	1
+Hamp	1
+Havcr2	67.49
+Hc	8.36
+Hck	42.28
+Hcst	22.9
+Herc6	74.27
+Hif1a	2657.39
+Hmgb1	917.54
+Hras	21.93
+Hsd11b1	34.53
+Hspb2	13.21
+Icam1	239.05
+Icam2	139.21
+Icam4	1
+Icos	6.42
+Icosl	77.18
+Ido1	19.99
+Ifi27	580.23
+Ifi35	220.63
+Ifi44	88.81
+Ifi44l	1
+Ifih1	140.18
+Ifit1	54.89
+Ifit2	45.19
+Ifit3	125.64
+Ifitm1	502.69
+Ifitm2	4365.25
+Ifna1	7.39
+Ifna2	1
+Ifna4	6.42
+Ifnar1	829.34
+Ifnar2	471.67
+Ifnb1	1
+Ifng	2.54
+Ifngr1	1906.2
+Ifnl2	1
+Igf1r	451.32
+Igf2r	461.98
+Igll1	1
+Ikbkb	784.75
+Ikbke	98.5
+Ikbkg	117.89
+Ikzf1	19.99
+Ikzf2	102.38
+Il10	1
+Il10ra	62.64
+Il11	1
+Il11ra1	40.35
+Il12a	1.58
+Il12b	1
+Il12rb1	1
+Il12rb2	1
+Il13	10.3
+Il13ra1	1021.25
+Il13ra2	8.36
+Il15	20.96
+Il15ra	7.39
+Il16	10.3
+Il17a	1
+Il17b	1
+Il17f	1
+Il17ra	107.23
+Il17rb	1
+Il18	180.89
+Il18r1	229.35
+Il18rap	122.73
+Il19	1
+Il1a	98.5
+Il1b	125.64
+Il1r1	462.95
+Il1r2	124.67
+Il1rap	52.95
+Il1rapl2	13.21
+Il1rl1	28.71
+Il1rl2	49.07
+Il1rn	913.66
+Il2	11.27
+Il21	1
+Il21r	16.11
+Il22	8.36
+Il22ra1	45.19
+Il22ra2	5.45
+Il23a	24.84
+Il23r	1
+Il24	11.27
+Il25	8.36
+Il27	1
+Il2ra	12.24
+Il2rb	38.41
+Il2rg	36.47
+Il3	1
+Il34	257.46
+Il3ra	165.38
+Il4	1
+Il4ra	599.62
+Il5	14.18
+Il5ra	63.61
+Il6	5.45
+Il6ra	87.84
+Il6st	332.1
+Il7	6.42
+Il7r	32.59
+Il9	1
+Ilf3	260.37
+Inpp5d	27.75
+Irak1	227.42
+Irak2	257.46
+Irak3	51.01
+Irak4	188.65
+Irf1	653.9
+Irf2	403.82
+Irf3	297.2
+Irf4	1
+Irf5	127.58
+Irf7	67.49
+Irf8	94.63
+Irgm2	74.27
+Isg15	79.12
+Isg20	620.94
+Itch	785.72
+Itga1	858.41
+Itga2	1562.11
+Itga2b	1.58
+Itga4	72.33
+Itga5	247.77
+Itga6	2954.96
+Itgae	32.59
+Itgal	53.92
+Itgam	181.86
+Itgax	47.13
+Itgb1	6448.23
+Itgb2	256.49
+Itgb3	140.18
+Itgb4	709.15
+Itk	3.51
+Jak1	877.8
+Jak2	811.89
+Jak3	269.1
+Jam3	43.25
+Jun	405.76
+Kdr	219.66
+Kit	5.45
+Klra1	4.48
+Klra15	1
+Klra17	9.33
+Klra2	69.42
+Klra20	1
+Klra21	3.51
+Klra27	1
+Klra3	1
+Klra4	34.53
+Klra5	1
+Klra6	1
+Klra7	1
+Klrb1	6.42
+Klrb1c	4.48
+Klrc1	278.79
+Klrc2	40.35
+Klrd1	16.11
+Klrg1	17.08
+Klrk1	8.36
+Lag3	15.14
+Lamp1	3203.09
+Lamp2	2716.52
+Lamp3	7.39
+Lbp	797.35
+Lck	19.02
+Lcn2	2972.4
+Lcp1	705.27
+Lgals3	2358.85
+Lif	282.66
+Lilra5	20.96
+Litaf	1008.65
+Lrp1	1446.76
+Lrrn3	1
+Lta	2.54
+Ltb	62.64
+Ltbr	777
+Ltf	38.41
+Ltk	5.45
+Ly86	249.71
+Ly9	3.51
+Ly96	309.8
+Lyn	303.02
+Lyve1	11.27
+Lyz2	6116.73
+Maf	50.04
+Map2k1	1210.26
+Map2k2	418.36
+Map2k4	427.09
+Map3k1	402.86
+Map3k5	281.7
+Map3k7	384.44
+Map4k2	52.95
+Mapk1	1343.05
+Mapk11	44.22
+Mapk14	605.43
+Mapk3	1310.1
+Mapk8	161.51
+Mapkapk2	267.16
+Marco	16.11
+Masp1	29.68
+Masp2	1
+Mavs	193.49
+Mbl2	1.58
+Mcam	856.48
+Mef2c	92.69
+Mefv	14.18
+Mertk	49.07
+Mfge8	374.75
+Mif	3134.27
+Mill2	24.84
+Mme	1
+Mmp9	231.29
+Mnx1	5.45
+Mpo	1
+Mpped1	4.48
+Mr1	19.99
+Mrc1	70.39
+Ms4a1	4.48
+Ms4a2	1
+Msln	4423.41
+Msr1	249.71
+Mst1r	32.59
+Muc1	4627.93
+Mx1	1.58
+Mx2	14.18
+Myc	1312.04
+Myd88	147.94
+Ncam1	615.13
+Ncf4	126.61
+Ncr1	1.58
+Nefl	1
+Nfatc1	109.16
+Nfatc2	45.19
+Nfatc3	226.45
+Nfatc4	126.61
+Nfkb1	351.48
+Nfkb2	450.35
+Nfkbia	108.2
+Nlrc5	47.13
+Nlrp3	27.75
+Nod1	146
+Nod2	10.3
+Nos2	7.39
+Notch1	295.27
+Nrp1	766.33
+Nt5e	775.06
+Nup107	209
+Oas2	50.04
+Oas3	8.36
+Oasl1	166.35
+Osm	10.3
+Pax5	2.54
+Pdcd1	4.48
+Pdcd1lg2	23.87
+Pdgfc	895.25
+Pdgfrb	99.47
+Pecam1	475.55
+Pik3cd	50.04
+Pik3cg	40.35
+Pin1	22.9
+Pla2g1b	1
+Pla2g6	179.92
+Plau	524.01
+Plaur	2272.59
+Pmch	5.45
+Pml	343.73
+Pnma1	1
+Pou2af1	1
+Pou2f2	27.75
+Pparg	154.72
+Ppbp	121.77
+Prdm1	43.25
+Prf1	1
+Prg2	4.48
+Prkcd	547.28
+Prkce	47.13
+Psen1	397.04
+Psen2	90.75
+Psma2	1750.15
+Psmb10	113.04
+Psmb7	1315.91
+Psmb8	358.27
+Psmb9	75.24
+Psmd7	1413.81
+Ptgdr2	9.33
+Ptgs2	337.91
+Ptprc	230.32
+Pvr	300.11
+Pvrl2	507.54
+Pycard	9.33
+Raet1	184.77
+Rag1	16.11
+Rel	72.33
+Rela	439.69
+Relb	245.83
+Reps1	132.43
+Ripk2	87.84
+Rora	120.8
+Rorc	105.29
+Rps6	312.71
+Rrad	27.75
+Rsad2	23.87
+Runx1	1618.33
+Runx3	14.18
+S100a8	696.55
+S100b	17.08
+Saa1	6.42
+Sbno2	347.61
+Sele	3.51
+Sell	35.5
+Selplg	114.98
+Serpinb2	62.64
+Serping1	460.04
+Sh2b2	14.18
+Sh2d1a	18.05
+Sh2d1b1	26.78
+Sigirr	337.91
+Siglec1	56.82
+Slamf1	1
+Slamf6	1
+Slamf7	17.08
+Slc11a1	31.62
+Slc7a11	90.75
+Smad2	272
+Smad3	1075.53
+Smad4	618.03
+Smn1	302.05
+Smpd3	1127.87
+Snai1	13.21
+Socs1	62.64
+Socs3	94.63
+Spink5	1
+Spn	44.22
+Spp1	76700.34
+St6gal1	1013.5
+Stat1	265.22
+Stat2	164.41
+Stat3	1010.59
+Stat4	17.08
+Stat5b	123.7
+Stat6	490.09
+Syk	107.23
+Syt17	45.19
+Tab1	349.54
+Tal1	9.33
+Tank	156.66
+Tap1	181.86
+Tap2	19.99
+Tapbp	448.41
+Tbk1	125.64
+Tbx21	1
+Tcf7	170.23
+Tdo2	1
+Tek	57.79
+Tfe3	150.84
+Tfeb	95.59
+Tfrc	751.79
+Tgfb1	1497.17
+Tgfb2	97.53
+Tgfb3	353.42
+Tgfbr1	1036.76
+Tgfbr2	854.54
+Thbd	182.83
+Thbs1	2105.87
+Thy1	720.78
+Ticam1	28.71
+Ticam2	20.96
+Tie1	386.38
+Tigit	60.7
+Timd4	1
+Tirap	112.07
+Tlr1	43.25
+Tlr2	40.35
+Tlr3	80.09
+Tlr4	365.05
+Tlr5	1.58
+Tlr6	41.32
+Tlr7	28.71
+Tlr8	67.49
+Tlr9	26.78
+Tmed1	144.06
+Tmem173	74.27
+Tnf	37.44
+Tnfaip3	251.65
+Tnfrsf10b	121.77
+Tnfrsf11a	92.69
+Tnfrsf11b	32.59
+Tnfrsf12a	2639.94
+Tnfrsf13b	13.21
+Tnfrsf13c	3.51
+Tnfrsf14	74.27
+Tnfrsf17	1
+Tnfrsf18	9.33
+Tnfrsf1a	789.6
+Tnfrsf1b	245.83
+Tnfrsf4	5.45
+Tnfrsf8	1
+Tnfrsf9	22.9
+Tnfsf10	11.27
+Tnfsf11	1
+Tnfsf12	61.67
+Tnfsf13	8.36
+Tnfsf13b	4.48
+Tnfsf14	40.35
+Tnfsf15	9.33
+Tnfsf18	6.42
+Tnfsf4	1
+Tnfsf8	7.39
+Tollip	384.44
+Tpsab1	14.18
+Traf2	298.17
+Traf3	163.44
+Traf6	164.41
+Trem1	25.81
+Trem2	84.93
+Trp53	343.73
+Twist1	41.32
+Txk	1
+Txnip	1048.39
+Tyk2	68.46
+Ubc	5795.9
+Ulbp1	53.92
+Usp18	41.32
+Usp9y	1
+Vcam1	379.59
+Vegfa	2635.1
+Vegfc	258.43
+Vhl	95.59
+Vim	5962.62
+Vwf	265.22
+Xaf1	147.94
+Xbp1	1811.21
+Xcl1	32.59
+Xcr1	1
+Ythdf2	255.53
+Yy1	1237.4
+Zap70	14.18
+Zbp1	115.95
+Zfp13	30.65
+Abcf1	270.06
+Alas1	155.69
+Edc3	76.21
+Eef1g	4204.35
+Eif2b4	129.52
+G6pdx	365.05
+Gusb	593.8
+Hdac3	567.63
+Hprt	1969.2
+Nubp1	155.69
+Oaz1	2037.05
+Polr1b	75.24
+Polr2a	841.94
+Ppia	9073.99
+Rpl19	15102.89
+Sap130	155.69
+Sdha	299.14
+Sf3a3	280.73
+Tbp	225.48
+Tubb5	1845.14
+!sample_table_end
+^SAMPLE = GSM9073711
+!Sample_title = KPC subcutaneous tumor, treated with EIPA, rep3
+!Sample_geo_accession = GSM9073711
+!Sample_status = Public on Jun 27 2025
+!Sample_submission_date = Jun 27 2025
+!Sample_last_update_date = Jun 27 2025
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = KPC subcutaneous tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = treatment: EIPA
+!Sample_treatment_protocol_ch1 = Portions of heterotopic KPC.4662 tumors treated with vehicle or EIPA-filled osmotic pumps over 6 days were snap frozen in liquid nitrogen immediately after harvest.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Frozen tumor portions were lysed on ice in the lysis buffer provided in the PureLink RNA Mini Kit (Thermo Fisher Scientific) using a Kimble pellet pestle motor, and total RNA was isolated using the kit.
+!Sample_label_ch1 = n/a
+!Sample_label_protocol_ch1 = n/a
+!Sample_hyb_protocol = 50 ng RNA of each sample was hybridized using the NanoString PanCancer Immune CodeSet (Cat# XT-CSO-MIP1-12) according to the manufacturer's instructions.
+!Sample_scan_protocol = Absolute read counts were quantified by the nCounter digital analyzer (nanoString).
+!Sample_data_processing = Data normalization was performed in nSolver analysis software version 3.0 using default settings. Normalized counts for sample EIPA_Rep5 are average values from normalized counts of two tumor samples from the same mouse.
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9073nnn/GSM9073711/suppl/GSM9073711_20170928_30102026570818-01_1L_01.RCC.gz
+!Sample_series_id = GSE291121
+!Sample_series_id = GSE301021
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = Normalized counts
+!sample_table_begin
+ID_REF	VALUE
+A2m	6.39
+Abca1	358.42
+Abcb1a	1387.87
+Abcg1	140.76
+Abl1	285.12
+Ada	159.64
+Adora2a	19.71
+Aicda	1.11
+Aire	28.6
+Akt3	278.46
+Alcam	2557.24
+Ambp	75.24
+Amica1	122.99
+Angpt1	1.11
+Angpt2	162.97
+Anp32b	2952.58
+Anxa1	3897.63
+Apoe	6450.7
+App	3885.41
+Arg1	406.17
+Arg2	8.61
+Atf1	140.76
+Atf2	513.89
+Atg10	86.34
+Atg12	257.36
+Atg16l1	166.3
+Atg5	47.47
+Atg7	182.96
+Atm	155.19
+Axl	959.21
+Batf	4.16
+Bax	168.52
+Bcl10	425.05
+Bcl2	79.68
+Bcl2l1	781.52
+Bcl6	55.25
+Bid	198.5
+Birc5	135.21
+Blk	15.27
+Blnk	21.93
+Bmi1	180.74
+Bst1	91.9
+Bst2	321.77
+Btk	31.93
+Btla	13.05
+C1qa	854.82
+C1qb	1402.3
+C1qbp	1538.9
+C1ra	107.44
+C1s1	170.74
+C2	78.57
+C3	445.04
+C3ar1	205.17
+C4b	269.58
+C5ar1	107.44
+C6	14.16
+C7	1.11
+C8a	1.11
+C8b	7.5
+C8g	7.5
+C9	1.11
+CD209e	1.11
+Camp	13.05
+Card11	37.48
+Card9	1.11
+Casp1	96.34
+Casp3	1777.66
+Casp8	517.22
+Ccl1	13.05
+Ccl11	95.23
+Ccl12	74.13
+Ccl17	210.72
+Ccl19	10.83
+Ccl2	184.07
+Ccl20	44.14
+Ccl21a	6.39
+Ccl22	122.99
+Ccl24	61.91
+Ccl25	8.61
+Ccl26	6.39
+Ccl27a	19.71
+Ccl28	1.11
+Ccl3	27.49
+Ccl4	1.11
+Ccl5	59.69
+Ccl6	160.75
+Ccl7	50.81
+Ccl8	552.76
+Ccl9	500.56
+Ccnd3	145.2
+Ccr1	80.79
+Ccr2	158.53
+Ccr3	1.11
+Ccr4	1.11
+Ccr5	50.81
+Ccr6	1.11
+Ccr7	44.14
+Ccr8	45.25
+Ccr9	1.11
+Ccrl2	1.11
+Cd14	547.21
+Cd160	1.11
+Cd163	28.6
+Cd164	1496.7
+Cd180	23.04
+Cd19	4.16
+Cd1d1	31.93
+Cd1d2	13.05
+Cd2	4.16
+Cd200	139.65
+Cd200r1	39.7
+Cd207	66.35
+Cd22	9.72
+Cd244	39.7
+Cd247	17.49
+Cd27	1.11
+Cd274	98.56
+Cd276	442.82
+Cd28	41.92
+Cd33	89.67
+Cd34	331.77
+Cd36	36.37
+Cd37	21.93
+Cd38	723.78
+Cd3d	29.71
+Cd3e	7.5
+Cd3eap	43.03
+Cd3g	34.15
+Cd4	1.94
+Cd40	17.49
+Cd40lg	11.94
+Cd44	14.16
+Cd46	1.11
+Cd47	2011.98
+Cd48	64.13
+Cd5	1.11
+Cd53	44.14
+Cd55	103
+Cd59b	14.16
+Cd6	7.5
+Cd63	2790.45
+Cd68	285.12
+Cd69	3.05
+Cd7	1.11
+Cd70	20.82
+Cd74	6218.61
+Cd79a	1.11
+Cd79b	1.11
+Cd80	40.81
+Cd81	4527.29
+Cd83	63.02
+Cd84	125.21
+Cd86	57.47
+Cd8a	7.5
+Cd8b1	3.05
+Cd9	3575.58
+Cd96	7.5
+Cd97	723.78
+Cd99	486.13
+Cdh1	3030.32
+Cdh5	141.87
+Cdk1	1.11
+Cdkn1a	356.2
+Ceacam1	110.77
+Cebpb	460.59
+Cfb	783.75
+Cfd	14.16
+Cfh	373.97
+Cfi	1732.13
+Cfp	201.84
+Chil3	18.6
+Chit1	1.11
+Chuk	579.41
+Ciita	45.25
+Cklf	14.16
+Clec4a2	36.37
+Clec4n	320.66
+Clec5a	66.35
+Clec7a	170.74
+Clu	95524
+Cma1	11.94
+Cmah	43.03
+Cmklr1	147.42
+Cmpk2	23.04
+Col1a1	5545.63
+Col3a1	5436.8
+Col4a1	700.46
+Colec12	96.34
+Cr2	1.11
+Creb1	201.84
+Creb5	89.67
+Crebbp	902.57
+Crp	67.46
+Csf1	187.4
+Csf1r	470.58
+Csf2	60.8
+Csf2rb	159.64
+Csf3	57.47
+Csf3r	31.93
+Cspg4	64.13
+Ctla4	24.15
+Ctsg	1.11
+Ctsh	1618.85
+Ctsl	1059.15
+Ctss	1621.07
+Ctsw	63.02
+Cx3cl1	190.73
+Cx3cr1	264.02
+Cxcl1	1.11
+Cxcl10	36.37
+Cxcl11	4.16
+Cxcl12	208.5
+Cxcl13	1.11
+Cxcl14	376.19
+Cxcl15	1.11
+Cxcl16	1267.93
+Cxcl2	7.5
+Cxcl3	45.25
+Cxcl5	1031.39
+Cxcl9	182.96
+Cxcr1	1.11
+Cxcr2	34.15
+Cxcr3	23.04
+Cxcr4	110.77
+Cxcr5	1.11
+Cxcr6	13.05
+Cybb	146.31
+Cyfip2	1.94
+Cyld	276.24
+Ddx58	191.84
+Ddx60	10.83
+Defb1	1.11
+Dll4	117.44
+Dmbt1	35572.85
+Dock9	134.09
+Dpp4	13.05
+Dusp4	1105.8
+Dusp6	1618.85
+Ebi3	5.27
+Ecsit	25.26
+Egfr	134.09
+Egr1	200.73
+Egr2	14.16
+Egr3	25.26
+Elane	1.11
+Elk1	16.38
+Emr1	164.08
+Eng	156.3
+Entpd1	130.76
+Eomes	16.38
+Ep300	427.27
+Epcam	3233.54
+Epsti1	1.11
+Erbb2	256.25
+Ets1	553.87
+Ewsr1	1421.18
+F12	4.16
+F13a1	91.9
+F2rl1	559.42
+Fadd	31.93
+Fap	103
+Fas	104.11
+Fasl	1.11
+Fcer1a	16.38
+Fcer1g	218.49
+Fcer2a	1.11
+Fcgr1	115.22
+Fcgr2b	775.97
+Fcgr3	182.96
+Fcgr4	185.18
+Fez1	7.5
+Flt3	1.11
+Flt3l	4.16
+Fn1	13285.92
+Fos	290.68
+Foxj1	1.11
+Foxp3	6.39
+Fpr2	11.94
+Fut7	1.11
+Fyn	150.75
+Gata3	44.14
+Gbp2b	1.11
+Gbp5	43.03
+Gfi1	8.61
+Glycam1	1.11
+Gpi1	2502.82
+Gpr183	3.05
+Gpr44	1.11
+Gtf3c1	236.26
+Gzma	43.03
+Gzmb	1.11
+Gzmk	1.11
+Gzmm	17.49
+H2-Aa	3804.35
+H2-Ab1	2029.74
+H2-D1	2532.81
+H2-DMb1	204.06
+H2-DMb2	66.35
+H2-Dma	210.72
+H2-Ea-ps	1.11
+H2-Eb1	790.41
+H2-K1	777.08
+H2-M3	80.79
+H2-Ob	93.01
+H2-Q1	1.11
+H2-Q10	35.26
+H2-Q2	1.11
+H2-T23	690.46
+H60a	3.05
+Hamp	1.11
+Havcr2	46.36
+Hc	1.11
+Hck	39.7
+Hcst	1.11
+Herc6	106.33
+Hif1a	2917.04
+Hmgb1	840.38
+Hras	14.16
+Hsd11b1	17.49
+Hspb2	8.61
+Icam1	266.25
+Icam2	34.15
+Icam4	1.11
+Icos	4.16
+Icosl	60.8
+Ido1	30.82
+Ifi27	491.68
+Ifi35	171.85
+Ifi44	45.25
+Ifi44l	1.11
+Ifih1	147.42
+Ifit1	23.04
+Ifit2	40.81
+Ifit3	55.25
+Ifitm1	254.03
+Ifitm2	3676.64
+Ifna1	1.11
+Ifna2	1.11
+Ifna4	1.11
+Ifnar1	681.58
+Ifnar2	499.45
+Ifnb1	1.11
+Ifng	1.11
+Ifngr1	1684.37
+Ifnl2	1.94
+Igf1r	326.21
+Igf2r	339.54
+Igll1	1.11
+Ikbkb	839.27
+Ikbke	61.91
+Ikbkg	115.22
+Ikzf1	10.83
+Ikzf2	83.01
+Il10	5.27
+Il10ra	35.26
+Il11	1.11
+Il11ra1	27.49
+Il12a	1.11
+Il12b	1.11
+Il12rb1	1.11
+Il12rb2	1.11
+Il13	3.05
+Il13ra1	812.62
+Il13ra2	1.11
+Il15	13.05
+Il15ra	10.83
+Il16	17.49
+Il17a	1.11
+Il17b	6.39
+Il17f	3.05
+Il17ra	88.56
+Il17rb	1.11
+Il18	170.74
+Il18r1	195.17
+Il18rap	115.22
+Il19	1.11
+Il1a	54.14
+Il1b	186.29
+Il1r1	352.87
+Il1r2	90.78
+Il1rap	25.26
+Il1rapl2	14.16
+Il1rl1	11.94
+Il1rl2	26.37
+Il1rn	1020.29
+Il2	1.11
+Il21	1.11
+Il21r	17.49
+Il22	1.94
+Il22ra1	55.25
+Il22ra2	7.5
+Il23a	14.16
+Il23r	1.11
+Il24	1.11
+Il25	3.05
+Il27	1.11
+Il2ra	8.61
+Il2rb	31.93
+Il2rg	16.38
+Il3	1.11
+Il34	278.46
+Il3ra	142.98
+Il4	1.11
+Il4ra	519.44
+Il5	11.94
+Il5ra	121.88
+Il6	1.11
+Il6ra	78.57
+Il6st	220.71
+Il7	10.83
+Il7r	28.6
+Il9	1.11
+Ilf3	261.8
+Inpp5d	16.38
+Irak1	178.52
+Irak2	210.72
+Irak3	41.92
+Irak4	192.95
+Irf1	642.71
+Irf2	376.19
+Irf3	241.81
+Irf4	1.11
+Irf5	124.1
+Irf7	33.04
+Irf8	99.67
+Irgm2	61.91
+Isg15	50.81
+Isg20	662.7
+Itch	611.62
+Itga1	909.23
+Itga2	1588.87
+Itga2b	3.05
+Itga4	49.7
+Itga5	181.85
+Itga6	2951.47
+Itgae	48.59
+Itgal	65.24
+Itgam	85.23
+Itgax	50.81
+Itgb1	6113.11
+Itgb2	198.5
+Itgb3	84.12
+Itgb4	642.71
+Itk	1.11
+Jak1	782.64
+Jak2	872.59
+Jak3	241.81
+Jam3	24.15
+Jun	323.99
+Kdr	119.66
+Kit	28.6
+Klra1	6.39
+Klra15	1.11
+Klra17	1.11
+Klra2	65.24
+Klra20	1.11
+Klra21	14.16
+Klra27	1.11
+Klra3	1.11
+Klra4	37.48
+Klra5	1.11
+Klra6	1.11
+Klra7	1.11
+Klrb1	1.11
+Klrb1c	1.11
+Klrc1	346.2
+Klrc2	69.68
+Klrd1	20.82
+Klrg1	15.27
+Klrk1	6.39
+Lag3	20.82
+Lamp1	3174.68
+Lamp2	2568.34
+Lamp3	13.05
+Lbp	961.43
+Lck	15.27
+Lcn2	1565.55
+Lcp1	529.44
+Lgals3	2204.09
+Lif	222.94
+Lilra5	18.6
+Litaf	1157.99
+Lrp1	1058.04
+Lrrn3	1.11
+Lta	1.11
+Ltb	29.71
+Ltbr	769.31
+Ltf	24.15
+Ltk	1.11
+Ly86	280.68
+Ly9	6.39
+Ly96	307.34
+Lyn	260.69
+Lyve1	8.61
+Lyz2	3798.79
+Maf	43.03
+Map2k1	1103.57
+Map2k2	413.94
+Map2k4	396.18
+Map3k1	362.86
+Map3k5	275.13
+Map3k7	370.63
+Map4k2	63.02
+Mapk1	1353.44
+Mapk11	38.59
+Mapk14	640.49
+Mapk3	1163.54
+Mapk8	196.28
+Mapkapk2	236.26
+Marco	4.16
+Masp1	13.05
+Masp2	8.61
+Mavs	176.29
+Mbl2	1.11
+Mcam	485.02
+Mef2c	61.91
+Mefv	6.39
+Mertk	21.93
+Mfge8	333.99
+Mif	2366.23
+Mill2	13.05
+Mme	1.11
+Mmp9	112.99
+Mnx1	1.11
+Mpo	1.11
+Mpped1	1.11
+Mr1	11.94
+Mrc1	71.91
+Ms4a1	8.61
+Ms4a2	5.27
+Msln	3808.79
+Msr1	204.06
+Mst1r	25.26
+Muc1	4203.02
+Mx1	3.05
+Mx2	8.61
+Myc	1488.92
+Myd88	185.18
+Ncam1	509.45
+Ncf4	117.44
+Ncr1	33.04
+Nefl	1.11
+Nfatc1	101.89
+Nfatc2	46.36
+Nfatc3	217.38
+Nfatc4	67.46
+Nfkb1	350.65
+Nfkb2	478.35
+Nfkbia	95.23
+Nlrc5	75.24
+Nlrp3	9.72
+Nod1	88.56
+Nod2	8.61
+Nos2	1.11
+Notch1	266.25
+Nrp1	481.69
+Nt5e	842.6
+Nup107	229.6
+Oas2	40.81
+Oas3	1.11
+Oasl1	125.21
+Osm	1.94
+Pax5	1.11
+Pdcd1	11.94
+Pdcd1lg2	26.37
+Pdgfc	868.15
+Pdgfrb	58.58
+Pecam1	294.01
+Pik3cd	53.03
+Pik3cg	29.71
+Pin1	16.38
+Pla2g1b	1.11
+Pla2g6	156.3
+Plau	372.86
+Plaur	2225.19
+Pmch	1.11
+Pml	277.35
+Pnma1	1.11
+Pou2af1	1.11
+Pou2f2	35.26
+Pparg	137.43
+Ppbp	50.81
+Prdm1	27.49
+Prf1	1.11
+Prg2	1.11
+Prkcd	508.34
+Prkce	53.03
+Psen1	291.79
+Psen2	57.47
+Psma2	1618.85
+Psmb10	98.56
+Psmb7	1606.64
+Psmb8	481.69
+Psmb9	105.22
+Psmd7	1484.48
+Ptgdr2	1.11
+Ptgs2	319.55
+Ptprc	217.38
+Pvr	237.37
+Pvrl2	471.69
+Pycard	13.05
+Raet1	162.97
+Rag1	15.27
+Rel	95.23
+Rela	481.69
+Relb	268.47
+Reps1	101.89
+Ripk2	76.35
+Rora	95.23
+Rorc	76.35
+Rps6	329.55
+Rrad	30.82
+Rsad2	14.16
+Runx1	1545.56
+Runx3	1.11
+S100a8	497.23
+S100b	10.83
+Saa1	1.11
+Sbno2	257.36
+Sele	1.11
+Sell	14.16
+Selplg	98.56
+Serpinb2	11.94
+Serping1	349.53
+Sh2b2	16.38
+Sh2d1a	8.61
+Sh2d1b1	20.82
+Sigirr	331.77
+Siglec1	29.71
+Slamf1	1.11
+Slamf6	3.05
+Slamf7	14.16
+Slc11a1	25.26
+Slc7a11	116.33
+Smad2	275.13
+Smad3	1095.8
+Smad4	700.46
+Smn1	355.09
+Smpd3	1193.53
+Snai1	1.11
+Socs1	70.8
+Socs3	99.67
+Spink5	1.11
+Spn	23.04
+Spp1	81402.69
+St6gal1	1133.56
+Stat1	269.58
+Stat2	152.97
+Stat3	1161.32
+Stat4	1.11
+Stat5b	99.67
+Stat6	425.05
+Syk	67.46
+Syt17	47.47
+Tab1	278.46
+Tal1	1.11
+Tank	142.98
+Tap1	187.4
+Tap2	27.49
+Tapbp	362.86
+Tbk1	132.98
+Tbx21	1.11
+Tcf7	196.28
+Tdo2	1.11
+Tek	23.04
+Tfe3	131.87
+Tfeb	86.34
+Tfrc	769.31
+Tgfb1	1370.1
+Tgfb2	49.7
+Tgfb3	276.24
+Tgfbr1	1010.29
+Tgfbr2	684.91
+Thbd	67.46
+Thbs1	1516.69
+Thy1	389.51
+Ticam1	10.83
+Ticam2	20.82
+Tie1	156.3
+Tigit	63.02
+Timd4	1.11
+Tirap	139.65
+Tlr1	57.47
+Tlr2	40.81
+Tlr3	55.25
+Tlr4	349.53
+Tlr5	1.11
+Tlr6	20.82
+Tlr7	21.93
+Tlr8	47.47
+Tlr9	43.03
+Tmed1	122.99
+Tmem173	77.46
+Tnf	44.14
+Tnfaip3	227.38
+Tnfrsf10b	155.19
+Tnfrsf11a	70.8
+Tnfrsf11b	31.93
+Tnfrsf12a	3443.43
+Tnfrsf13b	10.83
+Tnfrsf13c	8.61
+Tnfrsf14	51.92
+Tnfrsf17	1.11
+Tnfrsf18	1.11
+Tnfrsf1a	711.56
+Tnfrsf1b	178.52
+Tnfrsf4	1.11
+Tnfrsf8	1.11
+Tnfrsf9	25.26
+Tnfsf10	9.72
+Tnfsf11	1.11
+Tnfsf12	49.7
+Tnfsf13	1.94
+Tnfsf13b	1.11
+Tnfsf14	21.93
+Tnfsf15	17.49
+Tnfsf18	1.94
+Tnfsf4	1.11
+Tnfsf8	1.11
+Tollip	349.53
+Tpsab1	4.16
+Traf2	297.34
+Traf3	172.96
+Traf6	147.42
+Trem1	18.6
+Trem2	30.82
+Trp53	308.45
+Twist1	27.49
+Txk	1.11
+Txnip	664.92
+Tyk2	54.14
+Ubc	5370.17
+Ulbp1	61.91
+Usp18	17.49
+Usp9y	1.11
+Vcam1	432.82
+Vegfa	2113.03
+Vegfc	220.71
+Vhl	91.9
+Vim	5997.61
+Vwf	167.41
+Xaf1	109.66
+Xbp1	1664.38
+Xcl1	33.04
+Xcr1	10.83
+Ythdf2	281.79
+Yy1	1118.01
+Zap70	8.61
+Zbp1	114.11
+Zfp13	27.49
+Abcf1	282.9
+Alas1	135.21
+Edc3	45.25
+Eef1g	4267.43
+Eif2b4	138.54
+G6pdx	339.54
+Gusb	576.08
+Hdac3	580.52
+Hprt	1877.6
+Nubp1	219.6
+Oaz1	1698.81
+Polr1b	75.24
+Polr2a	739.33
+Ppia	8657.3
+Rpl19	14384.22
+Sap130	176.29
+Sdha	310.67
+Sf3a3	201.84
+Tbp	246.26
+Tubb5	1490.03
+!sample_table_end
+^SAMPLE = GSM9073712
+!Sample_title = KPC subcutaneous tumor, treated with EIPA, rep4
+!Sample_geo_accession = GSM9073712
+!Sample_status = Public on Jun 27 2025
+!Sample_submission_date = Jun 27 2025
+!Sample_last_update_date = Jun 27 2025
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = KPC subcutaneous tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = treatment: EIPA
+!Sample_treatment_protocol_ch1 = Portions of heterotopic KPC.4662 tumors treated with vehicle or EIPA-filled osmotic pumps over 6 days were snap frozen in liquid nitrogen immediately after harvest.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Frozen tumor portions were lysed on ice in the lysis buffer provided in the PureLink RNA Mini Kit (Thermo Fisher Scientific) using a Kimble pellet pestle motor, and total RNA was isolated using the kit.
+!Sample_label_ch1 = n/a
+!Sample_label_protocol_ch1 = n/a
+!Sample_hyb_protocol = 50 ng RNA of each sample was hybridized using the NanoString PanCancer Immune CodeSet (Cat# XT-CSO-MIP1-12) according to the manufacturer's instructions.
+!Sample_scan_protocol = Absolute read counts were quantified by the nCounter digital analyzer (nanoString).
+!Sample_data_processing = Data normalization was performed in nSolver analysis software version 3.0 using default settings. Normalized counts for sample EIPA_Rep5 are average values from normalized counts of two tumor samples from the same mouse.
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9073nnn/GSM9073712/suppl/GSM9073712_20170928_30102026570818-01_1R_02.RCC.gz
+!Sample_series_id = GSE291121
+!Sample_series_id = GSE301021
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = Normalized counts
+!sample_table_begin
+ID_REF	VALUE
+A2m	8.84
+Abca1	309.5
+Abcb1a	779.56
+Abcg1	130.78
+Abl1	226.66
+Ada	172.67
+Adora2a	45.14
+Aicda	2.33
+Aire	11.64
+Akt3	238.76
+Alcam	2385.23
+Ambp	71.21
+Amica1	83.31
+Angpt1	1
+Angpt2	137.3
+Anp32b	2821.79
+Anxa1	3743.31
+Apoe	7772.84
+App	3962.05
+Arg1	396.07
+Arg2	6.05
+Atf1	155.91
+Atf2	460.29
+Atg10	67.48
+Atg12	245.27
+Atg16l1	165.22
+Atg5	61.9
+Atg7	181.05
+Atm	147.54
+Axl	719.99
+Batf	6.05
+Bax	158.71
+Bcl10	340.22
+Bcl2	93.55
+Bcl2l1	636.22
+Bcl6	52.59
+Bid	174.53
+Birc5	123.33
+Blk	11.64
+Blnk	32.11
+Bmi1	175.46
+Bst1	63.76
+Bst2	319.74
+Btk	34.91
+Btla	8.84
+C1qa	967.59
+C1qb	1435.79
+C1qbp	1566.11
+C1ra	97.27
+C1s1	132.64
+C2	48.87
+C3	351.39
+C3ar1	223.86
+C4b	262.96
+C5ar1	131.71
+C6	13.5
+C7	1
+C8a	1
+C8b	6.05
+C8g	5.12
+C9	1
+CD209e	1
+Camp	1.4
+Card11	10.7
+Card9	1
+Casp1	68.42
+Casp3	1414.39
+Casp8	469.6
+Ccl1	20.94
+Ccl11	85.17
+Ccl12	95.41
+Ccl17	149.4
+Ccl19	1.4
+Ccl2	130.78
+Ccl20	45.14
+Ccl21a	46.08
+Ccl22	98.2
+Ccl24	26.53
+Ccl25	3.26
+Ccl26	9.77
+Ccl27a	13.5
+Ccl28	4.19
+Ccl3	29.32
+Ccl4	1
+Ccl5	44.21
+Ccl6	121.47
+Ccl7	46.08
+Ccl8	672.52
+Ccl9	473.32
+Ccnd3	142.88
+Ccr1	111.23
+Ccr2	127.99
+Ccr3	1
+Ccr4	1
+Ccr5	30.25
+Ccr6	1
+Ccr7	24.67
+Ccr8	21.87
+Ccr9	1
+Ccrl2	7.91
+Cd14	665.07
+Cd160	1
+Cd163	32.11
+Cd164	1448.83
+Cd180	54.45
+Cd19	7.91
+Cd1d1	24.67
+Cd1d2	2.33
+Cd2	3.26
+Cd200	119.61
+Cd200r1	20.01
+Cd207	51.66
+Cd22	19.08
+Cd244	25.6
+Cd247	11.64
+Cd27	1
+Cd274	56.31
+Cd276	427.71
+Cd28	30.25
+Cd33	87.03
+Cd34	360.69
+Cd36	39.56
+Cd37	20.01
+Cd38	754.43
+Cd3d	27.46
+Cd3e	13.5
+Cd3eap	51.66
+Cd3g	25.6
+Cd4	5.12
+Cd40	18.15
+Cd40lg	4.19
+Cd44	10.7
+Cd46	1
+Cd47	1503.74
+Cd48	72.14
+Cd5	6.05
+Cd53	18.15
+Cd55	117.75
+Cd59b	23.74
+Cd6	5.12
+Cd63	2781.77
+Cd68	283.44
+Cd69	1
+Cd7	5.12
+Cd70	12.57
+Cd74	5935.39
+Cd79a	1
+Cd79b	11.64
+Cd80	37.7
+Cd81	4458.18
+Cd83	61.9
+Cd84	128.92
+Cd86	67.48
+Cd8a	1
+Cd8b1	7.91
+Cd9	3531.08
+Cd96	5.12
+Cd97	775.84
+Cd99	370.93
+Cdh1	3786.12
+Cdh5	179.18
+Cdk1	1
+Cdkn1a	269.47
+Ceacam1	159.64
+Cebpb	374.66
+Cfb	921.05
+Cfd	34.91
+Cfh	383.03
+Cfi	2119.95
+Cfp	168.01
+Chil3	33.98
+Chit1	1
+Chuk	511.49
+Ciita	30.25
+Cklf	5.12
+Clec4a2	51.66
+Clec4n	312.29
+Clec5a	83.31
+Clec7a	185.7
+Clu	90900.93
+Cma1	11.64
+Cmah	32.11
+Cmklr1	176.39
+Cmpk2	23.74
+Col1a1	7935.73
+Col3a1	7824.96
+Col4a1	773.05
+Colec12	100.06
+Cr2	1
+Creb1	194.08
+Creb5	64.69
+Crebbp	875.44
+Crp	34.91
+Csf1	186.63
+Csf1r	527.31
+Csf2	21.87
+Csf2rb	154.98
+Csf3	78.65
+Csf3r	57.25
+Cspg4	47.01
+Ctla4	15.36
+Ctsg	1
+Ctsh	1732.73
+Ctsl	769.33
+Ctss	1747.62
+Ctsw	55.38
+Cx3cl1	244.34
+Cx3cr1	238.76
+Cxcl1	1
+Cxcl10	41.42
+Cxcl11	6.05
+Cxcl12	318.81
+Cxcl13	1
+Cxcl14	509.63
+Cxcl15	1.4
+Cxcl16	1242.18
+Cxcl2	6.05
+Cxcl3	28.39
+Cxcl5	1449.76
+Cxcl9	118.68
+Cxcr1	1
+Cxcr2	60.04
+Cxcr3	15.36
+Cxcr4	89.82
+Cxcr5	1
+Cxcr6	9.77
+Cybb	181.05
+Cyfip2	15.36
+Cyld	246.2
+Ddx58	178.25
+Ddx60	2.33
+Defb1	1
+Dll4	64.69
+Dmbt1	39348.22
+Dock9	115.89
+Dpp4	6.98
+Dusp4	815.87
+Dusp6	1446.03
+Ebi3	21.87
+Ecsit	24.67
+Egfr	150.33
+Egr1	164.29
+Egr2	10.7
+Egr3	21.87
+Elane	1
+Elk1	1.4
+Emr1	229.45
+Eng	160.57
+Entpd1	122.4
+Eomes	23.74
+Ep300	380.24
+Epcam	3460.34
+Epsti1	1.4
+Erbb2	272.27
+Ets1	469.6
+Ewsr1	1176.09
+F12	1
+F13a1	82.38
+F2rl1	504.04
+Fadd	45.14
+Fap	104.72
+Fas	107.51
+Fasl	1
+Fcer1a	11.64
+Fcer1g	249
+Fcer2a	1
+Fcgr1	116.82
+Fcgr2b	758.16
+Fcgr3	197.8
+Fcgr4	205.25
+Fez1	3.26
+Flt3	6.05
+Flt3l	2.33
+Fn1	8318.3
+Fos	302.98
+Foxj1	1
+Foxp3	1
+Fpr2	17.22
+Fut7	1
+Fyn	151.26
+Gata3	23.74
+Gbp2b	1
+Gbp5	27.46
+Gfi1	10.7
+Glycam1	3.26
+Gpi1	2358.24
+Gpr183	13.5
+Gpr44	8.84
+Gtf3c1	187.56
+Gzma	48.87
+Gzmb	8.84
+Gzmk	1
+Gzmm	15.36
+H2-Aa	3734.93
+H2-Ab1	1922.62
+H2-D1	2116.23
+H2-DMb1	149.4
+H2-DMb2	63.76
+H2-Dma	211.76
+H2-Ea-ps	2.33
+H2-Eb1	673.45
+H2-K1	714.41
+H2-M3	62.83
+H2-Ob	82.38
+H2-Q1	1
+H2-Q10	19.08
+H2-Q2	1
+H2-T23	719.06
+H60a	2.33
+Hamp	1
+Havcr2	54.45
+Hc	1
+Hck	49.8
+Hcst	9.77
+Herc6	70.28
+Hif1a	2222.34
+Hmgb1	869.85
+Hras	3.26
+Hsd11b1	19.08
+Hspb2	14.43
+Icam1	275.06
+Icam2	73.07
+Icam4	1
+Icos	1
+Icosl	58.18
+Ido1	11.64
+Ifi27	459.36
+Ifi35	197.8
+Ifi44	38.63
+Ifi44l	1
+Ifih1	149.4
+Ifit1	42.35
+Ifit2	35.84
+Ifit3	43.28
+Ifitm1	204.32
+Ifitm2	3940.64
+Ifna1	1
+Ifna2	1.4
+Ifna4	12.57
+Ifnar1	710.68
+Ifnar2	553.37
+Ifnb1	1.4
+Ifng	6.98
+Ifngr1	1765.31
+Ifnl2	1
+Igf1r	262.96
+Igf2r	346.73
+Igll1	1
+Ikbkb	815.87
+Ikbke	72.14
+Ikbkg	115.89
+Ikzf1	17.22
+Ikzf2	75.86
+Il10	1
+Il10ra	40.49
+Il11	1
+Il11ra1	29.32
+Il12a	2.33
+Il12b	4.19
+Il12rb1	1
+Il12rb2	1
+Il13	1
+Il13ra1	739.54
+Il13ra2	1
+Il15	13.5
+Il15ra	4.19
+Il16	11.64
+Il17a	1
+Il17b	3.26
+Il17f	1
+Il17ra	88.89
+Il17rb	3.26
+Il18	208.97
+Il18r1	237.83
+Il18rap	129.85
+Il19	1
+Il1a	45.14
+Il1b	220.14
+Il1r1	363.49
+Il1r2	78.65
+Il1rap	29.32
+Il1rapl2	14.43
+Il1rl1	16.29
+Il1rl2	45.14
+Il1rn	1003.89
+Il2	12.57
+Il21	7.91
+Il21r	19.08
+Il22	4.19
+Il22ra1	89.82
+Il22ra2	6.98
+Il23a	1
+Il23r	1
+Il24	1
+Il25	3.26
+Il27	1
+Il2ra	17.22
+Il2rb	23.74
+Il2rg	21.87
+Il3	1
+Il34	213.62
+Il3ra	148.47
+Il4	13.5
+Il4ra	402.58
+Il5	1
+Il5ra	159.64
+Il6	1
+Il6ra	71.21
+Il6st	223.86
+Il7	10.7
+Il7r	16.29
+Il9	1
+Ilf3	265.75
+Inpp5d	29.32
+Irak1	156.84
+Irak2	209.9
+Irak3	47.01
+Irak4	222.93
+Irf1	588.75
+Irf2	314.15
+Irf3	217.35
+Irf4	1
+Irf5	115.89
+Irf7	39.56
+Irf8	84.24
+Irgm2	64.69
+Isg15	47.94
+Isg20	630.63
+Itch	576.64
+Itga1	809.35
+Itga2	1251.49
+Itga2b	1
+Itga4	42.35
+Itga5	116.82
+Itga6	2892.53
+Itgae	42.35
+Itgal	61.9
+Itgam	107.51
+Itgax	61.9
+Itgb1	4866.81
+Itgb2	172.67
+Itgb3	67.48
+Itgb4	590.61
+Itk	2.33
+Jak1	745.12
+Jak2	803.77
+Jak3	203.38
+Jam3	17.22
+Jun	349.52
+Kdr	133.57
+Kit	6.05
+Klra1	14.43
+Klra15	1
+Klra17	6.98
+Klra2	52.59
+Klra20	3.26
+Klra21	10.7
+Klra27	1
+Klra3	1
+Klra4	18.15
+Klra5	5.12
+Klra6	1
+Klra7	1
+Klrb1	1
+Klrb1c	1
+Klrc1	331.84
+Klrc2	42.35
+Klrd1	8.84
+Klrg1	10.7
+Klrk1	2.33
+Lag3	27.46
+Lamp1	2799.45
+Lamp2	1942.16
+Lamp3	2.33
+Lbp	817.73
+Lck	5.12
+Lcn2	1811.85
+Lcp1	502.18
+Lgals3	1871.42
+Lif	130.78
+Lilra5	18.15
+Litaf	936.87
+Lrp1	1150.03
+Lrrn3	1
+Lta	1
+Ltb	27.46
+Ltbr	784.22
+Ltf	9.77
+Ltk	9.77
+Ly86	258.3
+Ly9	1
+Ly96	268.54
+Lyn	291.81
+Lyve1	15.36
+Lyz2	4292.49
+Maf	34.91
+Map2k1	837.28
+Map2k2	418.41
+Map2k4	351.39
+Map3k1	329.05
+Map3k5	281.57
+Map3k7	324.39
+Map4k2	69.35
+Mapk1	1337.13
+Mapk11	39.56
+Mapk14	681.83
+Mapk3	1096.04
+Mapk8	168.01
+Mapkapk2	242.48
+Marco	1
+Masp1	6.98
+Masp2	6.98
+Mavs	140.09
+Mbl2	1
+Mcam	506.83
+Mef2c	68.42
+Mefv	6.05
+Mertk	24.67
+Mfge8	311.36
+Mif	2062.24
+Mill2	10.7
+Mme	1
+Mmp9	122.4
+Mnx1	1
+Mpo	1
+Mpped1	1
+Mr1	13.5
+Mrc1	61.9
+Ms4a1	6.98
+Ms4a2	1
+Msln	4379.99
+Msr1	210.83
+Mst1r	23.74
+Muc1	5765.98
+Mx1	1
+Mx2	4.19
+Myc	1534.46
+Myd88	146.6
+Ncam1	397
+Ncf4	88.89
+Ncr1	8.84
+Nefl	1
+Nfatc1	91.69
+Nfatc2	42.35
+Nfatc3	215.49
+Nfatc4	87.03
+Nfkb1	327.18
+Nfkb2	475.19
+Nfkbia	78.65
+Nlrc5	46.08
+Nlrp3	10.7
+Nod1	88.89
+Nod2	1
+Nos2	1
+Notch1	232.24
+Nrp1	489.15
+Nt5e	933.15
+Nup107	234.1
+Oas2	33.04
+Oas3	1
+Oasl1	148.47
+Osm	13.5
+Pax5	1
+Pdcd1	1
+Pdcd1lg2	20.01
+Pdgfc	961.07
+Pdgfrb	61.9
+Pecam1	296.47
+Pik3cd	50.73
+Pik3cg	49.8
+Pin1	8.84
+Pla2g1b	1
+Pla2g6	157.77
+Plau	251.79
+Plaur	1770.89
+Pmch	7.91
+Pml	286.23
+Pnma1	1
+Pou2af1	1
+Pou2f2	33.04
+Pparg	133.57
+Ppbp	43.28
+Prdm1	9.77
+Prf1	1
+Prg2	1
+Prkcd	504.97
+Prkce	50.73
+Psen1	326.25
+Psen2	78.65
+Psma2	1486.99
+Psmb10	90.76
+Psmb7	1469.3
+Psmb8	427.71
+Psmb9	114.03
+Psmd7	1312
+Ptgdr2	1
+Ptgs2	218.28
+Ptprc	208.04
+Pvr	197.8
+Pvrl2	494.73
+Pycard	1
+Raet1	195.94
+Rag1	6.05
+Rel	107.51
+Rela	472.39
+Relb	265.75
+Reps1	85.17
+Ripk2	55.38
+Rora	49.8
+Rorc	107.51
+Rps6	364.42
+Rrad	26.53
+Rsad2	13.5
+Runx1	1350.16
+Runx3	7.91
+S100a8	641.8
+S100b	27.46
+Saa1	1
+Sbno2	230.38
+Sele	1
+Sell	16.29
+Selplg	89.82
+Serpinb2	14.43
+Serping1	281.57
+Sh2b2	20.01
+Sh2d1a	12.57
+Sh2d1b1	25.6
+Sigirr	255.51
+Siglec1	41.42
+Slamf1	1
+Slamf6	1
+Slamf7	12.57
+Slc11a1	23.74
+Slc7a11	66.55
+Smad2	270.4
+Smad3	836.34
+Smad4	650.18
+Smn1	383.03
+Smpd3	1747.62
+Snai1	6.05
+Socs1	59.11
+Socs3	68.42
+Spink5	2.33
+Spn	14.43
+Spp1	54914.38
+St6gal1	1119.31
+Stat1	255.51
+Stat2	114.03
+Stat3	1084.87
+Stat4	8.84
+Stat5b	134.5
+Stat6	405.37
+Syk	75.86
+Syt17	24.67
+Tab1	301.12
+Tal1	6.05
+Tank	121.47
+Tap1	168.94
+Tap2	14.43
+Tapbp	378.38
+Tbk1	138.23
+Tbx21	5.12
+Tcf7	204.32
+Tdo2	1
+Tek	37.7
+Tfe3	127.06
+Tfeb	82.38
+Tfrc	820.52
+Tgfb1	1273.83
+Tgfb2	89.82
+Tgfb3	245.27
+Tgfbr1	745.12
+Tgfbr2	657.63
+Thbd	64.69
+Thbs1	1441.38
+Thy1	637.15
+Ticam1	30.25
+Ticam2	12.57
+Tie1	197.8
+Tigit	39.56
+Timd4	1
+Tirap	138.23
+Tlr1	52.59
+Tlr2	33.98
+Tlr3	55.38
+Tlr4	345.8
+Tlr5	1
+Tlr6	20.01
+Tlr7	24.67
+Tlr8	47.01
+Tlr9	20.94
+Tmed1	112.16
+Tmem173	60.04
+Tnf	36.77
+Tnfaip3	274.13
+Tnfrsf10b	183.84
+Tnfrsf11a	65.62
+Tnfrsf11b	28.39
+Tnfrsf12a	2991.2
+Tnfrsf13b	10.7
+Tnfrsf13c	5.12
+Tnfrsf14	76.79
+Tnfrsf17	10.7
+Tnfrsf18	6.98
+Tnfrsf1a	706.03
+Tnfrsf1b	171.74
+Tnfrsf4	3.26
+Tnfrsf8	1
+Tnfrsf9	12.57
+Tnfsf10	9.77
+Tnfsf11	2.33
+Tnfsf12	47.94
+Tnfsf13	5.12
+Tnfsf13b	1
+Tnfsf14	20.94
+Tnfsf15	12.57
+Tnfsf18	11.64
+Tnfsf4	1
+Tnfsf8	1
+Tollip	293.67
+Tpsab1	1.4
+Traf2	245.27
+Traf3	152.19
+Traf6	141.95
+Trem1	30.25
+Trem2	42.35
+Trp53	318.81
+Twist1	57.25
+Txk	1
+Txnip	705.1
+Tyk2	47.01
+Ubc	4941.27
+Ulbp1	52.59
+Usp18	19.08
+Usp9y	1
+Vcam1	506.83
+Vegfa	1281.28
+Vegfc	185.7
+Vhl	84.24
+Vim	6450.14
+Vwf	167.08
+Xaf1	105.65
+Xbp1	1621.96
+Xcl1	28.39
+Xcr1	2.33
+Ythdf2	270.4
+Yy1	1217.98
+Zap70	11.64
+Zbp1	110.3
+Zfp13	20.01
+Abcf1	290.88
+Alas1	153.12
+Edc3	51.66
+Eef1g	4516.82
+Eif2b4	141.95
+G6pdx	340.22
+Gusb	636.22
+Hdac3	623.19
+Hprt	1666.64
+Nubp1	214.55
+Oaz1	1901.21
+Polr1b	82.38
+Polr2a	683.69
+Ppia	7965.52
+Rpl19	14370.51
+Sap130	153.12
+Sdha	345.8
+Sf3a3	208.04
+Tbp	242.48
+Tubb5	1545.63
+!sample_table_end
+^SAMPLE = GSM9073713
+!Sample_title = KPC subcutaneous tumor, treated with EIPA, rep5
+!Sample_geo_accession = GSM9073713
+!Sample_status = Public on Jun 27 2025
+!Sample_submission_date = Jun 27 2025
+!Sample_last_update_date = Jun 27 2025
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = KPC subcutaneous tumor
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = treatment: EIPA
+!Sample_treatment_protocol_ch1 = Portions of heterotopic KPC.4662 tumors treated with vehicle or EIPA-filled osmotic pumps over 6 days were snap frozen in liquid nitrogen immediately after harvest.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Frozen tumor portions were lysed on ice in the lysis buffer provided in the PureLink RNA Mini Kit (Thermo Fisher Scientific) using a Kimble pellet pestle motor, and total RNA was isolated using the kit.
+!Sample_label_ch1 = n/a
+!Sample_label_protocol_ch1 = n/a
+!Sample_hyb_protocol = 50 ng RNA of each sample was hybridized using the NanoString PanCancer Immune CodeSet (Cat# XT-CSO-MIP1-12) according to the manufacturer's instructions.
+!Sample_scan_protocol = Absolute read counts were quantified by the nCounter digital analyzer (nanoString).
+!Sample_data_processing = Data normalization was performed in nSolver analysis software version 3.0 using default settings. Normalized counts for sample EIPA_Rep5 are average values from normalized counts of two tumor samples from the same mouse.
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Cosimo,,Commisso
+!Sample_contact_department = Cancer Metabolism and Microenvironment Program
+!Sample_contact_institute = Sanford Burnham Prebys Medical Discovery Institute
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9073nnn/GSM9073713/suppl/GSM9073713_20170928_30102026570818-01_6L_05.RCC.gz
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM9073nnn/GSM9073713/suppl/GSM9073713_20170928_30102026570818-01_6R_06.RCC.gz
+!Sample_series_id = GSE291121
+!Sample_series_id = GSE301021
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = Normalized counts
+!sample_table_begin
+ID_REF	VALUE
+A2m	9.99
+Abca1	373.11
+Abcb1a	822.385
+Abcg1	150.78
+Abl1	225.75
+Ada	169.215
+Adora2a	43.195
+Aicda	1.01
+Aire	14.93
+Akt3	208.1
+Alcam	2082.295
+Ambp	36.45
+Amica1	90.22
+Angpt1	1.01
+Angpt2	172.985
+Anp32b	2892.175
+Anxa1	4308.445
+Apoe	6562.18
+App	3605.175
+Arg1	1124.915
+Arg2	10.93
+Atf1	143.635
+Atf2	445.855
+Atg10	63.255
+Atg12	262.085
+Atg16l1	168.92
+Atg5	50.58
+Atg7	153.09
+Atm	118.07
+Axl	638.78
+Batf	12.025
+Bax	152.83
+Bcl10	402.995
+Bcl2	67.115
+Bcl2l1	613.08
+Bcl6	51.475
+Bid	167.56
+Birc5	133.46
+Blk	19.06
+Blnk	18.895
+Bmi1	164.77
+Bst1	105.92
+Bst2	332.415
+Btk	30.81
+Btla	4.385
+C1qa	818.84
+C1qb	1347.84
+C1qbp	1616.245
+C1ra	73.37
+C1s1	145.735
+C2	43.335
+C3	317.925
+C3ar1	292.125
+C4b	236.455
+C5ar1	182.045
+C6	4.805
+C7	1.01
+C8a	1.01
+C8b	15.595
+C8g	1.01
+C9	2
+CD209e	3.335
+Camp	1.33
+Card11	2.995
+Card9	5.845
+Casp1	34.815
+Casp3	1309.16
+Casp8	466.05
+Ccl1	1.01
+Ccl11	70.77
+Ccl12	96.185
+Ccl17	112.685
+Ccl19	1.835
+Ccl2	369.64
+Ccl20	40.985
+Ccl21a	13.4
+Ccl22	58.755
+Ccl24	47.225
+Ccl25	1.01
+Ccl26	11.865
+Ccl27a	9.34
+Ccl28	1.01
+Ccl3	45.35
+Ccl4	3.365
+Ccl5	6.905
+Ccl6	343.365
+Ccl7	82.665
+Ccl8	662.695
+Ccl9	1157.24
+Ccnd3	143.695
+Ccr1	72.29
+Ccr2	80.615
+Ccr3	1.01
+Ccr4	1.01
+Ccr5	12.025
+Ccr6	1.01
+Ccr7	9.35
+Ccr8	30.425
+Ccr9	1.01
+Ccrl2	6.475
+Cd14	647.415
+Cd160	1.835
+Cd163	55.765
+Cd164	1440.315
+Cd180	45.4
+Cd19	1.01
+Cd1d1	22.085
+Cd1d2	3.315
+Cd2	2.995
+Cd200	140.81
+Cd200r1	44.07
+Cd207	63.44
+Cd22	5.8
+Cd244	36.61
+Cd247	9.91
+Cd27	1.01
+Cd274	75.47
+Cd276	377.145
+Cd28	26.015
+Cd33	78.97
+Cd34	400.185
+Cd36	43.25
+Cd37	31.795
+Cd38	626.55
+Cd3d	9.48
+Cd3e	1.33
+Cd3eap	41.11
+Cd3g	1.01
+Cd4	1.01
+Cd40	17.54
+Cd40lg	13.44
+Cd44	11.875
+Cd46	1.01
+Cd47	1333.625
+Cd48	48.915
+Cd5	1.835
+Cd53	29.865
+Cd55	98.83
+Cd59b	16.35
+Cd6	1.01
+Cd63	2894.59
+Cd68	407.71
+Cd69	1.01
+Cd7	1.01
+Cd70	15.49
+Cd74	2996.23
+Cd79a	1.01
+Cd79b	2.5
+Cd80	37.135
+Cd81	4375.61
+Cd83	48.37
+Cd84	158.175
+Cd86	57.35
+Cd8a	1.01
+Cd8b1	4.895
+Cd9	3361.92
+Cd96	5.915
+Cd97	777.925
+Cd99	395.625
+Cdh1	3072.47
+Cdh5	217.575
+Cdk1	5.915
+Cdkn1a	309.925
+Ceacam1	139.515
+Cebpb	406.93
+Cfb	636.545
+Cfd	7.39
+Cfh	336.54
+Cfi	2020.595
+Cfp	189.6
+Chil3	101.135
+Chit1	5.365
+Chuk	465.85
+Ciita	8.895
+Cklf	10.87
+Clec4a2	59.565
+Clec4n	312.265
+Clec5a	72.56
+Clec7a	141.16
+Clu	96486.6
+Cma1	12.995
+Cmah	32.75
+Cmklr1	140.54
+Cmpk2	25.035
+Col1a1	7266.455
+Col3a1	7672.445
+Col4a1	877.59
+Colec12	117.965
+Cr2	3.835
+Creb1	146.59
+Creb5	51.005
+Crebbp	691.405
+Crp	66.045
+Csf1	269.085
+Csf1r	389.84
+Csf2	28.885
+Csf2rb	124.6
+Csf3	78.15
+Csf3r	51.525
+Cspg4	47.795
+Ctla4	17.02
+Ctsg	1.01
+Ctsh	1762.705
+Ctsl	885.195
+Ctss	1556.49
+Ctsw	42.59
+Cx3cl1	188.645
+Cx3cr1	171.6
+Cxcl1	1.01
+Cxcl10	19.365
+Cxcl11	2.82
+Cxcl12	365.625
+Cxcl13	1.01
+Cxcl14	575.13
+Cxcl15	1.505
+Cxcl16	1126.655
+Cxcl2	17.39
+Cxcl3	42.68
+Cxcl5	1281.15
+Cxcl9	11.01
+Cxcr1	1.01
+Cxcr2	51.75
+Cxcr3	13.355
+Cxcr4	97.775
+Cxcr5	1.01
+Cxcr6	1.33
+Cybb	136.205
+Cyfip2	2.855
+Cyld	221.13
+Ddx58	125.26
+Ddx60	4.895
+Defb1	1.33
+Dll4	80.49
+Dmbt1	35819.235
+Dock9	117.155
+Dpp4	14.575
+Dusp4	801.155
+Dusp6	1247.595
+Ebi3	10.915
+Ecsit	39.175
+Egfr	130.275
+Egr1	168.855
+Egr2	11.425
+Egr3	11.89
+Elane	1.33
+Elk1	13.465
+Emr1	200.36
+Eng	160.785
+Entpd1	125.26
+Eomes	17.365
+Ep300	329.68
+Epcam	3458.76
+Epsti1	1.01
+Erbb2	249.48
+Ets1	417.16
+Ewsr1	1129.59
+F12	2.855
+F13a1	294.83
+F2rl1	450.435
+Fadd	45.125
+Fap	81.095
+Fas	93.225
+Fasl	1.01
+Fcer1a	13.91
+Fcer1g	255.83
+Fcer2a	1.505
+Fcgr1	128.365
+Fcgr2b	974.27
+Fcgr3	239.015
+Fcgr4	142.03
+Fez1	12.435
+Flt3	5.875
+Flt3l	5.915
+Fn1	9714.26
+Fos	279.39
+Foxj1	1.01
+Foxp3	1.01
+Fpr2	28.065
+Fut7	10.485
+Fyn	161.43
+Gata3	22.3
+Gbp2b	1.01
+Gbp5	6.905
+Gfi1	11.8
+Glycam1	1.01
+Gpi1	2396.83
+Gpr183	1.835
+Gpr44	1.01
+Gtf3c1	183.8
+Gzma	16.92
+Gzmb	1.01
+Gzmk	1.01
+Gzmm	8.955
+H2-Aa	1790.525
+H2-Ab1	957.82
+H2-D1	1051.155
+H2-DMb1	84.565
+H2-DMb2	32.66
+H2-Dma	83.41
+H2-Ea-ps	3.86
+H2-Eb1	297.555
+H2-K1	303.35
+H2-M3	62.94
+H2-Ob	78.15
+H2-Q1	1.01
+H2-Q10	43.39
+H2-Q2	2.84
+H2-T23	526.65
+H60a	7.365
+Hamp	1.01
+Havcr2	28.05
+Hc	6.425
+Hck	28.19
+Hcst	6.93
+Herc6	57.225
+Hif1a	2293.64
+Hmgb1	820.665
+Hras	5.845
+Hsd11b1	17.555
+Hspb2	9.365
+Icam1	220.43
+Icam2	83.485
+Icam4	4.37
+Icos	5.975
+Icosl	56.89
+Ido1	10.385
+Ifi27	473.445
+Ifi35	167.95
+Ifi44	32.15
+Ifi44l	1.01
+Ifih1	125.205
+Ifit1	32.065
+Ifit2	30.575
+Ifit3	42.295
+Ifitm1	285.425
+Ifitm2	3935.98
+Ifna1	4.84
+Ifna2	5.35
+Ifna4	9.795
+Ifnar1	636.595
+Ifnar2	483.82
+Ifnb1	1.01
+Ifng	3.86
+Ifngr1	1688.48
+Ifnl2	1.01
+Igf1r	297.245
+Igf2r	290.645
+Igll1	1.01
+Ikbkb	669.275
+Ikbke	62.32
+Ikbkg	92.74
+Ikzf1	12.025
+Ikzf2	58.16
+Il10	1.01
+Il10ra	33.655
+Il11	2.5
+Il11ra1	27.555
+Il12a	2.345
+Il12b	1.01
+Il12rb1	1.01
+Il12rb2	1.01
+Il13	3.335
+Il13ra1	781.13
+Il13ra2	7.39
+Il15	20.525
+Il15ra	6.425
+Il16	5.39
+Il17a	1.01
+Il17b	4.345
+Il17f	1.01
+Il17ra	83.555
+Il17rb	2.345
+Il18	181.535
+Il18r1	236.84
+Il18rap	95.73
+Il19	1.01
+Il1a	47.585
+Il1b	117.25
+Il1r1	335.185
+Il1r2	108.89
+Il1rap	47.365
+Il1rapl2	9.99
+Il1rl1	62.975
+Il1rl2	43.745
+Il1rn	973.595
+Il2	3.86
+Il21	8.37
+Il21r	11.95
+Il22	3.49
+Il22ra1	42.53
+Il22ra2	11.935
+Il23a	6.355
+Il23r	1.01
+Il24	1.01
+Il25	3.315
+Il27	1.01
+Il2ra	8.445
+Il2rb	7.44
+Il2rg	20.05
+Il3	1.01
+Il34	217.18
+Il3ra	164.445
+Il4	1.01
+Il4ra	488.22
+Il5	2.995
+Il5ra	142.175
+Il6	6.93
+Il6ra	68.945
+Il6st	244.145
+Il7	3.315
+Il7r	13.95
+Il9	1.505
+Ilf3	241.21
+Inpp5d	25.175
+Irak1	150.69
+Irak2	211.65
+Irak3	42.665
+Irak4	186.985
+Irf1	466.825
+Irf2	294.27
+Irf3	225.715
+Irf4	1.33
+Irf5	102.815
+Irf7	53.355
+Irf8	63.425
+Irgm2	47.695
+Isg15	39.76
+Isg20	534.53
+Itch	540.35
+Itga1	649.65
+Itga2	1107.5
+Itga2b	1.01
+Itga4	29.22
+Itga5	164.81
+Itga6	2300.84
+Itgae	14.88
+Itgal	42.555
+Itgam	157.11
+Itgax	46.425
+Itgb1	4919.225
+Itgb2	195.44
+Itgb3	82.175
+Itgb4	562.15
+Itk	4.865
+Jak1	662.46
+Jak2	733.84
+Jak3	201.14
+Jam3	21.705
+Jun	401.31
+Kdr	143.635
+Kit	17.47
+Klra1	8.37
+Klra15	1.01
+Klra17	2.855
+Klra2	43.705
+Klra20	3.365
+Klra21	25.99
+Klra27	1.01
+Klra3	1.505
+Klra4	25.01
+Klra5	2.855
+Klra6	1.01
+Klra7	1.01
+Klrb1	2.995
+Klrb1c	1.01
+Klrc1	289.82
+Klrc2	44.63
+Klrd1	5.915
+Klrg1	7.85
+Klrk1	2.855
+Lag3	5.375
+Lamp1	2929.95
+Lamp2	2160.17
+Lamp3	6.97
+Lbp	709.64
+Lck	1.01
+Lcn2	1606.945
+Lcp1	483.93
+Lgals3	2219.32
+Lif	143.1
+Lilra5	9.325
+Litaf	895.35
+Lrp1	958.37
+Lrrn3	1.01
+Lta	3.49
+Ltb	8.83
+Ltbr	712.665
+Ltf	7.965
+Ltk	7.915
+Ly86	231.955
+Ly9	10.905
+Ly96	271.195
+Lyn	231.895
+Lyve1	32.915
+Lyz2	5502.635
+Maf	40.42
+Map2k1	884.89
+Map2k2	380.48
+Map2k4	349.445
+Map3k1	303.11
+Map3k5	263.325
+Map3k7	322.27
+Map4k2	49.625
+Mapk1	1123.37
+Mapk11	48.105
+Mapk14	602.095
+Mapk3	1156.825
+Mapk8	138.625
+Mapkapk2	224.735
+Marco	11.45
+Masp1	9.39
+Masp2	2.5
+Mavs	132
+Mbl2	4.485
+Mcam	518.625
+Mef2c	76.065
+Mefv	5.915
+Mertk	33.135
+Mfge8	343.805
+Mif	2305.77
+Mill2	10.46
+Mme	2
+Mmp9	163.28
+Mnx1	1.01
+Mpo	1.01
+Mpped1	1.01
+Mr1	13.515
+Mrc1	66.275
+Ms4a1	5.915
+Ms4a2	1.01
+Msln	3734.59
+Msr1	251.28
+Mst1r	8.46
+Muc1	5077.42
+Mx1	1.01
+Mx2	5.975
+Myc	1407.49
+Myd88	162.995
+Ncam1	390.53
+Ncf4	91.995
+Ncr1	11.01
+Nefl	1.01
+Nfatc1	79.38
+Nfatc2	37.075
+Nfatc3	204.99
+Nfatc4	83.635
+Nfkb1	316.98
+Nfkb2	418.88
+Nfkbia	69.79
+Nlrc5	6.395
+Nlrp3	10.47
+Nod1	74.625
+Nod2	6.425
+Nos2	4.895
+Notch1	228.065
+Nrp1	504.205
+Nt5e	703.655
+Nup107	235.07
+Oas2	47.895
+Oas3	3.875
+Oasl1	105.335
+Osm	12.89
+Pax5	1.01
+Pdcd1	1.01
+Pdcd1lg2	21.305
+Pdgfc	902.335
+Pdgfrb	54.89
+Pecam1	329.78
+Pik3cd	39.345
+Pik3cg	38.75
+Pin1	11.45
+Pla2g1b	1.01
+Pla2g6	138.585
+Plau	370.825
+Plaur	1803.005
+Pmch	1.01
+Pml	241.695
+Pnma1	1.01
+Pou2af1	1.01
+Pou2f2	15.055
+Pparg	129.885
+Ppbp	73.36
+Prdm1	9.34
+Prf1	1.01
+Prg2	1.01
+Prkcd	461.44
+Prkce	46.55
+Psen1	308.285
+Psen2	73.47
+Psma2	1591.6
+Psmb10	69.815
+Psmb7	1395.325
+Psmb8	170.225
+Psmb9	62.855
+Psmd7	1181.38
+Ptgdr2	11.355
+Ptgs2	246.635
+Ptprc	145.99
+Pvr	211.5
+Pvrl2	459.26
+Pycard	6.425
+Raet1	190.835
+Rag1	13.365
+Rel	79.84
+Rela	432.895
+Relb	227.605
+Reps1	108.07
+Ripk2	44.27
+Rora	54.145
+Rorc	91.61
+Rps6	351.095
+Rrad	18.37
+Rsad2	20.485
+Runx1	1198.9
+Runx3	4.805
+S100a8	715.91
+S100b	11.865
+Saa1	4.985
+Sbno2	233.435
+Sele	1.01
+Sell	45.56
+Selplg	88.39
+Serpinb2	118.88
+Serping1	355.605
+Sh2b2	15.085
+Sh2d1a	13.91
+Sh2d1b1	23.95
+Sigirr	279.37
+Siglec1	46.135
+Slamf1	1.01
+Slamf6	1.01
+Slamf7	10.42
+Slc11a1	29.695
+Slc7a11	65.075
+Smad2	249.085
+Smad3	806.05
+Smad4	603.06
+Smn1	338.165
+Smpd3	1211.095
+Snai1	7.95
+Socs1	45.17
+Socs3	75.395
+Spink5	1.835
+Spn	6.345
+Spp1	61233.795
+St6gal1	867.83
+Stat1	131.17
+Stat2	110.26
+Stat3	883.15
+Stat4	8.46
+Stat5b	110.075
+Stat6	353.6
+Syk	82.215
+Syt17	32.45
+Tab1	296.44
+Tal1	9.39
+Tank	116.62
+Tap1	57.4
+Tap2	9.935
+Tapbp	298.425
+Tbk1	114.77
+Tbx21	2.825
+Tcf7	197.785
+Tdo2	1.01
+Tek	28.175
+Tfe3	123.9
+Tfeb	70.57
+Tfrc	567.235
+Tgfb1	1192.22
+Tgfb2	65.965
+Tgfb3	213.09
+Tgfbr1	668.515
+Tgfbr2	685.625
+Thbd	72.62
+Thbs1	1553.81
+Thy1	548.805
+Ticam1	25.965
+Ticam2	13.995
+Tie1	204.515
+Tigit	41.545
+Timd4	1.01
+Tirap	104.15
+Tlr1	51.92
+Tlr2	44.74
+Tlr3	64.695
+Tlr4	351.36
+Tlr5	1.01
+Tlr6	25.145
+Tlr7	18.535
+Tlr8	48.915
+Tlr9	31.03
+Tmed1	117.055
+Tmem173	47.115
+Tnf	40.24
+Tnfaip3	226.71
+Tnfrsf10b	143.26
+Tnfrsf11a	66.335
+Tnfrsf11b	20.425
+Tnfrsf12a	2549.325
+Tnfrsf13b	14.01
+Tnfrsf13c	4.895
+Tnfrsf14	39.72
+Tnfrsf17	5.82
+Tnfrsf18	3.335
+Tnfrsf1a	632.915
+Tnfrsf1b	174.8
+Tnfrsf4	1.33
+Tnfrsf8	1.01
+Tnfrsf9	22.565
+Tnfsf10	9.99
+Tnfsf11	4.895
+Tnfsf12	54.605
+Tnfsf13	1.01
+Tnfsf13b	1.01
+Tnfsf14	29.15
+Tnfsf15	12.89
+Tnfsf18	10.405
+Tnfsf4	1.01
+Tnfsf8	1.01
+Tollip	321.965
+Tpsab1	4.88
+Traf2	264.73
+Traf3	141.83
+Traf6	128.24
+Trem1	17.44
+Trem2	53.04
+Trp53	310.02
+Twist1	49.06
+Txk	1.01
+Txnip	774.83
+Tyk2	50.745
+Ubc	4511.63
+Ulbp1	59.835
+Usp18	20.41
+Usp9y	1.01
+Vcam1	394.785
+Vegfa	1342.36
+Vegfc	186.6
+Vhl	77.435
+Vim	5466.4
+Vwf	202.695
+Xaf1	92.925
+Xbp1	1707.81
+Xcl1	1.835
+Xcr1	4.865
+Ythdf2	241.28
+Yy1	1107.45
+Zap70	3.86
+Zbp1	68.2
+Zfp13	25.34
+Abcf1	270.31
+Alas1	124.1
+Edc3	69.22
+Eef1g	4208.515
+Eif2b4	118.945
+G6pdx	293.035
+Gusb	612.57
+Hdac3	513.85
+Hprt	1577.445
+Nubp1	183.555
+Oaz1	1832.425
+Polr1b	77.27
+Polr2a	596.435
+Ppia	8809.205
+Rpl19	15048.55
+Sap130	175.325
+Sdha	310.615
+Sf3a3	188.935
+Tbp	223.33
+Tubb5	1545.095
+!sample_table_end

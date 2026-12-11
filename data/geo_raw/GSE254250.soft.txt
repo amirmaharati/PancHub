@@ -1,0 +1,640 @@
+^SERIES = GSE254250
+!Series_title = Transcriptome-based identification of tumor-reactive and bystander CD8+ T cell receptor clonotypes in human pancreatic cancer
+!Series_geo_accession = GSE254250
+!Series_status = Public on Jan 26 2024
+!Series_submission_date = Jan 25 2024
+!Series_last_update_date = Jan 26 2024
+!Series_pubmed_id = 37967201
+!Series_web_link = https://www.science.org/doi/10.1126/scitranslmed.adh9562
+!Series_summary = Pancreatic ductal adenocarcinoma (PDAC) is generally refractory to immune checkpoint blockade, although patients with genetically unstable tumors can show modest therapeutic benefit. We previously demonstrated the presence of tumor-reactive CD8+ T cells in PDAC samples. Here, we charted the tumor-infiltrating T cell repertoire in PDAC by combining single-cell transcriptomics with functional testing of T cell receptors (TCRs) for reactivity against autologous tumor cells. On the basis of a comprehensive dataset including 93 tumor-reactive and 65 bystander TCR clonotypes, we delineated a gene signature that effectively distinguishes between these T cell subsets in PDAC, as well as in other tumor indications. This revealed a high frequency of tumor-reactive TCR clonotypes in three genetically unstable samples. In contrast, the T cell repertoire in six genetically stable PDAC tumors was largely dominated by bystander T cells. Nevertheless, multiple tumor-reactive TCRs were successfully identified in each of these samples, thereby providing a perspective for personalized immunotherapy in this treatment-resistant indication.
+!Series_overall_design = Single-cell RNA-sequencing of fluorescence-activated cell sorting–purified CD45+CD3+ T cell fractions isolated from enzymatically dissociated tissue samples of nine primary resected pancreatic ductal adenocarcinoma tumor
+!Series_type = Expression profiling by high throughput sequencing
+!Series_contributor = Zibo,,Meng
+!Series_contributor = Aaron,R,Ehrenfried
+!Series_contributor = Chin,L,Tan
+!Series_contributor = Laura,K,Steffens
+!Series_contributor = Hannes,,Kehm
+!Series_contributor = Stefan,,Zens
+!Series_contributor = Claudia,,Lauenstein
+!Series_contributor = Oliver,,Strobel
+!Series_contributor = Michael,,Volkmar
+!Series_contributor = Isabel,,Poschke
+!Series_contributor = Rienk,,Offringa
+!Series_sample_id = GSM8036581
+!Series_sample_id = GSM8036589
+!Series_sample_id = GSM8036595
+!Series_sample_id = GSM8036602
+!Series_sample_id = GSM8036609
+!Series_sample_id = GSM8036615
+!Series_sample_id = GSM8036623
+!Series_sample_id = GSM8036629
+!Series_sample_id = GSM8036630
+!Series_sample_id = GSM8036631
+!Series_sample_id = GSM8036632
+!Series_sample_id = GSM8036633
+!Series_sample_id = GSM8036634
+!Series_sample_id = GSM8036635
+!Series_sample_id = GSM8036636
+!Series_contact_name = Zibo,,Meng
+!Series_contact_institute = DKFZ
+!Series_contact_country = Germany
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254250/suppl/GSE254250_249_GEX_filtered_feature_bc_matrix.h5
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254250/suppl/GSE254250_262_GEX_filtered_feature_bc_matrix.h5
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254250/suppl/GSE254250_282_GEX_filtered_feature_bc_matrix.h5
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254250/suppl/GSE254250_309_GEX_filtered_feature_bc_matrix.h5
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254250/suppl/GSE254250_418_GEX_filtered_feature_bc_matrix.h5
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254250/suppl/GSE254250_432_GEX_filtered_feature_bc_matrix.h5
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254250/suppl/GSE254250_PDAC_9sample_CD8_RNA_expression_matrix.csv.gz
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254250/suppl/GSE254250_PDAC_9sample_CD8_RNA_metadata_matrix.csv.gz
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE254nnn/GSE254250/suppl/GSE254250_Pool_GEX_filtered_feature_bc_matrix.h5
+!Series_gp_id = PRJNA914983
+!Series_platform_id = GPL24676
+!Series_platform_organism = Homo sapiens
+!Series_platform_taxid = 9606
+!Series_sample_organism = Homo sapiens
+!Series_sample_taxid = 9606
+^SAMPLE = GSM8036581
+!Sample_title = 249_GEX
+!Sample_geo_accession = GSM8036581
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #249
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #249
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #249
+!Sample_characteristics_ch1 = cell type: T cells from #249
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 249_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364482
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836682
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836683
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836694
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836705
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836716
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836727
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836738
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836749
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836755
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836756
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836684
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836685
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036589
+!Sample_title = 249_VDJ
+!Sample_geo_accession = GSM8036589
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #249
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #249
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #249
+!Sample_characteristics_ch1 = cell type: T cells from #249
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 249_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364482
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836686
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836687
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836688
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836689
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036595
+!Sample_title = 262_GEX
+!Sample_geo_accession = GSM8036595
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #262
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #262
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #262
+!Sample_characteristics_ch1 = cell type: T cells from #262
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 262_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364483
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836690
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836691
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836692
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836693
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836695
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836696
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836697
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836698
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836699
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836700
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836701
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836702
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036602
+!Sample_title = 262_VDJ
+!Sample_geo_accession = GSM8036602
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #262
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #262
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #262
+!Sample_characteristics_ch1 = cell type: T cells from #262
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 262_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364483
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836703
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836704
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836706
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836707
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036609
+!Sample_title = 282_GEX
+!Sample_geo_accession = GSM8036609
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #282
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #282
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #282
+!Sample_characteristics_ch1 = cell type: T cells from #282
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 282_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364484
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836708
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836709
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836710
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836711
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036615
+!Sample_title = 282_VDJ
+!Sample_geo_accession = GSM8036615
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #282
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #282
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #282
+!Sample_characteristics_ch1 = cell type: T cells from #282
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 282_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364484
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836712
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836713
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836714
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836715
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036623
+!Sample_title = 309_GEX
+!Sample_geo_accession = GSM8036623
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #309
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #309
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #309
+!Sample_characteristics_ch1 = cell type: T cells from #309
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 309_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364486
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836754
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036629
+!Sample_title = 418_GEX
+!Sample_geo_accession = GSM8036629
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #418
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #418
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #418
+!Sample_characteristics_ch1 = cell type: T cells from #418
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 418_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364487
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836717
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836718
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836719
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836720
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836721
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836722
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836723
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836724
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836725
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836726
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836728
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836729
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036630
+!Sample_title = 418_VDJ
+!Sample_geo_accession = GSM8036630
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #418
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #418
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #418
+!Sample_characteristics_ch1 = cell type: T cells from #418
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 418_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364487
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836730
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836731
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836732
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836733
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036631
+!Sample_title = 432_GEX
+!Sample_geo_accession = GSM8036631
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #432
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #432
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #432
+!Sample_characteristics_ch1 = cell type: T cells from #432
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 432_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364488
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836734
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836735
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036632
+!Sample_title = 432_HASH
+!Sample_geo_accession = GSM8036632
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #432
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #432
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #432
+!Sample_characteristics_ch1 = cell type: T cells from #432
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 432_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364488
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836736
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836737
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036633
+!Sample_title = 432_VDJ
+!Sample_geo_accession = GSM8036633
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #432
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #432
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #432
+!Sample_characteristics_ch1 = cell type: T cells from #432
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = 432_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364488
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836739
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836740
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036634
+!Sample_title = Pool#301/#413/#416_GEX
+!Sample_geo_accession = GSM8036634
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #301/#413/#416
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #301/#413/#416
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #301/#413/#416
+!Sample_characteristics_ch1 = cell type: T cells from #301/#413/#416
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = Pool_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364485
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836741
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836742
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836743
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836744
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036635
+!Sample_title = Pool#301/#413/#416_HASH
+!Sample_geo_accession = GSM8036635
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #301/#413/#416
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #301/#413/#416
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #301/#413/#416
+!Sample_characteristics_ch1 = cell type: T cells from #301/#413/#416
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = Pool_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364485
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836745
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836746
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836747
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836748
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0
+^SAMPLE = GSM8036636
+!Sample_title = Pool#301/#413/#416_VDJ
+!Sample_geo_accession = GSM8036636
+!Sample_status = Public on Jan 26 2024
+!Sample_submission_date = Jan 25 2024
+!Sample_last_update_date = Jan 26 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Pancreatic cancer tissue from #301/#413/#416
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: Pancreatic cancer tissue from #301/#413/#416
+!Sample_characteristics_ch1 = cell line: Tumor-infiltrating T cells from from #301/#413/#416
+!Sample_characteristics_ch1 = cell type: T cells from #301/#413/#416
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Tumors were dissociated into single-cell suspensions using the human tumor dissociation kit (Miltenyi Biotec) following the manufacturer's instructions. After filtering through a 70µm strainer, the cell suspension was collected. Generation of xenografts, tumor cell lines, and tumor-infiltrating lymphocyte (TIL) lines were performed as described previously (12, 13). As preparation for single-cell sequencing, cell suspensions were labeled with a dead cell marker (DCM-Aqua, 1:40 dilution, Thermo Fisher) and the following fluorescent-labeled antibodies: CD3-BV711 (clone: OKT3, 1:40 dilution, BioLegend), CD45-BV421 (clone: HI30), CD4-APC-Fire (1:40 dilution, clone SK3, BioLegend), CD8-PerCP Cy5.5 (clone: RPA-T8), PD-1-PE (1:8 dilution, clone: EH12.2H7, BioLegend). Cells were harvested and washed twice with cold phosphate-buffered saline (PBS) before a 10-minute incubation with Aqua Dead cell marker at 4°C. Cells, once stained with Aqua, were washed twice using a flow cytometry (FACS) staining buffer and subsequently underwent extracellular staining. Antibodies were mixed and diluted in FACS buffer as specified, and cells were incubated for 25 minutes at 4°C. After washing twice using FACS buffer, the DCM-CD45+CD3+ T cell population was sorted immediately using BD FACS Aria Fusion Cell Sorter
+!Sample_extract_protocol_ch1 = Library was performed according to the manufacturer’s instructions ( Single Cell 5’ Library Kit  protocol, 10x Genomics).
+!Sample_description = 10x Genomics
+!Sample_description = Pool_GEX_filtered_feature_bc_matrix.h5
+!Sample_data_processing = The demultiplexing, barcoded processing, gene counting and aggregation were made using the Cell Ranger software v5.0.0 (https://support.10xgenomics.com/single-cell-gene-expression/software/pipelines/latest/what-is-cell-ranger)
+!Sample_data_processing = Assembly: GRCh38
+!Sample_data_processing = Supplementary files format and content: Hierarchical data format files(h5)
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Zibo,,Meng
+!Sample_contact_institute = DKFZ
+!Sample_contact_country = Germany
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN32364485
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836750
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836751
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836752
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX18836753
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE254250
+!Sample_data_row_count = 0

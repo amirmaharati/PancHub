@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use PancHub, please cite it as below."
+title: "PancHub: a searchable catalog of single-cell, spatial and chromatin datasets for pancreatic cancer"
+type: dataset
+authors:
+  - family-names: Maharati
+    given-names: Amir
+version: "2026.12"
+date-released: 2026-12-11
+url: "https://amirmaharati.github.io/PancHub/"
+repository-code: "https://github.com/amirmaharati/PancHub"
+license: [MIT, CC-BY-4.0]
+keywords:
+  - pancreatic cancer
+  - PDAC
+  - single-cell RNA-seq
+  - spatial transcriptomics
+  - ATAC-seq
+  - data catalog

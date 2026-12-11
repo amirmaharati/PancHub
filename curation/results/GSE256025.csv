@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE256025,ALL,tissue_group,Primary PDAC,,In mice orthotopically grafted with KPC cells,GEO series overall design,GEO series,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE256025,Rule B: orthotopic KPC grafts,high,GEO series and sample records (data/geo_raw),Claude,2026-12-07,ChatGPT,2026-12-11,[A6 pass]

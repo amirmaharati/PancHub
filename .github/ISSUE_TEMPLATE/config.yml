@@ -1,0 +1,5 @@
+blank_issues_enabled: true
+contact_links:
+  - name: Open PancHub
+    url: https://github.com/amirmaharati/PancHub#readme
+    about: Search the catalog before you submit, to check the dataset is not listed yet.

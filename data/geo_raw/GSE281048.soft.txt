@@ -1,0 +1,336 @@
+^SERIES = GSE281048
+!Series_title = Systematic reconstruction of molecular pathway signatures using scalable single-cell perturbation screens
+!Series_geo_accession = GSE281048
+!Series_status = Public on Nov 04 2024
+!Series_submission_date = Nov 04 2024
+!Series_last_update_date = Feb 27 2025
+!Series_pubmed_id = 40011560
+!Series_web_link = https://doi.org/10.1038/s41556-025-01622-z
+!Series_summary = Recent advancements in functional genomics have provided an unprecedented ability to measure diverse molecular modalities, but learning causal regulatory relationships from observational data remains challenging. Here, we leverage pooled genetic screens and single cell sequencing (i.e. Perturb-seq) to systematically identify the targets of signaling regulators in diverse biological contexts. We demonstrate how Perturb-seq is compatible with recent and commercially available advances in combinatorial indexing and next-generation sequencing, and perform more than 1,500 perturbations split across six cell lines and five biological signaling contexts. We introduce an improved computational framework (Mixscale) to address cellular variation in perturbation efficiency, alongside optimized statistical methods to learn differentially expressed gene lists and conserved molecular signatures. Finally, we demonstrate how our Perturb-seq derived gene lists can be used to precisely infer changes in signaling pathway activation for in-vivo and in-situ samples. Our work enhances our understanding of signaling regulators and their targets, and lays a computational framework towards the data-driven inference of an ‘atlas’ of perturbation signatures.
+!Series_overall_design = We performed Perturb-seq experiments in six different cancer cell lines from different tissues of origin: A549 (lung), MCF7 (breast), HT29 (colon), HAP1 (bone marrow), BxPC3 (pancreas), and K562 (bone marrow). To facilitate multiplexed gene knockdown screens, we modified each of these lines to express a CRISPR interference (CRISPRi) dCas9-KRAB-MeCP2 cassette. We exposed each cell line to five distinct stimuli representing well-established pathway regulators: interferon-beta (IFNB), interferon-gamma (IFNG), transforming growth factor beta (TGFB), tumor necrosis factor-alpha (TNFA), and insulin (INS). For each pathway, we selected 44 to 61 genes based on a literature review of known regulators. For each gene, we selected three independent single guide RNAs (sgRNA) from the Dolcetto genome-wide CRISPRi library, as well as 14 non-targeting (NT) controls. For each pathway, we separately infected all six cell lines with the pathway-specific sgRNA library, and then stimulated infected cells with the corresponding cytokine for 24 hours to activate signaling.
+!Series_type = Expression profiling by high throughput sequencing
+!Series_contributor = Rahul,,Satija
+!Series_contributor = Longda,,Jiang
+!Series_contributor = Carol,,Dalgarno
+!Series_contributor = Efthymia,,Papalexi
+!Series_contributor = Isabella,,Mascio
+!Series_contributor = Hans-Hermann,,Wessels
+!Series_contributor = Huiyoung,,Yun
+!Series_contributor = Nika,,Iremadze
+!Series_contributor = Gila,,Lithwick-Yanai
+!Series_contributor = Doron,,Lipson
+!Series_sample_id = GSM8609800
+!Series_sample_id = GSM8609801
+!Series_sample_id = GSM8609802
+!Series_sample_id = GSM8609803
+!Series_contact_name = Rahul,,Satija
+!Series_contact_institute = New York Genome Center
+!Series_contact_country = USA
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281048/suppl/GSE281048_Seurat_object_IFNB_Perturb_seq.rds.gz
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281048/suppl/GSE281048_Seurat_object_IFNG_Perturb_seq.rds.gz
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281048/suppl/GSE281048_Seurat_object_INS_Perturb_seq.rds.gz
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281048/suppl/GSE281048_Seurat_object_TGFB_Perturb_seq.rds.gz
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE281nnn/GSE281048/suppl/GSE281048_Seurat_object_TNFA_Perturb_seq.rds.gz
+!Series_gp_id = PRJNA1177590
+!Series_platform_id = GPL24676
+!Series_platform_id = GPL34762
+!Series_platform_organism = Homo sapiens
+!Series_platform_taxid = 9606
+!Series_sample_organism = Homo sapiens
+!Series_sample_taxid = 9606
+^SAMPLE = GSM8609800
+!Sample_title = IFNG, TNFA, TGFB, replicate1
+!Sample_geo_accession = GSM8609800
+!Sample_status = Public on Nov 04 2024
+!Sample_submission_date = Nov 04 2024
+!Sample_last_update_date = Nov 04 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = cell line
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: cell line
+!Sample_characteristics_ch1 = cell line: A549, MCF7, HT29, HAP1, BxPC3, and K562
+!Sample_characteristics_ch1 = cell type: lung adenocarcinoma epithelial cells, breast adenocarcinoma cells, colorectal adenocarcinoma cells, cell line derived from the chronic myelogenous leukemia, pancreatic adenocarcinoma cells, and chronic myelogenous leukemia cells
+!Sample_characteristics_ch1 = genotype: Non-targeted and knocked down
+!Sample_characteristics_ch1 = treatment: interferon-beta (IFNB), interferon-gamma (IFNG), transforming growth factor beta (TGFB), tumor necrosis factor-alpha (TNFA), or insulin (INS)
+!Sample_treatment_protocol_ch1 = All six CRISPRi cell lines were transduced at a low MOI (0.05 – 0.1) with lentivirus for a pathway-specific guide pool. After three to five days of selection for guide positive cells with 1 μg/mL puromycin (Thermo Scientific A1113803) and seven to ten days of expansion, cells were stimulated for 24 hours with the corresponding cytokine to induce signaling: IFNβ (PBL Assay Science 11415-1,   ), IFNγ (R&D Systems285-IF-100,),TGFβ(ThermoScientificPHG9204,,TNFα(R&D Systems 210-TA-005,   ), or insulin (INS) (Sigma-Aldrich 91077C-250MG,   ).
+!Sample_growth_protocol_ch1 = All cell lines were monoclonal dCas9-KRAB-MeCP2 cell lines. A549 cells were grown in DMEM with high glucose with L-glutamine and sodium pyruvate (Cytiva SH30243.01), BXPC3 cells were grown in RPMI 1640 (Caisson Labs RPL03), HAP1 and K562 cells were grown in IMDM with GlutaMAXTM Supplement (Thermo Scientific 31980030), HT29 cells were grown in McCoy’s 5A (Caisson Labs MCL02), and MCF7 cells were grown in EMEM (Sigma-Aldrich M4655). All media was supplemented with 10% fetal bovine serum (Corning 35-010-CV) and all cell lines were maintained at 37°C with 5% CO2.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Samples were then fixed using the Parse Biosciences Cell Fixation kit (ECF100) and stored at -80°C. After fixation, we split cells into two, creating a total of 60 samples that encompass two scRNA-seq replicates. Fixed samples were thawed and single-cell RNA-seq with CRISPR guide capture was performed using the Parse Biosciences EvercodeTM Whole Transcriptome v1 (ECW01030) or Whole Transcriptome Mega v1 (ECW01050) kit with minor modifications to the Parse protocol.
+!Sample_extract_protocol_ch1 = Polyadenylated sgRNAs were reverse transcribed and barcoded using the existing primers in the commercial kit, enriched during cDNA amplification using a guide additive primer, and amplified for sequencing using a two-step guide-specific library preparation protocol (described in Jiang and Dalgarno et al., bioRxiv 2024). We optimized the guide capture conditions through guide additive cDNA amplification primer design, modifying the PCR annealing temperature to perform all cycles at 65°C, optimizing the guide additive primer concentration, and increasing the SPRI cleanup ratio from 0.8X to 1X to preserve shorter random hexamer reverse transcription derived guides.
+!Sample_description = Fixed samples were thawed and single-cell RNA-seq with CRISPR guide capture was performed using the Parse Biosciences EvercodeTM Whole Transcriptome Mega v1 kit. Each sample is divided into 16 libraries.
+!Sample_data_processing = We processed Perturb-seq gene expression sequence data using the Parse Split-pipe pipeline (version 0.9.6). The pipeline performs barcode correction, read alignment, transcriptomic quantification, and cell filtering. Sequencing reads from the mRNA library were aligned to the human reference genome GRCh38.p12 (Ensembl release 93).
+!Sample_data_processing = Read count matrices from the Split-pipe were loaded into R (v4.2.2) and converted into a Seurat object by Seurat R-package (v5.0.1). We performed standard log-normalization (NormalizeData), variable gene identification (FindVariableFeatures) and principal component analysis (RunPCA) on the quantified gene expression data (RNA assay). A customized sgRNA calling pipeline was used to call the sgRNA identity of each cell.
+!Sample_data_processing = Assembly: GRCh38.p12
+!Sample_data_processing = Supplementary files format and content: RDS files of Seurat object, which contains the raw count of expression and the essential meta data of each cell
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Rahul,,Satija
+!Sample_contact_institute = New York Genome Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN44443603
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494016
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494017
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494048
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494059
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494094
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494105
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494116
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494127
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494138
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494149
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494018
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494029
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494064
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494075
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494086
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494043
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494044
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494045
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494046
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494047
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494049
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494050
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494051
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494052
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494053
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494054
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494055
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494056
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494057
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494058
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494060
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494061
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE281048
+!Sample_data_row_count = 0
+^SAMPLE = GSM8609801
+!Sample_title = IFNB, Insulin, replicate1
+!Sample_geo_accession = GSM8609801
+!Sample_status = Public on Nov 04 2024
+!Sample_submission_date = Nov 04 2024
+!Sample_last_update_date = Nov 04 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = cell line
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: cell line
+!Sample_characteristics_ch1 = cell line: A549, MCF7, HT29, HAP1, BxPC3, and K562
+!Sample_characteristics_ch1 = cell type: lung adenocarcinoma epithelial cells, breast adenocarcinoma cells, colorectal adenocarcinoma cells, cell line derived from the chronic myelogenous leukemia, pancreatic adenocarcinoma cells, and chronic myelogenous leukemia cells
+!Sample_characteristics_ch1 = genotype: Non-targeted and knocked down
+!Sample_characteristics_ch1 = treatment: interferon-beta (IFNB), interferon-gamma (IFNG), transforming growth factor beta (TGFB), tumor necrosis factor-alpha (TNFA), or insulin (INS)
+!Sample_treatment_protocol_ch1 = All six CRISPRi cell lines were transduced at a low MOI (0.05 – 0.1) with lentivirus for a pathway-specific guide pool. After three to five days of selection for guide positive cells with 1 μg/mL puromycin (Thermo Scientific A1113803) and seven to ten days of expansion, cells were stimulated for 24 hours with the corresponding cytokine to induce signaling: IFNβ (PBL Assay Science 11415-1,   ), IFNγ (R&D Systems285-IF-100,),TGFβ(ThermoScientificPHG9204,,TNFα(R&D Systems 210-TA-005,   ), or insulin (INS) (Sigma-Aldrich 91077C-250MG,   ).
+!Sample_growth_protocol_ch1 = All cell lines were monoclonal dCas9-KRAB-MeCP2 cell lines. A549 cells were grown in DMEM with high glucose with L-glutamine and sodium pyruvate (Cytiva SH30243.01), BXPC3 cells were grown in RPMI 1640 (Caisson Labs RPL03), HAP1 and K562 cells were grown in IMDM with GlutaMAXTM Supplement (Thermo Scientific 31980030), HT29 cells were grown in McCoy’s 5A (Caisson Labs MCL02), and MCF7 cells were grown in EMEM (Sigma-Aldrich M4655). All media was supplemented with 10% fetal bovine serum (Corning 35-010-CV) and all cell lines were maintained at 37°C with 5% CO2.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Samples were then fixed using the Parse Biosciences Cell Fixation kit (ECF100) and stored at -80°C. After fixation, we split cells into two, creating a total of 60 samples that encompass two scRNA-seq replicates. Fixed samples were thawed and single-cell RNA-seq with CRISPR guide capture was performed using the Parse Biosciences EvercodeTM Whole Transcriptome v1 (ECW01030) or Whole Transcriptome Mega v1 (ECW01050) kit with minor modifications to the Parse protocol.
+!Sample_extract_protocol_ch1 = Polyadenylated sgRNAs were reverse transcribed and barcoded using the existing primers in the commercial kit, enriched during cDNA amplification using a guide additive primer, and amplified for sequencing using a two-step guide-specific library preparation protocol (described in Jiang and Dalgarno et al., bioRxiv 2024). We optimized the guide capture conditions through guide additive cDNA amplification primer design, modifying the PCR annealing temperature to perform all cycles at 65°C, optimizing the guide additive primer concentration, and increasing the SPRI cleanup ratio from 0.8X to 1X to preserve shorter random hexamer reverse transcription derived guides.
+!Sample_description = Fixed samples were thawed and single-cell RNA-seq with CRISPR guide capture was performed using the Parse Biosciences EvercodeTM Whole Transcriptome Mega v1 kit. Each sample is divided into 16 libraries.
+!Sample_data_processing = We processed Perturb-seq gene expression sequence data using the Parse Split-pipe pipeline (version 0.9.6). The pipeline performs barcode correction, read alignment, transcriptomic quantification, and cell filtering. Sequencing reads from the mRNA library were aligned to the human reference genome GRCh38.p12 (Ensembl release 93).
+!Sample_data_processing = Read count matrices from the Split-pipe were loaded into R (v4.2.2) and converted into a Seurat object by Seurat R-package (v5.0.1). We performed standard log-normalization (NormalizeData), variable gene identification (FindVariableFeatures) and principal component analysis (RunPCA) on the quantified gene expression data (RNA assay). A customized sgRNA calling pipeline was used to call the sgRNA identity of each cell.
+!Sample_data_processing = Assembly: GRCh38.p12
+!Sample_data_processing = Supplementary files format and content: RDS files of Seurat object, which contains the raw count of expression and the essential meta data of each cell
+!Sample_platform_id = GPL24676
+!Sample_contact_name = Rahul,,Satija
+!Sample_contact_institute = New York Genome Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN44443604
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494062
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494063
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494088
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494089
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494090
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494091
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494092
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494093
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494095
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494096
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494097
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494098
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494099
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494100
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494101
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494102
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494103
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494104
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494106
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494107
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494108
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494109
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494110
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494111
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494112
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494113
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494114
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494115
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494117
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494118
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494119
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494120
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494073
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494074
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494076
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494077
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494078
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494079
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494080
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494081
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494082
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494083
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494084
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494085
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494087
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494040
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494041
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494042
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE281048
+!Sample_data_row_count = 0
+^SAMPLE = GSM8609802
+!Sample_title = IFNG, TNFA, TGFB, replicate2
+!Sample_geo_accession = GSM8609802
+!Sample_status = Public on Nov 04 2024
+!Sample_submission_date = Nov 04 2024
+!Sample_last_update_date = Nov 04 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = cell line
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: cell line
+!Sample_characteristics_ch1 = cell line: A549, MCF7, HT29, HAP1, BxPC3, and K562
+!Sample_characteristics_ch1 = cell type: lung adenocarcinoma epithelial cells, breast adenocarcinoma cells, colorectal adenocarcinoma cells, cell line derived from the chronic myelogenous leukemia, pancreatic adenocarcinoma cells, and chronic myelogenous leukemia cells
+!Sample_characteristics_ch1 = genotype: Non-targeted and knocked down
+!Sample_characteristics_ch1 = treatment: interferon-beta (IFNB), interferon-gamma (IFNG), transforming growth factor beta (TGFB), tumor necrosis factor-alpha (TNFA), or insulin (INS)
+!Sample_treatment_protocol_ch1 = All six CRISPRi cell lines were transduced at a low MOI (0.05 – 0.1) with lentivirus for a pathway-specific guide pool. After three to five days of selection for guide positive cells with 1 μg/mL puromycin (Thermo Scientific A1113803) and seven to ten days of expansion, cells were stimulated for 24 hours with the corresponding cytokine to induce signaling: IFNβ (PBL Assay Science 11415-1,   ), IFNγ (R&D Systems285-IF-100,),TGFβ(ThermoScientificPHG9204,,TNFα(R&D Systems 210-TA-005,   ), or insulin (INS) (Sigma-Aldrich 91077C-250MG,   ).
+!Sample_growth_protocol_ch1 = All cell lines were monoclonal dCas9-KRAB-MeCP2 cell lines. A549 cells were grown in DMEM with high glucose with L-glutamine and sodium pyruvate (Cytiva SH30243.01), BXPC3 cells were grown in RPMI 1640 (Caisson Labs RPL03), HAP1 and K562 cells were grown in IMDM with GlutaMAXTM Supplement (Thermo Scientific 31980030), HT29 cells were grown in McCoy’s 5A (Caisson Labs MCL02), and MCF7 cells were grown in EMEM (Sigma-Aldrich M4655). All media was supplemented with 10% fetal bovine serum (Corning 35-010-CV) and all cell lines were maintained at 37°C with 5% CO2.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Samples were then fixed using the Parse Biosciences Cell Fixation kit (ECF100) and stored at -80°C. After fixation, we split cells into two, creating a total of 60 samples that encompass two scRNA-seq replicates. Fixed samples were thawed and single-cell RNA-seq with CRISPR guide capture was performed using the Parse Biosciences EvercodeTM Whole Transcriptome v1 (ECW01030) or Whole Transcriptome Mega v1 (ECW01050) kit with minor modifications to the Parse protocol.
+!Sample_extract_protocol_ch1 = Polyadenylated sgRNAs were reverse transcribed and barcoded using the existing primers in the commercial kit, enriched during cDNA amplification using a guide additive primer, and amplified for sequencing using a two-step guide-specific library preparation protocol (described in Jiang and Dalgarno et al., bioRxiv 2024). We optimized the guide capture conditions through guide additive cDNA amplification primer design, modifying the PCR annealing temperature to perform all cycles at 65°C, optimizing the guide additive primer concentration, and increasing the SPRI cleanup ratio from 0.8X to 1X to preserve shorter random hexamer reverse transcription derived guides.
+!Sample_description = Fixed samples were thawed and single-cell RNA-seq with CRISPR guide capture was performed using the Parse Biosciences EvercodeTM Whole Transcriptome Mega v1 kit. Each sample is divided into 16 libraries.
+!Sample_data_processing = We processed Perturb-seq gene expression sequence data using the Parse Split-pipe pipeline (version 0.9.6). The pipeline performs barcode correction, read alignment, transcriptomic quantification, and cell filtering. Sequencing reads from the mRNA library were aligned to the human reference genome GRCh38.p12 (Ensembl release 93).
+!Sample_data_processing = Read count matrices from the Split-pipe were loaded into R (v4.2.2) and converted into a Seurat object by Seurat R-package (v5.0.1). We performed standard log-normalization (NormalizeData), variable gene identification (FindVariableFeatures) and principal component analysis (RunPCA) on the quantified gene expression data (RNA assay). A customized sgRNA calling pipeline was used to call the sgRNA identity of each cell.
+!Sample_data_processing = Assembly: GRCh38.p12
+!Sample_data_processing = Supplementary files format and content: RDS files of Seurat object, which contains the raw count of expression and the essential meta data of each cell
+!Sample_platform_id = GPL34762
+!Sample_contact_name = Rahul,,Satija
+!Sample_contact_institute = New York Genome Center
+!Sample_contact_country = USA
+!Sample_instrument_model = UG 100
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN44443605
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494121
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494122
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494123
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494124
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494125
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494126
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494128
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494129
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494130
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494131
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494132
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494133
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494134
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494135
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494136
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494137
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494139
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494140
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494141
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494142
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494143
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494144
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494145
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494146
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494147
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494148
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494150
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494151
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494152
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494153
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494154
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494155
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE281048
+!Sample_data_row_count = 0
+^SAMPLE = GSM8609803
+!Sample_title = IFNB, Insulin, replicate2
+!Sample_geo_accession = GSM8609803
+!Sample_status = Public on Nov 04 2024
+!Sample_submission_date = Nov 04 2024
+!Sample_last_update_date = Nov 04 2024
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = cell line
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = tissue: cell line
+!Sample_characteristics_ch1 = cell line: A549, MCF7, HT29, HAP1, BxPC3, and K562
+!Sample_characteristics_ch1 = cell type: lung adenocarcinoma epithelial cells, breast adenocarcinoma cells, colorectal adenocarcinoma cells, cell line derived from the chronic myelogenous leukemia, pancreatic adenocarcinoma cells, and chronic myelogenous leukemia cells
+!Sample_characteristics_ch1 = genotype: Non-targeted and knocked down
+!Sample_characteristics_ch1 = treatment: interferon-beta (IFNB), interferon-gamma (IFNG), transforming growth factor beta (TGFB), tumor necrosis factor-alpha (TNFA), or insulin (INS)
+!Sample_treatment_protocol_ch1 = All six CRISPRi cell lines were transduced at a low MOI (0.05 – 0.1) with lentivirus for a pathway-specific guide pool. After three to five days of selection for guide positive cells with 1 μg/mL puromycin (Thermo Scientific A1113803) and seven to ten days of expansion, cells were stimulated for 24 hours with the corresponding cytokine to induce signaling: IFNβ (PBL Assay Science 11415-1,   ), IFNγ (R&D Systems285-IF-100,),TGFβ(ThermoScientificPHG9204,,TNFα(R&D Systems 210-TA-005,   ), or insulin (INS) (Sigma-Aldrich 91077C-250MG,   ).
+!Sample_growth_protocol_ch1 = All cell lines were monoclonal dCas9-KRAB-MeCP2 cell lines. A549 cells were grown in DMEM with high glucose with L-glutamine and sodium pyruvate (Cytiva SH30243.01), BXPC3 cells were grown in RPMI 1640 (Caisson Labs RPL03), HAP1 and K562 cells were grown in IMDM with GlutaMAXTM Supplement (Thermo Scientific 31980030), HT29 cells were grown in McCoy’s 5A (Caisson Labs MCL02), and MCF7 cells were grown in EMEM (Sigma-Aldrich M4655). All media was supplemented with 10% fetal bovine serum (Corning 35-010-CV) and all cell lines were maintained at 37°C with 5% CO2.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Samples were then fixed using the Parse Biosciences Cell Fixation kit (ECF100) and stored at -80°C. After fixation, we split cells into two, creating a total of 60 samples that encompass two scRNA-seq replicates. Fixed samples were thawed and single-cell RNA-seq with CRISPR guide capture was performed using the Parse Biosciences EvercodeTM Whole Transcriptome v1 (ECW01030) or Whole Transcriptome Mega v1 (ECW01050) kit with minor modifications to the Parse protocol.
+!Sample_extract_protocol_ch1 = Polyadenylated sgRNAs were reverse transcribed and barcoded using the existing primers in the commercial kit, enriched during cDNA amplification using a guide additive primer, and amplified for sequencing using a two-step guide-specific library preparation protocol (described in Jiang and Dalgarno et al., bioRxiv 2024). We optimized the guide capture conditions through guide additive cDNA amplification primer design, modifying the PCR annealing temperature to perform all cycles at 65°C, optimizing the guide additive primer concentration, and increasing the SPRI cleanup ratio from 0.8X to 1X to preserve shorter random hexamer reverse transcription derived guides.
+!Sample_description = Fixed samples were thawed and single-cell RNA-seq with CRISPR guide capture was performed using the Parse Biosciences EvercodeTM Whole Transcriptome Mega v1 kit. Each sample is divided into 16 libraries.
+!Sample_data_processing = We processed Perturb-seq gene expression sequence data using the Parse Split-pipe pipeline (version 0.9.6). The pipeline performs barcode correction, read alignment, transcriptomic quantification, and cell filtering. Sequencing reads from the mRNA library were aligned to the human reference genome GRCh38.p12 (Ensembl release 93).
+!Sample_data_processing = Read count matrices from the Split-pipe were loaded into R (v4.2.2) and converted into a Seurat object by Seurat R-package (v5.0.1). We performed standard log-normalization (NormalizeData), variable gene identification (FindVariableFeatures) and principal component analysis (RunPCA) on the quantified gene expression data (RNA assay). A customized sgRNA calling pipeline was used to call the sgRNA identity of each cell.
+!Sample_data_processing = Assembly: GRCh38.p12
+!Sample_data_processing = Supplementary files format and content: RDS files of Seurat object, which contains the raw count of expression and the essential meta data of each cell
+!Sample_platform_id = GPL34762
+!Sample_contact_name = Rahul,,Satija
+!Sample_contact_institute = New York Genome Center
+!Sample_contact_country = USA
+!Sample_instrument_model = UG 100
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic single cell
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN44443606
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494156
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494157
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494158
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494159
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494019
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494020
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494021
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494022
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494023
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494024
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494025
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494026
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494027
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494028
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494030
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494031
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494032
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494033
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494034
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494035
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494036
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494037
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494038
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494039
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494065
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494066
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494067
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494068
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494069
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494070
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494071
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX26494072
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE281048
+!Sample_data_row_count = 0

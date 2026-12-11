@@ -1,0 +1,16 @@
+PancHub catalog data and curation
+Copyright (c) 2026 Amir Maharati and PancHub contributors
+
+The catalog data and curation in this repository (the data/ and curation/
+folders, and the dataset records embedded in index.html) are licensed under the
+Creative Commons Attribution 4.0 International License (CC BY 4.0).
+
+Full license text: https://creativecommons.org/licenses/by/4.0/legalcode
+
+You may share and adapt this material for any purpose, if you give appropriate
+credit, link to the license, and say if changes were made.
+
+The original repository records (for example the GEO records saved in
+data/geo_raw/) and the studies they describe belong to their repositories and
+authors. Their own terms apply to them. Please cite the original studies when
+you use their data.

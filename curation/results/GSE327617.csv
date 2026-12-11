@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE327617,ALL,tissue_group,Primary PDAC,,cells was injected into the pancreas,GEO series overall design,GEO series,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE327617,Rule B: both KPC model samples are tumors from cells injected into the pancreas.,high,GEO series overall design; GEO sample titles,ChatGPT,2026-12-11,Claude,2026-12-11,Claude check: overall design quote found in the saved series record.

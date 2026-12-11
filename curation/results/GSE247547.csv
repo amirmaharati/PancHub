@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE247547,ALL,tissue_group,Primary PDAC,,tissue: KPPC PDAC tumor,GEO sample characteristics,GEO sample,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE247547,Rule B: autochthonous KPPC tumours,high,GEO series and sample records (data/geo_raw),Claude,2026-12-07,ChatGPT,2026-12-11,[A6 pass]

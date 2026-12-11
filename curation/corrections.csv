@@ -1,0 +1,662 @@
+﻿series,samples,field,value,quote,source,by,date
+GSE99305,ALL,material,Primary cell culture,low passage patient-derived PDAC cells,GEO series or sample record,Claude,2026-12-03
+GSE173433,ALL,material,Primary cell culture,low passage patient-derived PDAC cells,GEO series or sample record,Claude,2026-12-03
+GSE149103,ALL,material,Cell line,"HPNE, PANC-1, and Capan-1 were obtained from America Type Culture Collection",GEO series or sample record,Claude,2026-12-03
+GSE160440,ALL,material,Cell line,Source name: HPNE,GEO series or sample record,Claude,2026-12-03
+GSE306853,ALL,material,Cell line,hTERT-immortalized cell lines of patient-derived pancreatic cancer associated fibroblasts,GEO series or sample record,Claude,2026-12-03
+GSE207607,ALL,material,Cell line,Transcriptome and chromatin state of cell lines,GEO series or sample record,Claude,2026-12-03
+GSE161018,ALL,material,Cell line,Source names: PATU 8902 and Detroit 562,GEO series or sample record,Claude,2026-12-03
+GSE97008,ALL,material,Cell line,low-passage pancreatic cancer cell lines; Source name: Pancreatic control cells (HPNE),GEO series or sample record,Claude,2026-12-03
+GSE174226,GSM5292369,material,Primary cell culture,Source name: Low passage cell culture from primary tumor,GEO series or sample record,Claude,2026-12-03
+GSE191203,GSM5741584,material,Cell line,model: 2D culture cell,GEO series or sample record,Claude,2026-12-03
+GSE220536,ALL,material,Primary cell culture,CAR T cells targeting GPC1 stimulated with T3M4 pancreatic cancer cells,GEO series or sample record,Claude,2026-12-03
+GSE223135,GSM6940163;GSM6940164,material,Primary cell culture,Source name: Pancreatic ductal adenocarcinoma tumorspheroids,GEO series or sample record,Claude,2026-12-03
+GSE275488,GSM8478417,material,Primary cell culture,immune cells were isolated from other cell types grown as 3D tumorspheroids,GEO series or sample record,Claude,2026-12-03
+GSE223858,ALL,material,Primary cell culture,Cancer associated fibroblasts isolated from two pancreatic cancer patients were cultured,GEO series or sample record,Claude,2026-12-03
+GSE114704,ALL,material,PDX / xenograft,Single cells were isolated from a Patient-Derived Xenograft model (Panc-265),GEO series or sample record,Claude,2026-12-03
+GSE292513,ALL,material,Mixed or pooled,Each sub-library contain a subset of cells from 5 different samples (organoid and tumor),GEO series or sample record,Claude,2026-12-03
+GSE254250,ALL,material,Patient specimen,T cell fractions isolated from enzymatically dissociated tissue samples of nine primary resected,GEO series overall design,Claude,2026-12-03
+GSE288067,ALL,material,Patient specimen,Fresh tumor specimens and adjacent mucosal specimens were resected intraoperatively,GEO sample extract protocol,Claude,2026-12-03
+GSE285264,ALL,material,Patient specimen,Fresh tumor specimens and adjacent mucosal specimens were resected intraoperatively,GEO sample extract protocol,Claude,2026-12-03
+GSE288067,ALL,assembly,To check,Assembly: mm10,GEO sample data processing; mouse assembly on a human sample,Claude,2026-12-03
+GSE285264,ALL,assembly,To check,Assembly: mm10;hsa,GEO sample data processing; mouse and human assembly on a human sample,Claude,2026-12-03
+GSE344730,ALL,material,Patient specimen,Four human tumor specimens were profiled using 10x Genomics Visium HD,GEO series overall design,Claude,2026-12-03
+GSE344730,GSM9983825;GSM9983826,tissue,Other organ or cancer,cell line: NSCLC brain metastasis,GEO sample characteristics,Claude,2026-12-03
+GSE274609,ALL,material,Mouse model,Every two tumors were then pooled together for library construction,GEO series overall design,Claude,2026-12-03
+GSE270300,ALL,material,PDX / xenograft,tissue: liver from HSPC-humanized mice,GEO sample characteristics,Claude,2026-12-03
+GSE309596,ALL,material,Mouse model,For the subcutaneous KPC1199 tumor models,GEO series overall design,Claude,2026-12-03
+GSE232696,ALL,material,Mouse model,Transcriptomic profiling on tumors from tumor bearing WT and,GEO series overall design,Claude,2026-12-03
+GSE269680,ALL,material,Mouse model,Pancreas tissue from mice treated with vehicle or MRTX1133 was collected,GEO series overall design,Claude,2026-12-03
+GSE128100,ALL,material,Cell line,Native chromatin from human pancreatic ductal adenocarcinoma cell lines,GEO series overall design,Claude,2026-12-03
+GSE276211,ALL,assay,Spatial transcriptomics,Fresh frozen tissue spatial transcritome sequencing,GEO sample description,Claude,2026-12-03
+GSE276212,ALL,assay,Spatial DNA-seq,ligation of two barcodes to both the genomic DNA fragments (gDNA) and cDNA,GEO series overall design,Claude,2026-12-03
+GSE276211,ALL,technology,Spatial-GT-seq,"we introduce Spatial-GT-seq, a spatial multi-omic technology",GEO series summary,Claude,2026-12-03
+GSE276211,title~(Brain|Cerebellum),tissue,Other organ or cancer,tissue: Mouse Brain,GEO sample characteristics,Claude,2026-12-03
+GSE276212,ALL,technology,Spatial-GT-seq,"we introduce Spatial-GT-seq, a spatial multi-omic technology",GEO series summary,Claude,2026-12-03
+GSE276212,title~(Brain|Cerebellum),tissue,Other organ or cancer,tissue: Mouse Brain,GEO sample characteristics,Claude,2026-12-03
+GSE303104,ALL,technology,10x Chromium,standard 10X Genomics 5′ GEX Single-Cell Library,GEO sample extract protocol,Claude,2026-12-03
+GSE303104,ALL,assembly,To check,aligned to the mouse Ensembl GRCh38.76 primary assembly,GEO sample data processing; GRCh38 is a human name,Claude,2026-12-03
+GSE303105,ALL,technology,10x Chromium,standard 10X Genomics 5′ GEX Single-Cell Library,GEO sample extract protocol,Claude,2026-12-03
+GSE303105,ALL,assembly,To check,aligned to the mouse Ensembl GRCh38.76 primary assembly,GEO sample data processing; GRCh38 is a human name,Claude,2026-12-03
+GSE197329,ALL,technology,10x Chromium,standard 10X Genomics 5′ GEX Single-Cell Library,GEO sample extract protocol,Claude,2026-12-03
+GSE197329,ALL,assembly,To check,aligned to the mouse Ensembl GRCh38.76 primary assembly,GEO sample data processing; GRCh38 is a human name,Claude,2026-12-03
+GSE224941,char~donor:,material,Primary cell culture,patient-derived tumor cells transduced with hPIB-eGFP or with eGFP,GEO series overall design,Claude,2026-12-03
+GSE160977,GSM4887177,material,PDX / xenograft,PDAC tumor was ortothopically injected into NRG mice,GEO sample record,Claude,2026-12-03
+GSE209599,title~^2D_3D_Cells,material,Cell line,PDAC cell lines cultured in different conditions,GEO sample record (tumor model),Claude,2026-12-04
+GSE248942,"title~^(ATAC_PDAC_cell|PDAC cell,)",material,Cell line,the mouse PDAC cell line treated with another set of sgRNAs,"paper https://www.nature.com/articles/s43018-025-01065-3 (Extended Data Fig. 1e); GEO says ""cell line: none"", which is wrong for these",Claude,2026-12-04
+GSE170824,GSM5215527;GSM5215528,assembly,GRCh38,assembly: GRCh38,GEO sample description,Claude,2026-12-04
+GSE341062,GSM9899811,assembly,GRCh38,assembly: GRCh38,GEO sample description,Claude,2026-12-04
+GSE317919,GSM9482866;GSM9482867;GSM9482868;GSM9482869;GSM9482870;GSM9482871,assembly,GRCm39,Assembly: GRCm29-2024-A,"GEO data processing; ""GRCm29"" does not exist, read as the 10x GRCm39-2024-A mouse reference",Claude,2026-12-04
+GSE126539,GSM3603214;GSM3603215;GSM3603216,assembly,GRCm38,Genome_build: Mus38,GEO data processing,Claude,2026-12-04
+GSE286008,GSM8714858;GSM8714859;GSM8714860;GSM8714861,assembly,MesAur1.0,combined MesAur1.0 and the Human Adenovirus 5,GEO data processing (hamster genome plus virus),Claude,2026-12-04
+GSE197329,GSM5914678;GSM5914679;GSM5914680;GSM5914681,assembly,GRCm38,mouse Ensembl GRCh38.76 primary assembly,"GEO data processing; Ensembl release 76 mouse primary assembly is GRCm38 (""GRCh38"" is a typo: GRCh is human)",Claude,2026-12-04
+GSE303104,GSM9117968;GSM9117969,assembly,GRCm38,mouse Ensembl GRCh38.76 primary assembly,"GEO data processing; Ensembl release 76 mouse primary assembly is GRCm38 (""GRCh38"" is a typo: GRCh is human)",Claude,2026-12-04
+GSE303105,GSM9117970;GSM9117971,assembly,GRCm38,mouse Ensembl GRCh38.76 primary assembly,"GEO data processing; Ensembl release 76 mouse primary assembly is GRCm38 (""GRCh38"" is a typo: GRCh is human)",Claude,2026-12-04
+GSE222223,ALL,material,Cell line,Cells were cultured in Dulbecco’s Modified Eagle Medium,GEO sample growth protocol (flagged by ChatGPT),Claude,2026-12-04
+GSE330482,ALL,material,Cell line,"performed on 50,000 cultured tumor cells per sample",GEO series overall design (flagged by ChatGPT),Claude,2026-12-04
+GSE60407,char~circulating pancreas tumor,tissue,Blood / PBMC,circulating pancreas tumor single cell,GEO sample characteristics; CTCs isolated from blood (flagged by ChatGPT),Claude,2026-12-04
+GSE211644,title~_IP$,material,Primary cell culture,a piece from each tissue was used for ex vivo TIL growth,paper PMC9547957 Results (cultured TIL from the MDA1 cohort); GEO wrongly says fresh tumor. Medium: the _IP suffix is matched to the cultured TIL by count (6 MDA1 tumors),Claude,2026-12-04
+GSE237846,ALL,technology,Molecular Cartography,Spatial transcriptomics data obtained by Molecular Cartography (Resolve Biosciences),GEO series overall design,Claude,2026-12-04
+GSE128794,ALL,material,Cell line,KPC1199EGFP Adherent cells at passage 9,GEO sample record (tissue / source name),Claude,2026-12-04
+GSE51372,title~^MEF,material,Cell line,single mouse embryonic fibroblast cell,GEO sample record (tissue / source name),Claude,2026-12-04
+GSE173958,title~^invitro,material,Cell line,Cultured cells,GEO sample record (tissue / source name),Claude,2026-12-04
+GSE208536,title~^Adjacent normal,tissue,Non-malignant tissue,adjacent normal,GEO sample record (tissue / source name),Claude,2026-12-04
+GSE336517,title~Scar\d,tissue,Other organ or cancer,tissue: skin,GEO sample record (tissue / source name); skin scar controls,Claude,2026-12-04
+GSE248800,char~Skeletal Muscle,tissue,Other organ or cancer,Skeletal Muscle,GEO sample record (tissue / source name),Claude,2026-12-04
+GSE199515,char~Mammary gland,tissue,Other organ or cancer,mammary gland,GEO sample record (tissue / source name),Claude,2026-12-04
+GSE141017,title~^Stomach,tissue,Other organ or cancer,Stomach cells,GEO sample record (tissue / source name),Claude,2026-12-04
+GSE174226,title~^(Human cortex|Mouse whole brain),tissue,Other organ or cancer,"Cortical sample, middle frontal gyrus",GEO sample record (tissue / source name) (brain),Claude,2026-12-04
+GSE309537,title~^Small_bowel,tissue,Other organ or cancer,Small intestine,GEO sample record (tissue / source name),Claude,2026-12-04
+GSE309560,title~^(Small_bowel|Proximal_stomach),tissue,Other organ or cancer,Small intestine,GEO sample record (tissue / source name) (small bowel and stomach),Claude,2026-12-04
+GSE224411,title~^HCC,tissue,Other organ or cancer,HCC,GEO sample record (tissue / source name) (hepatocellular carcinoma),Claude,2026-12-04
+GSE267584,ALL,tissue,Other organ or cancer,small intestine intraepithelial lymphocytes,GEO sample record (tissue / source name),Claude,2026-12-04
+GSE266518,char~mixed sample,tissue,Mixed or pooled,mixed sample (non-demultiplexed),GEO sample record (tissue / source name),Claude,2026-12-04
+GSE161369,GSM4905359;GSM4905360;GSM4905361;GSM4905362;GSM4905363;GSM4905364;GSM4905365;GSM4905366;GSM4905367;GSM4905368;GSM4905369;GSM4905370;GSM4905371;GSM4905372;GSM4905373;GSM4905374;GSM4905375;GSM4905376;GSM4905377;GSM4905378;GSM4905379;GSM4905380;GSM4905381;GSM4905382;GSM5098170;GSM5098171;GSM5098172;GSM5098173;GSM5098174;GSM5098175;GSM5098176;GSM5098177;GSM5098178;GSM5098179;GSM5098180;GSM5098181;GSM5098182;GSM5098183;GSM5098184;GSM5098185;GSM5098186;GSM5098187;GSM5098188;GSM5098189;GSM5098190;GSM5098191;GSM5098192;GSM5098193;GSM8353495;GSM8353496;GSM8353497;GSM8353498;GSM8353499;GSM8353500;GSM8353501;GSM8353502;GSM8353503;GSM8353504;GSM8353505;GSM8353506;GSM8353507;GSM8353508;GSM8353509;GSM8353510;GSM8353511;GSM8353512;GSM8353513;GSM8353514;GSM8353515,technology,Not applicable (bulk or DNA assay),Samples were sequenced by the PlateSeq approach,"GEO sample extract protocol; pooled CRISPR guide counts and plate-based bulk RNA, not single cells",Claude,2026-12-04
+GSE309560,GSM9269165;GSM9269166;GSM9269167;GSM9269168;GSM9269169;GSM9269170;GSM9539173;GSM9539174;GSM9539175,technology,Curio Seeker,generated according to Takara Seeker 3x3 platform,GEO sample extract protocol,Claude,2026-12-04
+GSE220536,GSM6806577,technology,Seq-Well,Cells were lysed in sealed microchambers,GEO sample extract protocol (sealed microwell arrays with barcoded beads = Seq-Well),Claude,2026-12-04
+GSE202742,GSM6132065;GSM6132066;GSM6132067;GSM6132068,technology,BD Rhapsody,"across >200,000 microwells through a limited dilution approach",GEO sample extract protocol (BD Rhapsody cartridge design),Claude,2026-12-04
+GSE341062,GSM9899811,technology,10x Chromium,ENCODE4_scATAC_10x_v1,GEO sample extract protocol,Claude,2026-12-04
+GSE174226,GSM5289636;GSM5289637,technology,s3 combinatorial indexing,s3-WGS and s3-GCC library preparation,GEO sample extract protocol,Claude,2026-12-04
+GSE282302,GSM8641003;GSM8641004;GSM8641005;GSM8641006;GSM8641007;GSM8641008;GSM8641009;GSM8641010;GSM8641011;GSM8641012;GSM8641013;GSM8641014;GSM8641015;GSM8641016;GSM8641017;GSM8641018;GSM8641019;GSM8641020;GSM8641021;GSM8641022;GSM8641023;GSM8641024;GSM8641025;GSM8641026;GSM8641027;GSM8641028;GSM8641029;GSM8641030;GSM8641031;GSM8641032;GSM8641033;GSM8641034;GSM8641035;GSM8641036;GSM8641037;GSM8641038;GSM8641039;GSM8641040;GSM8641041;GSM8641042;GSM8641043;GSM8641044;GSM8641045;GSM8641046;GSM8641047;GSM8641048;GSM8641049;GSM8641050;GSM8641051;GSM8641052;GSM8641053;GSM8641054;GSM8641055;GSM8641056;GSM8641057;GSM8641058;GSM8641059;GSM8641060;GSM8641061;GSM8641062;GSM8641063;GSM8641064;GSM8641065;GSM8641066;GSM8641067;GSM8641068;GSM8641069;GSM8641070;GSM8641071;GSM8641072;GSM8641073;GSM8641074;GSM8641075;GSM8641076;GSM8641077;GSM8641078;GSM8641079;GSM8641080;GSM8641081;GSM8641082;GSM8641083;GSM8641084;GSM8641085;GSM8641086;GSM8641087;GSM8641088;GSM8641089;GSM8641090;GSM8641091;GSM8641092;GSM8641093;GSM8641094;GSM8641095;GSM8641096;GSM8641097;GSM8641098;GSM8641099;GSM8641100;GSM8641101;GSM8641102;GSM8641103;GSM8641104;GSM8641105;GSM8641106;GSM8641107;GSM8641108;GSM8641109;GSM8641110,assembly,GRCh38,Visium human probeset v2,GEO data processing; the 10x human probe set is built on GRCh38 (decision D7),Claude,2026-12-04
+GSE312209,GSM9340433;GSM9340434;GSM9340435;GSM9340436;GSM9340437;GSM9340438;GSM9340439;GSM9340440;GSM9340441;GSM9340442;GSM9340443;GSM9340444;GSM9340445;GSM9340446;GSM9340447,assembly,GRCh38,Chromium Human Transcriptome Probe Set,GEO data processing; the 10x human probe set is built on GRCh38 (decision D7),Claude,2026-12-04
+GSE233293,GSM7421780;GSM7421781;GSM7421782;GSM7421783;GSM7421784;GSM7421785;GSM7421786;GSM7421787;GSM7421788;GSM7421789;GSM7421790;GSM7421791;GSM7421792,assembly,GRCh38,Visium,"GEO technology Visium, human; 10x human reference GRCh38 (decision D7)",Claude,2026-12-04
+GSE211644,GSM6481905;GSM6481906;GSM6481907;GSM6481908;GSM6481909;GSM6481910;GSM6481911;GSM6481912;GSM6481913;GSM6481914;GSM6481915;GSM6481916;GSM6481917;GSM6481918;GSM6481919;GSM6481920;GSM6481921;GSM6481922;GSM6481923;GSM6481924;GSM6481925;GSM6481926;GSM6481927;GSM6481928;GSM6481929;GSM6481930;GSM6481931;GSM6481932;GSM6481933;GSM6481934;GSM6481935;GSM6481936;GSM6481937;GSM6481938;GSM6481939;GSM6481940;GSM6481941;GSM6481942;GSM6481943;GSM6481944;GSM6481945;GSM6481946;GSM6481947;GSM6481948;GSM6541649;GSM6541650;GSM6541651;GSM6541652;GSM6541653;GSM6541654,assembly,Not reported by authors,Cell Ranger pipeline (v. 3.1.0),GEO data processing names no usable genome version (decision D8),Claude,2026-12-04
+GSE161369,GSM4905359;GSM4905360;GSM4905361;GSM4905362;GSM4905363;GSM4905364;GSM4905365;GSM4905366;GSM4905367;GSM4905368;GSM4905369;GSM4905370;GSM4905371;GSM4905372;GSM4905373;GSM4905374;GSM4905375;GSM4905376;GSM4905377;GSM4905378;GSM4905379;GSM4905380;GSM4905381;GSM4905382;GSM5098170;GSM5098171;GSM5098172;GSM5098173;GSM5098174;GSM5098175;GSM5098176;GSM5098177;GSM5098178;GSM5098179;GSM5098180;GSM5098181;GSM5098182;GSM5098183;GSM5098184;GSM5098185;GSM5098186;GSM5098187;GSM5098188;GSM5098189;GSM5098190;GSM5098191;GSM5098192;GSM5098193;GSM8353495;GSM8353496;GSM8353497;GSM8353498;GSM8353499;GSM8353500;GSM8353501;GSM8353502;GSM8353503;GSM8353504;GSM8353505;GSM8353506;GSM8353507;GSM8353508;GSM8353509;GSM8353510;GSM8353511;GSM8353512;GSM8353513;GSM8353514;GSM8353515,assembly,Not reported by authors,no genome named,GEO data processing names no usable genome version (decision D8),Claude,2026-12-04
+GSE214190,GSM6600813;GSM6600814;GSM6600815;GSM6600816;GSM6600817;GSM6600818;GSM6600819;GSM6600820;GSM6600821;GSM6600822;GSM6600823;GSM6600824;GSM6600825;GSM6600826;GSM6600827;GSM6600828;GSM6600829;GSM6600830;GSM6600831;GSM6600832;GSM6600833;GSM6600834;GSM6600835;GSM6600836;GSM6600837;GSM6600838;GSM6600839;GSM6600840;GSM6600841;GSM6600842;GSM6600843;GSM6600844;GSM6600845;GSM6600846;GSM6600847,assembly,Not reported by authors,no genome named,GEO data processing names no usable genome version (decision D8),Claude,2026-12-04
+GSE307934,GSM9234294;GSM9234295;GSM9234296;GSM9234297;GSM9234298;GSM9234299,assembly,Not reported by authors,Mus musculus,GEO data processing names no usable genome version (decision D8),Claude,2026-12-04
+GSE210818,GSM6438692;GSM6438693;GSM6438694;GSM6438695;GSM6438696;GSM6438697,assembly,Not reported by authors,no genome named,GEO data processing names no usable genome version (decision D8),Claude,2026-12-04
+GSE209629,GSM6380909;GSM6380910;GSM6380911;GSM6380912,assembly,Not reported by authors,no genome named,GEO data processing names no usable genome version (decision D8),Claude,2026-12-04
+GSE285264,GSM8699426;GSM8699427;GSM8699428,assembly,Not reported by authors,mm10;hsa,GEO data processing names no usable genome version (decision D8),Claude,2026-12-04
+GSE294507,GSM8908005;GSM8908006,assembly,Not reported by authors,rattus_norvegicus__ensembl-97,GEO data processing names no usable genome version (decision D8),Claude,2026-12-04
+GSE335281,GSM9809374,assembly,Not reported by authors,RhapRef_Mouse_WTA_2023-02,GEO data processing names no usable genome version (decision D8),Claude,2026-12-04
+GSE288067,GSM8758466,assembly,Not reported by authors,mm10,GEO data processing names no usable genome version (decision D8),Claude,2026-12-04
+GSE272362,char~Lymph node\(LN\),tissue,Lymph node metastasis,5 matched lymph node metastases (LNMs),GEO series overall design,Claude,2026-12-04
+GSE137520,ALL,material,Cell line,Cells were cultured in Dulbecco’s Modified Eagle Medium,GEO sample growth protocol,Claude,2026-12-04
+GSE155674,ALL,material,Cell line,KRPC pancreatic adenocarcinoma cells,GEO source name; cultured in leucine-free or complete medium,Claude,2026-12-04
+GSE155751,ALL,material,Cell line,murine_PDAC_cell_line,GEO source name,Claude,2026-12-04
+GSE320284,title~^LiverMet,tissue,Liver metastasis,LiverMet,GEO tissue; liver metastasis at autopsy (McAndrews 2026),Claude,2026-12-05
+GSE320284,title~^PDX,material,PDX / xenograft,implanted subcutaneously,McAndrews 2026 Methods: PDX models from the primary tumor and a small bowel metastasis,Claude,2026-12-05
+GSE297148,char~tumor or_model: Model,material,Organoid,tumor or_model: Model,GEO sample record; series is a compendium of cancer organoid models (HCMI),Claude,2026-12-05
+GSE253559,GSM8023256,material,Organoid,mixed PCO-CAF were cultured,GEO series overall design (organoid + CAF co-culture),Claude,2026-12-05
+GSE248942,"title~^K?Ca,",material,Mouse model,genotype: control / Smaca5KO; caerulein time points,"GEO organism says Homo sapiens, but the Rosa control, KC genotype and caerulein (Ca/KCa) design are mouse pancreatitis experiments; flagged for ChatGPT check",Claude,2026-12-05
+GSE248942,"title~^PDCC,",material,Primary cell culture,ATAC_patient_shRUNX1_1,GEO sample description: shRNA knockdown in patient-derived cancer cells (cultured),Claude,2026-12-05
+GSE315716,ALL,material,Primary cell culture,seeded in a dish,GEO extract protocol: CAFs isolated from resected PDAC and grown in culture,Claude,2026-12-05
+GSE330681,ALL,material,Primary cell culture,"hCAF3, hCAF4","Same hCAF lines as GSE315716 (isolated from resected PDAC, grown in culture)",Claude,2026-12-05
+GSE210806,char~tissue: striatum\ \&\ ventricular\-subventricular\ zone(\s*\||$),tissue,Other organ or cancer,tissue: striatum & ventricular-subventricular zone,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE210806,char~tissue: ventricular\-subventricular\ zone(\s*\||$),tissue,Other organ or cancer,tissue: ventricular-subventricular zone,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE210806,char~tissue: cerebral\ cortex\ \&\ striatum(\s*\||$),tissue,Other organ or cancer,tissue: cerebral cortex & striatum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE210806,char~tissue: olfactory\ bulb\ \&\ late\ RMS(\s*\||$),tissue,Other organ or cancer,tissue: olfactory bulb & late RMS,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: SCAT(\s*\||$),tissue,Other organ or cancer,tissue: SCAT,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: GAT(\s*\||$),tissue,Other organ or cancer,tissue: GAT,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: MAT(\s*\||$),tissue,Other organ or cancer,tissue: MAT,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: WBC(\s*\||$),tissue,Blood / PBMC,tissue: WBC,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: Small\ Intestine(\s*\||$),tissue,Other organ or cancer,tissue: Small Intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: Bone(\s*\||$),tissue,Other organ or cancer,tissue: Bone,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: BAT(\s*\||$),tissue,Other organ or cancer,tissue: BAT,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: Limb\ Muscle(\s*\||$),tissue,Other organ or cancer,tissue: Limb Muscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: Marrow(\s*\||$),tissue,Bone marrow,tissue: Marrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE132042,char~tissue: Skin(\s*\||$),tissue,Other organ or cancer,tissue: Skin,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE110283,char~negative control,material,No-template control,negative control (no strain),GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE110283,char~genotype: Aldh1b1CreERT2,assay,scRNA-seq,Pancreata were dissociated into single cells,GEO sample extract protocol [A6 pass],Claude,2026-12-07
+GSE110283,char~genotype: Aldh1b1CreERT2,technology,Smart-seq,according to the smartseq-2 protocol,GEO sample extract protocol [A6 pass],Claude,2026-12-07
+GSE81547,ALL,assay,scRNA-seq,Single cell from human pancreas,GEO sample description [A6 pass],Claude,2026-12-07
+GSE81547,ALL,technology,Smart-seq,followed by reverse transcription with template-switch,GEO sample extract protocol [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: intestine(\s*\||$),tissue,Other organ or cancer,tissue: intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: spleen(\s*\||$),tissue,Spleen,tissue: spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: skin(\s*\||$),tissue,Other organ or cancer,tissue: skin,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: muscle(\s*\||$),tissue,Other organ or cancer,tissue: muscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: lung(\s*\||$),tissue,Other organ or cancer,tissue: lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: thymus(\s*\||$),tissue,Other organ or cancer,tissue: thymus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: mesenteric\ white\ adipose\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: mesenteric white adipose tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: ovary\ and\ uterus(\s*\||$),tissue,Other organ or cancer,tissue: ovary and uterus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: heart(\s*\||$),tissue,Other organ or cancer,tissue: heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: cecum(\s*\||$),tissue,Other organ or cancer,tissue: cecum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: liver(\s*\||$),tissue,Liver,tissue: liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: eye(\s*\||$),tissue,Other organ or cancer,tissue: eye,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,char~tissue: esophagus(\s*\||$),tissue,Other organ or cancer,tissue: esophagus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE331488,ALL,technology,TrackerSci-ATAC (combinatorial indexing),The TrackerSci-ATAC library was prepared,GEO sample extract protocol [A6 pass],Claude,2026-12-07
+GSE201446,char~strain: d/d,tissue,Mixed or pooled,"brain, bladder, cloaca, eye, fore limb",GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE128793,ALL,assay,scRNA-seq,sequencing of RNA and DNA from a single cell,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE128793,ALL,technology,Smart-seq,following SMART-Seq2 PCR primers,GEO sample extract protocol [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: BoneMarrow(\s*\||$),tissue,Bone marrow,tissue: BoneMarrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: LargeIntestine(\s*\||$),tissue,Other organ or cancer,tissue: LargeIntestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: LymphNodes(\s*\||$),tissue,Lymph node,tissue: LymphNodes,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Ovary(\s*\||$),tissue,Other organ or cancer,tissue: Ovary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Stomach(\s*\||$),tissue,Other organ or cancer,tissue: Stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Uterus(\s*\||$),tissue,Other organ or cancer,tissue: Uterus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Bladder(\s*\||$),tissue,Other organ or cancer,tissue: Bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Gallbladder\-BileDuct(\s*\||$),tissue,Other organ or cancer,tissue: Gallbladder-BileDuct,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: MammaryGland(\s*\||$),tissue,Other organ or cancer,tissue: MammaryGland,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: SmallIntestine(\s*\||$),tissue,Other organ or cancer,tissue: SmallIntestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: Thymus(\s*\||$),tissue,Other organ or cancer,tissue: Thymus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: MesentericMass2(\s*\||$),tissue,Other organ or cancer,tissue: MesentericMass2,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: MesentericMass1(\s*\||$),tissue,Other organ or cancer,tissue: MesentericMass1,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: AbdominalMass(\s*\||$),tissue,Other organ or cancer,tissue: AbdominalMass,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217662,char~tissue: SubcutaneousMass(\s*\||$),tissue,Other organ or cancer,tissue: SubcutaneousMass,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,ALL,assay,scRNA-seq,Microwell datasets for ten mouse tissues,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE153562,ALL,technology,Microwell-seq,Microwell datasets for ten mouse tissues,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: ArenalGland(\s*\||$),tissue,Other organ or cancer,tissue: ArenalGland,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Bladder(\s*\||$),tissue,Other organ or cancer,tissue: Bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Embryo(\s*\||$),tissue,Other organ or cancer,tissue: Embryo,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: EmbryoPlusPlacenta(\s*\||$),tissue,Other organ or cancer,tissue: EmbryoPlusPlacenta,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Intestine(\s*\||$),tissue,Other organ or cancer,tissue: Intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Omentum(\s*\||$),tissue,Other organ or cancer,tissue: Omentum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Pleura(\s*\||$),tissue,Other organ or cancer,tissue: Pleura,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Prostate(\s*\||$),tissue,Other organ or cancer,tissue: Prostate,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Stomach(\s*\||$),tissue,Other organ or cancer,tissue: Stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Testis(\s*\||$),tissue,Other organ or cancer,tissue: Testis,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Thymus(\s*\||$),tissue,Other organ or cancer,tissue: Thymus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE153562,char~tissue: Uterus(\s*\||$),tissue,Other organ or cancer,tissue: Uterus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,ALL,assay,scRNA-seq,Microwell-seq analyses of 60 types of human tissues,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE134355,ALL,technology,Microwell-seq,Microwell-seq analyses of 60 types of human tissues,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Bone\ Marrow(\s*\||$),tissue,Bone marrow,tissue: Bone Marrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Adipose(\s*\||$),tissue,Other organ or cancer,tissue: Adipose,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Adrenal\-Gland(\s*\||$),tissue,Other organ or cancer,tissue: Adrenal-Gland,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Artery(\s*\||$),tissue,Other organ or cancer,tissue: Artery,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Intestine(\s*\||$),tissue,Other organ or cancer,tissue: Intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Bladder(\s*\||$),tissue,Other organ or cancer,tissue: Bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Bone\-Marrow(\s*\||$),tissue,Other organ or cancer,tissue: Bone-Marrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Cervix(\s*\||$),tissue,Other organ or cancer,tissue: Cervix,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Esophagus(\s*\||$),tissue,Other organ or cancer,tissue: Esophagus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Fallopian\-Tube(\s*\||$),tissue,Other organ or cancer,tissue: Fallopian-Tube,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Gall\-Bladder(\s*\||$),tissue,Other organ or cancer,tissue: Gall-Bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Muscle(\s*\||$),tissue,Other organ or cancer,tissue: Muscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Omentum(\s*\||$),tissue,Other organ or cancer,tissue: Omentum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Peripheral\-Blood(\s*\||$),tissue,Blood / PBMC,tissue: Peripheral-Blood,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Pleura(\s*\||$),tissue,Other organ or cancer,tissue: Pleura,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Prostate(\s*\||$),tissue,Other organ or cancer,tissue: Prostate,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Stomach(\s*\||$),tissue,Other organ or cancer,tissue: Stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Thyroid(\s*\||$),tissue,Other organ or cancer,tissue: Thyroid,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Trachea(\s*\||$),tissue,Other organ or cancer,tissue: Trachea,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Ureter(\s*\||$),tissue,Other organ or cancer,tissue: Ureter,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Uterus(\s*\||$),tissue,Other organ or cancer,tissue: Uterus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Chorionic\-Villus(\s*\||$),tissue,Other organ or cancer,tissue: Chorionic-Villus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Cord\-Blood(\s*\||$),tissue,Blood / PBMC,tissue: Cord-Blood,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: H9(\s*\||$),tissue,Other organ or cancer,tissue: H9,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Calvaria(\s*\||$),tissue,Other organ or cancer,tissue: Calvaria,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Eyes(\s*\||$),tissue,Other organ or cancer,tissue: Eyes,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Fetal\-Gonad(\s*\||$),tissue,Other organ or cancer,tissue: Fetal-Gonad,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Rib(\s*\||$),tissue,Other organ or cancer,tissue: Rib,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Skin(\s*\||$),tissue,Other organ or cancer,tissue: Skin,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Spinal\-Cord(\s*\||$),tissue,Other organ or cancer,tissue: Spinal-Cord,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Thymus(\s*\||$),tissue,Other organ or cancer,tissue: Thymus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: iPS(\s*\||$),tissue,Other organ or cancer,tissue: iPS,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Cultured\-Cell\-from\-iPS(\s*\||$),tissue,Other organ or cancer,tissue: Cultured-Cell-from-iPS,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Placenta(\s*\||$),tissue,Other organ or cancer,tissue: Placenta,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: Cultured\-Cell\-from\-PSC(\s*\||$),tissue,Other organ or cancer,tissue: Cultured-Cell-from-PSC,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE134355,char~tissue: ArenalGland(\s*\||$),tissue,Other organ or cancer,tissue: ArenalGland,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE85183,char~isolation: (Microraft|Fluidigm C1),assay,scRNA-seq,120 samples including cells isolated using microrafts and the Fluidigm C1,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE85183,char~isolation: Microraft,technology,Microraft array,isolation: Microraft,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE85183,char~isolation: Fluidigm C1,technology,Fluidigm C1,isolation: Fluidigm C1,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE80032,ALL,technology,Smart-seq,based on the SMART seq2 protocol,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE198832,ALL,assay,scRNA-seq,Micorwell-seq datasets of Zebrafish,GEO sample title [A6 pass],Claude,2026-12-07
+GSE198832,ALL,technology,Microwell-seq,Micorwell-seq datasets of Zebrafish,GEO sample title [A6 pass],Claude,2026-12-07
+GSE198832,char~tissue: whole organism,tissue,Other organ or cancer,tissue: whole organism,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE198832,char~strain: w1118,assembly,BDGP6.28,Drosophila melanogaster BDGP6.28,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Bladder(\s*\||$),tissue,Other organ or cancer,tissue: Bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: BoneMarrow(\s*\||$),tissue,Bone marrow,tissue: BoneMarrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Gallbladder\-BileDuct(\s*\||$),tissue,Other organ or cancer,tissue: Gallbladder-BileDuct,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: LargeIntestine(\s*\||$),tissue,Other organ or cancer,tissue: LargeIntestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: LymphNodes(\s*\||$),tissue,Lymph node,tissue: LymphNodes,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Ovary(\s*\||$),tissue,Other organ or cancer,tissue: Ovary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: SmallIntestine(\s*\||$),tissue,Other organ or cancer,tissue: SmallIntestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Stomach(\s*\||$),tissue,Other organ or cancer,tissue: Stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Thymus(\s*\||$),tissue,Other organ or cancer,tissue: Thymus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Uterus(\s*\||$),tissue,Other organ or cancer,tissue: Uterus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: SalivaryGland(\s*\||$),tissue,Other organ or cancer,tissue: SalivaryGland,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Tumor1(\s*\||$),tissue,Other organ or cancer,tissue: Tumor1,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: Tumor2(\s*\||$),tissue,Other organ or cancer,tissue: Tumor2,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,char~tissue: MammaryGland(\s*\||$),tissue,Other organ or cancer,tissue: MammaryGland,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217661,ALL,technology,Microwell-seq (ATAC),Microwell ATAC-seq plus protocol,GEO sample library protocol [A6 pass],Claude,2026-12-07
+GSE108097,ALL,assay,scRNA-seq,"Using Microwell-seq, we constructed a basic scheme for the Mouse Cell Atlas",GEO series summary [A6 pass],Claude,2026-12-07
+GSE108097,ALL,technology,Microwell-seq,"Using Microwell-seq, we constructed a basic scheme",GEO series summary [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Bladder(\s*\||$),tissue,Other organ or cancer,tissue: Bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Prostate(\s*\||$),tissue,Other organ or cancer,tissue: Prostate,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: MammaryGland\.Involution(\s*\||$),tissue,Other organ or cancer,tissue: MammaryGland.Involution,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: BoneMarrow(\s*\||$),tissue,Bone marrow,tissue: BoneMarrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: BoneMarrowcKit(\s*\||$),tissue,Bone marrow,tissue: BoneMarrowcKit,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Bone\.Marrow\.Mesenchyme(\s*\||$),tissue,Other organ or cancer,tissue: Bone.Marrow.Mesenchyme,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: EmbryonicMesenchyme(\s*\||$),tissue,Other organ or cancer,tissue: EmbryonicMesenchyme,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: FetalBrain(\s*\||$),tissue,Other organ or cancer,tissue: FetalBrain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: FetalFemaleGonad(\s*\||$),tissue,Other organ or cancer,tissue: FetalFemaleGonad,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: FetalIntestine(\s*\||$),tissue,Other organ or cancer,tissue: FetalIntestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: FetalKidney(\s*\||$),tissue,Other organ or cancer,tissue: FetalKidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: FetalLiver(\s*\||$),tissue,Liver,tissue: FetalLiver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: FetalLung(\s*\||$),tissue,Other organ or cancer,tissue: FetalLung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: FetalMaleGonad(\s*\||$),tissue,Other organ or cancer,tissue: FetalMaleGonad,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: FetalStomach(\s*\||$),tissue,Other organ or cancer,tissue: FetalStomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: MammaryGland\.Involution\.CD45(\s*\||$),tissue,Other organ or cancer,tissue: MammaryGland.Involution.CD45,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: MammaryGland\.Lactation(\s*\||$),tissue,Other organ or cancer,tissue: MammaryGland.Lactation,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: MammaryGland\.Pregnancy(\s*\||$),tissue,Other organ or cancer,tissue: MammaryGland.Pregnancy,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: MammaryGland\.Virgin\.CD45(\s*\||$),tissue,Other organ or cancer,tissue: MammaryGland.Virgin.CD45,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: MammaryGland\.Virgin(\s*\||$),tissue,Other organ or cancer,tissue: MammaryGland.Virgin,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Muscle(\s*\||$),tissue,Other organ or cancer,tissue: Muscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: NeonatalCalvaria(\s*\||$),tissue,Other organ or cancer,tissue: NeonatalCalvaria,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: NeonatalHeart(\s*\||$),tissue,Other organ or cancer,tissue: NeonatalHeart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: NeonatalMuscle(\s*\||$),tissue,Other organ or cancer,tissue: NeonatalMuscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: NeonatalRib(\s*\||$),tissue,Other organ or cancer,tissue: NeonatalRib,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: NeonatalSkin(\s*\||$),tissue,Other organ or cancer,tissue: NeonatalSkin,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: NeontalBrain(\s*\||$),tissue,Other organ or cancer,tissue: NeontalBrain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Ovary(\s*\||$),tissue,Other organ or cancer,tissue: Ovary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: PeripheralBlood(\s*\||$),tissue,Blood / PBMC,tissue: PeripheralBlood,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Placenta(\s*\||$),tissue,Other organ or cancer,tissue: Placenta,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: SmallIntestine\.CD45(\s*\||$),tissue,Other organ or cancer,tissue: SmallIntestine.CD45,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: SmallIntestine(\s*\||$),tissue,Other organ or cancer,tissue: SmallIntestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Stomach(\s*\||$),tissue,Other organ or cancer,tissue: Stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Testis(\s*\||$),tissue,Other organ or cancer,tissue: Testis,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Thymus(\s*\||$),tissue,Other organ or cancer,tissue: Thymus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Uterus(\s*\||$),tissue,Other organ or cancer,tissue: Uterus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE108097,char~tissue: Mix3T3\-293T(\s*\||$),tissue,Other organ or cancer,tissue: Mix3T3-293T,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589344;GSM5589345;GSM5589346;GSM5589347,tissue,Other organ or cancer,adipose omentum,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589348,tissue,Other organ or cancer,adrenal gland,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589349;GSM5589350;GSM5589351;GSM5589352,tissue,Other organ or cancer,aorta,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589353;GSM5589354,tissue,Other organ or cancer,tibial artery,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589355;GSM5589356,tissue,Other organ or cancer,sigmoid colon,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589357;GSM5589358;GSM5589359;GSM5589360;GSM5589361,tissue,Other organ or cancer,transverse colon,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589362;GSM5589363,tissue,Other organ or cancer,esophagus gastroesophageal junction,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589364;GSM5589365;GSM5589366,tissue,Other organ or cancer,esophagus mucosa,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589367;GSM5589368;GSM5589369;GSM5589370,tissue,Other organ or cancer,esophagus muscularis,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589371;GSM5589372,tissue,Other organ or cancer,heart right atrial appendage,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589373;GSM5589374,tissue,Other organ or cancer,heart left ventricle,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589375,tissue,Liver,liver,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589376;GSM5589377;GSM5589378;GSM5589379,tissue,Other organ or cancer,lung,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589380;GSM5589381,tissue,Other organ or cancer,breast mammary tissue,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589382;GSM5589383;GSM5589384;GSM5589385;GSM5589386,tissue,Other organ or cancer,gastrocnemius muscle,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589387;GSM5589388;GSM5589389,tissue,Other organ or cancer,tibial nerve,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589390,tissue,Other organ or cancer,ovary,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589395;GSM5589396,tissue,Other organ or cancer,skin non sun exposed,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589397;GSM5589398;GSM5589399;GSM5589400,tissue,Other organ or cancer,skin sun exposed,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589401;GSM5589402;GSM5589403,tissue,Other organ or cancer,small intestine terminal ileum,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589404;GSM5589405;GSM5589406;GSM5589407,tissue,Other organ or cancer,stomach,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589408;GSM5589409;GSM5589410,tissue,Other organ or cancer,thyroid,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589411;GSM5589412,tissue,Other organ or cancer,uterus,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589413,tissue,Other organ or cancer,vagina,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,GSM5589414;GSM5589415,tissue,Other organ or cancer,frontal cortex,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE184462,ALL,technology,sci-ATAC-seq (combinatorial indexing),two for the combinatorial indexes for i5 and T7,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047824;GSM5047825;GSM5047826;GSM5047827,tissue,Other organ or cancer,adipose omentum,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047828,tissue,Other organ or cancer,adrenal gland,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047829;GSM5047830;GSM5047831;GSM5047832,tissue,Other organ or cancer,aorta,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047833;GSM5047834,tissue,Other organ or cancer,tibial artery,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047835;GSM5047836,tissue,Other organ or cancer,sigmoid colon,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047837;GSM5047838;GSM5047839;GSM5047840;GSM5047841,tissue,Other organ or cancer,transverse colon,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047842;GSM5047843,tissue,Other organ or cancer,esophagus gastroesophageal junction,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047844;GSM5047845;GSM5047846,tissue,Other organ or cancer,esophagus mucosa,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047847;GSM5047848;GSM5047849;GSM5047850,tissue,Other organ or cancer,esophagus muscularis,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047851;GSM5047852,tissue,Other organ or cancer,heart right atrial appendage,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047853;GSM5047854,tissue,Other organ or cancer,heart left ventricle,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047855,tissue,Liver,liver,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047856;GSM5047857;GSM5047858;GSM5047859,tissue,Other organ or cancer,lung,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047860;GSM5047861,tissue,Other organ or cancer,breast mammary tissue,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047862;GSM5047863;GSM5047864;GSM5047865;GSM5047866,tissue,Other organ or cancer,gastrocnemius muscle,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047867;GSM5047868;GSM5047869,tissue,Other organ or cancer,tibial nerve,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047870,tissue,Other organ or cancer,ovary,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047875;GSM5047876,tissue,Other organ or cancer,skin non sun exposed,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047877;GSM5047878;GSM5047879;GSM5047880,tissue,Other organ or cancer,skin sun exposed,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047881;GSM5047882;GSM5047883,tissue,Other organ or cancer,small intestine terminal ileum,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047884;GSM5047885;GSM5047886;GSM5047887,tissue,Other organ or cancer,stomach,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047888;GSM5047889;GSM5047890,tissue,Other organ or cancer,thyroid,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047891;GSM5047892,tissue,Other organ or cancer,uterus,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,GSM5047893,tissue,Other organ or cancer,vagina,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE165659,ALL,technology,sci-ATAC-seq (combinatorial indexing),two for the combinatorial indexes for i5 and T7,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: Bladder(\s*\||$),tissue,Other organ or cancer,tissue: Bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: BoneMarrow(\s*\||$),tissue,Bone marrow,tissue: BoneMarrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: GallbladderBileDuct(\s*\||$),tissue,Other organ or cancer,tissue: GallbladderBileDuct,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: LargeIntestine(\s*\||$),tissue,Other organ or cancer,tissue: LargeIntestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: LymphNodes(\s*\||$),tissue,Lymph node,tissue: LymphNodes,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: MammaryGland(\s*\||$),tissue,Other organ or cancer,tissue: MammaryGland,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: Ovary(\s*\||$),tissue,Other organ or cancer,tissue: Ovary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: SmallIntestine(\s*\||$),tissue,Other organ or cancer,tissue: SmallIntestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: Stomach(\s*\||$),tissue,Other organ or cancer,tissue: Stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: Thymus(\s*\||$),tissue,Other organ or cancer,tissue: Thymus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE217664,char~tissue: Uterus(\s*\||$),tissue,Other organ or cancer,tissue: Uterus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE160444,title~(KRAS-|NonInduce-),material,Cell line,HPNE,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE278990,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE278990,char~tissue: Small\ intestine(\s*\||$),tissue,Other organ or cancer,tissue: Small intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE278990,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE278990,char~tissue: Breast(\s*\||$),tissue,Other organ or cancer,tissue: Breast,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE278990,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE278990,char~tissue: Luminal(\s*\||$),tissue,Other organ or cancer,tissue: Luminal,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE278990,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE278990,char~tissue: Stomach(\s*\||$),tissue,Other organ or cancer,tissue: Stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE278990,char~tissue: Adrenal\ gland(\s*\||$),tissue,Other organ or cancer,tissue: Adrenal gland,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,ALL,assay,scRNA-seq,Micorwell-seq datasets of Xenopus,GEO sample title [A6 pass],Claude,2026-12-07
+GSE195790,ALL,technology,Microwell-seq,Micorwell-seq datasets of Xenopus,GEO sample title [A6 pass],Claude,2026-12-07
+GSE195790,ALL,assembly,Xenopus laevis J-strain 9.2,Xenopus laevis J-strain 9.2,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: stomach(\s*\||$),tissue,Other organ or cancer,tissue: stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: bladder(\s*\||$),tissue,Other organ or cancer,tissue: bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: eye(\s*\||$),tissue,Other organ or cancer,tissue: eye,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: intestine(\s*\||$),tissue,Other organ or cancer,tissue: intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: kidney(\s*\||$),tissue,Other organ or cancer,tissue: kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: lung(\s*\||$),tissue,Other organ or cancer,tissue: lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: spleen(\s*\||$),tissue,Spleen,tissue: spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: testis(\s*\||$),tissue,Other organ or cancer,tissue: testis,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: bone\ marrow(\s*\||$),tissue,Bone marrow,tissue: bone marrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: brain(\s*\||$),tissue,Other organ or cancer,tissue: brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: heart(\s*\||$),tissue,Other organ or cancer,tissue: heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: liver(\s*\||$),tissue,Liver,tissue: liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: muscle(\s*\||$),tissue,Other organ or cancer,tissue: muscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: ovary(\s*\||$),tissue,Other organ or cancer,tissue: ovary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: oviduct(\s*\||$),tissue,Other organ or cancer,tissue: oviduct,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: skin(\s*\||$),tissue,Other organ or cancer,tissue: skin,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE195790,char~tissue: whole\ organism(\s*\||$),tissue,Other organ or cancer,tissue: whole organism,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE154763,title~^(?!.*PAAD),tissue,Other organ or cancer,THCA,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE120017,ALL,material,Cell line,original CFPAC1 cell line,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE160444,title~^(AKC|KC),technology,MATQ-seq,single cell transcriptome amplification assay (MATQ-seq),GEO sample extract protocol [A6 pass],Claude,2026-12-07
+GSE99311,char~Monolayer-cultured cells established from PDX,material,Primary cell culture,Monolayer-cultured cells established from PDX,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE237378,char~tissue: Subcutaneous tumours,tissue,Other organ or cancer,tissue: Subcutaneous tumours,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE237378,char~tissue: melanoma tumour,tissue,Other organ or cancer,tissue: melanoma tumour,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE283335,char~tissue: (Xenograft Tumor|xenograft \(mouse host\)),tissue,Other organ or cancer,tissue: Xenograft Tumor,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE232701,title~(Liver|Tumor),material,Mouse model,WT PDAC Liver,GEO sample title [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Bladder(\s*\||$),tissue,Other organ or cancer,tissue: Bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Cloaca(\s*\||$),tissue,Other organ or cancer,tissue: Cloaca,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: GallBladder(\s*\||$),tissue,Other organ or cancer,tissue: GallBladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Gill(\s*\||$),tissue,Other organ or cancer,tissue: Gill,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Intestine(\s*\||$),tissue,Other organ or cancer,tissue: Intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Limb(\s*\||$),tissue,Other organ or cancer,tissue: Limb,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Stomach(\s*\||$),tissue,Other organ or cancer,tissue: Stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,char~tissue: Vas\ deferens(\s*\||$),tissue,Other organ or cancer,tissue: Vas deferens,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE273356,ALL,assembly,AmexG_v6.0-DD,AmexG_v6.0-DD,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE273356,ALL,technology,UUATAC-seq,UUATAC-seq was performed across 15 tissues,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE243651,title~^CAF_,material,Primary cell culture,Cancer associated fibroblast derived PDAC patient,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE243651,title~^PCO_,material,Organoid,Cancer cells derived PDAC patient,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE179064,ALL,assembly,GRCh38,hs38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE207843,ALL,technology,DBiT-seq (deterministic barcoding),Multiplexed Deterministic Barcoding in Tissue,GEO series title [A6 pass],Claude,2026-12-07
+GSE207843,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE207843,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE207843,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE207843,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE207843,char~tissue: Cerebellum(\s*\||$),tissue,Other organ or cancer,tissue: Cerebellum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Cerebellum(\s*\||$),tissue,Other organ or cancer,tissue: Cerebellum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Thymus(\s*\||$),tissue,Other organ or cancer,tissue: Thymus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Adrenal\ gland(\s*\||$),tissue,Other organ or cancer,tissue: Adrenal gland,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Bladder(\s*\||$),tissue,Other organ or cancer,tissue: Bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Bone\ marrow(\s*\||$),tissue,Bone marrow,tissue: Bone marrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Brain\ stem(\s*\||$),tissue,Other organ or cancer,tissue: Brain stem,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Hypothalamus(\s*\||$),tissue,Other organ or cancer,tissue: Hypothalamus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Large\ intestine(\s*\||$),tissue,Other organ or cancer,tissue: Large intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Lymph\ node(\s*\||$),tissue,Lymph node,tissue: Lymph node,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Muscle(\s*\||$),tissue,Other organ or cancer,tissue: Muscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Ovary(\s*\||$),tissue,Other organ or cancer,tissue: Ovary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Pituitary(\s*\||$),tissue,Other organ or cancer,tissue: Pituitary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Small\ intestine(\s*\||$),tissue,Other organ or cancer,tissue: Small intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Spinal\ cord(\s*\||$),tissue,Other organ or cancer,tissue: Spinal cord,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Stomach(\s*\||$),tissue,Other organ or cancer,tissue: Stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Telencephalon(\s*\||$),tissue,Other organ or cancer,tissue: Telencephalon,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,char~tissue: Uterus(\s*\||$),tissue,Other organ or cancer,tissue: Uterus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249077,ALL,technology,UUATAC-seq,UUATAC-seq was performed across 23 tissues,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE76268,title~^ATAC,assay,ATAC-seq,ATAC-seq on 3 human alpha cell samples,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE304813,"title~,\s+sp",technology,DBiT (spatial ATAC),The spatial ATAC-seq was performed using dbit method,GEO sample extract protocol [A6 pass],Claude,2026-12-07
+GSE304813,"title~,\s+snA",technology,10x Chromium,Chromium Next GEM Single Cell ATAC Reagent kits,GEO sample extract protocol [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: liver(\s*\||$),tissue,Liver,tissue: liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: lung(\s*\||$),tissue,Other organ or cancer,tissue: lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: kidney(\s*\||$),tissue,Other organ or cancer,tissue: kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: brown\ adipose\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: brown adipose tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: inguinal\ white\ adipose\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: inguinal white adipose tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: gonadal\ white\ adipose\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: gonadal white adipose tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: mesenteric\ white\ adipose\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: mesenteric white adipose tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: cecum(\s*\||$),tissue,Other organ or cancer,tissue: cecum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: bone\ marrow(\s*\||$),tissue,Bone marrow,tissue: bone marrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: colon(\s*\||$),tissue,Other organ or cancer,tissue: colon,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: ovary\ and\ uterus(\s*\||$),tissue,Other organ or cancer,tissue: ovary and uterus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: skin(\s*\||$),tissue,Other organ or cancer,tissue: skin,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: heart(\s*\||$),tissue,Other organ or cancer,tissue: heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: esophagus(\s*\||$),tissue,Other organ or cancer,tissue: esophagus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: spleen(\s*\||$),tissue,Spleen,tissue: spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: stomach(\s*\||$),tissue,Other organ or cancer,tissue: stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: muscle(\s*\||$),tissue,Other organ or cancer,tissue: muscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: thymus(\s*\||$),tissue,Other organ or cancer,tissue: thymus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: intestine(\s*\||$),tissue,Other organ or cancer,tissue: intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,char~tissue: eye(\s*\||$),tissue,Other organ or cancer,tissue: eye,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE288730,ALL,technology,EasySci-ATAC (combinatorial indexing),using EasySci-ATAC-seq protocol,GEO series text [A6 pass],Claude,2026-12-07
+GSE245249,ALL,assembly,GRCh38,Assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE207947,char~cell type: BMDM,material,Primary cell culture,cell type: BMDM,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Adipose(\s*\||$),tissue,Other organ or cancer,tissue: Adipose,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Cloaca(\s*\||$),tissue,Other organ or cancer,tissue: Cloaca,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Esophagus(\s*\||$),tissue,Other organ or cancer,tissue: Esophagus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Eye(\s*\||$),tissue,Other organ or cancer,tissue: Eye,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Intestine(\s*\||$),tissue,Other organ or cancer,tissue: Intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Muscle(\s*\||$),tissue,Other organ or cancer,tissue: Muscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Ovary(\s*\||$),tissue,Other organ or cancer,tissue: Ovary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Small\ bladder(\s*\||$),tissue,Other organ or cancer,tissue: Small bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Stomach(\s*\||$),tissue,Other organ or cancer,tissue: Stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Tail\ root(\s*\||$),tissue,Other organ or cancer,tissue: Tail root,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Tail\ tip(\s*\||$),tissue,Other organ or cancer,tissue: Tail tip,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Tongue(\s*\||$),tissue,Other organ or cancer,tissue: Tongue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,char~tissue: Skin(\s*\||$),tissue,Other organ or cancer,tissue: Skin,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE254159,ALL,assembly,MPM_Emac_v1.0,MPM_Emac_v1.0,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Adipose\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Adipose tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Cerebellum\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Cerebellum tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Cerebrum\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Cerebrum tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Colon\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Colon tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Duodenum\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Duodenum tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Heart\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Heart tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Hypothalamus\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Hypothalamus tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Ileum\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Ileum tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Jejunum\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Jejunum tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Kidney\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Kidney tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Liver\ tissue(\s*\||$),tissue,Liver,tissue: Liver tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Lymph\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Lymph tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Muscle\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Muscle tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Ovary\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Ovary tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Pituitary\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Pituitary tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Spleen\ tissue(\s*\||$),tissue,Spleen,tissue: Spleen tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Testis\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Testis tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,char~tissue: Uterus\ tissue(\s*\||$),tissue,Other organ or cancer,tissue: Uterus tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233285,ALL,assembly,Sus scrofa11.1,Sus scrofa11.1,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Air\ sac(\s*\||$),tissue,Other organ or cancer,tissue: Air sac,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Bowel(\s*\||$),tissue,Other organ or cancer,tissue: Bowel,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Brain\ stem(\s*\||$),tissue,Other organ or cancer,tissue: Brain stem,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Cecum(\s*\||$),tissue,Other organ or cancer,tissue: Cecum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Cerebellum(\s*\||$),tissue,Other organ or cancer,tissue: Cerebellum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Cloaca(\s*\||$),tissue,Other organ or cancer,tissue: Cloaca,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Duodenum(\s*\||$),tissue,Other organ or cancer,tissue: Duodenum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Grandular\ stomach(\s*\||$),tissue,Other organ or cancer,tissue: Grandular stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Ileum(\s*\||$),tissue,Other organ or cancer,tissue: Ileum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Muscular\ stomach(\s*\||$),tissue,Other organ or cancer,tissue: Muscular stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Ovary(\s*\||$),tissue,Other organ or cancer,tissue: Ovary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE251954,ALL,assembly,galGal6,galGal6,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE340918,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE340359,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE340330,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE340012,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE339805,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE339664,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE333135,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE333127,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE333029,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE333027,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE286782,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE286716,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE286664,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE286657,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE172855,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE172607,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE172605,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE170507,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE170216,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE170023,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE170016,ALL,assembly,GRCh38,assembly: GRCh38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE334158,ALL,material,Mouse model,Orthotopic pancreatic ductal adenocarcinoma (PDAC) tumors were generated,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE327617,ALL,material,Mouse model,4-5 weeks old male C57BL6/J mice,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE311521,ALL,technology,EasySci (combinatorial indexing),Easy-Sci ATAC Seq and Easy-Sci RNA seq profiling,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE311279,ALL,material,Organoid,coculture samples of P organoids and multi-stroma,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE302413,ALL,material,Mouse model,scRNA-seg profling of CSO-treated and control groups,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE300473,ALL,material,Primary cell culture,Primary human pancreatic stellate cells (PSCs) were cultured,GEO sample treatment protocol [A6 pass],Claude,2026-12-07
+GSE293701,ALL,assembly,ROS_Cfam_1.0,"ROS_Cfam_1.0, GCF_014441545.1",GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE286329,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE286329,char~tissue: Large\ Intestine(\s*\||$),tissue,Other organ or cancer,tissue: Large Intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE286329,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE286329,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE286329,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE286329,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE286329,char~tissue: Small\ Intestine(\s*\||$),tissue,Other organ or cancer,tissue: Small Intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE286329,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE283992,GSM8675552;GSM8675553,tissue,Other organ or cancer,Human sweat gland coil epithelial cells,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE283992,GSM8675554;GSM8675555,tissue,Other organ or cancer,Human sweat gland duct epithelial cells,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE282101,ALL,material,Mouse model,utilized a syngeneic orthothopic model,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Bone\ marrow(\s*\||$),tissue,Bone marrow,tissue: Bone marrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Brain\ stem(\s*\||$),tissue,Other organ or cancer,tissue: Brain stem,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Cerebellum(\s*\||$),tissue,Other organ or cancer,tissue: Cerebellum,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Hypothalamus(\s*\||$),tissue,Other organ or cancer,tissue: Hypothalamus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Large\ intestine(\s*\||$),tissue,Other organ or cancer,tissue: Large intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Lymph\ node(\s*\||$),tissue,Lymph node,tissue: Lymph node,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Pituitary(\s*\||$),tissue,Other organ or cancer,tissue: Pituitary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Small\ intestine(\s*\||$),tissue,Other organ or cancer,tissue: Small intestine,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Spinal\ cord(\s*\||$),tissue,Other organ or cancer,tissue: Spinal cord,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Stomach(\s*\||$),tissue,Other organ or cancer,tissue: Stomach,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Telencephalon(\s*\||$),tissue,Other organ or cancer,tissue: Telencephalon,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Bladder(\s*\||$),tissue,Other organ or cancer,tissue: Bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Muscle(\s*\||$),tissue,Other organ or cancer,tissue: Muscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Prostate(\s*\||$),tissue,Other organ or cancer,tissue: Prostate,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Testis(\s*\||$),tissue,Other organ or cancer,tissue: Testis,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE264229,char~tissue: Thymus(\s*\||$),tissue,Other organ or cancer,tissue: Thymus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE255228,char~tissue: Brain(\s*\||$),tissue,Other organ or cancer,tissue: Brain,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE255228,char~tissue: Gill(\s*\||$),tissue,Other organ or cancer,tissue: Gill,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE255228,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE255228,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE255228,char~tissue: Muscle(\s*\||$),tissue,Other organ or cancer,tissue: Muscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE255228,char~tissue: Ovary(\s*\||$),tissue,Other organ or cancer,tissue: Ovary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE255228,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE255228,char~tissue: Swim\ bladder(\s*\||$),tissue,Other organ or cancer,tissue: Swim bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE255228,char~tissue: Testis(\s*\||$),tissue,Other organ or cancer,tissue: Testis,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE255228,char~tissue: Caudal\ fin(\s*\||$),tissue,Other organ or cancer,tissue: Caudal fin,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE249349,ALL,tissue,Blood / PBMC,tissue: Blood,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE248387,char~cell type: Fibroblast,material,Primary cell culture,treatment: Monoculture,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE243616,char~tissue: Gonadal adipose tissue,tissue,Other organ or cancer,tissue: Gonadal adipose tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE239365,char~tissue: Flanks bearing tumor tissue,material,Mouse model,tissue: Flanks bearing tumor tissue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE233786,ALL,material,Primary cell culture,Suspension Cultured Pancreas Exocrine,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE233785,ALL,material,Primary cell culture,Suspension Cultured Pancreas Exocrine,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE207644,ALL,assembly,ARS1 (goat),GCF_001704415.1_ARS1,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE207612,ALL,material,Cell line,BxPC3,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE207612,ALL,assembly,GRCh38,hs38,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE193093,ALL,tissue,Mixed or pooled,20 organs of male parabionts,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE193093,ALL,assembly,GRCm38,Gencode v.M19,GEO sample data processing [A6 pass],Claude,2026-12-07
+GSE159343,title~gRNA,material,Cell line,Immortalized pancreatic duct cells,GEO sample source name [A6 pass],Claude,2026-12-07
+GSE155753,ALL,material,Cell line,tissue: pancreatic ductal adenocarcinoma cell line,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE150272,char~tissue: Bone Marrow Derived,material,Primary cell culture,tissue: Bone Marrow Derived Macrophages (BMDMs),GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE145905,char~cell type: splenic T cells,tissue,Spleen,cell type: splenic T cells,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Bladder(\s*\||$),tissue,Other organ or cancer,tissue: Bladder,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Brain_Microglia(\s*\||$),tissue,Other organ or cancer,tissue: Brain_Microglia,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Brain_Neurons(\s*\||$),tissue,Other organ or cancer,tissue: Brain_Neurons,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Colon(\s*\||$),tissue,Other organ or cancer,tissue: Colon,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Fat(\s*\||$),tissue,Other organ or cancer,tissue: Fat,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Heart(\s*\||$),tissue,Other organ or cancer,tissue: Heart,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Kidney(\s*\||$),tissue,Other organ or cancer,tissue: Kidney,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Liver(\s*\||$),tissue,Liver,tissue: Liver,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Lung(\s*\||$),tissue,Other organ or cancer,tissue: Lung,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Mammary(\s*\||$),tissue,Other organ or cancer,tissue: Mammary,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Marrow(\s*\||$),tissue,Bone marrow,tissue: Marrow,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Muscle(\s*\||$),tissue,Other organ or cancer,tissue: Muscle,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Skin(\s*\||$),tissue,Other organ or cancer,tissue: Skin,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Spleen(\s*\||$),tissue,Spleen,tissue: Spleen,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Thymus(\s*\||$),tissue,Other organ or cancer,tissue: Thymus,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Tongue(\s*\||$),tissue,Other organ or cancer,tissue: Tongue,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE109774,char~tissue: Trachea(\s*\||$),tissue,Other organ or cancer,tissue: Trachea,GEO sample characteristics [A6 pass],Claude,2026-12-07
+GSE79468,title~^Tn,assay,ATAC-seq,analyzed the chromatin landscape using ATAC-Seq,GEO series overall design [A6 pass],Claude,2026-12-07
+GSE243892,title~_Fibro$,material,Cell line,PSCs and pancreatic tumor organoids were co-cultured in Matrigel,GEO sample growth protocol [ChatGPT report 11 Dec],Claude,2026-12-11
+GSE191204,GSM5741574;GSM5741575;GSM5741576;GSM5741577,material,Cell line,model: 2D culture cell,GEO sample characteristics [ChatGPT report 11 Dec],Claude,2026-12-11
+GSE134236,GSM3940100;GSM3940101;GSM3940102;GSM3940103;GSM3940104;GSM3940105;GSM3940106;GSM3940107;GSM3940108;GSM3940109;GSM3940110;GSM3940111;GSM3940112;GSM3940113;GSM3940114;GSM3940115,material,Cell line,cell type: pancreatic adenocarcinoma cancer cell line,GEO sample characteristics [ChatGPT report 11 Dec],Claude,2026-12-11
+GSE246459,title~-2D$,material,Primary cell culture,VR02-2D (2D culture of patient PDAC cells),GEO sample titles; ChatGPT paper reading [ChatGPT report 11 Dec],Claude,2026-12-11
+GSE246459,char~cell type: mouse psc,material,Primary cell culture,cell type: mouse psc; condition: TGFB_treated or untreated in culture,GEO sample characteristics [ChatGPT report 11 Dec],Claude,2026-12-11
+GSE253561,title~_Mixed,material,Organoid,mixed PCO-CAF were cultured for scRNA-seq,GSE253559 GEO overall design [ChatGPT report 11 Dec],Claude,2026-12-11
+GSE248948,title~^PDCC,material,Primary cell culture,"PDCC,shRUNX1,rep1",GEO sample titles; same PDCC cultures as GSM8795393-GSM8795398 [ChatGPT report 11 Dec],Claude,2026-12-11
+GSE335281,GSM9809374,material,Primary cell culture,Cells were differentated with rmIL-2 and aIFNg for 3 days,GEO sample treatment protocol [ChatGPT report 11 Dec],Claude,2026-12-11
+GSE179249,ALL,material,PDX / xenograft,ASPC-1 tumors were implanted in flanks of NSG mice,GEO sample growth protocol [ChatGPT report 11 Dec],Claude,2026-12-11
+GSE306755,GSM9207297,tissue,Mixed or pooled,"tissue: bladder, blood, bone marrow, eye, ear, fat, heart",GEO sample characteristics [ChatGPT report 11 Dec],Claude,2026-12-11
+GSE128793,title~KidneyMet,tissue,Metastatic PDAC,tumor type: Metastasis; tissue: Kidney,"GEO sample characteristics [pancreas-only scope, 11 Dec]",Claude,2026-12-11
+GSE274557,char~tissue: Lung metastasis,tissue,Lung metastasis,tissue: Lung metastasis,"GEO sample characteristics [pancreas-only scope, 11 Dec]",Claude,2026-12-11
+GSE316195,GSM9447245,tissue,Lung metastasis,tissue: Lung metastasis,"GEO sample characteristics [pancreas-only scope, 11 Dec]",Claude,2026-12-11
+GSE292712,GSM8864055,tissue,Lung metastasis,"iKRAS;P53, 20 weeks ON dox - metastatic","GEO sample title [pancreas-only scope, 11 Dec]",Claude,2026-12-11
+GSE237378,char~cell line: KPC,tissue,Subcutaneous tumor,subcutaneous tumor; cell line: KPC,"GEO sample characteristics (melanoma in the tissue line is a GEO slip; title KPC) [pancreas-only scope, 11 Dec]",Claude,2026-12-11
+GSE334205,ALL,tissue,Mixed or pooled,in the presence and absence of seeded PDAC cells,"GEO overall design [pancreas-only scope, 11 Dec]",Claude,2026-12-11
+GSE290082,title~KPC-GP,tissue,Tumor (organ to check),condition: KPC-GP; tissue: tumor,"GEO sample characteristics [pancreas-only scope, 11 Dec]",Claude,2026-12-11
+GSE134355,GSM4008723,material,Cell line,PSC-to-Pancreatic-Islet-Cell; tissue: Cultured-Cell-from-PSC,"GEO sample title and characteristics [pancreas-only scope, 11 Dec]",Claude,2026-12-11
+GSE263733,title~Livermeta,tissue,Liver metastasis,adult liver; PB2155-Livermeta-T,"GEO sample titles [pancreas-only scope, 11 Dec]",Claude,2026-12-11

@@ -1,0 +1,570 @@
+"""Standard checks for the PDAC catalog page.
+
+Usage: python ui_check.py <path to html> <output folder> [chrome path]
+Writes results.json and screenshots to the output folder. Exit code 1 if a check fails.
+Needs: pip install playwright ; Chrome or `playwright install chromium`.
+Add new checks at the end of CHECKS; do not remove other agents' checks.
+"""
+import csv, json, os, re, statistics, sys, time
+from pathlib import Path
+from playwright.sync_api import sync_playwright
+
+html = Path(sys.argv[1]).resolve()
+out = Path(sys.argv[2]); out.mkdir(parents=True, exist_ok=True)
+chrome = sys.argv[3] if len(sys.argv) > 3 else next((p for p in ['/usr/bin/google-chrome', r'C:\Program Files\Google\Chrome\Application\chrome.exe'] if os.path.exists(p)), None)
+URL = html.as_uri()
+results, errors = [], []
+
+def record(name, ok, detail='', known=False):
+    results.append({'check': name, 'ok': bool(ok), 'known_issue': known, 'detail': str(detail)[:400]})
+
+def count_in(page, sel='#result-count'):
+    t = page.inner_text(sel) if page.query_selector(sel) else ''
+    m = re.search(r'([\d,]+)', t)
+    return (int(m.group(1).replace(',', '')) if m else None), t
+
+def type_search(page, text):
+    before = page.inner_text('#result-count')
+    t0 = time.perf_counter()
+    page.fill('#search', text)
+    try:
+        page.wait_for_function('b => document.querySelector("#result-count").innerText !== b', arg=before, timeout=5000)
+    except Exception:
+        pass
+    return round((time.perf_counter() - t0) * 1000)
+
+with sync_playwright() as p:
+    kw = {'args': ['--no-sandbox']}
+    if chrome: kw['executable_path'] = chrome
+    b = p.chromium.launch(**kw)
+    ctx = b.new_context(viewport={'width': 1440, 'height': 900}, accept_downloads=True)
+    pg = ctx.new_page()
+    pg.on('console', lambda m: errors.append(m.text) if m.type == 'error' else None)
+    pg.on('pageerror', lambda e: errors.append(str(e)))
+    t0 = time.perf_counter(); pg.goto(URL); pg.wait_for_selector('#results >> *', timeout=15000)
+    load_ms = round((time.perf_counter() - t0) * 1000)
+    n_all, _ = count_in(pg)
+    record('catalog loads with results', n_all and n_all > 0, f'{n_all} results, {load_ms} ms')
+    pg.screenshot(path=str(out / 'catalog-1440.png'))
+
+    # exact accession first
+    ms = type_search(pg, 'GSE274673')
+    first = pg.inner_text('#results > *:first-child') if pg.query_selector('#results > *') else ''
+    record('exact accession GSE274673 is first result', 'GSE274673' in first, f'{ms} ms; first: {first[:80]!r}')
+    search_ms = ms
+
+    # zero matches
+    type_search(pg, 'zzqqxxnotathing')
+    n0, t = count_in(pg)
+    record('no-match search shows 0', n0 == 0 or 'no ' in t.lower(), t)
+
+    # combined filter + CSV equals on-screen count (type then download at once)
+    pg.fill('#search', '')
+    pg.fill('#search', 'Xenium')
+    with pg.expect_download() as d:
+        pg.click('#download')
+    path = d.value.path()
+    csv_rows = list(csv.reader(open(path, encoding='utf-8-sig')))[1:]
+    rows = len(csv_rows)
+    pg.wait_for_timeout(600)
+    n_x, t = count_in(pg)
+    # The catalog CSV has one row per source-supported record, so compare like with like:
+    # distinct accessions in the CSV vs the accession count, and CSV rows vs the record count on screen.
+    m_rec = re.search(r'([\d,]+)\s+records?', t)
+    n_rec = int(m_rec.group(1).replace(',', '')) if m_rec else n_x
+    n_acc = len({r[0] for r in csv_rows})
+    record('CSV right after typing matches on-screen count', n_acc == n_x and rows == n_rec,
+           f'csv {n_acc} accessions in {rows} rows vs screen {t!r}')
+
+    # samples tab
+    pg.fill('#search', '')
+    pg.click('#samples-view'); pg.wait_for_timeout(1500)
+    n_s, t = count_in(pg)
+    record('samples tab loads', n_s and n_s > 1000, t)
+    pg.screenshot(path=str(out / 'samples-1440.png'))
+    ms_s = type_search(pg, 'GSM9294399')
+    body = pg.inner_text('#results')
+    record('sample in two series shows GSE310353 and GSE310352', 'GSE310353' in body and 'GSE310352' in body, f'{ms_s} ms; {body[:200]!r}')
+
+    # curation notes
+    pg.fill('#search', '')
+    pg.click('#review-view'); pg.wait_for_timeout(500)
+    n_r, t = count_in(pg)
+    record('curation notes tab loads', n_r and n_r > 0, t)
+    pg.click('#catalog-view'); pg.wait_for_timeout(300)
+
+    # open a dataset detail
+    link = pg.query_selector('#results button, #results [role=button], #results h3 a, #results h3 button')
+    if link:
+        link.click(); pg.wait_for_timeout(400)
+        record('dataset detail opens', pg.evaluate('document.querySelector("#detail")?.open === true'), '')
+        pg.screenshot(path=str(out / 'detail-1440.png'))
+        pg.keyboard.press('Escape')
+
+    # keyboard: first Tab lands on a focusable element with a visible outline
+    pg.keyboard.press('Tab')
+    focus = pg.evaluate('(() => { const e=document.activeElement; const s=getComputedStyle(e); return e.tagName + " " + s.outlineStyle + " " + s.outlineWidth })()')
+    record('keyboard focus is visible', 'none' not in focus, focus)
+
+    # widths
+    for w in (768, 390, 320):
+        p2 = ctx.new_page(); p2.set_viewport_size({'width': w, 'height': 844})
+        p2.goto(URL); p2.wait_for_selector('#results >> *', timeout=15000)
+        sw = p2.evaluate('document.documentElement.scrollWidth')
+        record(f'no sideways scroll at {w}px', sw <= w, f'scrollWidth {sw}')
+        p2.screenshot(path=str(out / f'catalog-{w}.png'))
+        p2.close()
+
+    record('no console errors', not errors, errors[:5])
+
+    # ---- Role 4 (search and UX) checks, added 2026-12-03 ----
+    def fresh(url=URL):
+        q = ctx.new_page()
+        q.on('console', lambda m: errors.append(m.text) if m.type == 'error' else None)
+        q.on('pageerror', lambda e: errors.append(str(e)))
+        q.goto(url); q.wait_for_selector('#results >> *', timeout=15000)
+        return q
+
+    def samples_ready(q):
+        q.wait_for_function('/\\d/.test(document.querySelector("#sample-count").textContent)', timeout=20000)
+
+    def settle(q, ms=400):
+        q.wait_for_timeout(ms)
+
+    def first_text(q):
+        el = q.query_selector('#results > *:first-child')
+        return el.inner_text() if el else ''
+
+    def first_ids(q, n=3):
+        return q.eval_on_selector_all('#results .entry .accession', f'els => els.slice(0, {n}).map(e => e.textContent)')
+
+    def download_rows(q):
+        with q.expect_download() as d:
+            q.click('#download')
+        return list(csv.reader(open(d.value.path(), encoding='utf-8-sig')))
+
+    r4 = fresh()
+    samples_ready(r4)
+
+    # CSV must never export the previous filter (start from the full list, type, download at once)
+    settle(r4)
+    r4.fill('#search', 'Xenium')
+    got = download_rows(r4)
+    settle(r4, 500)
+    n_x, t = count_in(r4)
+    acc = {row[0] for row in got[1:]}
+    record('CSV right after typing does not export the previous filter', len(acc) == n_x,
+           f'csv {len(acc)} accessions vs screen {t!r}')
+
+    # Samples: every series of a multi-series sample is shown, catalog entry first; CSV keeps original list
+    r4.fill('#search', ''); settle(r4)
+    r4.click('#samples-view'); settle(r4)
+    r4.fill('#search', 'GSM9294399'); settle(r4)
+    row = r4.inner_text('#results tbody tr') if r4.query_selector('#results tbody tr') else ''
+    i3, i2 = row.find('GSE310353'), row.find('GSE310352')
+    record('multi-series sample lists catalog series first', 0 <= i3 < i2, repr(row[:160]))
+    got = download_rows(r4)
+    col = got[0].index(next(h for h in got[0] if h.lower().startswith('series'))) if got else -1
+    val = got[1][col] if len(got) > 1 and col >= 0 else ''
+    record('sample CSV keeps the original series list', set(val.split(';')) == {'GSE310352', 'GSE310353'}, repr(val))
+
+    # Exact IDs rank first in the Catalog tab (also when sorted by accession or title)
+    r4.click('#catalog-view'); settle(r4)
+    exact = ['GSE277782', 'E-MTAB-15702', 'HRA010432', 'Zenodo 16732564', 'SCP1644', 'EGAD00001006448',
+             'phs004079.v1.p1', 'STT0000061', 'kx6b69n3cb.1', 'OMIX002487']
+    bad = []
+    for sort in ('curated', 'accession', 'title'):
+        r4.select_option('#sort', sort)
+        for acc_id in exact:
+            r4.fill('#search', acc_id); settle(r4, 300)
+            ids = first_ids(r4, 1)
+            if not ids or ids[0] != acc_id: bad.append(f'{sort}:{acc_id}->{ids[:1]}')
+    r4.select_option('#sort', 'curated')
+    record('exact accession ranks first in Catalog (all sorts)', not bad, bad[:6])
+
+    paper = {'28757253': ['GSE99275'], 'PMID 28757253': ['GSE99275'], 'PMID:22955616': ['GSE341062', 'GSE340918'],  # 23 ENCODE series cite this paper since the 6 Dec search; first two in catalog order
+             '10.1002/ctm2.70810': ['GSE337859'], 'https://doi.org/10.1002/ctm2.70810': ['GSE337859'],
+             'doi:10.1002/ctm2.70810': ['GSE337859'], 'GSM9294399': ['GSE310353']}
+    bad = []
+    for qtext, want in paper.items():
+        r4.fill('#search', qtext); settle(r4, 300)
+        ids = first_ids(r4, len(want))
+        if sorted(ids) != sorted(want): bad.append(f'{qtext}->{ids}')
+    record('PMID, DOI and GSM search puts the linked entry first', not bad, bad)
+
+    # Exact sample ID first in the Samples tab, whatever the sort
+    r4.click('#samples-view'); settle(r4)
+    bad = []
+    for sort in ('curated', 'accession', 'title'):
+        r4.select_option('#sort', sort)
+        r4.fill('#search', 'GSM9294399'); settle(r4, 300)
+        first = r4.inner_text('#results tbody tr') if r4.query_selector('#results tbody tr') else ''
+        if not first.startswith('GSM9294399'): bad.append(f'{sort}: {first[:40]!r}')
+    r4.select_option('#sort', 'curated')
+    record('exact sample ID ranks first in Samples', not bad, bad)
+
+    # Synonyms: both spellings give the same result set, in both tabs
+    pairs = [('PDAC', 'pancreatic ductal adenocarcinoma'), ('scRNA-seq', 'single-cell RNA'),
+             ('snRNA-seq', 'single-nucleus RNA'), ('ATAC', 'chromatin accessibility'), ('mouse', 'murine'),
+             ('organoid', 'PDO'), ('xenograft', 'PDX')]
+    for tab in ('catalog', 'samples'):
+        r4.click(f'#{tab}-view'); settle(r4)
+        bad = []
+        for a, b2 in pairs:
+            r4.fill('#search', a); settle(r4, 300); na, _ = count_in(r4)
+            r4.fill('#search', b2); settle(r4, 300); nb, _ = count_in(r4)
+            if not na or na != nb: bad.append(f'{a}={na} vs {b2}={nb}')
+        r4.fill('#search', 'Visium'); settle(r4, 300); nv, _ = count_in(r4)
+        r4.fill('#search', 'spatial'); settle(r4, 300); nsp, _ = count_in(r4)
+        if not nv or nsp < nv: bad.append(f'spatial={nsp} < Visium={nv}')
+        record(f'synonym search gives the same results ({tab})', not bad, bad)
+    r4.fill('#search', ''); r4.click('#catalog-view'); settle(r4)
+
+    # No results: clear message with a working "clear" button (Catalog and Samples)
+    for tab in ('catalog', 'samples'):
+        r4.click(f'#{tab}-view'); settle(r4)
+        n_tab, _ = count_in(r4)
+        r4.fill('#search', 'zzqqxxnotathing'); settle(r4)
+        msg = r4.inner_text('#results')
+        btn = r4.query_selector('#results button.clear-filters')
+        ok = bool(btn) and 'zzqqxxnotathing' in msg
+        if btn:
+            btn.click(); settle(r4)
+        n_after, _ = count_in(r4)
+        record(f'no-results message offers clear filters ({tab})', ok and n_after == n_tab and r4.input_value('#search') == '',
+               f'{msg[:120]!r}; after clear {n_after} vs {n_tab}')
+    r4.click('#catalog-view'); settle(r4)
+
+    # Keyboard: "/" focuses search, Esc clears it
+    r4.evaluate('document.activeElement && document.activeElement.blur()')
+    r4.keyboard.press('/')
+    focused = r4.evaluate('document.activeElement.id')
+    record('"/" focuses search', focused == 'search' and r4.input_value('#search') == '', f'active {focused!r}, value {r4.input_value("#search")!r}')
+    r4.keyboard.type('xenium'); settle(r4)
+    r4.keyboard.press('Escape')
+    n_esc, _ = count_in(r4)
+    record('Esc clears search at once', r4.input_value('#search') == '' and n_esc == n_all, f'{n_esc} vs {n_all}')
+
+    # URL hash keeps search, filters, sort and tab (reload and shared link, file://)
+    r4.fill('#search', 'xenium'); r4.select_option('#species', 'Human'); r4.select_option('#sort', 'accession'); settle(r4)
+    n_h, _ = count_in(r4)
+    url_h = r4.url
+    r4.reload(); r4.wait_for_selector('#results >> *'); settle(r4)
+    n_r, _ = count_in(r4)
+    ok = (r4.input_value('#search') == 'xenium' and r4.input_value('#species') == 'Human'
+          and r4.input_value('#sort') == 'accession' and n_r == n_h)
+    record('reload keeps search, filters and sort (Catalog)', ok and '#' in url_h, f'{url_h.split("#")[-1]!r}: {n_r} vs {n_h}')
+    r4.click('#samples-view'); settle(r4)
+    r4.fill('#search', 'visium'); r4.select_option('#s-species', 'Human'); settle(r4)
+    n_h, _ = count_in(r4)
+    url_s = r4.url
+    shared = fresh(url_s); samples_ready(shared); settle(shared)
+    n_r, _ = count_in(shared)
+    ok = (shared.get_attribute('#samples-view', 'aria-pressed') == 'true' and shared.input_value('#search') == 'visium'
+          and shared.input_value('#s-species') == 'Human' and n_r == n_h)
+    record('shared link opens the same Samples view', ok and url_s.startswith('file:'), f'{url_s.split("#")[-1]!r}: {n_r} vs {n_h}')
+    shared.close()
+    # Editing the hash in an open page (back button, pasted link) updates the results
+    r4.evaluate("location.hash = 'q=GSE274673'"); settle(r4)
+    ids = first_ids(r4, 1)
+    record('changing the URL hash updates the page', r4.input_value('#search') == 'GSE274673' and ids == ['GSE274673']
+           and r4.get_attribute('#catalog-view', 'aria-pressed') == 'true', f'{r4.input_value("#search")!r} {ids}')
+
+    # "View N samples matching this search" uses the Samples tab's kept filters, so the number matches
+    r4.click('#samples-view'); settle(r4)
+    r4.fill('#search', ''); r4.select_option('#s-species', 'Mouse'); settle(r4)
+    r4.click('#catalog-view'); settle(r4)
+    r4.fill('#search', 'visium'); settle(r4)
+    jump = r4.query_selector('#result-extra button')
+    jt = jump.inner_text() if jump else ''
+    m_j = re.search(r'([\d,]+)', jt)
+    n_j = int(m_j.group(1).replace(',', '')) if m_j else None
+    if jump: jump.click(); settle(r4)
+    n_d, td = count_in(r4)
+    record('sample jump count matches the Samples tab', n_j is not None and n_j == n_d, f'{jt!r} vs {td!r}')
+    r4.fill('#search', 'zzqqxxnotathing'); settle(r4)
+    msg = r4.inner_text('#results')
+    record('no-results message names the active filters', 'Species: Mouse' in msg, repr(msg[:160]))
+    r4.click('#clear-all'); settle(r4)
+    left = r4.url.split('#', 1)[1] if '#' in r4.url else ''
+    record('Clear all removes search and filters from the URL hash',
+           not re.search(r'(^|&)(q|species|s-[a-z_]+)=', left), r4.url[-80:])
+    r4.close()
+
+    # ---- PancHub quick wins (type cards, card facts, year and yes/no filters), added 2026-12-11 ----
+    if pg.query_selector('#categories'):
+        q5 = fresh()
+        n_all, _ = count_in(q5)
+        # Each type card's count equals the result count after clicking it
+        bad = []
+        for card in q5.query_selector_all('.cat-card'):
+            shown = int(card.query_selector('.cat-count').inner_text().replace(',', ''))
+            card.click(); settle(q5, 300)
+            got, _ = count_in(q5)
+            if got != shown or card.get_attribute('aria-pressed') != 'true':
+                bad.append((card.query_selector('.cat-title').inner_text(), shown, got))
+        record('type card counts match the results they show', not bad, bad)
+        q5.click('#clear-all'); settle(q5)
+        # Every card shows Year, Samples, Files and Access
+        labels = q5.eval_on_selector_all('#results .entry:nth-child(-n+20)', 'els => els.map(e => [...e.querySelectorAll(".facts dt")].map(d => d.textContent).join(","))')
+        record('dataset cards show Year, Samples, Files, Access', labels and all(l == 'Year,Samples,Files,Access' for l in labels), labels[:2])
+        # Year range: only datasets made public in the range, newest first; kept in the address
+        q5.click('.quick-year[data-span="5"]'); q5.select_option('#sort', 'newest'); settle(q5)
+        n5, _ = count_in(q5)
+        yrs = q5.eval_on_selector_all('#results .entry', 'els => els.map(e => +e.querySelector(".facts dd").textContent || 0)')
+        lo = int(q5.input_value('#year-from'))
+        record('year filter keeps only that range, newest first',
+               0 < n5 < n_all and all(y >= lo for y in yrs) and yrs == sorted(yrs, reverse=True), f'{n5} of {n_all}, from {lo}')
+        # Yes/No filter narrows the list, combines with the year, and survives a reload
+        q5.check('#flag-raw'); settle(q5)
+        n_raw, _ = count_in(q5)
+        q5.reload(); q5.wait_for_selector('#results >> *'); settle(q5)
+        n_back, _ = count_in(q5)
+        record('yes/no filter narrows results and survives reload',
+               0 < n_raw <= n5 and n_back == n_raw and q5.is_checked('#flag-raw') and q5.input_value('#year-from') == str(lo),
+               f'{n_raw} then {n_back}; {q5.url.split("#")[-1]}')
+        q5.click('#clear-all'); settle(q5)
+        left = q5.url.split('#', 1)[1] if '#' in q5.url else ''
+        record('Clear all also clears year and yes/no filters', not re.search(r'(^|&)(has|yf|yt)=', left), left)
+        q5.close()
+
+    # ---- GitHub issue links (missing dataset, wrong label), added 2026-12-11 ----
+    if pg.query_selector('#contribute'):
+        q6 = fresh()
+        hrefs = [q6.get_attribute(s, 'href') or '' for s in ('#submit-dataset', '#report-label')]
+        q6.click('#results .entry h3 button'); q6.wait_for_selector('dialog[open] .report-link')
+        acc = q6.inner_text('#detail-kicker').split('·')[-1].strip()
+        report = q6.get_attribute('dialog[open] .report-link', 'href') or ''
+        q6.keyboard.press('Escape')
+        type_search(q6, 'zzqqxxnotathing')
+        submit = q6.get_attribute('.empty-submit a', 'href') or ''
+        record('report and submit links open the GitHub issue forms, filled in',
+               'template=missing-dataset.yml' in hrefs[0] and 'template=wrong-label.yml' in hrefs[1]
+               and 'template=wrong-label.yml' in report and 'accession=' + acc in report
+               and 'template=missing-dataset.yml' in submit and 'accession=zzqqxxnotathing' in submit,
+               [hrefs, report[-80:], submit[-80:]])
+        q6.close()
+
+    # ---- View tabs count the current search; curator notes hidden; no "Added by" filter, added 2026-12-11 ----
+    if pg.query_selector('.results-toolbar .view-switch'):
+        q7 = fresh()
+        q7.wait_for_function('document.querySelector("#sample-count").innerText !== "…"', timeout=20000)
+        tab = lambda: [int(q7.inner_text(s).replace(',', '') or -1) for s in ('#catalog-count', '#sample-count', '#review-count')]
+        totals = tab()
+        type_search(q7, 'GSE235315'); settle(q7)
+        found = tab()
+        cards = len(q7.query_selector_all('#results .entry'))
+        jump, _ = count_in(q7, '#result-extra')
+        q7.click('#review-view'); settle(q7)
+        notes = len(q7.query_selector_all('#results .entry'))
+        q7.click('#samples-view'); settle(q7)
+        samples_n, _ = count_in(q7)
+        record('view tabs count the matches for the current search',
+               found[0] == cards and found[1] == samples_n == (jump or samples_n) and found[2] == notes
+               and found[0] < totals[0] and found[1] < totals[1],
+               f'totals {totals}, search {found}, cards {cards}, samples {samples_n}, notes {notes}')
+        q7.click('#catalog-view'); q7.fill('#search', ''); settle(q7)
+        record('view tabs show the totals again when the search is cleared', tab() == totals, f'{tab()} vs {totals}')
+        hidden = q7.evaluate("""() => { const p = document.querySelector('#result-count'), r = p.getBoundingClientRect();
+          return r.width <= 1 && r.height <= 1 && p.innerText.length > 0; }""")
+        inside = q7.evaluate("() => !!document.querySelector('.catalog-layout > .results-toolbar .view-switch')")
+        record('count line is read aloud but not shown; tabs sit with the results', hidden and inside, [hidden, inside])
+        record('no "Added by" filter, chip or CSV column',
+               not q7.query_selector('#origin') and 'Added by' not in q7.inner_text('#catalog')
+               and 'Auto-imported' not in q7.inner_text('#results'), '')
+        leaks = []
+        for query in ('qnk98sfr2', 'GSE263364', 'GSE345774', 'GSE202051'):
+            type_search(q7, query); settle(q7)
+            q7.click('#results .entry h3 button'); q7.wait_for_selector('dialog[open]')
+            text = q7.inner_text('#detail-content')
+            if q7.query_selector('dialog[open] td .accession'):
+                q7.click('dialog[open] td .accession'); q7.wait_for_selector('dialog[open] h3')
+                text += q7.inner_text('#detail-content')
+            q7.keyboard.press('Escape')
+            leaks += [query + ': ' + w for w in re.findall(r'Claude|ChatGPT|Amir|[Ff]ound by|Screening note|dataset search|Added by the search|page check|needs_you|Read automatically from GEO', text)]
+        record('dataset and sample windows show no curator notes', not leaks, leaks[:6])
+        q7.close()
+
+    # ---- Simpler search: one Treatment filter, Technology follows Assay, no Check status or library strategy filter, added 2026-12-11 ----
+    if pg.query_selector('#treatment'):
+        q8 = fresh(); samples_ready(q8); settle(q8, 800)
+        gone = [i for i in ('#therapy', '#experiment', '#check', '#s-ptx', '#s-exp', '#s-check', '#s-library_strategy') if q8.query_selector(i)]
+        record('no Check status, separate therapy/experiment or library strategy filters', not gone, gone)
+        opts = lambda sel: q8.eval_on_selector_all(sel + ' option', 'os => os.map(o => o.value).filter(Boolean)')
+        t_all = opts('#platform')
+        q8.select_option('#modality', 'Spatial transcriptomics'); settle(q8)
+        t_sp = opts('#platform')
+        record('catalog Technology lists only spatial technologies after Assay = Spatial',
+               0 < len(t_sp) < len(t_all) and '10x Chromium' not in t_sp and 'Visium' in t_sp, [len(t_all), t_sp[:8]])
+        q8.select_option('#modality', ''); settle(q8)
+        record('catalog Technology list comes back when Assay is cleared', len(opts('#platform')) == len(t_all))
+        q8.select_option('#treatment', 'Patient: treatment-naive'); settle(q8)
+        n_tn, _ = count_in(q8)
+        record('catalog Treatment filter narrows the results', n_tn and n_tn > 0, n_tn)
+        q8.click('#clear-all'); settle(q8)
+        q8.click('#samples-view'); settle(q8)
+        a_all = opts('#s-assay')
+        record('sample Assay list has no bulk RNA-seq', not any('Bulk' in a for a in a_all), a_all)
+        s_all = opts('#s-platform')
+        q8.select_option('#s-assay', 'Spatial transcriptomics'); settle(q8)
+        s_sp = opts('#s-platform')
+        record('sample Technology lists only spatial technologies after Assay = Spatial',
+               0 < len(s_sp) < len(s_all) and '10x Chromium' not in s_sp, [len(s_all), s_sp[:8]])
+        q8.select_option('#s-treatment', 'Lab model: treated'); settle(q8)
+        n_lab, _ = count_in(q8)
+        record('sample Treatment filter works together with Assay', n_lab is not None and n_lab > 0, n_lab)
+        q8.close()
+
+    # ---- Custom dropdowns: groups, live counts, several values, keyboard, phone sheet (Agent 1), added 2026-12-11 ----
+    if pg.query_selector('.dd-trigger'):
+        q9 = fresh(); samples_ready(q9); settle(q9, 600)
+        bad = q9.eval_on_selector_all('#filters select, #sort',
+          "ss => ss.filter(s => !s.closest('.dd') || s.tabIndex !== -1 || !document.getElementById(s.id + '-button')).map(s => s.id)")
+        record('every filter and the sort are drawn as custom dropdowns; the native select is hidden from Tab', not bad, bad)
+        q9.locator('#catalog').scroll_into_view_if_needed()
+        q9.focus('#treatment-button'); q9.keyboard.press('ArrowDown'); settle(q9, 500)
+        heads = q9.eval_on_selector_all('.dd-panel .dd-group-head', 'hs => hs.map(h => h.textContent)')
+        labels = q9.eval_on_selector_all('.dd-panel .dd-label', 'ls => ls.map(l => l.textContent)')
+        record('Treatment list is grouped (Patient, Lab model) without repeating the prefix',
+               'Patient' in heads and 'Lab model' in heads and not any(l.startswith(('Patient:', 'Lab model:')) for l in labels), [heads, labels[:6]])
+        shown = q9.evaluate('''() => { const o = [...document.querySelectorAll('.dd-panel .dd-opt')].find(o => o.textContent.startsWith('Treatment-naive'));
+          return o ? +o.querySelector('.dd-count').textContent.replace(/,/g, '') : null; }''')
+        q9.keyboard.press('ArrowDown'); q9.keyboard.press('Space'); settle(q9)
+        n_a, _ = count_in(q9)
+        record('count next to a value equals the results after picking it', shown is not None and shown == n_a, [shown, n_a])
+        q9.keyboard.press('ArrowDown'); q9.keyboard.press('ArrowDown'); q9.keyboard.press('ArrowDown'); q9.keyboard.press('Space'); settle(q9)
+        picked = q9.eval_on_selector('#treatment', 's => [...s.selectedOptions].map(o => o.value)')
+        n_ab, _ = count_in(q9)
+        q9.keyboard.press('Escape'); settle(q9, 300)
+        record('Esc closes the list and returns focus to the field', q9.evaluate('document.activeElement.id') == 'treatment-button'
+               and not q9.query_selector('.dd-panel:not(.dd-closing)'), q9.evaluate('document.activeElement.id'))
+        q9.select_option('#treatment', picked[1]); settle(q9)
+        n_b, _ = count_in(q9)
+        q9.select_option('#treatment', picked); settle(q9)
+        record('two values in one filter match either (keyboard: arrows and Space)', len(picked) == 2 and max(n_a, n_b) <= n_ab <= n_a + n_b,
+               [picked, n_a, n_b, n_ab])
+        q9.reload(); q9.wait_for_selector('#results >> *'); settle(q9)
+        again = q9.eval_on_selector('#treatment', 's => [...s.selectedOptions].map(o => o.value)')
+        n_r, _ = count_in(q9)
+        record('reload keeps both values of a filter', sorted(again) == sorted(picked) and n_r == n_ab
+               and q9.inner_text('#treatment-button .dd-badge') == '2', [again, n_r, n_ab])
+        q9.click('#treatment ~ .dd-clear'); settle(q9)
+        record('the clear button on a field empties that filter', not q9.eval_on_selector('#treatment', 's => s.selectedOptions.length'))
+        q9.click('#platform-button'); settle(q9, 400); q9.keyboard.type('visium'); settle(q9, 200)
+        vis = q9.eval_on_selector_all('.dd-panel .dd-opt:not([hidden]) .dd-label', 'ls => ls.map(l => l.textContent)')
+        q9.keyboard.press('Escape')
+        record('long lists can be filtered by typing', vis and all('visium' in v.lower() for v in vis[1:]), vis)
+        q9.click('#sort-button'); settle(q9, 400); q9.keyboard.press('End'); q9.keyboard.press('Enter'); settle(q9)
+        record('sort dropdown works with the keyboard', q9.input_value('#sort') == 'title' and not q9.query_selector('.dd-panel:not(.dd-closing)'),
+               q9.input_value('#sort'))
+        q9.close()
+        ph = b.new_context(viewport={'width': 390, 'height': 844}, has_touch=True, is_mobile=True).new_page()
+        ph.on('pageerror', lambda e: errors.append(str(e)))
+        ph.goto(URL); ph.wait_for_selector('#results >> *'); ph.locator('#species-button').scroll_into_view_if_needed()
+        ph.tap('#species-button'); settle(ph, 500)
+        sheet = ph.evaluate("(() => { const p = document.querySelector('.dd-panel.dd-sheet'); if (!p) return null; const r = p.getBoundingClientRect(); return [Math.round(r.left), Math.round(r.right), Math.round(r.bottom)]; })()")
+        ph.screenshot(path=str(out / 'dropdown-sheet-390.png'))
+        record('on phones the list opens as a sheet from the bottom', sheet == [0, 390, 844], sheet)
+        ph.tap('.dd-shade', position={'x': 20, 'y': 20}); settle(ph, 400)
+        record('tapping outside the sheet closes it', not ph.query_selector('.dd-panel:not(.dd-closing)'))
+        ph.context.close()
+
+    # ---- First version, plain-language questions, results per page, added 2026-12-11 ----
+    if pg.query_selector('#ask-input'):
+        q9 = fresh(); samples_ready(q9); settle(q9, 600)
+        release = q9.inner_text('#release')
+        record('first version: no "new" badge or count, month-only date',
+               not q9.query_selector('.badge-new') and 'new in' not in release.lower()
+               and 'December 2026' in release and not re.search(r'\d+ December', release), release)
+        def ask(text):
+            q9.fill('#ask-input', text); q9.click('#ask button[type=submit]'); settle(q9, 500)
+            return q9.inner_text('#ask-result')
+        said = ask('Which human Xenium datasets include treated patients?')
+        n_q, _ = count_in(q9)
+        record('question sets Species, Technology and Treatment filters',
+               q9.input_value('#species') == 'Human' and q9.input_value('#platform') == 'Xenium'
+               and q9.input_value('#treatment') == 'Patient: treated before sampling' and n_q and n_q > 0
+               and 'datasets match' in said.replace('dataset matches', 'datasets match'), [n_q, said[:160]])
+        ask('Mouse organoid scRNA-seq datasets since 2022')
+        record('question sets model, assay and year',
+               q9.input_value('#species') == 'Mouse' and q9.input_value('#model') == 'Organoid'
+               and q9.input_value('#modality') == 'scRNA-seq' and q9.input_value('#year-from') == '2022', q9.url.split('#')[-1])
+        ask('Human snRNA-seq samples from treatment-naive patients')
+        record('a question about samples opens Samples with sample filters',
+               q9.get_attribute('#samples-view', 'aria-pressed') == 'true' and q9.input_value('#s-assay') == 'snRNA-seq'
+               and q9.input_value('#s-treatment') == 'Patient: treatment-naive', q9.url.split('#')[-1])
+        q9.click('#ask-result button'); settle(q9, 500)
+        record('undo after a question restores the earlier filters',
+               q9.get_attribute('#samples-view', 'aria-pressed') == 'false' and q9.input_value('#model') == 'Organoid', q9.url.split('#')[-1])
+        q9.click('#clear-all'); settle(q9)
+        q9.click('#catalog-view'); settle(q9)
+        n_total, _ = count_in(q9)
+        for size in ('10', '30'):
+            q9.select_option('#per-page', size); settle(q9)
+            cards = len(q9.query_selector_all('#results .entry'))
+            record(f'catalog shows {size} datasets per page', cards == min(int(size), n_total), [cards, q9.inner_text('.page-range')])
+        q9.click('#pager button:has-text("Next")'); settle(q9)
+        first = q9.inner_text('#results .entry .accession')
+        q9.reload(); q9.wait_for_selector('#results >> *'); settle(q9, 500)
+        record('page and page size survive a reload', q9.input_value('#per-page') == '30'
+               and 'Page 2 of' in q9.inner_text('.page-range') and q9.inner_text('#results .entry .accession') == first,
+               q9.url.split('#')[-1])
+        samples_ready(q9); q9.click('#samples-view'); settle(q9, 600)
+        rows = len(q9.query_selector_all('.sample-table tbody tr'))
+        record('Samples table follows the page size', rows == 30, [rows, q9.inner_text('.page-range')])
+        q9.close()
+
+    # ---- Timings (not pass/fail; written to results.json and printed) ----
+    KEY_JS = '''async q => { const s = document.querySelector('#search'), r = document.querySelector('#results');
+      return await new Promise(res => { let done = false; const t0 = performance.now();
+        const mo = new MutationObserver(() => { if (done) return; done = true; mo.disconnect();
+          requestAnimationFrame(() => res(performance.now() - t0)); });
+        mo.observe(r, { childList: true, subtree: true });
+        s.value = q; s.dispatchEvent(new Event('input', { bubbles: true }));
+        setTimeout(() => { if (!done) { done = true; mo.disconnect(); res(-1); } }, 5000); }); }'''
+    timings = {}
+    INIT_JS = '''(() => { window.__t = {}; document.addEventListener('DOMContentLoaded', () => {
+      __t.dcl = performance.now(); const sc = document.getElementById('sample-count');
+      new MutationObserver((m, o) => { if (/\\d/.test(sc.textContent)) { __t.samples = performance.now(); o.disconnect(); } })
+        .observe(sc, { childList: true, characterData: true, subtree: true }); }); })()'''
+    loads, unpacks, indexes = [], [], []
+    for _ in range(5):
+        tp = ctx.new_page(); tp.add_init_script(INIT_JS)
+        tp.goto(URL); samples_ready(tp); settle(tp, 1500)
+        t_ = tp.evaluate('window.__t')
+        loads.append(t_['dcl']); unpacks.append(t_['samples'] - t_['dcl'])
+        # Pages that fold the sample search text after showing the samples mark when that is done.
+        idx = tp.evaluate("performance.getEntriesByName('pdac-sample-index-ready')[0]?.startTime ?? null")
+        if idx is not None: indexes.append(idx - t_['dcl'])
+        tp.close()
+    timings['dom_ready_with_first_results_ms'] = round(statistics.median(loads))
+    timings['sample_unpack_until_samples_shown_ms'] = round(statistics.median(unpacks))
+    if indexes: timings['sample_search_index_done_ms'] = round(statistics.median(indexes))
+    tp = ctx.new_page(); tp.goto(URL); samples_ready(tp); settle(tp, 1500)
+    for tab, queries in (('catalog', ['xenium', 'mouse organoid', 'GSE274673', 'pdac', '']),
+                         ('samples', ['GSM9294399', 'naive nextseq', 'human', 'visium', ''])):
+        tp.click(f'#{tab}-view'); settle(tp)
+        per = {}
+        for qtext in queries:
+            vals = []
+            for _ in range(3):
+                tp.evaluate(KEY_JS, 'zzqqxx'); settle(tp, 250)
+                vals.append(tp.evaluate(KEY_JS, qtext)); settle(tp, 250)
+            per[qtext or '(empty: all)'] = round(statistics.median(vals))
+        timings[f'keystroke_to_results_{tab}_ms'] = per
+        tp.evaluate(KEY_JS, ''); settle(tp, 300)
+        vals = []
+        for _ in range(3):
+            t0 = time.perf_counter(); download_rows(tp); vals.append((time.perf_counter() - t0) * 1000)
+        timings[f'csv_all_{tab}_ms'] = round(statistics.median(vals))
+    tp.close()
+
+    record('no console errors after role 4 checks', not errors, errors[:5])
+    b.close()
+
+summary = {'file': str(html), 'load_ms': load_ms, 'search_ms': search_ms, 'timings': timings, 'checks': results}
+(out / 'results.json').write_text(json.dumps(summary, indent=2))
+for r in results:
+    print(('PASS' if r['ok'] else 'FAIL'), '-', r['check'], '|', r['detail'])
+print('TIMINGS', json.dumps(timings))
+sys.exit(0 if all(r['ok'] for r in results) else 1)

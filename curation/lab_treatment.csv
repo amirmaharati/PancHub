@@ -1,0 +1,783 @@
+﻿series,samples,value,basis,by,date
+GSE51372,ALL,Untreated,no treatment described; cells and tumors from untreated mice,Claude,2026-12-03
+GSE90918,title~Normoxia control KD,Untreated,"control shRNA, normal oxygen",Claude,2026-12-03
+GSE90918,title~Hypoxia control KD,Treated,low oxygen (hypoxia) 0.5% O2,Claude,2026-12-03
+GSE90918,title~Blimp1 KD,Treated,Blimp1 knockdown,Claude,2026-12-03
+GSE97008,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE99275,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE108287,ALL,Untreated,no treatment described; sorting and processing controls only,Claude,2026-12-03
+GSE108811,ALL,Untreated,no treatment described; sorted subpopulations,Claude,2026-12-03
+GSE112845,ALL,Untreated,no treatment described; fixation methods compared,Claude,2026-12-03
+GSE113616,ALL,Treated,co-culture of cancer cells and fibroblasts,Claude,2026-12-03
+GSE113616,title~^100_,Untreated,cultured alone,Claude,2026-12-03
+GSE114454,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE114704,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE118765,title~EB_.*WT,Untreated,"wild type, differentiation only",Claude,2026-12-03
+GSE118765,title~EB_.*KO,Treated,RREB1 knockout,Claude,2026-12-03
+GSE118765,title~EB_D3_,Untreated,differentiation only,Claude,2026-12-03
+GSE118765,title~ATAC_EB_D3,Untreated,differentiation only,Claude,2026-12-03
+GSE125588,ALL,Untreated,GEO states mice were untreated,Claude,2026-12-03
+GSE126388,ALL,Untreated,GEO states mice were untreated,Claude,2026-12-03
+GSE126539,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE128794,ALL,Untreated,GEO states no treatment,Claude,2026-12-03
+GSE129455,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE134230,ALL,Treated,"caerulein, gene knockout or tamoxifen induction",Claude,2026-12-03
+GSE134230,title~_D0_,Untreated,"day 0, before caerulein",Claude,2026-12-03
+GSE136720,ALL,Treated,IL-33 with or without anti-PD-1,Claude,2026-12-03
+GSE136720,title~vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE137520,ALL,Untreated,GEO states no treatment,Claude,2026-12-03
+GSE138451,title~control,Untreated,no doxycycline control,Claude,2026-12-03
+GSE138451,title~DOX,Treated,doxycycline restores Hnf4a,Claude,2026-12-03
+GSE140628,ALL,Treated,doxycycline induction and pancreatitis,Claude,2026-12-03
+GSE141017,ALL,Treated,tamoxifen injected,Claude,2026-12-03
+GSE141017,title~Stomach,To check,tamoxifen not clear for this sample,Claude,2026-12-03
+GSE143563,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE144833,title~Non-Adapted,Untreated,normal medium,Claude,2026-12-03
+GSE144833,title~_Adapted,Treated,adapted to low glucose and glutamine,Claude,2026-12-03
+GSE144833,title~Reverse_Adapted,Treated,"adapted to low nutrients, then returned",Claude,2026-12-03
+GSE148335,title~EZH2KO,Treated,EZH2 knockout,Claude,2026-12-03
+GSE148335,title~CTRL,Untreated,control cell line,Claude,2026-12-03
+GSE149103,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE149165,ALL,Treated,tamoxifen and caerulein,Claude,2026-12-03
+GSE153769,ALL,Treated,ZNF414 overexpression,Claude,2026-12-03
+GSE155674,title~comp_,Untreated,complete medium,Claude,2026-12-03
+GSE155674,title~leufree,Treated,leucine-free medium,Claude,2026-12-03
+GSE155751,title~deficient,Treated,Hdac2 knockout,Claude,2026-12-03
+GSE155751,title~proficient,Untreated,Hdac2 wild type,Claude,2026-12-03
+GSE156210,ALL,Untreated,no treatment described; mouse genotypes only,Claude,2026-12-03
+GSE156438,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE158035,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE158356,title~OT_Tumor,Untreated,"orthotopic tumor, no drug",Claude,2026-12-03
+GSE158356,title~^(Control_Scaff|Tumor_Scaff)$,Untreated,no drug described for this sample,Claude,2026-12-03
+GSE158356,title~Control_Scaff_B,Untreated,healthy control mouse; doxycycline given to all,Claude,2026-12-03
+GSE158356,title~Control_Panc,Untreated,healthy control mouse; doxycycline given to all,Claude,2026-12-03
+GSE158356,title~iKras,Treated,doxycycline and caerulein,Claude,2026-12-03
+GSE159844,ALL,Treated,60% high-fat diet,Claude,2026-12-03
+GSE159921,ALL,Treated,transcription factor overexpression,Claude,2026-12-03
+GSE160440,title~HPNE_WT,Untreated,wild type control,Claude,2026-12-03
+GSE160440,title~KO,Treated,ARID1A knockout,Claude,2026-12-03
+GSE161369,ALL,Treated,sgRNA library transduced (CRISPR),Claude,2026-12-03
+GSE161369,title~EGFP,Untreated,control vector (EGFP),Claude,2026-12-03
+GSE161369,title~mCHERRY,Untreated,control vector (mCherry),Claude,2026-12-03
+GSE161369,title~(NORMAL|TARGET_CELL_LINE),Untreated,untreated cell line,Claude,2026-12-03
+GSE161369,title~(ELF3|ESRRA|ETV4|FOXA[23]|HNF1A|NR2F6|OVOL2),Treated,transcription factor overexpression,Claude,2026-12-03
+GSE162367,title~PBS,Untreated,vehicle (PBS) control,Claude,2026-12-03
+GSE162367,title~IL-33,Treated,recombinant IL-33,Claude,2026-12-03
+GSE162791,ALL,Untreated,no drug; orthotopic tumors,Claude,2026-12-03
+GSE163059,ALL,Untreated,GEO states no treatment,Claude,2026-12-03
+GSE165534,ALL,Untreated,GEO states no treatment,Claude,2026-12-03
+GSE166298,ALL,Untreated,GEO states no treatment,Claude,2026-12-03
+GSE166571,ALL,Untreated,no treatment described; growth medium only,Claude,2026-12-03
+GSE169008,ALL,Untreated,no treatment described; differentiation only,Claude,2026-12-03
+GSE169618,ALL,Untreated,GEO states no treatment,Claude,2026-12-03
+GSE170824,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE171602,ALL,Untreated,no drug; mouse genotypes only,Claude,2026-12-03
+GSE173159,title~-EV_,Untreated,empty vector control,Claude,2026-12-03
+GSE173159,title~cJUN-OE,Treated,cJUN overexpression,Claude,2026-12-03
+GSE173339,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE173365,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE174226,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE179059,title~_(T|A)_,Treated,3-chloropiperidine compound,Claude,2026-12-03
+GSE179059,title~_C_,Untreated,DMSO control,Claude,2026-12-03
+GSE179705,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE179781,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE179846,ALL,Treated,doxycycline and pancreatitis,Claude,2026-12-03
+GSE180859,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE190103,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE190900,ALL,Untreated,no treatment described; mouse genotypes only,Claude,2026-12-03
+GSE191193,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE191203,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE193411,title~shScr,Untreated,scrambled control shRNA,Claude,2026-12-03
+GSE193411,title~sh(ODC1|OAT|ARG2),Treated,shRNA knockdown,Claude,2026-12-03
+GSE193416,title~HIF2 WT,Untreated,normal chow,Claude,2026-12-03
+GSE193416,title~HIF2 KO,Treated,tamoxifen chow (gene deletion),Claude,2026-12-03
+GSE195623,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE195914,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE198815,ALL,Untreated,GEO states no treatment,Claude,2026-12-03
+GSE199436,ALL,Treated,tamoxifen,Claude,2026-12-03
+GSE199515,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE200903,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE202004,ALL,Untreated,no treatment described; transgenic mice,Claude,2026-12-03
+GSE202304,title~Scr-0-,Untreated,"control siRNA, no TNF",Claude,2026-12-03
+GSE202304,title~Scr-100-,Treated,TNF,Claude,2026-12-03
+GSE202304,title~SIK3-,Treated,"SIK3 knockdown, with or without TNF",Claude,2026-12-03
+GSE202437,title~DMSO,Untreated,DMSO control,Claude,2026-12-03
+GSE202437,title~Talazoparib treated,Treated,talazoparib,Claude,2026-12-03
+GSE202437,title~nonsense shRNA,Untreated,control shRNA,Claude,2026-12-03
+GSE202437,title~PARP1 shRNA,Treated,PARP1 knockdown,Claude,2026-12-03
+GSE202526,ALL,Untreated,no drug or gene change; culture format only,Claude,2026-12-03
+GSE202651,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE203016,ALL,Untreated,no treatment described; mouse genotypes only,Claude,2026-12-03
+GSE207111,title~Vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE207111,title~^CAFs from PDAC$,Untreated,no treatment named in title,Claude,2026-12-03
+GSE207111,title~treated with,Treated,radiation and/or FAK inhibitor,Claude,2026-12-03
+GSE207352,ALL,Mixed or pooled,"pooled organoids, with and without perhexiline",Claude,2026-12-03
+GSE207946,title~ctrl,Untreated,control group,Claude,2026-12-03
+GSE207946,title~TMAO,Treated,TMAO,Claude,2026-12-03
+GSE209629,title~NC_,Untreated,normal light cycle,Claude,2026-12-03
+GSE209629,title~CJ_,Treated,chronic jetlag,Claude,2026-12-03
+GSE210804,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE211581,title~control,Untreated,control cells,Claude,2026-12-03
+GSE211581,title~KO ,Treated,gene knockout,Claude,2026-12-03
+GSE212446,title~vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE212446,title~TAK981,Treated,TAK-981,Claude,2026-12-03
+GSE207938,title~Epithelial_K[56]_,Untreated,untreated PDAC and metastasis lesions,Claude,2026-12-03
+GSE209599,title~AK1471,Untreated,GEO states untreated,Claude,2026-12-03
+GSE209599,title~Day_10_Veh_LGK,Mixed or pooled,pooled vehicle and LGK-974,Claude,2026-12-03
+GSE211895,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE213607,title~IgG,Untreated,isotype control,Claude,2026-12-03
+GSE213607,title~(ICB|Propranolol) ,Treated,checkpoint blockade and/or propranolol,Claude,2026-12-03
+GSE214190,title~Control,Untreated,control,Claude,2026-12-03
+GSE214190,title~EzhKO,Treated,EZH2 knockout,Claude,2026-12-03
+GSE214190,title~Ceru,Treated,cerulein pancreatitis,Claude,2026-12-03
+GSE214497,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE215118,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE215388,title~Scramble,Untreated,scramble control,Claude,2026-12-03
+GSE215388,title~Gal4KD,Treated,galectin-4 knockdown,Claude,2026-12-03
+GSE217121,title~_C\d,Untreated,control group,Claude,2026-12-03
+GSE217121,title~MEKi\+CD40,Treated,MEK inhibitor and CD40 agonist,Claude,2026-12-03
+GSE217121,title~^MC38,Untreated,no treatment described,Claude,2026-12-03
+GSE217843,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE217846,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE217846,title~COX2-KO,Treated,COX2 knockout tumor cells,Claude,2026-12-03
+GSE220687,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE221357,title~Control,Untreated,control lentivirus,Claude,2026-12-03
+GSE221357,title~(Resistant|Responder),Treated,IFN-alpha lentivirus,Claude,2026-12-03
+GSE221359,title~Control,Untreated,control lentivirus,Claude,2026-12-03
+GSE221359,title~(Resistant|Responder),Treated,IFN-alpha lentivirus,Claude,2026-12-03
+GSE222223,title~^EV\d,Untreated,"empty vector, no co-culture",Claude,2026-12-03
+GSE222223,title~^ZS\d,Treated,Zeb1/Snail overexpression,Claude,2026-12-03
+GSE222223,title~OT1,Treated,co-cultured with OT-1 T cells,Claude,2026-12-03
+GSE223133,title~shNTC,Untreated,non-targeting control shRNA,Claude,2026-12-03
+GSE223133,title~shPRMT1,Treated,PRMT1 knockdown,Claude,2026-12-03
+GSE223858,title~\d+N$,Untreated,normoxia comparison arm,Claude,2026-12-03
+GSE223858,title~\d+H$,Treated,hypoxia,Claude,2026-12-03
+GSE224941,title~^T98G$,Untreated,control EGFP virus,Claude,2026-12-03
+GSE224941,title~T98G day,Treated,"reprogramming factors (PU.1, IRF8, BATF3)",Claude,2026-12-03
+GSE228836,title~-scr,Untreated,scramble control,Claude,2026-12-03
+GSE228836,title~-edited,Treated,gene edited,Claude,2026-12-03
+GSE229006,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE229051,title~Cont,Untreated,control medium,Claude,2026-12-03
+GSE229051,title~Low_Gln,Treated,glutamine starvation,Claude,2026-12-03
+GSE231348,ALL,Untreated,no treatment described; mouse genotypes only,Claude,2026-12-03
+GSE232335,title~Naïve,Untreated,naive liver,Claude,2026-12-03
+GSE232335,title~IgG,Untreated,IgG control,Claude,2026-12-03
+GSE232335,title~anti-CSF1R,Treated,anti-CSF1R antibody,Claude,2026-12-03
+GSE232696,ALL,Untreated,no drug; host mouse genotypes only,Claude,2026-12-03
+GSE233663,title~shNC,Untreated,control shRNA,Claude,2026-12-03
+GSE233663,title~shATG,Treated,Atg7 knockdown,Claude,2026-12-03
+GSE233915,ALL,Untreated,no treatment described; mouse genotypes only,Claude,2026-12-03
+GSE237375,title~Vehicle \+ GVAX,Treated,GVAX vaccine,Claude,2026-12-03
+GSE237375,"title~KPC, Vehicle",Untreated,vehicle,Claude,2026-12-03
+GSE237375,title~(A484|aPD-1),Treated,AC484 or anti-PD-1,Claude,2026-12-03
+GSE239357,title~Control,Untreated,control cells,Claude,2026-12-03
+GSE239357,title~Mcrs1,Treated,"Mcrs1 overexpression, with or without Yy1 knockout",Claude,2026-12-03
+GSE239360,ALL,Mixed or pooled,pooled control and Mcrs1-overexpressing tumors,Claude,2026-12-03
+GSE241331,title~plvx,Untreated,empty vector control,Claude,2026-12-03
+GSE241331,title~DDX18,Treated,DDX18 overexpression,Claude,2026-12-03
+GSE241563,title~parental,Untreated,parental cells,Claude,2026-12-03
+GSE241563,title~positive,Treated,cell-in-cell formation induced by suspension culture,Claude,2026-12-03
+GSE242080,title~^L\d,Untreated,wild type cells,Claude,2026-12-03
+GSE242080,title~^M\d,Treated,Med12 knockout,Claude,2026-12-03
+GSE243466,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE243649,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE244326,ALL,Untreated,no treatment described; culture format only,Claude,2026-12-03
+GSE244531,ALL,Untreated,no drug; orthotopic tumors or wild type mice,Claude,2026-12-03
+GSE244534,ALL,Untreated,no drug; orthotopic tumors,Claude,2026-12-03
+GSE245126,ALL,Untreated,GEO states no treatment,Claude,2026-12-03
+GSE245730,title~Cas-9 rep,Untreated,Cas9 control cells,Claude,2026-12-03
+GSE245730,title~HNF4G KO,Treated,CRISPR knockout,Claude,2026-12-03
+GSE245730,title~KPC ,Untreated,GEO states untreated,Claude,2026-12-03
+GSE245736,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE245821,ALL,Treated,doxycycline chow,Claude,2026-12-03
+GSE246458,title~vehic,Untreated,vehicle control,Claude,2026-12-03
+GSE246458,title~Meki,Treated,MEK inhibitor,Claude,2026-12-03
+GSE246812,ALL,Treated,organoids co-cultured with fibroblasts,Claude,2026-12-03
+GSE247072,title~vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE247072,title~IPI-926,Treated,IPI-926,Claude,2026-12-03
+GSE248003,title~Control,Untreated,vehicle control,Claude,2026-12-03
+GSE248003,title~p38i,Treated,p38 inhibitor,Claude,2026-12-03
+GSE248584,ALL,Treated,caerulein or delivered gene editing,Claude,2026-12-03
+GSE248800,title~^(Ctrl|negControl|posControl),Untreated,control mice,Claude,2026-12-03
+GSE248800,title~^Kpp,Treated,tamoxifen injected,Claude,2026-12-03
+GSE248800,title~^C26,Untreated,"tumor implanted, no drug",Claude,2026-12-03
+GSE248942,ALL,Treated,pancreatitis (caerulein) or gene knockout/overexpression,Claude,2026-12-03
+GSE248942,title~_0h_Rosa,Untreated,"control, before pancreatitis",Claude,2026-12-03
+GSE248942,title~KCa_tumor_Rosa,To check,control tumor; earlier caerulein not clear,Claude,2026-12-03
+GSE248942,title~PDAC_cell_\d_control,Untreated,control cells,Claude,2026-12-03
+GSE248942,"title~PDAC cell,Control",Untreated,control cells,Claude,2026-12-03
+GSE248942,"title~PDAC cell,vector,sg(4841|9270)",Untreated,empty vector and control guide,Claude,2026-12-03
+GSE249670,ALL,Untreated,"assembled organoid model, no drug",Claude,2026-12-03
+GSE250099,ALL,Untreated,no treatment described; cell culture of acinar clusters,Claude,2026-12-03
+GSE251994,title~SW1990_,Untreated,parental cells,Claude,2026-12-03
+GSE251994,title~SW1990R,Treated,made resistant with gemcitabine,Claude,2026-12-03
+GSE252834,"title~Spontaneous tumor, 69",Untreated,solvent control,Claude,2026-12-03
+GSE252834,title~_Ki,Treated,MRTX1133,Claude,2026-12-03
+GSE252834,title~OFF,Treated,doxycycline given then withdrawn,Claude,2026-12-03
+GSE253559,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE253597,ALL,Treated,tamoxifen,Claude,2026-12-03
+GSE254624,title~IgG,Untreated,isotype control,Claude,2026-12-03
+GSE254624,title~(AZD1390|RT),Treated,AZD1390 and/or radiation with anti-PD-L1,Claude,2026-12-03
+GSE254919,title~Vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE254919,title~PseudoU,Treated,pseudouridine,Claude,2026-12-03
+GSE254921,title~Normal-VAT-EVs,Untreated,control vesicles,Claude,2026-12-03
+GSE254921,title~[Oo]bese,Treated,obese-fat vesicles,Claude,2026-12-03
+GSE259356,title~normal pancreas,Untreated,no treatment described,Claude,2026-12-03
+GSE259356,title~KRAS acti,Treated,KRAS switched on by induction,Claude,2026-12-03
+GSE259357,"title~KRAS pancreatic organoids, rep",Untreated,comparison organoids without SPIB,Claude,2026-12-03
+GSE259357,title~SPIB,Treated,SPIB overexpression,Claude,2026-12-03
+GSE262292,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE262878,title~_WT_,Untreated,wild type cells,Claude,2026-12-03
+GSE262878,title~_KO_,Treated,Smad4 knockout cells,Claude,2026-12-03
+GSE262879,title~_WT_,Untreated,wild type cells,Claude,2026-12-03
+GSE262879,title~_KO_,Treated,Smad4 knockout cells,Claude,2026-12-03
+GSE264054,ALL,Untreated,no treatment described; mouse genotypes only,Claude,2026-12-03
+GSE266034,ALL,Mixed or pooled,normal and serum-free media pooled,Claude,2026-12-03
+GSE266518,ALL,Untreated,no treatment or tumor implantation only,Claude,2026-12-03
+GSE266518,title~^(diagnostic|non_steady),Mixed or pooled,several conditions pooled,Claude,2026-12-03
+GSE266518,title~^(interferon|inVitro|LPS|timestamp|Flu),Treated,"infection, LPS, zymosan or other agents",Claude,2026-12-03
+GSE266613,title~^Vec,Untreated,empty vector control,Claude,2026-12-03
+GSE266613,title~^MLKL,Treated,MLKL overexpression,Claude,2026-12-03
+GSE267243,ALL,Mixed or pooled,pooled screen of ligands and DMSO,Claude,2026-12-03
+GSE267584,ALL,Untreated,naive cells or tumor implantation only,Claude,2026-12-03
+GSE267584,title~LCMV,Treated,virus infection,Claude,2026-12-03
+GSE268077,ALL,Untreated,no treatment; neutral barcodes only,Claude,2026-12-03
+GSE268229,ALL,Untreated,no treatment; neutral barcodes only,Claude,2026-12-03
+GSE268388,ALL,Mixed or pooled,pooled control and overexpressing cells,Claude,2026-12-03
+GSE268441,ALL,Untreated,no treatment; neutral barcodes only,Claude,2026-12-03
+GSE268441,title~TP_NUT,Treated,nutrient depleted,Claude,2026-12-03
+GSE268899,ALL,Untreated,no treatment described; mouse genotypes only,Claude,2026-12-03
+GSE269521,title~Ctrl,Untreated,control pH,Claude,2026-12-03
+GSE269521,"title~, AA",Treated,acid adaptation,Claude,2026-12-03
+GSE269602,title~^control,Untreated,vehicle control,Claude,2026-12-03
+GSE269602,title~(SMAC|BET),Treated,SMAC mimetic and/or BET inhibitor,Claude,2026-12-03
+GSE269679,title~Vehicle,Untreated,vehicle,Claude,2026-12-03
+GSE269679,title~MRTX1133,Treated,"MRTX1133, alone or in combination",Claude,2026-12-03
+GSE269680,title~(isotype/vehicle|KC vehicle),Untreated,vehicle or isotype control,Claude,2026-12-03
+GSE269680,title~MRTX1133 (sensitive|resistant|\d),Treated,MRTX1133,Claude,2026-12-03
+GSE269888,title~^KC PanIN,Untreated,no treatment described,Claude,2026-12-03
+GSE269888,title~iKras,Treated,inducible Kras switched on,Claude,2026-12-03
+GSE269888,title~Pdgfra-CreERT2,To check,tamoxifen not stated,Claude,2026-12-03
+GSE270117,ALL,Untreated,"baseline, no treatment described",Claude,2026-12-03
+GSE270228,title~_C\d,Untreated,scramble control shRNA,Claude,2026-12-03
+GSE270228,title~_T\d,Treated,UBE2D3 knockdown,Claude,2026-12-03
+GSE270793,title~PER[CT]$,To check,"CreERT2 mice, tamoxifen not stated",Claude,2026-12-03
+GSE270793,title~ PT$,Untreated,no treatment described,Claude,2026-12-03
+GSE271509,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE271510,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE271731,title~_ATAC_Rep,Untreated,"baseline, no treatment described",Claude,2026-12-03
+GSE271731,title~(_Ctrl_|_DMSO_),Untreated,control or DMSO,Claude,2026-12-03
+GSE271731,title~(siGATA6|BI653048),Treated,GATA6 siRNA or BI 653048,Claude,2026-12-03
+GSE272095,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE272459,title~ATAC_GFP,Untreated,GFP control organoids,Claude,2026-12-03
+GSE272459,title~ATAC_K,Treated,"PDAC mutations introduced, with or without ERK inhibitor",Claude,2026-12-03
+GSE274609,title~knockout,Treated,Spp1 knockout,Claude,2026-12-03
+GSE274609,title~Wild type,Untreated,wild type,Claude,2026-12-03
+GSE274617,ALL,Treated,tamoxifen injected,Claude,2026-12-03
+GSE274618,ALL,Treated,tamoxifen injected,Claude,2026-12-03
+GSE274979,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE275488,ALL,Treated,TAK1 inhibitor conditioned medium,Claude,2026-12-03
+GSE275785,title~Control,Untreated,untreated control,Claude,2026-12-03
+GSE275785,title~treated,Treated,STING agonist or PI3K-gamma inhibitor,Claude,2026-12-03
+GSE275858,ALL,Treated,doxycycline given for tumor formation,Claude,2026-12-03
+GSE276211,ALL,Untreated,no treatment described for brain samples,Claude,2026-12-03
+GSE276211,title~Lung Tumor,Treated,anti-PD-1 antibody,Claude,2026-12-03
+GSE276212,ALL,Untreated,no treatment described for brain samples,Claude,2026-12-03
+GSE276212,title~Lung Tumor,Treated,anti-PD-1 antibody,Claude,2026-12-03
+GSE276238,title~IgG,Untreated,isotype control,Claude,2026-12-03
+GSE276238,title~with RT,Treated,"radiation, with or without drugs",Claude,2026-12-03
+GSE278162,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE278477,ALL,Untreated,no drug or gene change; culture layers,Claude,2026-12-03
+GSE278961,title~^NDM,Untreated,non-diabetic mice,Claude,2026-12-03
+GSE278961,title~^DM,To check,how diabetes was induced is not stated,Claude,2026-12-03
+GSE278983,title~pCKO,Treated,conditional Adam12 knockout,Claude,2026-12-03
+GSE278983,title~ctrl,Untreated,littermate controls,Claude,2026-12-03
+GSE279485,title~wild-type,Untreated,normal diet,Claude,2026-12-03
+GSE279485,title~high fat,Treated,high-fat diet,Claude,2026-12-03
+GSE279507,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE280808,title~_ctrl_,Untreated,untreated control,Claude,2026-12-03
+GSE280808,title~_TNFR2_,Treated,anti-TNFR2,Claude,2026-12-03
+GSE281083,title~shV,Untreated,control shRNA,Claude,2026-12-03
+GSE281083,title~shZEB1,Treated,ZEB1 knockdown,Claude,2026-12-03
+GSE281084,title~shV,Untreated,control shRNA,Claude,2026-12-03
+GSE281084,title~shZEB1,Treated,ZEB1 knockdown,Claude,2026-12-03
+GSE281284,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE282350,ALL,Mixed or pooled,pooled cell lines and treatment groups,Claude,2026-12-03
+GSE283141,ALL,Mixed or pooled,pooled cell lines and treatment groups,Claude,2026-12-03
+GSE284695,title~^ND,Untreated,normal diet,Claude,2026-12-03
+GSE284695,title~^DIO,Treated,diet-induced obesity (high-fat diet),Claude,2026-12-03
+GSE284696,title~^(ND|ob/ob),Untreated,normal diet or genetic obesity strain,Claude,2026-12-03
+GSE284696,title~^DIO,Treated,diet-induced obesity (high-fat diet),Claude,2026-12-03
+GSE285080,title~shNC,Untreated,control shRNA,Claude,2026-12-03
+GSE285080,title~shHDAC5,Treated,HDAC5 knockdown,Claude,2026-12-03
+GSE285582,title~CTRL,Untreated,saline control,Claude,2026-12-03
+GSE285582,title~cerulein,Treated,cerulein pancreatitis,Claude,2026-12-03
+GSE285902,ALL,Mixed or pooled,pooled control and treated mice,Claude,2026-12-03
+GSE286008,ALL,Treated,oncolytic virus injected (also in the control arm),Claude,2026-12-03
+GSE288278,title~CTRL,Untreated,saline control,Claude,2026-12-03
+GSE288278,title~cerulein,Treated,cerulein pancreatitis,Claude,2026-12-03
+GSE288553,title~DMSO,Untreated,DMSO control,Claude,2026-12-03
+GSE288553,title~(Co68|LPS),Treated,Co68 and/or LPS,Claude,2026-12-03
+GSE288555,title~Mock,Untreated,PBS control,Claude,2026-12-03
+GSE288555,title~(Co68|DMXAA),Treated,Co68 or DMXAA,Claude,2026-12-03
+GSE289138,title~control KO,Untreated,control knockout (non-targeting),Claude,2026-12-03
+GSE289138,title~Serpin\w\d KO,Treated,Serpin knockout,Claude,2026-12-03
+GSE289400,title~control mice,Untreated,control mice,Claude,2026-12-03
+GSE289400,title~MyD88,Treated,tamoxifen-induced MyD88 knockout,Claude,2026-12-03
+GSE289401,title~control treatment,Untreated,control treatment,Claude,2026-12-03
+GSE289401,title~ICB,Treated,immune checkpoint blockade with or without CA-4948,Claude,2026-12-03
+GSE289815,ALL,Untreated,no drug; lineage recorder only,Claude,2026-12-03
+GSE290081,ALL,Untreated,no treatment described; orthotopic tumors,Claude,2026-12-03
+GSE290274,title~(shCtrl|Parental),Untreated,control shRNA or parental cells,Claude,2026-12-03
+GSE290274,title~shKLF5,Treated,KLF5 knockdown,Claude,2026-12-03
+GSE291254,title~PBS,Untreated,PBS control,Claude,2026-12-03
+GSE291254,title~TMAB3,Treated,"TMAB3 antibody, with or without RNA",Claude,2026-12-03
+GSE292094,ALL,Treated,"pancreatitis from duct ligation, with saline or drugs",Claude,2026-12-03
+GSE292402,title~(T1 -|T2 DMSO),Untreated,untreated or DMSO,Claude,2026-12-03
+GSE292402,title~Trametinib,Treated,trametinib,Claude,2026-12-03
+GSE292490,title~^Ctrl,Untreated,sham surgery,Claude,2026-12-03
+GSE292490,title~^IRE,Treated,irreversible electroporation,Claude,2026-12-03
+GSE292712,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE292712,title~(ON dox|ON -),Treated,doxycycline,Claude,2026-12-03
+GSE293004,ALL,Untreated,no drug; host mouse genotypes only,Claude,2026-12-03
+GSE293456,ALL,Treated,drug treatment,Claude,2026-12-03
+GSE293456,title~Vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE294507,title~^PBS,Untreated,PBS control,Claude,2026-12-03
+GSE294507,title~cmExo,Treated,engineered exosomes,Claude,2026-12-03
+GSE294749,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE295070,title~^OT-II$,Untreated,T cells alone,Claude,2026-12-03
+GSE295070,title~apCAF,Treated,"co-culture with fibroblasts, with or without peptide",Claude,2026-12-03
+GSE296677,title~_Ctrl,Untreated,control,Claude,2026-12-03
+GSE296677,title~_(XRT|IO),Treated,radiation or immunotherapy,Claude,2026-12-03
+GSE296811,ALL,Mixed or pooled,pooled treated and control samples,Claude,2026-12-03
+GSE296813,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE296813,title~_ICM,Treated,ICM (inflachromene),Claude,2026-12-03
+GSE296818,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE296818,title~_ICM,Treated,ICM (inflachromene),Claude,2026-12-03
+GSE297058,ALL,Untreated,no treatment described; mouse genotypes or parental cells,Claude,2026-12-03
+GSE297058,title~266-6-Cpa1,Treated,Cpa1 overexpression,Claude,2026-12-03
+GSE297618,ALL,Untreated,no treatment described; mouse genotypes only,Claude,2026-12-03
+GSE297798,title~vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE297798,title~takinib,Treated,takinib,Claude,2026-12-03
+GSE297922,title~Vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE297922,title~C-E-G,Treated,C-E-G treatment,Claude,2026-12-03
+GSE298318,title~control,Untreated,control,Claude,2026-12-03
+GSE298318,title~resistance,Treated,made resistant with MRTX1133,Claude,2026-12-03
+GSE299485,title~CONTROL,Untreated,control cells,Claude,2026-12-03
+GSE299485,title~OVEREXPRESSION,Treated,IMPACT overexpression,Claude,2026-12-03
+GSE299487,ALL,Treated,caerulein pancreatitis,Claude,2026-12-03
+GSE299489,ALL,Untreated,sorted cells or empty vector control,Claude,2026-12-03
+GSE299489,title~^OE-,Treated,Ly6D overexpression,Claude,2026-12-03
+GSE299635,ALL,Treated,continuous doxycycline in culture,Claude,2026-12-03
+GSE301272,title~dTAG_0h,Untreated,before dTAG,Claude,2026-12-03
+GSE301272,title~dTAG_(1|4|24)h,Treated,dTAG degrader,Claude,2026-12-03
+GSE301398,title~untreated,Untreated,untreated,Claude,2026-12-03
+GSE301398,title~(TGFb1|co-cultured),Treated,TGF-beta or co-culture,Claude,2026-12-03
+GSE303102,title~Vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE303102,title~TCDD,Treated,TCDD,Claude,2026-12-03
+GSE303279,ALL,Untreated,no treatment described; mouse genotypes only,Claude,2026-12-03
+GSE303616,title~Control,Untreated,vehicle control,Claude,2026-12-03
+GSE303616,title~EX-AC01,Treated,STING agonist,Claude,2026-12-03
+GSE304231,ALL,Mixed or pooled,pooled treatment groups,Claude,2026-12-03
+GSE304604,ALL,Treated,CRISPR Kdm8 knockout,Claude,2026-12-03
+GSE304605,"title~shGFP, normoxia",Untreated,"control shRNA, normal oxygen",Claude,2026-12-03
+GSE304605,title~(shKdm8|hypoxia),Treated,Kdm8 knockdown and/or hypoxia,Claude,2026-12-03
+GSE305530,ALL,Untreated,no treatment described; mouse genotypes only,Claude,2026-12-03
+GSE306321,ALL,Untreated,no drug; mouse genotypes only,Claude,2026-12-03
+GSE307143,ALL,Untreated,GEO states treatment-naive,Claude,2026-12-03
+GSE307192,title~^Vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE307192,title~(MRTX|21h10|TNF),Treated,"MRTX1133, 21h10 and/or anti-TNFa",Claude,2026-12-03
+GSE307914,title~ Neg,Untreated,unstimulated cells,Claude,2026-12-03
+GSE307914,title~Mix mTAA,Treated,antigen stimulated,Claude,2026-12-03
+GSE308337,title~wildtype,Untreated,wild type cells,Claude,2026-12-03
+GSE308337,title~knockout,Treated,C16orf87 knockout,Claude,2026-12-03
+GSE308872,ALL,Treated,tamoxifen,Claude,2026-12-03
+GSE309537,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE309560,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE309596,title~vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE309596,title~(Combination|ola|1133),Treated,olaparib and/or MRTX1133,Claude,2026-12-03
+GSE310560,ALL,Untreated,no treatment described; tumors only,Claude,2026-12-03
+GSE310584,ALL,Mixed or pooled,pooled treated and control cells,Claude,2026-12-03
+GSE310807,ALL,Untreated,"baseline, no treatment described",Claude,2026-12-03
+GSE310807,title~dTAG_(1|4|24)h,Treated,dTAG degrader,Claude,2026-12-03
+GSE310925,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE312138,ALL,Mixed or pooled,pooled treatment groups,Claude,2026-12-03
+GSE312315,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE312466,ALL,Treated,aCD40 and/or TAK-981,Claude,2026-12-03
+GSE313383,ALL,Treated,caerulein pancreatitis,Claude,2026-12-03
+GSE313718,title~^Control,Untreated,control,Claude,2026-12-03
+GSE313718,title~TAM_cGAMP,Treated,TAM-cGAMP nanoparticles,Claude,2026-12-03
+GSE313761,title~ctrl,Untreated,littermate controls,Claude,2026-12-03
+GSE313761,title~CKO,Treated,conditional Adam12 knockout,Claude,2026-12-03
+GSE314765,ALL,Treated,caerulein pancreatitis,Claude,2026-12-03
+GSE314765,title~AP control,Untreated,control without caerulein,Claude,2026-12-03
+GSE315708,ALL,Treated,AAV gene knockout in fibroblasts,Claude,2026-12-03
+GSE316305,ALL,Untreated,no drug; host mouse genotypes only,Claude,2026-12-03
+GSE316466,title~-SC$,Untreated,scrambled control RNA,Claude,2026-12-03
+GSE316466,title~HSF1 KD,Treated,HSF1 siRNA,Claude,2026-12-03
+GSE315644,ALL,Treated,"pancreatitis, with knockdown or drug in some",Claude,2026-12-03
+GSE315644,char~condition: K4,Untreated,"no injury, no drug",Claude,2026-12-03
+GSE317919,ALL,Untreated,no treatment described; mouse genotypes only,Claude,2026-12-03
+GSE318412,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE318413,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE326671,"title~Parental cells, (WT, )?rep",Untreated,parental wild type or unmodified cells,Claude,2026-12-03
+GSE326671,"title~Parental cells, NR2F2KO",Treated,NR2F2 knockout,Claude,2026-12-03
+GSE326671,title~Resistant cells,Treated,made resistant with MRTX1133,Claude,2026-12-03
+GSE329420,ALL,Untreated,control or parental cells,Claude,2026-12-03
+GSE329420,title~(THZ1|5PPP|Coculture|shKLF4|pTSB-KLF4),Treated,"drug, RNA, co-culture, knockdown or overexpression",Claude,2026-12-03
+GSE329665,title~_KP$,Untreated,Smad4 wild type cells,Claude,2026-12-03
+GSE329665,title~_KPS$,Treated,Smad4 knockout cells,Claude,2026-12-03
+GSE330011,ALL,Mixed or pooled,pooled untreated and treated mice,Claude,2026-12-03
+GSE330430,title~Ctrl TcE,Untreated,isotype control,Claude,2026-12-03
+GSE330430,title~FAP TcE,Treated,FAP T cell engager,Claude,2026-12-03
+GSE334159,ALL,Mixed or pooled,pooled diet groups,Claude,2026-12-03
+GSE334205,ALL,Mixed or pooled,pooled vehicle and treated mice,Claude,2026-12-03
+GSE334294,ALL,Mixed or pooled,multiplexed tumors pooled,Claude,2026-12-03
+GSE334315,title~soy diet,Untreated,soybean oil control diet,Claude,2026-12-03
+GSE334315,title~fish diet,Treated,fish oil diet,Claude,2026-12-03
+GSE334315,title~Csf1rCre,To check,diet for this sample not clear,Claude,2026-12-03
+GSE335281,ALL,Treated,stimulated in vitro with peptide and IL-12,Claude,2026-12-03
+GSE335777,ALL,Treated,"tamoxifen, with or without diphtheria toxin",Claude,2026-12-03
+GSE335777,char~genotype: Ms4a3_Tomato,Untreated,no treatment described,Claude,2026-12-03
+GSE335927,title~^WT,Untreated,wild type cells,Claude,2026-12-03
+GSE335927,title~MUC16-KO,Treated,MUC16 knockout cells,Claude,2026-12-03
+GSE341062,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE347847,ALL,Mixed or pooled,pooled control and knockdown clones,Claude,2026-12-03
+GSE347847,title~control clones \(SCR2\),Untreated,non-targeting control shRNA,Claude,2026-12-03
+GSE347847,title~ARID1A-knockdown clones \(ARI,Treated,ARID1A knockdown,Claude,2026-12-03
+GSE347847,title~treated with AU-15330,Treated,AU-15330,Claude,2026-12-03
+GSE348038,ALL,Mixed or pooled,pooled control and knockdown cells,Claude,2026-12-03
+GSE348746,ALL,Untreated,no treatment described,Claude,2026-12-03
+GSE350432,ALL,Untreated,GEO states no drug treatment,Claude,2026-12-03
+GSE351631,title~PKM2-WT,Untreated,wild type construct (control),Claude,2026-12-03
+GSE351631,title~PKM2-K89R,Treated,mutant PKM2 expressed,Claude,2026-12-03
+GSE352671,title~sgCtrl,Untreated,non-targeting control,Claude,2026-12-03
+GSE352671,title~sgKat2b,Treated,Kat2b knockout,Claude,2026-12-03
+GSE317073,ALL,Treated,caerulein pancreatitis and doxycycline in all mice,Claude,2026-12-03
+GSE315796,title~^Vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE315053,title~^chi_0_,Untreated,chidamide 0 mg/mL (control),Claude,2026-12-03
+GSE315241,ALL,Mixed or pooled,pooled doxycycline and normal-chow mice,Claude,2026-12-03
+GSE312209,title~noDox_bi,Treated,co-culture with T cells or stellate cells,Claude,2026-12-03
+GSE303105,title~KPPC_RMC,Treated,"RMC-6236 (GEO field says ""treatment: No"", title and design say treated)",Claude,2026-12-03
+GSE303104,title~Ulixertinib,Treated,"ulixertinib (GEO field says ""treatment: No"", title and design say treated)",Claude,2026-12-03
+GSE197329,title~^Vehicle,Untreated,vehicle control,Claude,2026-12-03
+GSE197329,title~^IRAK4i,Treated,IRAK4 inhibitor CA-4948,Claude,2026-12-03
+GSE184871,ALL,Mixed or pooled,pooled control and treated samples,Claude,2026-12-03
+GSE235809,title~CSox4WT - PBS,Untreated,PBS control; tamoxifen only switches on the model,Claude,2026-12-03
+GSE166510,title~Dox0h,Untreated,before doxycycline,Claude,2026-12-03
+GSE114263,ALL,Treated,"doxycycline on or withdrawn, with alpha-ketoglutarate or DMSO",Claude,2026-12-03
+GSE207878,title~shp53-NT,Treated,p53 knockdown,Claude,2026-12-03
+GSE197908,ALL,Treated,caerulein-type pancreatitis was induced,Claude,2026-12-03
+GSE202051,title~orgCRT,Untreated,organoid not treated; the patient had chemoradiation before,Claude,2026-12-03
+GSE275596,title~ Control$,Untreated,isotype antibody control,Claude,2026-12-03
+GSE274557,title~_PDX$,Untreated,xenograft not treated; the source patient had chemotherapy,Claude,2026-12-03
+GSE263536,ALL,Mixed or pooled,vehicle and inhibitor tumors on one array,Claude,2026-12-03
+GSE254189,title~^shLDHA,Treated,LDHA knockdown,Claude,2026-12-03
+GSE255832,ALL,Treated,"CRISPR library, with antibody or isotype",Claude,2026-12-03
+GSE270300,ALL,Mixed or pooled,"record says ""mice treatment: mixed samples""",Claude,2026-12-03
+GSE173958,ALL,Untreated,doxycycline only switches on a lineage recorder,Claude,2026-12-03
+GSE173433,ALL,Treated,"low oxygen in all cells, with scrambled or APE1 siRNA",Claude,2026-12-03
+GSE235809,"title~PBS treated, Sox4 wild",To check,GEO title says PBS but the sample field says caerulein,Claude,2026-12-03
+GSE279088,title~wk3_KrasWT_Saline,Untreated,saline control with normal Kras; tamoxifen only switches on the model,Claude,2026-12-03
+GSE292712,"title~^Control, \d+ weeks ON dox",Untreated,control mice; doxycycline given to all,Claude,2026-12-03
+GSE292712,title~ON \+ 1 week OFF,Treated,doxycycline given then withdrawn,Claude,2026-12-03
+GSE141017,title~^CTRL,Untreated,control mouse without mutant Kras; tamoxifen only switches on the model,Claude,2026-12-03
+GSE199436,title~_WT$,Untreated,control genotype; tamoxifen given to all,Claude,2026-12-03
+GSE199436,title~Merged,Mixed or pooled,knockout and control mice pooled,Claude,2026-12-03
+GSE335777,title~^(T_)?WT_,Untreated,control genotype; tamoxifen given to all,Claude,2026-12-03
+GSE335777,char~genotype: Mrc1_Tomato,Untreated,tamoxifen only switches on a lineage label,Claude,2026-12-03
+GSE335777,title~^Ctrl_tumor,Untreated,control genotype given tamoxifen and diphtheria toxin,Claude,2026-12-03
+GSE335777,title~^PDAC_D14,To check,the genotype field names both normal and knockout,Claude,2026-12-03
+GSE297031,title~shRen_PBS,Untreated,control hairpin and PBS; doxycycline given to all,Claude,2026-12-03
+GSE297031,title~shSmad4_PBS,Treated,Smad4 knockdown,Claude,2026-12-03
+GSE275858,title~Day0_Control,Untreated,control cells before doxycycline withdrawal,Claude,2026-12-03
+GSE209599,title~Veh_Day_10,Untreated,vehicle control,Claude,2026-12-03
+GSE209599,title~(1920_24_29|1918-1922|mTmG_Day_3),Untreated,tamoxifen only switches on a lineage label,Claude,2026-12-03
+GSE249121,title~AK_Ctrl,Untreated,control genotype given the same doxycycline,Claude,2026-12-03
+GSE134230,title~Knock_out_Rosa,Untreated,control guide (Rosa),Claude,2026-12-03
+GSE161369,title~^AM\d+,Untreated,baseline cells; GEO record says untreated,Claude,2026-12-03
+GSE313305,ALL,Untreated,doxycycline only switches on a green reporter,Claude,2026-12-03
+GSE201887,title~Kras\* On$,Untreated,standard culture with doxycycline (Kras on),Claude,2026-12-03
+GSE114263,title~DMSO,Untreated,DMSO control (hairpin kept on with doxycycline in the standard culture),Claude,2026-12-03
+GSE209599,char~treatment: (3|10|20)d tamoxifen,Untreated,tamoxifen only switches on a lineage label,Claude,2026-12-03
+GSE128100,ALL,Treated,gene knockout,Claude,2026-12-03
+GSE128100,title~(HNF1BWT|\.WT\.),Untreated,"control clones (normal HNF1B, or Cas9 protein without guide)",Claude,2026-12-03
+GSE347353,title~sensitive,Untreated,"parental cells, no treatment listed",Claude,2026-12-03
+GSE343774,"title~^(Normal pancreas|Pancreatic tumor, fish)",Untreated,"genetic model, no treatment listed",Claude,2026-12-03
+GSE341984,ALL,Untreated,"genetic mouse models, no treatment",Claude,2026-12-03
+GSE325195,title~-neg$,To check,"unclear if ""neg"" means untreated or a sorted fraction of treated mice",Claude,2026-12-03
+GSE315670,title~DACE657,To check,sample record lists no treatment; study design describes caerulein pancreatitis,Claude,2026-12-03
+GSE279088,title~^(ductal|earlyProgenitor|lateProgenitor),Untreated,normal ductal and developing pancreas cells,Claude,2026-12-03
+GSE254041,ALL,Untreated,"tumor implantation, no treatment",Claude,2026-12-03
+GSE207938,title~Epithelial_K4_,Untreated,no treatment listed,Claude,2026-12-03
+GSE207698,title~Epithelial_K5_,Untreated,"cancer arising in a genetic model, no treatment listed",Claude,2026-12-03
+GSE166510,title~(T3-2D_emp|NB508_shRen),Untreated,empty or control vector,Claude,2026-12-03
+GSE166510,title~(T3-2D_EVI1|NB508_shEVI1),Treated,EVI1 overexpression or knockdown,Claude,2026-12-03
+GSE132440,title~^PDAC_ATAC,Untreated,"cancer from genetic or transplanted models, no treatment",Claude,2026-12-03
+GSE325195,title~-vehicle_,Untreated,vehicle control,Claude,2026-12-03
+GSE224941,char~transducted with EGFP,Untreated,control virus (eGFP only),Claude,2026-12-03
+GSE224941,char~PU\.1,Treated,"reprogramming genes PU.1, IRF8 and BATF3 added",Claude,2026-12-03
+GSE160977,GSM4887177,Untreated,GEO states untreated,Claude,2026-12-03
+GSE211644,title~_IP$,Treated,TIL grown ex vivo with 6000 IU/mL IL-2,Claude,2026-12-04
+GSE235809,title~PBS treated,Untreated,PBS control injections (vehicle),Claude,2026-12-04
+GSE141017,title~^Stomach,Untreated,no agent applied; lineage-tracing animal,Claude,2026-12-04
+GSE248942,title~KCa_tumor_Rosa,Treated,KCa mice received caerulein; control guide,Claude,2026-12-04
+GSE269888,title~^Pdgfra-CreERT2/\+ OT,Untreated,"Cre driver only (on-switch drug, no deletion)",Claude,2026-12-04
+GSE269888,title~Il33f/f,Treated,Il33 deleted in fibroblasts,Claude,2026-12-04
+GSE270793,ALL,Untreated,lineage reporter only (Ms4a3-creERT2 x Rosa-tdTomato),Claude,2026-12-04
+GSE278961,title~^DM-T,Untreated,engineered mouse strain alone,Claude,2026-12-04
+GSE315670,ALL,Untreated,no treatment given (treatment: NA),Claude,2026-12-04
+GSE325195,title~-neg$,Untreated,no treatment given (treatment: NA),Claude,2026-12-04
+GSE334315,title~Csf1rCre,Untreated,"genotype only, no agent named",Claude,2026-12-04
+GSE335777,title~^PDAC_D14$,Untreated,tamoxifen lineage label only,Claude,2026-12-04
+GSE320284,title~^PDX,Untreated,PDX models only grown in mice; McAndrews 2026 Methods name no drug,Claude,2026-12-05
+GSE297148,char~tumor or_model: Model,Untreated,organoid models profiled as grown; GEO names no agent,Claude,2026-12-05
+GSE315716,ALL,Untreated,primary CAF lines profiled as grown; GEO names no agent,Claude,2026-12-05
+GSE330681,ALL,Untreated,primary CAF lines profiled as grown; GEO names no agent,Claude,2026-12-05
+GSE210806,char~treatment: \d+ days post ischemia,Treated,brain ischemia (injury) before sampling [A6 pass],Claude,2026-12-07
+GSE132042,ALL,Untreated,normal C57BL/6 mice sampled at different ages; GEO names no treatment [A6 pass],Claude,2026-12-07
+GSE110283,char~genotype: Aldh1b1CreERT2,Untreated,tamoxifen switches on a lineage label (tdTomato) only [A6 pass],Claude,2026-12-07
+GSE331488,ALL,Untreated,"normal C57BL/6 WT mice; EdU pulse label only (labels dividing cells, no intervention) [A6 pass]",Claude,2026-12-07
+GSE201446,ALL,Untreated,normal adult axolotl tissues and HEK293T/NIH3T3 species-mixing cells; no treatment [A6 pass],Claude,2026-12-07
+GSE128793,ALL,Untreated,KPC1199-EGFP cells implanted orthotopically; tumors grown without any agent [A6 pass],Claude,2026-12-07
+GSE217662,ALL,Untreated,"germline Trp53 knockout and wild-type littermates; engineered strain alone, no treatment [A6 pass]",Claude,2026-12-07
+GSE210805,ALL,Untreated,wild-type acinar cells grown 9 days as organoids; no agent [A6 pass],Claude,2026-12-07
+GSE154259,title~immune_Stromal,Treated,caerulein-treated KC and KPouC mice (pancreatitis injury) [A6 pass],Claude,2026-12-07
+GSE153562,ALL,Untreated,normal C57BL/6 mice at different ages; no treatment [A6 pass],Claude,2026-12-07
+GSE134355,ALL,Untreated,normal mouse tissues supplementing the Mouse Cell Atlas; no treatment [A6 pass],Claude,2026-12-07
+GSE85183,char~treated with: (None|Saline),Untreated,no drug or saline vehicle [A6 pass],Claude,2026-12-07
+GSE85183,char~treated with: Gemcitabine,Treated,gemcitabine 2 or 5 nM [A6 pass],Claude,2026-12-07
+GSE80032,ALL,Untreated,All mice used in this study were untreated [A6 pass],Claude,2026-12-07
+GSE198832,ALL,Untreated,normal zebrafish and Drosophila at different ages; no treatment [A6 pass],Claude,2026-12-07
+GSE217661,ALL,Untreated,germline Trp53 knockout and wild-type mice; engineered strain alone [A6 pass],Claude,2026-12-07
+GSE108097,ALL,Untreated,normal mouse organs and untreated ES/stem cell lines [A6 pass],Claude,2026-12-07
+GSE109972,ALL,Untreated,no treatment administrated [A6 pass],Claude,2026-12-07
+GSE247513,char~genotype: WT \(non-targeting\),Untreated,non-targeting control shRNA [A6 pass],Claude,2026-12-07
+GSE247513,char~genotype: (ASAP1|ARF6) knockdown,Treated,shRNA knockdown of ARF6 or ASAP1 [A6 pass],Claude,2026-12-07
+GSE217664,ALL,Untreated,normal or Trp53 knockout mice; engineered strain alone [A6 pass],Claude,2026-12-07
+GSE160444,char~genotype: (Kras-G12D|Arid1a-KO/Kras-G12D),Untreated,genetically engineered KC and AKC mouse PanIN cells; engineered strains alone [A6 pass],Claude,2026-12-07
+GSE160444,title~^NonInduce-WT,Untreated,wild-type HPNE in normal culture [A6 pass],Claude,2026-12-07
+GSE160444,title~^(KRAS-WT|KRAS-ARID1A|NonInduce-ARID1A),Treated,ARID1A knockout and/or doxycycline-induced KRAS [A6 pass],Claude,2026-12-07
+GSE211589,ALL,Untreated,PANC-1 profiled as grown or with control siRNA/vector [A6 pass],Claude,2026-12-07
+GSE211589,title~(siCFL1|siYTHDC2|^KO |^addDrug),Treated,"CFL1/YTHDC2 knockdown, CFL1/METTL3 knockout or cytochalasin D [A6 pass]",Claude,2026-12-07
+GSE243892,char~agent: Control Media,Untreated,PSCs in control media [A6 pass],Claude,2026-12-07
+GSE243892,char~agent: (Conditioned Media|TGFbeta),Treated,tumour-organoid conditioned media (with or without ERBB inhibitor) or TGF-beta [A6 pass],Claude,2026-12-07
+GSE243892,title~( \+ PSC|_epi$),Treated,tumour organoids co-cultured or co-transplanted with PSCs (co-culture) [A6 pass],Claude,2026-12-07
+GSE243892,char~tissue: CAFs from PDAC tumors,Untreated,CAFs sorted from PDAC tumours; GEO names no agent [A6 pass],Claude,2026-12-07
+GSE278990,char~genotype: WT,Untreated,wild-type control mice [A6 pass],Claude,2026-12-07
+GSE278990,char~genotype: Adam12flox,Treated,tamoxifen-induced Adam12 deletion in fibroblasts [A6 pass],Claude,2026-12-07
+GSE278990,title~^Co-injection,Treated,"tumour cells co-injected with fibroblasts (co-culture in vivo), all arms [A6 pass]",Claude,2026-12-07
+GSE273073,ALL,Treated,"doxycycline-induced KRAS/CDKN2A/TP53/SMAD4 mutations, knockouts or ERK inhibitor [A6 pass]",Claude,2026-12-07
+GSE273073,char~genotype: (GFP control|WT),Untreated,GFP control or wild-type organoids and progenitors [A6 pass],Claude,2026-12-07
+GSE195790,ALL,Untreated,normal wild-type Xenopus; no treatment [A6 pass],Claude,2026-12-07
+GSE256014,ALL,Untreated,method benchmark: cell lines and normal tissues; fixation and lysis are technical steps [A6 pass],Claude,2026-12-07
+GSE120017,ALL,Untreated,"parental, clonal, control siRNA or empty-vector cell lines [A6 pass]",Claude,2026-12-07
+GSE120017,title~(KD|KO),Treated,FOXA1/FOXA2/HNF1B knockdown or knockout [A6 pass],Claude,2026-12-07
+GSE120017,char~(HOXB8|HNF1B) overexpressing,Treated,HOXB8 or HNF1B overexpression [A6 pass],Claude,2026-12-07
+GSE99311,ALL,Untreated,organoids and cells profiled as grown; GEO names no perturbation for these samples [A6 pass],Claude,2026-12-07
+GSE99311,char~peturbation: Transduced with MSCV/emp retrovirus,Untreated,empty vector or control hairpin/guide [A6 pass],Claude,2026-12-07
+GSE99311,char~peturbation: none,Untreated,empty vector or control hairpin/guide [A6 pass],Claude,2026-12-07
+GSE99311,char~peturbation: Transduced with miR-E/shRen retrovirus,Untreated,empty vector or control hairpin/guide [A6 pass],Claude,2026-12-07
+GSE99311,char~peturbation: Transduced with sgRosa lentivirus,Untreated,empty vector or control hairpin/guide [A6 pass],Claude,2026-12-07
+GSE99311,char~peturbation: Transduced with MSCV/FOXA1 retrovirus,Treated,"overexpression, knockdown or knockout: Transduced with MSCV/FOXA1 retrovirus [A6 pass]",Claude,2026-12-07
+GSE99311,char~peturbation: Transduced with MSCV/V5-FOXA1 retrovirus,Treated,"overexpression, knockdown or knockout: Transduced with MSCV/V5-FOXA1 retrovirus [A6 pass]",Claude,2026-12-07
+GSE99311,char~peturbation: Transduced with MSCV/FLAG-GATA5 retrovirus,Treated,"overexpression, knockdown or knockout: Transduced with MSCV/FLAG-GATA5 retrovirus [A6 pass]",Claude,2026-12-07
+GSE99311,char~peturbation: Transduced with MSCV/V5-FOXA1-\(P2A\)-FLAG-GATA,Treated,"overexpression, knockdown or knockout: Transduced with MSCV/V5-FOXA1-(P2A)-FLAG-GATA [A6 pass]",Claude,2026-12-07
+GSE99311,char~peturbation: Transduced with miR-E/shFoxa1,Treated,"overexpression, knockdown or knockout: Transduced with miR-E/shFoxa1 [A6 pass]",Claude,2026-12-07
+GSE99311,char~peturbation: Transduced with sgp53 lentivirus,Treated,"overexpression, knockdown or knockout: Transduced with sgp53 lentivirus [A6 pass]",Claude,2026-12-07
+GSE99311,char~peturbation: Transduced with sgFoxa1,Treated,"overexpression, knockdown or knockout: Transduced with sgFoxa1 [A6 pass]",Claude,2026-12-07
+GSE237378,ALL,Treated,"B16 cells or tumours treated with AC484, anti-PD-1 or IFN-gamma [A6 pass]",Claude,2026-12-07
+GSE237378,char~treatment: untreated,Untreated,untreated arm [A6 pass],Claude,2026-12-07
+GSE90825,char~genotype/variation: Kras-LSL,Untreated,cancer cells sorted from KPC-derived lineage-traced mice; engineered strain alone [A6 pass],Claude,2026-12-07
+GSE90825,title~^Normoxia control KD,Untreated,"control shRNA, normal oxygen [A6 pass]",Claude,2026-12-07
+GSE90825,title~^(Hypoxia|Normoxia Blimp),Treated,hypoxia and/or Blimp1 knockdown [A6 pass],Claude,2026-12-07
+GSE245827,ALL,Treated,doxycycline-regulated Smad4 switch in all arms (dox chow or dox in culture; TGF-beta or inhibitor in vitro) [A6 pass],Claude,2026-12-07
+GSE161019,char~treatment: siNTC,Untreated,non-targeting siRNA [A6 pass],Claude,2026-12-07
+GSE161019,char~treatment: siYAP,Treated,YAP and TAZ siRNA [A6 pass],Claude,2026-12-07
+GSE134864,ALL,Untreated,parental S2VP10 or knock-in of FLAG-tagged wild-type H2B (control) [A6 pass],Claude,2026-12-07
+GSE134864,char~genotype(/variation)?: G53D,Treated,CRISPR knock-in of the H2B G53D mutation [A6 pass],Claude,2026-12-07
+GSE283335,ALL,Untreated,vehicle (DMSO) or baseline T0 [A6 pass],Claude,2026-12-07
+GSE283335,char~treatment: (Sotorasib|ARS-1620),Treated,sotorasib or ARS-1620 [A6 pass],Claude,2026-12-07
+GSE232701,ALL,Untreated,"KPC-derived lines, control or tumour-bearing mice and hepatocyte Stat3 knockout strain; no agent [A6 pass]",Claude,2026-12-07
+GSE273356,ALL,Untreated,normal d/d axolotl tissues; no treatment [A6 pass],Claude,2026-12-07
+GSE247169,char~genotype: Parental,Untreated,parental cell lines [A6 pass],Claude,2026-12-07
+GSE247169,char~genotype: Gemcitabine-resistant,Treated,gemcitabine-resistant cells made by drug exposure [A6 pass],Claude,2026-12-07
+GSE247169,title~[0-9]R_,Treated,gemcitabine-resistant line (R suffix) [A6 pass],Claude,2026-12-07
+GSE253600,title~vector control,Untreated,empty vector control [A6 pass],Claude,2026-12-07
+GSE253600,"title~, ROR",Treated,ROR2 overexpression [A6 pass],Claude,2026-12-07
+GSE253600,char~genotype: Ptf1aERT(\s*\||$),Untreated,Ptf1aCreERT control mice; tamoxifen on-switch only [A6 pass],Claude,2026-12-07
+GSE253600,char~genotype: Ptf1aERT;,Treated,tamoxifen-induced Kras activation and/or Pdx1 deletion [A6 pass],Claude,2026-12-07
+GSE253600,title~sicontrol,Untreated,control siRNA [A6 pass],Claude,2026-12-07
+GSE253600,title~siROR2,Treated,ROR2 siRNA [A6 pass],Claude,2026-12-07
+GSE198564,char~genotype: WT,Untreated,wild-type inflammation-naive mice [A6 pass],Claude,2026-12-07
+GSE198564,char~agent: Caerulein,Treated,caerulein-induced pancreatitis [A6 pass],Claude,2026-12-07
+GSE248948,char~genotype: (control|DMSO),Untreated,control genotype or DMSO [A6 pass],Claude,2026-12-07
+GSE248948,char~genotype: (Smarca5KO|Runx1KD|Smarca5KD|GSK2801|RUNX1KD|RUNX1KO),Treated,"SMARCA5/RUNX1 knockout or knockdown, or GSK2801 [A6 pass]",Claude,2026-12-07
+GSE243651,ALL,Untreated,"monocultures of PDAC organoids, CAFs, hiPSC-derived or bone-marrow mesenchymal cells [A6 pass]",Claude,2026-12-07
+GSE243651,title~FPCO,Treated,co-culture of cancer organoids with hiPSC-derived stroma [A6 pass],Claude,2026-12-07
+GSE203612,ALL,Untreated,KPC-derived mouse tumours and PDX grown without treatment [A6 pass],Claude,2026-12-07
+GSE179064,char~treatment: C(\s*\||$),Untreated,DMSO control [A6 pass],Claude,2026-12-07
+GSE179064,char~treatment: (T|A)(\s*\||$),Treated,drug T or A for 6 or 12 h [A6 pass],Claude,2026-12-07
+GSE191204,char~model: xenograft,Untreated,xenografts grown and sorted without treatment [A6 pass],Claude,2026-12-07
+GSE191204,char~treatment: siRNA \(control\),Untreated,control siRNA [A6 pass],Claude,2026-12-07
+GSE191204,char~treatment: siRNA \(against ROR1\),Treated,ROR1 siRNA [A6 pass],Claude,2026-12-07
+GSE207843,ALL,Untreated,normal wild-type C57BL/6J mice [A6 pass],Claude,2026-12-07
+GSE165950,ALL,Untreated,untreated bulk lines or IRF1 wild-type control clones [A6 pass],Claude,2026-12-07
+GSE165950,title~\.IRF1-KO,Treated,IRF1 knockout [A6 pass],Claude,2026-12-07
+GSE247430,char~treatment: Non Treat,Untreated,"normal mice, no treatment [A6 pass]",Claude,2026-12-07
+GSE247430,char~treatment: Caerulein,Treated,caerulein-induced chronic pancreatitis with saline or HMGB1 peptide [A6 pass],Claude,2026-12-07
+GSE263364,title~organoids,Untreated,organoid lines from donor tissue grown without agent [A6 pass],Claude,2026-12-07
+GSE249077,ALL,Untreated,normal wild-type C57BL/6J mouse [A6 pass],Claude,2026-12-07
+GSE169451,char~cell line: THP1\+PANC1,Treated,"THP-1 macrophages co-cultured with PANC-1 (TAM model), with shNC/shCTCF [A6 pass]",Claude,2026-12-07
+GSE288730,ALL,Untreated,normal C57BL/6 WT aging mice [A6 pass],Claude,2026-12-07
+GSE245249,title~LACZ,Untreated,LacZ control overexpression [A6 pass],Claude,2026-12-07
+GSE245249,title~_(WT|TM|KR)_Rep,Treated,BRG1 (wild-type or mutant) overexpression [A6 pass],Claude,2026-12-07
+GSE245249,title~BRM_nodox_rep,Untreated,"inducible BRM not induced, no drug [A6 pass]",Claude,2026-12-07
+GSE245249,title~(ML|dox_),Treated,ML210 and/or doxycycline-induced BRM [A6 pass],Claude,2026-12-07
+GSE207947,char~treatment: control,Untreated,control [A6 pass],Claude,2026-12-07
+GSE207947,char~treatment: (TCM|TMAO),Treated,tumour-conditioned medium and/or TMAO [A6 pass],Claude,2026-12-07
+GSE153779,char~treatment: Luciferase siRNA,Untreated,control (luciferase) siRNA [A6 pass],Claude,2026-12-07
+GSE153779,char~treatment: ZNF414 siRNA,Treated,ZNF414 siRNA [A6 pass],Claude,2026-12-07
+GSE153779,char~transfection: pcDNA6,Treated,V5-ZNF414 overexpression plasmid [A6 pass],Claude,2026-12-07
+GSE254159,ALL,Untreated,normal wild-type animal tissue atlas; no treatment [A6 pass],Claude,2026-12-07
+GSE233285,ALL,Untreated,normal wild-type animal tissue atlas; no treatment [A6 pass],Claude,2026-12-07
+GSE251954,ALL,Untreated,normal wild-type animal tissue atlas; no treatment [A6 pass],Claude,2026-12-07
+GSE248586,ALL,Treated,AAV8 delivery of KrasG12D and sgRNAs against tumour suppressors [A6 pass],Claude,2026-12-07
+GSE348275,char~treatment: parental,Untreated,"parental BxPC3, no shRNA [A6 pass]",Claude,2026-12-07
+GSE348275,char~treatment: SCR,Untreated,non-targeting control shRNA clone [A6 pass],Claude,2026-12-07
+GSE348275,char~treatment: ARI,Treated,ARID1A knockdown clone [A6 pass],Claude,2026-12-07
+GSE348275,char~genotype: controls and ARID,Mixed or pooled,pool of 28 clones: controls and ARID1A knockdowns [A6 pass],Claude,2026-12-07
+GSE334158,ALL,Treated,mice fed defined omega-3 or omega-6 fatty acid diets (diet change in all arms) [A6 pass],Claude,2026-12-07
+GSE327617,ALL,Treated,ADT-030 (PDE10 inhibitor) [A6 pass],Claude,2026-12-07
+GSE311616,ALL,Treated,"PDAC organoids co-cultured with hiPSC-derived endothelial, mesenchymal cells and macrophages [A6 pass]",Claude,2026-12-07
+GSE311531,char~tissue: Pancreatitis,Treated,pancreatitis model (injury) [A6 pass],Claude,2026-12-07
+GSE311531,char~tissue: PDAC tumors,Untreated,KPC genetically engineered mice; engineered strain alone [A6 pass],Claude,2026-12-07
+GSE311521,ALL,Untreated,pooled cancer cell lines profiled as grown [A6 pass],Claude,2026-12-07
+GSE311279,ALL,Treated,organoids co-cultured with multiple stromal cell types [A6 pass],Claude,2026-12-07
+GSE309230,ALL,Treated,caerulein-induced acute pancreatitis in WT and Tnfr1-/- mice [A6 pass],Claude,2026-12-07
+GSE307295,ALL,Untreated,ductal organoids profiled as grown [A6 pass],Claude,2026-12-07
+GSE307148,ALL,Untreated,porcine ductal organoids and normal porcine pancreas; no agent [A6 pass],Claude,2026-12-07
+GSE302413,title~^CDCtrl,Untreated,"control diet, no coixenolide [A6 pass]",Claude,2026-12-07
+GSE302413,title~^(CDcoix|HFD),Treated,high-fat diet and/or coixenolide [A6 pass],Claude,2026-12-07
+GSE300473,"title~shSCR, untreated",Untreated,"control shRNA, no TGF-beta [A6 pass]",Claude,2026-12-07
+GSE300473,title~(shPIN1|TGFB),Treated,PIN1 knockdown and/or TGF-beta [A6 pass],Claude,2026-12-07
+GSE300217,char~tissue: adrenal gland,Untreated,normal mouse adrenal glands [A6 pass],Claude,2026-12-07
+GSE296820,char~treatment: Scramble siRNA,Untreated,scramble siRNA [A6 pass],Claude,2026-12-07
+GSE296820,char~treatment: HMGB. siRNA,Treated,HMGB2 siRNA [A6 pass],Claude,2026-12-07
+GSE296820,title~ChIPmentation,Untreated,patient-derived organoids profiled as grown [A6 pass],Claude,2026-12-07
+GSE293701,ALL,Untreated,healthy canine organoid lines grown without agent [A6 pass],Claude,2026-12-07
+GSE292096,title~saline,Untreated,intratumoral saline control [A6 pass],Claude,2026-12-07
+GSE292096,title~VIVIT,Treated,intratumoral VIVIT (NFAT inhibitor) [A6 pass],Claude,2026-12-07
+GSE292093,ALL,Untreated,normal pancreas and control orthotopic KPC tumours [A6 pass],Claude,2026-12-07
+GSE291121,char~treatment: EIPA,Treated,EIPA [A6 pass],Claude,2026-12-07
+GSE288830,ALL,Untreated,healthy pancreas or untreated orthotopic tumours; lineage reporter/DTR control only [A6 pass],Claude,2026-12-07
+GSE286329,ALL,Untreated,normal mouse organs [A6 pass],Claude,2026-12-07
+GSE286264,ALL,Treated,doxycycline-inducible KrasG12D (iKras) switched on in all arms; with or without Ccr1 knockout [A6 pass],Claude,2026-12-07
+GSE284573,ALL,Untreated,"insulinoma cell lines, fresh or cryopreserved (technical) [A6 pass]",Claude,2026-12-07
+GSE283992,ALL,Untreated,"cell lines, organoids and primary epithelial cells profiled as grown [A6 pass]",Claude,2026-12-07
+GSE283198,ALL,Treated,CD40 agonist and/or FLT3L [A6 pass],Claude,2026-12-07
+GSE282101,ALL,Untreated,orthotopic Pan02 tumours in wild-type or VISTA-knockout hosts; no agent [A6 pass],Claude,2026-12-07
+GSE279876,title~^NFD$,Untreated,"normal diet, no pancreatitis [A6 pass]",Claude,2026-12-07
+GSE279876,title~^(AP|HFD|HAP)$,Treated,high-fat diet and/or caerulein acute pancreatitis [A6 pass],Claude,2026-12-07
+GSE278383,ALL,Treated,agrimoniin (with or without erlotinib) in xenografts [A6 pass],Claude,2026-12-07
+GSE276051,char~treatment: (A|V_A)(\s*\||$),Treated,aptamer-drug conjugate and/or bacteria [A6 pass],Claude,2026-12-07
+GSE273491,title~DMSO,Untreated,DMSO vehicle [A6 pass],Claude,2026-12-07
+GSE273491,title~NSD2i,Treated,NSD2 inhibitor [A6 pass],Claude,2026-12-07
+GSE273209,ALL,Treated,AB-680 (CD73 inhibitor) [A6 pass],Claude,2026-12-07
+GSE271508,ALL,Untreated,untreated RIP1-Tag5 mice [A6 pass],Claude,2026-12-07
+GSE271287,char~genotype: WT,Untreated,control tumours [A6 pass],Claude,2026-12-07
+GSE271287,char~genotype: Cstf,Treated,Cstf2 knockdown [A6 pass],Claude,2026-12-07
+GSE269182,ALL,Treated,pancreatitis induced in KC and KC;Ccr1-/- mice [A6 pass],Claude,2026-12-07
+GSE267982,char~treatment: AAV.-sgNT,Untreated,non-targeting guide [A6 pass],Claude,2026-12-07
+GSE267982,char~treatment: AAV.-sgPlxnb,Treated,Plexin B2 overexpression in hepatocytes [A6 pass],Claude,2026-12-07
+GSE263780,char~treatment: panKRASi,Treated,pan-KRAS inhibitor BI2493 [A6 pass],Claude,2026-12-07
+GSE261936,char~treatment: GDA,Treated,chronic psychological stress exposure [A6 pass],Claude,2026-12-07
+GSE261936,char~treatment: Control,Untreated,control mice [A6 pass],Claude,2026-12-07
+GSE260964,ALL,Treated,KPC mice lethally irradiated and reconstituted with WT or Tnfr1-/- bone marrow (all arms) [A6 pass],Claude,2026-12-07
+GSE256025,ALL,Treated,stroma depletion (TK/GCV or D-CAN peptide) in orthotopic KPC grafts [A6 pass],Claude,2026-12-07
+GSE255701,title~CUT&RUN,Untreated,BxPC-3 profiled as grown (CUT&RUN) [A6 pass],Claude,2026-12-07
+GSE255228,ALL,Untreated,normal wild-type zebrafish [A6 pass],Claude,2026-12-07
+GSE254384,ALL,Treated,AP20187 injection (senescent-cell depletion) in KPPC-INK-ATTAC mice [A6 pass],Claude,2026-12-07
+GSE253561,title~_Organoid,Untreated,patient-derived organoids grown as monoculture [A6 pass],Claude,2026-12-07
+GSE252684,ALL,Untreated,tamoxifen lineage label (p16-CreERT2 tdTomato) only [A6 pass],Claude,2026-12-07
+GSE249349,title~Control,Untreated,"control (0 h, before cerulein) [A6 pass]",Claude,2026-12-07
+GSE249349,title~^(?!Control),Treated,cerulein-induced acute pancreatitis [A6 pass],Claude,2026-12-07
+GSE249084,ALL,Untreated,"normal adult mouse pancreas, sorted duct cells [A6 pass]",Claude,2026-12-07
+GSE248387,char~treatment: Monoculture,Untreated,fibroblast monoculture [A6 pass],Claude,2026-12-07
+GSE248387,char~treatment: .*coculture,Treated,co-culture with ILC2 [A6 pass],Claude,2026-12-07
+GSE248385,ALL,Untreated,naive C57BL/6 mouse [A6 pass],Claude,2026-12-07
+GSE246459,char~condition: TGFB_treated,Treated,TGF-beta [A6 pass],Claude,2026-12-07
+GSE245238,title~siNT,Untreated,non-targeting siRNA [A6 pass],Claude,2026-12-07
+GSE245238,title~siBRM,Treated,BRM siRNA [A6 pass],Claude,2026-12-07
+GSE244327,ALL,Untreated,adherent or suspension (tumoursphere) culture of the same line; no agent [A6 pass],Claude,2026-12-07
+GSE239365,char~genotype: (Vector Control|WT),Untreated,vector control or parental cells [A6 pass],Claude,2026-12-07
+GSE239365,char~genotype: Mcrs,Treated,Mcrs1 overexpression [A6 pass],Claude,2026-12-07
+GSE235318,ALL,Treated,beta-glucan [A6 pass],Claude,2026-12-07
+GSE233786,ALL,Treated,primary pancreatic exocrine cells cultured with Matrigel concentrations (all arms) [A6 pass],Claude,2026-12-07
+GSE233785,ALL,Untreated,primary pancreatic cells in 3D suspension culture; no agent [A6 pass],Claude,2026-12-07
+GSE233254,char~genotype: Control \(WT\),Untreated,control cells [A6 pass],Claude,2026-12-07
+GSE233254,char~genotype: Nkx,Treated,Nkx6-2 overexpression [A6 pass],Claude,2026-12-07
+GSE233068,ALL,Untreated,macrophages sorted from tumours of IFN-gamma wild-type or knockout hosts; no agent [A6 pass],Claude,2026-12-07
+GSE224744,ALL,Untreated,KC mice with or without floxed Trp53; engineered strains alone [A6 pass],Claude,2026-12-07
+GSE223154,"title~(shNTC|, input)",Untreated,control shRNA or input [A6 pass],Claude,2026-12-07
+GSE223154,title~shPRMT1,Treated,PRMT1 shRNA [A6 pass],Claude,2026-12-07
+GSE220959,char~treatment: GB,Treated,GB1275 (CD11b agonist) [A6 pass],Claude,2026-12-07
+GSE218310,ALL,Untreated,cell lines and PBMC profiled as grown; isotype/tag staining is technical [A6 pass],Claude,2026-12-07
+GSE215389,char~genotype: scambled control,Untreated,scrambled control [A6 pass],Claude,2026-12-07
+GSE215389,char~genotype: Galectin,Treated,galectin 4 knockdown [A6 pass],Claude,2026-12-07
+GSE214191,char~treatment: CRISPR/Cas. CTR,Untreated,CRISPR control [A6 pass],Claude,2026-12-07
+GSE214191,char~treatment: CRISPR/Cas. (EZH|EED),Treated,Ezh2 or Eed knockout [A6 pass],Claude,2026-12-07
+GSE212482,ALL,Untreated,breast tumour models (spontaneous or Py cell allograft); no agent [A6 pass],Claude,2026-12-07
+GSE207718,title~dmso,Untreated,DMSO [A6 pass],Claude,2026-12-07
+GSE207718,char~treatment: RT,Treated,radiation [A6 pass],Claude,2026-12-07
+GSE207644,ALL,Untreated,normal goats (10 days and 6 months) [A6 pass],Claude,2026-12-07
+GSE207612,char~treatment: control,Untreated,untreated control [A6 pass],Claude,2026-12-07
+GSE207612,char~treatment: treated,Treated,cisplatin 3 uM [A6 pass],Claude,2026-12-07
+GSE206256,ALL,Treated,endothelial cells co-cultured with organotypic stromal cells (co-culture) [A6 pass],Claude,2026-12-07
+GSE203026,title~Normal_pancreas,Untreated,"steady-state, no treatment [A6 pass]",Claude,2026-12-07
+GSE203026,title~(p21WT|p21CE|KPC_Immune$|VehImm),Untreated,tumour-bearing mice without chemotherapy (or vehicle) [A6 pass],Claude,2026-12-07
+GSE203026,title~Chemo,Treated,chemotherapy [A6 pass],Claude,2026-12-07
+GSE202534,ALL,Treated,verteporfin [A6 pass],Claude,2026-12-07
+GSE202438,title~parental,Untreated,parental cells [A6 pass],Claude,2026-12-07
+GSE202438,title~TalaR,Treated,talazoparib-resistant cells made by drug exposure [A6 pass],Claude,2026-12-07
+GSE202305,title~siCtrl\d Unst,Untreated,"control siRNA, unstimulated [A6 pass]",Claude,2026-12-07
+GSE202305,title~(siAS|TNFa),Treated,SIK3 siRNA and/or TNF [A6 pass],Claude,2026-12-07
+GSE198184,ALL,Treated,"tamoxifen-induced KrasG12D (2 days), with or without prior pancreatitis [A6 pass]",Claude,2026-12-07
+GSE197854,char~treatment group: CTRL,Untreated,control group [A6 pass],Claude,2026-12-07
+GSE197854,char~treatment group: (PD|aPD),Treated,PD1-IL2v and/or anti-PD-L1 [A6 pass],Claude,2026-12-07
+GSE196778,char~disease state: Steady,Untreated,steady state [A6 pass],Claude,2026-12-07
+GSE196778,char~disease state: Pancreatitis,Treated,pancreatitis [A6 pass],Claude,2026-12-07
+GSE182971,ALL,Treated,caerulein chronic pancreatitis [A6 pass],Claude,2026-12-07
+GSE182396,title~Msi2-GFP Cells,Untreated,Msi2 reporter cells of normal pancreas (no oncogene) [A6 pass],Claude,2026-12-07
+GSE182396,title~(Pre-cancer|tumor),Treated,tamoxifen-induced MycT58A [A6 pass],Claude,2026-12-07
+GSE181408,ALL,Treated,tamoxifen-induced MycT58A (pre-cancer and transplanted ASCP) [A6 pass],Claude,2026-12-07
+GSE250486,ALL,Treated,tamoxifen-induced KrasG12D (2 days) in the inflammation-naive arm [A6 pass],Claude,2026-12-07
+GSE250485,ALL,Treated,tamoxifen-induced KrasG12D (2 days) in the inflammation-naive arm [A6 pass],Claude,2026-12-07
+GSE198564,char~genotype: KrasG12D,Treated,tamoxifen-induced KrasG12D in the inflammation-naive arm [A6 pass],Claude,2026-12-07
+GSE176311,char~group: exercise,Treated,voluntary exercise intervention [A6 pass],Claude,2026-12-07
+GSE176311,char~group: no exercise,Untreated,no exercise [A6 pass],Claude,2026-12-07
+GSE175837,ALL,Untreated,No treatments [A6 pass],Claude,2026-12-07
+GSE171603,ALL,Untreated,"healthy or orthotopic-tumour-bearing mice (Ahr floxed, with or without LysM-Cre); no agent [A6 pass]",Claude,2026-12-07
+GSE166332,ALL,Untreated,p48-Cre control or Arid1a-knockout mice; engineered strains alone [A6 pass],Claude,2026-12-07
+GSE159343,title~C57BL/6J pancreas,Untreated,normal mouse pancreas [A6 pass],Claude,2026-12-07
+GSE159343,title~^scr_gRNA,Untreated,scrambled guide control [A6 pass],Claude,2026-12-07
+GSE159343,title~^(?!scr_)\w+_gRNA,Treated,CRISPR guide against a target gene [A6 pass],Claude,2026-12-07
+GSE156867,char~treatment: LDE,Treated,LDE225 (Hedgehog inhibitor) [A6 pass],Claude,2026-12-07
+GSE155753,char~genotype: Hdac.wt,Untreated,Hdac2-proficient cells [A6 pass],Claude,2026-12-07
+GSE155753,char~genotype: Hdac.ko,Treated,Hdac2 knockout [A6 pass],Claude,2026-12-07
+GSE151434,ALL,Untreated,K and KC organoids without UNC0638 (treatment: --) [A6 pass],Claude,2026-12-07
+GSE150272,char~treatment: (Lymphotoxin|LCL),Treated,lymphotoxin and/or LCL161 [A6 pass],Claude,2026-12-07
+GSE150271,char~treatment: LCL,Treated,LCL161 [A6 pass],Claude,2026-12-07
+GSE150011,ALL,Treated,caerulein injections in MC and DMC mice (chronic pancreatitis) [A6 pass],Claude,2026-12-07
+GSE142233,ALL,Untreated,GCGR knockout or heterozygous mice; engineered strain alone [A6 pass],Claude,2026-12-07
+GSE134236,ALL,Treated,"caerulein, tamoxifen-switched Kras, in vivo CRISPR knockouts, doxycycline-switched Kras or MEK/AKT inhibitors [A6 pass]",Claude,2026-12-07
+GSE132582,title~KRAS G12D intact,Untreated,KRAS-intact tumours [A6 pass],Claude,2026-12-07
+GSE132582,char~genetic alteration: KRAS-/-,Treated,KRAS knockout tumour cells (with or without BRAF/MYC) [A6 pass],Claude,2026-12-07
+GSE132330,char~treatment: rIL,Treated,recombinant IL-33 [A6 pass],Claude,2026-12-07
+GSE119656,ALL,Untreated,cell lines profiled as grown [A6 pass],Claude,2026-12-07
+GSE114417,ALL,Untreated,KPC mice; engineered strain alone [A6 pass],Claude,2026-12-07
+GSE246459,char~condition: untreated,Untreated,"mouse PSCs in culture, condition: untreated [ChatGPT report 11 Dec]",Claude,2026-12-11
+GSE246459,title~-2D$,Untreated,condition: baseline; no agent named,Claude,2026-12-11
+GSE191204,GSM5741574;GSM5741575;GSM5741576;GSM5741577,Untreated,S2-VP10 2D culture profiled as grown; GEO names no agent,Claude,2026-12-11
+GSE253561,title~_Mixed,Treated,patient organoids co-cultured with CAFs (co-culture),Claude,2026-12-11
+GSE179249,ALL,Treated,ASPC-1 xenografts given CAR-T cells (M5BBz or RN7SL1),Claude,2026-12-11

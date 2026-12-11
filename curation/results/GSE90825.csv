@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE90825,GSM2414656,tissue_group,Peritoneum / ascites,,disseminated PDAC cancer cells from mouse 0784 peritoneal cavity,GEO sample title,GEO sample,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM2414656,Exact GSM title identifies peritoneal cavity rather than unspecified metastatic site.,high,GEO saved sample title,ChatGPT,2026-12-11,Claude,2026-12-11,Claude check: the saved GEO title contains the quote.

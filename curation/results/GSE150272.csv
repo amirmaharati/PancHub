@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE150272,char~tissue: orthotopic,tissue_group,Primary PDAC,,orthotopic 6694c2 pancreatic tumor,GEO sample source name,GEO sample,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE150272,Rule B: orthotopic tumours,high,GEO series and sample records (data/geo_raw),Claude,2026-12-07,ChatGPT,2026-12-11,[A6 pass]

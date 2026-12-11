@@ -1,0 +1,14 @@
+# Papers and publisher files are copyrighted: never add them here
+curation/papers/
+*.pdf
+*.docx
+*.zip
+*.rar
+
+# Local caches
+__pycache__/
+*.pyc
+.DS_Store
+Thumbs.db
+desktop.ini
+~$*

@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE142233,char~cell type: tumor,tissue_group,Other pancreatic tumor,,3 replicates for GCGR knockout tumors,GEO series overall design,GEO series,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE142233,D9: pancreatic neuroendocrine tumours of GCGR-knockout mice,high,GEO series and sample records (data/geo_raw),Claude,2026-12-07,ChatGPT,2026-12-11,[A6 pass]

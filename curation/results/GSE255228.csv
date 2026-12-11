@@ -1,0 +1,2 @@
+﻿series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE255228,char~tissue: Intestine and pancreas,tissue_group,Mixed or pooled,,tissue: Intestine and pancreas,GEO sample characteristics,GEO sample,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE255228,Zebrafish intestine and pancreas profiled together,high,GEO series and sample records (data/geo_raw),Claude,2026-12-07,,,[A6 pass]

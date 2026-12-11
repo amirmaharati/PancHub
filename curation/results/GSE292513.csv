@@ -1,0 +1,2 @@
+﻿series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE292513,ALL,experimental_treatment,Mixed or pooled,"Wild-type, engineered (KPT, KPTN) organoids and tumors pooled.",Each sub-library contain a subset of cells from 5 different samples,GEO sample description,GEO sample,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE292513,Every library pools wild-type and engineered samples.,high,GEO series; GEO sample,Claude,2026-12-03,ChatGPT,2026-12-03,

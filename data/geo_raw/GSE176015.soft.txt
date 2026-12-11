@@ -1,0 +1,3923 @@
+^SERIES = GSE176015
+!Series_title = Myeloid MyD88 restricts CD8+ T cell response to radiation therapy in pancreatic cancer
+!Series_geo_accession = GSE176015
+!Series_status = Public on Aug 28 2023
+!Series_submission_date = Jun 02 2021
+!Series_last_update_date = Aug 29 2023
+!Series_pubmed_id = 37244938
+!Series_summary = This SuperSeries is composed of the SubSeries listed below.
+!Series_overall_design = Refer to individual Series
+!Series_type = Expression profiling by array
+!Series_type = Expression profiling by high throughput sequencing
+!Series_sample_id = GSM5352678
+!Series_sample_id = GSM5352679
+!Series_sample_id = GSM5352680
+!Series_sample_id = GSM5352681
+!Series_sample_id = GSM5352682
+!Series_sample_id = GSM5352683
+!Series_sample_id = GSM5352684
+!Series_sample_id = GSM5352685
+!Series_sample_id = GSM5352686
+!Series_sample_id = GSM5352687
+!Series_sample_id = GSM5352688
+!Series_sample_id = GSM5352689
+!Series_sample_id = GSM5352690
+!Series_sample_id = GSM5352691
+!Series_sample_id = GSM5352692
+!Series_sample_id = GSM5352693
+!Series_sample_id = GSM5352764
+!Series_sample_id = GSM5352765
+!Series_sample_id = GSM5352766
+!Series_sample_id = GSM5352767
+!Series_contact_name = Michael,J,Gough
+!Series_contact_laboratory = ITL
+!Series_contact_department = EACRI
+!Series_contact_institute = Providence Portland Medical Center
+!Series_contact_country = USA
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE176nnn/GSE176015/suppl/GSE176015_RAW.tar
+!Series_platform_id = GPL22364
+!Series_platform_id = GPL24247
+!Series_platform_organism = Mus musculus
+!Series_platform_taxid = 10090
+!Series_sample_organism = Mus musculus
+!Series_sample_taxid = 10090
+!Series_relation = SuperSeries of: GSE176011
+!Series_relation = SuperSeries of: GSE176014
+!Series_relation = BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA734581
+^SAMPLE = GSM5352678
+!Sample_title = Myd88 fl/fl Untreated 1
+!Sample_geo_accession = GSM5352678
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: Untreated
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513869
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049334
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352679
+!Sample_title = Myd88 fl/fl 16 Gy 1
+!Sample_geo_accession = GSM5352679
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: 16 Gy
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513868
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049335
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352680
+!Sample_title = Lyz2-Cre/Myd88 fl/fl Untreated 1
+!Sample_geo_accession = GSM5352680
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Lyz2-Cre/Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: Untreated
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513867
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049336
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352681
+!Sample_title = Lyz2-Cre/Myd88 fl/fl 16 Gy 1
+!Sample_geo_accession = GSM5352681
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Lyz2-Cre/Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: 16 Gy
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513866
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049337
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352682
+!Sample_title = Myd88 fl/fl Untreated 2
+!Sample_geo_accession = GSM5352682
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: Untreated
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513865
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049338
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352683
+!Sample_title = Myd88 fl/fl 16 Gy 2
+!Sample_geo_accession = GSM5352683
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: 16 Gy
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513864
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352684
+!Sample_title = Lyz2-Cre/Myd88 fl/fl Untreated 2
+!Sample_geo_accession = GSM5352684
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Lyz2-Cre/Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: Untreated
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513863
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049340
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352685
+!Sample_title = Lyz2-Cre/Myd88 fl/fl Untreated 3
+!Sample_geo_accession = GSM5352685
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Lyz2-Cre/Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: Untreated
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513862
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049341
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352686
+!Sample_title = Lyz2-Cre/Myd88 fl/fl Untreated 4
+!Sample_geo_accession = GSM5352686
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Lyz2-Cre/Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: Untreated
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513861
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049342
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352687
+!Sample_title = Myd88 fl/fl Untreated 3
+!Sample_geo_accession = GSM5352687
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: Untreated
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513860
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049343
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352688
+!Sample_title = Myd88 fl/fl Untreated 4
+!Sample_geo_accession = GSM5352688
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: Untreated
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513859
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352689
+!Sample_title = Lyz2-Cre/Myd88 fl/fl 16 Gy 2
+!Sample_geo_accession = GSM5352689
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Lyz2-Cre/Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: 16 Gy
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513858
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049345
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352690
+!Sample_title = Lyz2-Cre/Myd88 fl/fl 16 Gy 3
+!Sample_geo_accession = GSM5352690
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Lyz2-Cre/Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: 16 Gy
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513857
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049346
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352691
+!Sample_title = Lyz2-Cre/Myd88 fl/fl 16 Gy 4
+!Sample_geo_accession = GSM5352691
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Lyz2-Cre/Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: 16 Gy
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513856
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352692
+!Sample_title = Myd88 fl/fl 16 Gy 3
+!Sample_geo_accession = GSM5352692
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: 16 Gy
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513855
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049348
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352693
+!Sample_title = Myd88 fl/fl 16 Gy 4
+!Sample_geo_accession = GSM5352693
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = CD45+ cells isolated from subcutaneous PK5L1940 pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Myd88 fl/fl
+!Sample_characteristics_ch1 = treatment: 16 Gy
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 0.2 x 10^6 PK5L1940 cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 3 days post-RT (16 Gy), single cell suspensions from PK5L1940 tumors were generated. Tumors were manually minced using scissors, followed by a 45 minute enzymatic digestion in HBSS supplemented with 250 U/mL collagenase IV (Worthington) and 30 U/mL DNaseI (Roche), 5 mM CaCl2, and 5% FBS at 37o C with constant agitation. Immune cells from single cell suspensions were positively selected using anti-mouse CD45 MicroBeads (Miltenyi Biotec). Cells were then incubated in PBS containing Live/Dead Aqua, before a secondary incubation with anti-CD45. Live CD45+ cells were sorted using a BD FACSAria. Cells were processed according to the manufacturers protocol for the Chromium Single Cell 3’ Reagent kit (v3.0) from 10X Genomics.
+!Sample_description = single cell RNA
+!Sample_data_processing = Libraries were sequenced using an Illumina NovaSeq 6000 using a NovaSeq 6000 S2 reagent kit (v1.0). Data were processed using the Cell Ranger pipeline (v5.0.0) and subsequently analyzed with the Loupe Browser from 10X Genomics (v5.0).
+!Sample_data_processing = BCL to fastq conversion using cellranger mkfastq with cellranger v5.0.0 and dependency bcl2fastq2 v2.20.0
+!Sample_data_processing = cellranger count with default settings run on each sample individually to generate single cell features counts
+!Sample_data_processing = cellranger aggr with default settings (--normalize=mapped) to aggregate all samples into a single .cloupe file for exploration in Loupe Cell Browser
+!Sample_data_processing = Genome_build: mm10
+!Sample_platform_id = GPL24247
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina NovaSeq 6000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN19513854
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX11049349
+!Sample_supplementary_file_1 = NONE
+!Sample_series_id = GSE176011
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 0
+^SAMPLE = GSM5352764
+!Sample_title = Myd88 fl/fl 16 Gy 1
+!Sample_geo_accession = GSM5352764
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Whole tumor RNA isolated from subcutaneous Panc02-SIY pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Myd88 fl/fl
+!Sample_characteristics_ch1 = tissue: Panc02-SIY tumor
+!Sample_characteristics_ch1 = treatment: 7 days post-radiation therapy (16 Gy)
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 5.0  x 10^6 Panc02-SIY cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 7 days post-RT (16 Gy), whole tumor RNA was isolated from snap frozen Panc02-SIY tumors. 10-20 mg of snap frozen tumors were crushed on liquid nitrogen and RNA was extracted using the RNeasy Micro Kit (QIAGEN) according to the manufacturer’s instructions
+!Sample_label_ch1 = NA
+!Sample_label_protocol_ch1 = NA
+!Sample_hyb_protocol = Samples were then hybridized with NanoString pan-cancer immune profiling probes for 16 hours and were subsequently loaded into an nCounter FLEX cartridge
+!Sample_scan_protocol = nCounter FLEX Analysis System
+!Sample_description = Pan-Cancer Immune Profiling
+!Sample_data_processing = Raw data were normalized utilizing default settings. Fold changes in gene expression were exported to Ingenuity Pathway Analysis for further analysis
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5352nnn/GSM5352764/suppl/GSM5352764_20180928_2018_09_28_xt_MMV1_CANCER_IMMUNE_TM_WT_16_GY_1.RCC.gz
+!Sample_series_id = GSE176014
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = normalized
+!sample_table_begin
+ID_REF	VALUE
+A2m	79.17
+Abca1	796.6
+Abcb1a	128.27
+Abcg1	1780.38
+Abl1	318.52
+Ada	59.53
+Adora2a	28.84
+Aicda	6.75
+Aire	9.21
+Akt3	155.27
+Alcam	80.4
+Ambp	9.21
+Amica1	145.45
+Angpt1	74.26
+Angpt2	157.11
+Anp32b	2512.54
+Anxa1	1506.05
+Apoe	25645.81
+App	2598.46
+Arg1	23.93
+Arg2	17.8
+Atf1	111.7
+Atf2	298.26
+Atg10	114.76
+Atg12	218.48
+Atg16l1	167.54
+Atg5	106.17
+Atg7	142.99
+Atm	208.66
+Axl	2716.9
+Batf	112.31
+Bax	181.05
+Bcl10	288.44
+Bcl2	103.1
+Bcl2l1	312.99
+Bcl6	81.01
+Bid	187.18
+Birc5	182.89
+Blk	2.45
+Blnk	100.65
+Bmi1	149.75
+Bst1	92.67
+Bst2	3225.67
+Btk	204.98
+Btla	19.03
+C1qa	4921.97
+C1qb	9650.01
+C1qbp	458.44
+C1ra	991.76
+C1s1	1108.98
+C2	413.03
+C3	2607.05
+C3ar1	1415.22
+C4b	2246.19
+C5ar1	335.09
+C6	92.67
+C7	19.64
+C8a	1.84
+C8b	20.25
+C8g	9.82
+C9	1.84
+CD209e	10.43
+Camp	4.3
+Card11	306.24
+Card9	12.27
+Casp1	464.58
+Casp3	413.64
+Casp8	427.76
+Ccl1	29.46
+Ccl11	749.96
+Ccl12	225.23
+Ccl17	13.5
+Ccl19	112.92
+Ccl2	759.78
+Ccl20	2.45
+Ccl21a	257.15
+Ccl22	67.51
+Ccl24	20.25
+Ccl25	17.18
+Ccl26	4.91
+Ccl27a	19.03
+Ccl28	10.43
+Ccl3	273.72
+Ccl4	101.26
+Ccl5	1200.42
+Ccl6	155.27
+Ccl7	514.9
+Ccl8	4675.87
+Ccl9	1522.62
+Ccnd3	208.66
+Ccr1	93.28
+Ccr2	617.39
+Ccr3	18.41
+Ccr4	6.14
+Ccr5	617.39
+Ccr6	7.36
+Ccr7	96.97
+Ccr8	15.34
+Ccr9	14.12
+Ccrl2	109.85
+Cd14	175.52
+Cd160	82.85
+Cd163	106.17
+Cd164	1177.1
+Cd180	794.14
+Cd19	6.14
+Cd1d1	95.74
+Cd1d2	8.59
+Cd2	66.89
+Cd200	125.2
+Cd200r1	160.18
+Cd207	6.75
+Cd22	93.9
+Cd244	283.54
+Cd247	159.57
+Cd27	80.4
+Cd274	968.44
+Cd276	287.22
+Cd28	17.8
+Cd33	100.65
+Cd34	759.16
+Cd36	369.45
+Cd37	312.99
+Cd38	445.56
+Cd3d	547.43
+Cd3e	267.58
+Cd3eap	42.96
+Cd3g	457.83
+Cd4	164.47
+Cd40	95.13
+Cd40lg	10.43
+Cd44	14.12
+Cd46	1.84
+Cd47	1408.47
+Cd48	671.4
+Cd5	48.48
+Cd53	43.57
+Cd55	107.4
+Cd59b	6.75
+Cd6	114.76
+Cd63	3309.14
+Cd68	1207.79
+Cd69	141.77
+Cd7	54.62
+Cd70	7.98
+Cd74	34655.11
+Cd79a	5.52
+Cd79b	83.46
+Cd80	303.79
+Cd81	2420.48
+Cd83	325.27
+Cd84	545.59
+Cd86	401.37
+Cd8a	292.13
+Cd8b1	90.83
+Cd9	934.07
+Cd96	10.43
+Cd97	428.98
+Cd99	710.07
+Cdh1	108.01
+Cdh5	390.32
+Cdk1	16.57
+Cdkn1a	1552.08
+Ceacam1	36.21
+Cebpb	684.29
+Cfb	597.14
+Cfd	138.09
+Cfh	371.3
+Cfi	17.8
+Cfp	798.44
+Chil3	36.82
+Chit1	2.45
+Chuk	599.6
+Ciita	194.55
+Cklf	32.53
+Clec4a2	200.07
+Clec4n	310.54
+Clec5a	86.53
+Clec7a	584.87
+Clu	443.1
+Cma1	366.39
+Cmah	130.11
+Cmklr1	428.98
+Cmpk2	354.11
+Col1a1	28706.4
+Col3a1	14453.54
+Col4a1	1294.93
+Colec12	121.52
+Cr2	24.55
+Creb1	268.19
+Creb5	99.42
+Crebbp	583.64
+Crp	10.43
+Csf1	1155.62
+Csf1r	2673.33
+Csf2	15.96
+Csf2rb	533.93
+Csf3	9.82
+Csf3r	260.83
+Cspg4	62.6
+Ctla4	151.59
+Ctsg	6.75
+Ctsh	3751.62
+Ctsl	478.7
+Ctss	8430.57
+Ctsw	279.24
+Cx3cl1	138.09
+Cx3cr1	611.87
+Cxcl1	16.57
+Cxcl10	1088.73
+Cxcl11	42.35
+Cxcl12	1237.24
+Cxcl13	46.03
+Cxcl14	1045.77
+Cxcl15	119.06
+Cxcl16	1421.36
+Cxcl2	12.27
+Cxcl3	34.37
+Cxcl5	743.82
+Cxcl9	3180.87
+Cxcr1	4.3
+Cxcr2	14.12
+Cxcr3	75.49
+Cxcr4	332.02
+Cxcr5	4.3
+Cxcr6	629.67
+Cybb	1344.03
+Cyfip2	324.04
+Cyld	222.16
+Ddx58	705.16
+Ddx60	334.47
+Defb1	4.3
+Dll4	89.6
+Dmbt1	11.05
+Dock9	186.57
+Dpp4	136.86
+Dusp4	184.73
+Dusp6	1228.65
+Ebi3	87.15
+Ecsit	41.12
+Egfr	212.34
+Egr1	270.65
+Egr2	12.27
+Egr3	28.84
+Elane	5.52
+Elk1	14.12
+Emr1	1323.16
+Eng	509.38
+Entpd1	807.65
+Eomes	54.01
+Ep300	436.35
+Epcam	9.82
+Epsti1	3.68
+Erbb2	116.61
+Ets1	1088.73
+Ewsr1	1041.47
+F12	4.91
+F13a1	563.39
+F2rl1	154.66
+Fadd	31.3
+Fap	101.88
+Fas	181.66
+Fasl	63.21
+Fcer1a	106.17
+Fcer1g	1669.91
+Fcer2a	4.3
+Fcgr1	807.03
+Fcgr2b	1999.48
+Fcgr3	528.41
+Fcgr4	3527.62
+Fez1	22.09
+Flt3	22.09
+Flt3l	57.69
+Fn1	6130.37
+Fos	415.48
+Foxj1	4.3
+Foxp3	38.66
+Fpr2	505.7
+Fut7	37.44
+Fyn	692.27
+Gata3	65.67
+Gbp2b	555.41
+Gbp5	950.64
+Gfi1	25.16
+Glycam1	12.89
+Gpi1	1741.72
+Gpr183	28.84
+Gpr44	8.59
+Gtf3c1	226.46
+Gzma	63.83
+Gzmb	150.97
+Gzmk	79.78
+Gzmm	8.59
+H2-Aa	21807.04
+H2-Ab1	18454.33
+H2-D1	11531.66
+H2-DMb1	452.31
+H2-DMb2	94.51
+H2-Dma	940.82
+H2-Ea-ps	4.3
+H2-Eb1	9665.36
+H2-K1	5711.82
+H2-M3	395.23
+H2-Ob	19.03
+H2-Q1	8.59
+H2-Q10	15.34
+H2-Q2	6.75
+H2-T23	5367.53
+H60a	5.52
+Hamp	10.43
+Havcr2	365.77
+Hc	20.87
+Hck	627.83
+Hcst	121.52
+Herc6	300.72
+Hif1a	1501.14
+Hmgb1	516.13
+Hras	6.14
+Hsd11b1	429.6
+Hspb2	51.55
+Icam1	258.99
+Icam2	135.63
+Icam4	9.21
+Icos	287.22
+Icosl	188.41
+Ido1	27.62
+Ifi27	1113.89
+Ifi35	511.84
+Ifi44	660.35
+Ifi44l	9.21
+Ifih1	413.64
+Ifit1	277.4
+Ifit2	631.51
+Ifit3	2702.79
+Ifitm1	173.07
+Ifitm2	2525.43
+Ifna1	1.84
+Ifna2	5.52
+Ifna4	3.68
+Ifnar1	498.33
+Ifnar2	383.57
+Ifnb1	6.14
+Ifng	50.32
+Ifngr1	1202.26
+Ifnl2	4.3
+Igf1r	228.91
+Igf2r	398.3
+Igll1	10.43
+Ikbkb	432.67
+Ikbke	374.36
+Ikbkg	114.76
+Ikzf1	167.54
+Ikzf2	157.11
+Il10	15.34
+Il10ra	757.32
+Il11	20.87
+Il11ra1	101.26
+Il12a	1.84
+Il12b	59.53
+Il12rb1	66.28
+Il12rb2	47.87
+Il13	3.68
+Il13ra1	565.84
+Il13ra2	25.16
+Il15	36.82
+Il15ra	88.99
+Il16	176.14
+Il17a	3.68
+Il17b	6.75
+Il17f	3.07
+Il17ra	354.11
+Il17rb	7.98
+Il18	149.13
+Il18r1	320.97
+Il18rap	197
+Il19	12.89
+Il1a	39.28
+Il1b	535.77
+Il1r1	538.23
+Il1r2	114.15
+Il1rap	115.99
+Il1rapl2	2.45
+Il1rl1	934.07
+Il1rl2	79.78
+Il1rn	254.69
+Il2	6.14
+Il21	9.21
+Il21r	163.25
+Il22	5.52
+Il22ra1	7.36
+Il22ra2	3.68
+Il23a	4.91
+Il23r	14.73
+Il24	3.07
+Il25	11.66
+Il27	11.66
+Il2ra	92.06
+Il2rb	2063.91
+Il2rg	351.04
+Il3	2.45
+Il34	106.79
+Il3ra	182.89
+Il4	3.68
+Il4ra	1062.95
+Il5	4.3
+Il5ra	2.45
+Il6	27.62
+Il6ra	514.29
+Il6st	468.88
+Il7	74.26
+Il7r	325.88
+Il9	1.84
+Ilf3	146.68
+Inpp5d	181.66
+Irak1	145.45
+Irak2	220.94
+Irak3	92.67
+Irak4	205.59
+Irf1	1823.95
+Irf2	574.43
+Irf3	305.02
+Irf4	71.8
+Irf5	475.01
+Irf7	1369.19
+Irf8	461.51
+Irgm2	466.42
+Isg15	564.62
+Isg20	457.22
+Itch	826.06
+Itga1	290.9
+Itga2	18.41
+Itga2b	27
+Itga4	341.22
+Itga5	359.64
+Itga6	844.47
+Itgae	49.1
+Itgal	414.87
+Itgam	325.27
+Itgax	359.64
+Itgb1	4112.49
+Itgb2	907.07
+Itgb3	165.09
+Itgb4	486.06
+Itk	81.01
+Jak1	1081.97
+Jak2	501.4
+Jak3	223.39
+Jam3	51.55
+Jun	301.33
+Kdr	233.21
+Kit	49.71
+Klra1	1.84
+Klra15	9.82
+Klra17	457.83
+Klra2	907.07
+Klra20	4.3
+Klra21	6.75
+Klra27	5.52
+Klra3	11.05
+Klra4	39.28
+Klra5	4.91
+Klra6	30.69
+Klra7	35.6
+Klrb1	4.3
+Klrb1c	11.66
+Klrc1	579.96
+Klrc2	82.85
+Klrd1	1038.4
+Klrg1	28.84
+Klrk1	380.5
+Lag3	588.55
+Lamp1	3933.28
+Lamp2	1394.35
+Lamp3	2.45
+Lbp	298.26
+Lck	250.39
+Lcn2	172.45
+Lcp1	2114.24
+Lgals3	2859.29
+Lif	117.22
+Lilra5	179.2
+Litaf	351.66
+Lrp1	2127.13
+Lrrn3	8.59
+Lta	10.43
+Ltb	206.21
+Ltbr	513.06
+Ltf	6.75
+Ltk	6.14
+Ly86	1526.3
+Ly9	156.5
+Ly96	216.64
+Lyn	969.67
+Lyve1	80.4
+Lyz2	7396.46
+Maf	170
+Map2k1	460.9
+Map2k2	458.44
+Map2k4	232.6
+Map3k1	287.22
+Map3k5	216.03
+Map3k7	214.19
+Map4k2	114.76
+Mapk1	535.16
+Mapk11	79.17
+Mapk14	784.32
+Mapk3	564
+Mapk8	159.57
+Mapkapk2	507.54
+Marco	17.8
+Masp1	154.66
+Masp2	5.52
+Mavs	146.06
+Mbl2	3.68
+Mcam	586.1
+Mef2c	242.42
+Mefv	58.3
+Mertk	439.42
+Mfge8	152.2
+Mif	905.84
+Mill2	36.21
+Mme	5.52
+Mmp9	84.69
+Mnx1	4.3
+Mpo	6.14
+Mpped1	5.52
+Mr1	93.9
+Mrc1	954.32
+Ms4a1	8.59
+Ms4a2	33.75
+Msln	297.65
+Msr1	262.06
+Mst1r	31.3
+Muc1	30.69
+Mx1	4.3
+Mx2	128.88
+Myc	646.24
+Myd88	208.05
+Ncam1	173.68
+Ncf4	517.97
+Ncr1	49.1
+Nefl	3.68
+Nfatc1	213.57
+Nfatc2	105.56
+Nfatc3	99.42
+Nfatc4	114.76
+Nfkb1	405.05
+Nfkb2	471.94
+Nfkbia	150.36
+Nlrc5	627.83
+Nlrp3	160.18
+Nod1	484.22
+Nod2	46.03
+Nos2	13.5
+Notch1	297.04
+Nrp1	1343.42
+Nt5e	76.1
+Nup107	595.3
+Oas2	655.44
+Oas3	73.03
+Oasl1	320.97
+Osm	34.37
+Pax5	9.21
+Pdcd1	489.13
+Pdcd1lg2	81.01
+Pdgfc	295.2
+Pdgfrb	111.08
+Pecam1	1092.41
+Pik3cd	409.35
+Pik3cg	141.77
+Pin1	26.39
+Pla2g1b	2.45
+Pla2g6	91.44
+Plau	531.47
+Plaur	1300.46
+Pmch	1.84
+Pml	575.05
+Pnma1	3.68
+Pou2af1	15.34
+Pou2f2	184.73
+Pparg	47.26
+Ppbp	9.82
+Prdm1	56.46
+Prf1	229.53
+Prg2	11.05
+Prkcd	762.23
+Prkce	54.01
+Psen1	386.03
+Psen2	320.97
+Psma2	1345.26
+Psmb10	508.15
+Psmb7	479.92
+Psmb8	2227.78
+Psmb9	507.54
+Psmd7	873.31
+Ptgdr2	5.52
+Ptgs2	851.22
+Ptprc	1926.44
+Pvr	438.19
+Pvrl2	105.56
+Pycard	50.32
+Raet1	278.01
+Rag1	8.59
+Rel	171.84
+Rela	282.31
+Relb	170.61
+Reps1	203.14
+Ripk2	117.22
+Rora	176.75
+Rorc	48.48
+Rps6	206.21
+Rrad	49.1
+Rsad2	233.21
+Runx1	693.49
+Runx3	77.94
+S100a8	292.74
+S100b	10.43
+Saa1	4.91
+Sbno2	405.66
+Sele	31.91
+Sell	309.92
+Selplg	1399.26
+Serpinb2	13.5
+Serping1	1564.97
+Sh2b2	33.14
+Sh2d1a	112.92
+Sh2d1b1	178.59
+Sigirr	142.99
+Siglec1	444.33
+Slamf1	24.55
+Slamf6	33.75
+Slamf7	338.16
+Slc11a1	260.21
+Slc7a11	49.1
+Smad2	58.92
+Smad3	286.6
+Smad4	276.17
+Smn1	305.63
+Smpd3	25.16
+Snai1	77.33
+Socs1	214.8
+Socs3	105.56
+Spink5	3.68
+Spn	586.71
+Spp1	4308.87
+St6gal1	42.96
+Stat1	2760.48
+Stat2	747.5
+Stat3	1071.54
+Stat4	41.73
+Stat5b	349.2
+Stat6	662.2
+Syk	495.88
+Syt17	9.21
+Tab1	158.95
+Tal1	19.64
+Tank	287.22
+Tap1	1310.28
+Tap2	335.09
+Tapbp	1922.76
+Tbk1	317.29
+Tbx21	30.07
+Tcf7	64.44
+Tdo2	21.48
+Tek	113.54
+Tfe3	144.84
+Tfeb	165.7
+Tfrc	359.64
+Tgfb1	1238.47
+Tgfb2	81.01
+Tgfb3	148.52
+Tgfbr1	1330.53
+Tgfbr2	1418.9
+Thbd	147.9
+Thbs1	1695.69
+Thy1	1180.78
+Ticam1	37.44
+Ticam2	87.15
+Tie1	293.35
+Tigit	170
+Timd4	12.27
+Tirap	32.53
+Tlr1	376.82
+Tlr2	188.41
+Tlr3	84.69
+Tlr4	215.41
+Tlr5	22.09
+Tlr6	44.19
+Tlr7	116.61
+Tlr8	427.76
+Tlr9	249.17
+Tmed1	123.97
+Tmem173	303.17
+Tnf	40.51
+Tnfaip3	390.93
+Tnfrsf10b	178.59
+Tnfrsf11a	165.7
+Tnfrsf11b	12.89
+Tnfrsf12a	940.82
+Tnfrsf13b	35.6
+Tnfrsf13c	7.36
+Tnfrsf14	630.9
+Tnfrsf17	5.52
+Tnfrsf18	57.69
+Tnfrsf1a	1078.29
+Tnfrsf1b	1048.22
+Tnfrsf4	44.8
+Tnfrsf8	4.91
+Tnfrsf9	22.71
+Tnfsf10	127.04
+Tnfsf11	34.37
+Tnfsf12	115.38
+Tnfsf13	19.03
+Tnfsf13b	104.33
+Tnfsf14	36.21
+Tnfsf15	20.87
+Tnfsf18	5.52
+Tnfsf4	17.18
+Tnfsf8	11.05
+Tollip	359.02
+Tpsab1	53.39
+Traf2	247.33
+Traf3	209.28
+Traf6	134.4
+Trem1	14.73
+Trem2	101.88
+Trp53	308.7
+Twist1	104.33
+Txk	40.51
+Txnip	1188.76
+Tyk2	127.65
+Ubc	4132.13
+Ulbp1	106.17
+Usp18	251.62
+Usp9y	4.91
+Vcam1	878.84
+Vegfa	363.32
+Vegfc	67.51
+Vhl	72.42
+Vim	7561.55
+Vwf	448.01
+Xaf1	835.88
+Xbp1	588.55
+Xcl1	71.19
+Xcr1	174.29
+Ythdf2	336.93
+Yy1	533.32
+Zap70	158.95
+Zbp1	1669.91
+Zfp13	11.05
+Abcf1	142.99
+Alas1	143.61
+Edc3	90.83
+Eef1g	2114.24
+Eif2b4	90.83
+G6pdx	147.29
+Gusb	387.25
+Hdac3	258.37
+Hprt	1157.46
+Nubp1	200.07
+Oaz1	2184.82
+Polr1b	100.04
+Polr2a	756.71
+Ppia	4611.44
+Rpl19	8263.02
+Sap130	141.77
+Sdha	255.3
+Sf3a3	419.17
+Tbp	108.63
+Tubb5	1895.14
+!sample_table_end
+^SAMPLE = GSM5352765
+!Sample_title = Myd88 fl/fl 16 Gy 2
+!Sample_geo_accession = GSM5352765
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Whole tumor RNA isolated from subcutaneous Panc02-SIY pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Myd88 fl/fl
+!Sample_characteristics_ch1 = tissue: Panc02-SIY tumor
+!Sample_characteristics_ch1 = treatment: 7 days post-radiation therapy (16 Gy)
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 5.0  x 10^6 Panc02-SIY cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 7 days post-RT (16 Gy), whole tumor RNA was isolated from snap frozen Panc02-SIY tumors. 10-20 mg of snap frozen tumors were crushed on liquid nitrogen and RNA was extracted using the RNeasy Micro Kit (QIAGEN) according to the manufacturer’s instructions
+!Sample_label_ch1 = NA
+!Sample_label_protocol_ch1 = NA
+!Sample_hyb_protocol = Samples were then hybridized with NanoString pan-cancer immune profiling probes for 16 hours and were subsequently loaded into an nCounter FLEX cartridge
+!Sample_scan_protocol = nCounter FLEX Analysis System
+!Sample_description = Pan-Cancer Immune Profiling
+!Sample_data_processing = Raw data were normalized utilizing default settings. Fold changes in gene expression were exported to Ingenuity Pathway Analysis for further analysis
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5352nnn/GSM5352765/suppl/GSM5352765_20180928_2018_09_28_xt_MMV1_CANCER_IMMUNE_TM_WT_16_GY_2.RCC.gz
+!Sample_series_id = GSE176014
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = normalized
+!sample_table_begin
+ID_REF	VALUE
+A2m	44.54
+Abca1	442.54
+Abcb1a	126.98
+Abcg1	1893.36
+Abl1	395.16
+Ada	59.7
+Adora2a	23.69
+Aicda	1.9
+Aire	8.53
+Akt3	118.45
+Alcam	45.49
+Ambp	4.74
+Amica1	210.37
+Angpt1	198.05
+Angpt2	63.49
+Anp32b	2968.91
+Anxa1	1338.05
+Apoe	20957.71
+App	2434.45
+Arg1	14.21
+Arg2	10.42
+Atf1	100.45
+Atf2	308.93
+Atg10	112.77
+Atg12	258.7
+Atg16l1	197.11
+Atg5	90.02
+Atg7	134.56
+Atm	214.16
+Axl	3049.46
+Batf	97.61
+Bax	169.63
+Bcl10	298.5
+Bcl2	155.41
+Bcl2l1	355.36
+Bcl6	89.08
+Bid	224.59
+Birc5	266.28
+Blk	2.84
+Blnk	63.49
+Bmi1	112.77
+Bst1	65.39
+Bst2	4279.48
+Btk	225.54
+Btla	30.32
+C1qa	4529.65
+C1qb	7830.24
+C1qbp	435.91
+C1ra	950.47
+C1s1	976.06
+C2	464.34
+C3	992.16
+C3ar1	1299.2
+C4b	1839.34
+C5ar1	217.95
+C6	79.6
+C7	11.37
+C8a	1.9
+C8b	15.16
+C8g	16.11
+C9	1.9
+CD209e	6.63
+Camp	10.42
+Card11	397.06
+Card9	12.32
+Casp1	420.75
+Casp3	515.51
+Casp8	370.52
+Ccl1	31.27
+Ccl11	616.9
+Ccl12	182.89
+Ccl17	4.74
+Ccl19	47.38
+Ccl2	644.39
+Ccl20	4.74
+Ccl21a	459.6
+Ccl22	61.6
+Ccl24	12.32
+Ccl25	28.43
+Ccl26	10.42
+Ccl27a	19.9
+Ccl28	8.53
+Ccl3	222.69
+Ccl4	88.13
+Ccl5	897.4
+Ccl6	90.02
+Ccl7	493.71
+Ccl8	3322.38
+Ccl9	785.58
+Ccnd3	188.58
+Ccr1	92.87
+Ccr2	311.77
+Ccr3	19.9
+Ccr4	4.74
+Ccr5	488.98
+Ccr6	9.48
+Ccr7	79.6
+Ccr8	23.69
+Ccr9	17.06
+Ccrl2	120.35
+Cd14	87.18
+Cd160	79.6
+Cd163	55.91
+Cd164	1089.77
+Cd180	893.61
+Cd19	5.69
+Cd1d1	117.51
+Cd1d2	16.11
+Cd2	59.7
+Cd200	74.86
+Cd200r1	145.93
+Cd207	7.58
+Cd22	119.4
+Cd244	271.97
+Cd247	144.99
+Cd27	79.6
+Cd274	959
+Cd276	284.29
+Cd28	28.43
+Cd33	84.34
+Cd34	420.75
+Cd36	103.29
+Cd37	258.7
+Cd38	432.12
+Cd3d	491.82
+Cd3e	269.13
+Cd3eap	78.65
+Cd3g	303.24
+Cd4	189.53
+Cd40	95.71
+Cd40lg	12.32
+Cd44	18
+Cd46	3.79
+Cd47	1402.49
+Cd48	700.3
+Cd5	52.12
+Cd53	36.01
+Cd55	58.75
+Cd59b	11.37
+Cd6	139.3
+Cd63	3739.33
+Cd68	1047.13
+Cd69	155.41
+Cd7	53.07
+Cd70	5.69
+Cd74	34702.08
+Cd79a	8.53
+Cd79b	53.07
+Cd80	271.97
+Cd81	2313.16
+Cd83	426.43
+Cd84	489.92
+Cd86	480.45
+Cd8a	247.33
+Cd8b1	61.6
+Cd9	807.38
+Cd96	16.11
+Cd97	487.08
+Cd99	723.04
+Cdh1	82.44
+Cdh5	223.64
+Cdk1	17.06
+Cdkn1a	1085.98
+Ceacam1	11.37
+Cebpb	613.11
+Cfb	520.25
+Cfd	26.53
+Cfh	143.09
+Cfi	8.53
+Cfp	721.14
+Chil3	23.69
+Chit1	3.79
+Chuk	615.96
+Ciita	213.22
+Cklf	36.96
+Clec4a2	180.05
+Clec4n	310.82
+Clec5a	77.71
+Clec7a	416.01
+Clu	194.26
+Cma1	565.73
+Cmah	73.91
+Cmklr1	436.86
+Cmpk2	484.24
+Col1a1	32271.42
+Col3a1	14066.57
+Col4a1	797.9
+Colec12	171.52
+Cr2	18.95
+Creb1	214.16
+Creb5	90.02
+Crebbp	585.63
+Crp	3.79
+Csf1	1381.64
+Csf1r	2246.82
+Csf2	13.27
+Csf2rb	450.12
+Csf3	5.69
+Csf3r	265.34
+Cspg4	40.75
+Ctla4	131.72
+Ctsg	3.79
+Ctsh	3573.5
+Ctsl	412.22
+Ctss	7195.33
+Ctsw	314.61
+Cx3cl1	139.3
+Cx3cr1	545.83
+Cxcl1	10.42
+Cxcl10	1635.6
+Cxcl11	52.12
+Cxcl12	390.42
+Cxcl13	20.85
+Cxcl14	488.98
+Cxcl15	191.42
+Cxcl16	1376.9
+Cxcl2	3.79
+Cxcl3	25.59
+Cxcl5	393.27
+Cxcl9	3394.4
+Cxcr1	2.84
+Cxcr2	7.58
+Cxcr3	48.33
+Cxcr4	262.49
+Cxcr5	9.48
+Cxcr6	506.03
+Cybb	1108.72
+Cyfip2	321.25
+Cyld	232.17
+Ddx58	818.75
+Ddx60	381.89
+Defb1	4.74
+Dll4	62.54
+Dmbt1	9.48
+Dock9	147.83
+Dpp4	172.47
+Dusp4	157.31
+Dusp6	1238.55
+Ebi3	106.13
+Ecsit	39.8
+Egfr	187.63
+Egr1	364.84
+Egr2	21.8
+Egr3	27.48
+Elane	7.58
+Elk1	13.27
+Emr1	1161.79
+Eng	307.98
+Entpd1	632.07
+Eomes	44.54
+Ep300	355.36
+Epcam	10.42
+Epsti1	7.58
+Erbb2	106.13
+Ets1	1103.04
+Ewsr1	1101.14
+F12	3.79
+F13a1	253.02
+F2rl1	131.72
+Fadd	33.17
+Fap	58.75
+Fas	152.57
+Fasl	48.33
+Fcer1a	149.72
+Fcer1g	1548.42
+Fcer2a	5.69
+Fcgr1	819.7
+Fcgr2b	1449.87
+Fcgr3	401.79
+Fcgr4	3094.95
+Fez1	20.85
+Flt3	21.8
+Flt3l	86.23
+Fn1	7891.83
+Fos	379.05
+Foxj1	6.63
+Foxp3	27.48
+Fpr2	294.71
+Fut7	32.22
+Fyn	574.26
+Gata3	55.91
+Gbp2b	661.44
+Gbp5	965.63
+Gfi1	26.53
+Glycam1	4.74
+Gpi1	1618.55
+Gpr183	32.22
+Gpr44	8.53
+Gtf3c1	196.16
+Gzma	66.33
+Gzmb	148.78
+Gzmk	54.96
+Gzmm	4.74
+H2-Aa	21605.88
+H2-Ab1	21563.24
+H2-D1	10567.93
+H2-DMb1	536.36
+H2-DMb2	143.09
+H2-Dma	1071.77
+H2-Ea-ps	2.84
+H2-Eb1	11181.04
+H2-K1	5158.88
+H2-M3	434.96
+H2-Ob	20.85
+H2-Q1	10.42
+H2-Q10	13.27
+H2-Q2	18.95
+H2-T23	6714.88
+H60a	10.42
+Hamp	5.69
+Havcr2	353.46
+Hc	18
+Hck	666.18
+Hcst	158.25
+Herc6	328.83
+Hif1a	1028.17
+Hmgb1	587.53
+Hras	12.32
+Hsd11b1	890.77
+Hspb2	34.11
+Icam1	163.94
+Icam2	96.66
+Icam4	8.53
+Icos	183.84
+Icosl	199
+Ido1	24.64
+Ifi27	1140.94
+Ifi35	620.7
+Ifi44	1000.69
+Ifi44l	5.69
+Ifih1	476.66
+Ifit1	374.31
+Ifit2	829.17
+Ifit3	4214.1
+Ifitm1	132.67
+Ifitm2	2318.84
+Ifna1	10.42
+Ifna2	2.84
+Ifna4	5.69
+Ifnar1	406.53
+Ifnar2	308.93
+Ifnb1	8.53
+Ifng	32.22
+Ifngr1	990.27
+Ifnl2	8.53
+Igf1r	249.23
+Igf2r	352.52
+Igll1	8.53
+Ikbkb	447.28
+Ikbke	452.97
+Ikbkg	131.72
+Ikzf1	148.78
+Ikzf2	111.82
+Il10	18.95
+Il10ra	891.72
+Il11	11.37
+Il11ra1	50.22
+Il12a	6.63
+Il12b	84.34
+Il12rb1	79.6
+Il12rb2	52.12
+Il13	4.74
+Il13ra1	454.86
+Il13ra2	13.27
+Il15	40.75
+Il15ra	98.55
+Il16	183.84
+Il17a	7.58
+Il17b	9.48
+Il17f	3.79
+Il17ra	289.97
+Il17rb	11.37
+Il18	183.84
+Il18r1	303.24
+Il18rap	186.68
+Il19	4.74
+Il1a	47.38
+Il1b	495.61
+Il1r1	307.03
+Il1r2	101.4
+Il1rap	89.08
+Il1rapl2	4.74
+Il1rl1	921.09
+Il1rl2	80.55
+Il1rn	203.74
+Il2	13.27
+Il21	11.37
+Il21r	135.51
+Il22	5.69
+Il22ra1	6.63
+Il22ra2	4.74
+Il23a	1.9
+Il23r	13.27
+Il24	1
+Il25	12.32
+Il27	14.21
+Il2ra	57.81
+Il2rb	2461.93
+Il2rg	316.51
+Il3	8.53
+Il34	142.14
+Il3ra	189.53
+Il4	6.63
+Il4ra	765.68
+Il5	9.48
+Il5ra	11.37
+Il6	26.53
+Il6ra	559.1
+Il6st	235.01
+Il7	141.2
+Il7r	237.85
+Il9	4.74
+Ilf3	119.4
+Inpp5d	168.68
+Irak1	146.88
+Irak2	259.65
+Irak3	78.65
+Irak4	161.1
+Irf1	1977.7
+Irf2	592.27
+Irf3	310.82
+Irf4	36.96
+Irf5	497.5
+Irf7	2127.42
+Irf8	489.92
+Irgm2	538.25
+Isg15	897.4
+Isg20	712.62
+Itch	873.71
+Itga1	181.94
+Itga2	9.48
+Itga2b	23.69
+Itga4	256.81
+Itga5	277.65
+Itga6	656.71
+Itgae	82.44
+Itgal	334.51
+Itgam	125.09
+Itgax	361.99
+Itgb1	3501.48
+Itgb2	697.45
+Itgb3	196.16
+Itgb4	502.24
+Itk	73.91
+Jak1	870.87
+Jak2	457.7
+Jak3	225.54
+Jam3	52.12
+Jun	240.7
+Kdr	162.99
+Kit	54.01
+Klra1	3.79
+Klra15	2.84
+Klra17	324.09
+Klra2	869.92
+Klra20	7.58
+Klra21	4.74
+Klra27	8.53
+Klra3	9.48
+Klra4	49.28
+Klra5	7.58
+Klra6	23.69
+Klra7	25.59
+Klrb1	5.69
+Klrb1c	8.53
+Klrc1	516.46
+Klrc2	64.44
+Klrd1	851.92
+Klrg1	25.59
+Klrk1	411.27
+Lag3	723.99
+Lamp1	3404.82
+Lamp2	1331.42
+Lamp3	6.63
+Lbp	102.34
+Lck	239.75
+Lcn2	27.48
+Lcp1	1898.1
+Lgals3	2701.68
+Lif	70.12
+Lilra5	194.26
+Litaf	266.28
+Lrp1	2591.76
+Lrrn3	8.53
+Lta	5.69
+Ltb	153.52
+Ltbr	429.27
+Ltf	6.63
+Ltk	4.74
+Ly86	1319.1
+Ly9	151.62
+Ly96	212.27
+Lyn	1001.64
+Lyve1	79.6
+Lyz2	4788.36
+Maf	172.47
+Map2k1	434.01
+Map2k2	506.98
+Map2k4	219.85
+Map3k1	258.7
+Map3k5	175.31
+Map3k7	178.15
+Map4k2	155.41
+Mapk1	510.77
+Mapk11	60.65
+Mapk14	822.54
+Mapk3	551.52
+Mapk8	172.47
+Mapkapk2	422.64
+Marco	11.37
+Masp1	154.46
+Masp2	11.37
+Mavs	144.99
+Mbl2	3.79
+Mcam	424.54
+Mef2c	96.66
+Mefv	56.86
+Mertk	399.9
+Mfge8	157.31
+Mif	998.8
+Mill2	27.48
+Mme	6.63
+Mmp9	31.27
+Mnx1	4.74
+Mpo	10.42
+Mpped1	6.63
+Mr1	85.29
+Mrc1	472.87
+Ms4a1	10.42
+Ms4a2	46.43
+Msln	266.28
+Msr1	223.64
+Mst1r	25.59
+Muc1	25.59
+Mx1	1.9
+Mx2	172.47
+Myc	791.27
+Myd88	205.63
+Ncam1	225.54
+Ncf4	593.21
+Ncr1	44.54
+Nefl	3.79
+Nfatc1	270.07
+Nfatc2	111.82
+Nfatc3	81.5
+Nfatc4	131.72
+Nfkb1	385.68
+Nfkb2	467.18
+Nfkbia	131.72
+Nlrc5	722.09
+Nlrp3	160.15
+Nod1	560.99
+Nod2	54.96
+Nos2	14.21
+Notch1	282.39
+Nrp1	1104.93
+Nt5e	65.39
+Nup107	773.26
+Oas2	888.87
+Oas3	101.4
+Oasl1	436.86
+Osm	25.59
+Pax5	2.84
+Pdcd1	557.2
+Pdcd1lg2	105.19
+Pdgfc	252.07
+Pdgfrb	147.83
+Pecam1	571.42
+Pik3cd	359.15
+Pik3cg	137.41
+Pin1	27.48
+Pla2g1b	3.79
+Pla2g6	106.13
+Plau	406.53
+Plaur	1130.52
+Pmch	2.84
+Pml	659.55
+Pnma1	1.9
+Pou2af1	7.58
+Pou2f2	181
+Pparg	38.85
+Ppbp	11.37
+Prdm1	54.01
+Prf1	196.16
+Prg2	7.58
+Prkcd	776.11
+Prkce	54.01
+Psen1	346.83
+Psen2	239.75
+Psma2	1406.28
+Psmb10	576.16
+Psmb7	474.76
+Psmb8	2809.71
+Psmb9	647.23
+Psmd7	841.49
+Ptgdr2	4.74
+Ptgs2	531.62
+Ptprc	1714.26
+Pvr	410.32
+Pvrl2	86.23
+Pycard	34.11
+Raet1	258.7
+Rag1	6.63
+Rel	159.2
+Rela	287.13
+Relb	199
+Reps1	215.11
+Ripk2	102.34
+Rora	145.93
+Rorc	28.43
+Rps6	309.87
+Rrad	40.75
+Rsad2	347.78
+Runx1	632.07
+Runx3	97.61
+S100a8	77.71
+S100b	6.63
+Saa1	1.9
+Sbno2	339.25
+Sele	15.16
+Sell	265.34
+Selplg	1105.88
+Serpinb2	4.74
+Serping1	1167.48
+Sh2b2	31.27
+Sh2d1a	97.61
+Sh2d1b1	168.68
+Sigirr	118.45
+Siglec1	481.39
+Slamf1	20.85
+Slamf6	32.22
+Slamf7	325.04
+Slc11a1	228.38
+Slc7a11	29.38
+Smad2	77.71
+Smad3	326.93
+Smad4	202.79
+Smn1	276.71
+Smpd3	47.38
+Snai1	58.75
+Socs1	180.05
+Socs3	82.44
+Spink5	6.63
+Spn	629.22
+Spp1	3363.13
+St6gal1	21.8
+Stat1	2844.77
+Stat2	883.19
+Stat3	920.15
+Stat4	50.22
+Stat5b	289.97
+Stat6	541.09
+Syk	432.12
+Syt17	18.95
+Tab1	167.73
+Tal1	11.37
+Tank	297.55
+Tap1	1427.13
+Tap2	547.73
+Tapbp	2398.44
+Tbk1	333.56
+Tbx21	27.48
+Tcf7	37.91
+Tdo2	4.74
+Tek	73.91
+Tfe3	122.24
+Tfeb	168.68
+Tfrc	289.97
+Tgfb1	1140.94
+Tgfb2	61.6
+Tgfb3	163.94
+Tgfbr1	1004.48
+Tgfbr2	1383.53
+Thbd	132.67
+Thbs1	1911.36
+Thy1	933.41
+Ticam1	38.85
+Ticam2	64.44
+Tie1	162.99
+Tigit	114.66
+Timd4	17.06
+Tirap	38.85
+Tlr1	394.21
+Tlr2	147.83
+Tlr3	99.5
+Tlr4	162.99
+Tlr5	12.32
+Tlr6	36.96
+Tlr7	100.45
+Tlr8	328.83
+Tlr9	311.77
+Tmed1	141.2
+Tmem173	255.86
+Tnf	49.28
+Tnfaip3	355.36
+Tnfrsf10b	158.25
+Tnfrsf11a	139.3
+Tnfrsf11b	15.16
+Tnfrsf12a	995.01
+Tnfrsf13b	38.85
+Tnfrsf13c	2.84
+Tnfrsf14	815.91
+Tnfrsf17	3.79
+Tnfrsf18	52.12
+Tnfrsf1a	891.72
+Tnfrsf1b	1099.25
+Tnfrsf4	41.7
+Tnfrsf8	7.58
+Tnfrsf9	18
+Tnfsf10	108.98
+Tnfsf11	18.95
+Tnfsf12	56.86
+Tnfsf13	14.21
+Tnfsf13b	73.91
+Tnfsf14	32.22
+Tnfsf15	18
+Tnfsf18	4.74
+Tnfsf4	18.95
+Tnfsf8	15.16
+Tollip	361.05
+Tpsab1	72.97
+Traf2	264.39
+Traf3	185.73
+Traf6	114.66
+Trem1	13.27
+Trem2	24.64
+Trp53	420.75
+Twist1	162.04
+Txk	33.17
+Txnip	1035.76
+Tyk2	171.52
+Ubc	3908.01
+Ulbp1	119.4
+Usp18	373.36
+Usp9y	7.58
+Vcam1	1177.9
+Vegfa	263.44
+Vegfc	50.22
+Vhl	64.44
+Vim	7526.05
+Vwf	157.31
+Xaf1	1240.44
+Xbp1	449.17
+Xcl1	66.33
+Xcr1	184.79
+Ythdf2	299.45
+Yy1	544.89
+Zap70	239.75
+Zbp1	2212.71
+Zfp13	11.37
+Abcf1	166.78
+Alas1	132.67
+Edc3	93.82
+Eef1g	2228.82
+Eif2b4	91.92
+G6pdx	105.19
+Gusb	331.67
+Hdac3	270.07
+Hprt	1092.61
+Nubp1	218.9
+Oaz1	2032.66
+Polr1b	96.66
+Polr2a	687.98
+Ppia	4749.5
+Rpl19	9408.98
+Sap130	116.56
+Sdha	212.27
+Sf3a3	473.81
+Tbp	133.62
+Tubb5	2653.35
+!sample_table_end
+^SAMPLE = GSM5352766
+!Sample_title = Lyz2-Cre/Myd88 fl/fl 16 Gy 1
+!Sample_geo_accession = GSM5352766
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Whole tumor RNA isolated from subcutaneous Panc02-SIY pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Lyz2-Cre/Myd88 fl/fl
+!Sample_characteristics_ch1 = tissue: Panc02-SIY tumor
+!Sample_characteristics_ch1 = treatment: 7 days post-radiation therapy (16 Gy)
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 5.0  x 10^6 Panc02-SIY cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 7 days post-RT (16 Gy), whole tumor RNA was isolated from snap frozen Panc02-SIY tumors. 10-20 mg of snap frozen tumors were crushed on liquid nitrogen and RNA was extracted using the RNeasy Micro Kit (QIAGEN) according to the manufacturer’s instructions
+!Sample_label_ch1 = NA
+!Sample_label_protocol_ch1 = NA
+!Sample_hyb_protocol = Samples were then hybridized with NanoString pan-cancer immune profiling probes for 16 hours and were subsequently loaded into an nCounter FLEX cartridge
+!Sample_scan_protocol = nCounter FLEX Analysis System
+!Sample_description = Pan-Cancer Immune Profiling
+!Sample_data_processing = Raw data were normalized utilizing default settings. Fold changes in gene expression were exported to Ingenuity Pathway Analysis for further analysis
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5352nnn/GSM5352766/suppl/GSM5352766_20180928_2018_09_28_xt_MMV1_CANCER_IMMUNE_TM_LYSM_16_GY_1.RCC.gz
+!Sample_series_id = GSE176014
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = normalized
+!sample_table_begin
+ID_REF	VALUE
+A2m	85.5
+Abca1	779.3
+Abcb1a	61.07
+Abcg1	1856.65
+Abl1	845.26
+Ada	87.95
+Adora2a	39.09
+Aicda	12.21
+Aire	29.32
+Akt3	73.29
+Alcam	51.3
+Ambp	31.76
+Amica1	410.42
+Angpt1	107.49
+Angpt2	114.82
+Anp32b	5223.05
+Anxa1	1277.67
+Apoe	46362.48
+App	2904.68
+Arg1	70.85
+Arg2	31.76
+Atf1	73.29
+Atf2	415.3
+Atg10	112.38
+Atg12	263.84
+Atg16l1	166.12
+Atg5	134.36
+Atg7	171.01
+Atm	195.44
+Axl	2174.23
+Batf	119.71
+Bax	207.65
+Bcl10	290.71
+Bcl2	210.09
+Bcl2l1	305.37
+Bcl6	65.96
+Bid	97.72
+Birc5	293.16
+Blk	4.89
+Blnk	105.05
+Bmi1	63.52
+Bst1	56.19
+Bst2	2946.21
+Btk	224.75
+Btla	78.17
+C1qa	3307.77
+C1qb	4541.46
+C1qbp	249.18
+C1ra	559.44
+C1s1	513.02
+C2	329.8
+C3	2577.32
+C3ar1	2440.52
+C4b	2069.19
+C5ar1	371.33
+C6	180.78
+C7	12.21
+C8a	7.33
+C8b	9.77
+C8g	2.44
+C9	19.54
+CD209e	9.77
+Camp	21.99
+Card11	627.84
+Card9	39.09
+Casp1	390.87
+Casp3	385.99
+Casp8	422.63
+Ccl1	102.6
+Ccl11	307.81
+Ccl12	197.88
+Ccl17	83.06
+Ccl19	92.83
+Ccl2	317.58
+Ccl20	2.44
+Ccl21a	97.72
+Ccl22	153.91
+Ccl24	83.06
+Ccl25	58.63
+Ccl26	19.54
+Ccl27a	29.32
+Ccl28	2.44
+Ccl3	295.6
+Ccl4	80.62
+Ccl5	1101.77
+Ccl6	219.87
+Ccl7	483.71
+Ccl8	4849.27
+Ccl9	1578.15
+Ccnd3	122.15
+Ccr1	112.38
+Ccr2	1541.51
+Ccr3	43.97
+Ccr4	17.1
+Ccr5	696.24
+Ccr6	12.21
+Ccr7	136.81
+Ccr8	51.3
+Ccr9	12.21
+Ccrl2	364
+Cd14	263.84
+Cd160	87.95
+Cd163	73.29
+Cd164	583.87
+Cd180	693.8
+Cd19	19.54
+Cd1d1	168.56
+Cd1d2	29.32
+Cd2	141.69
+Cd200	158.79
+Cd200r1	114.82
+Cd207	17.1
+Cd22	417.75
+Cd244	217.42
+Cd247	373.77
+Cd27	131.92
+Cd274	1451.12
+Cd276	80.62
+Cd28	41.53
+Cd33	75.73
+Cd34	464.16
+Cd36	190.55
+Cd37	972.3
+Cd38	329.8
+Cd3d	1045.59
+Cd3e	263.84
+Cd3eap	192.99
+Cd3g	261.4
+Cd4	522.79
+Cd40	100.16
+Cd40lg	24.43
+Cd44	24.43
+Cd46	12.21
+Cd47	947.87
+Cd48	828.16
+Cd5	73.29
+Cd53	34.2
+Cd55	51.3
+Cd59b	24.43
+Cd6	268.73
+Cd63	3740.17
+Cd68	894.12
+Cd69	136.81
+Cd7	56.19
+Cd70	34.2
+Cd74	31357.83
+Cd79a	14.66
+Cd79b	26.87
+Cd80	251.62
+Cd81	1768.7
+Cd83	737.77
+Cd84	891.68
+Cd86	469.05
+Cd8a	434.85
+Cd8b1	75.73
+Cd9	317.58
+Cd96	12.21
+Cd97	862.36
+Cd99	1377.83
+Cdh1	127.03
+Cdh5	513.02
+Cdk1	24.43
+Cdkn1a	1070.02
+Ceacam1	51.3
+Cebpb	444.62
+Cfb	393.32
+Cfd	161.24
+Cfh	385.99
+Cfi	24.43
+Cfp	605.85
+Chil3	31.76
+Chit1	4.89
+Chuk	991.84
+Ciita	456.83
+Cklf	161.24
+Clec4a2	65.96
+Clec4n	393.32
+Clec5a	119.71
+Clec7a	1233.69
+Clu	293.16
+Cma1	864.81
+Cmah	100.16
+Cmklr1	666.93
+Cmpk2	254.07
+Col1a1	28480.02
+Col3a1	4052.87
+Col4a1	1944.6
+Colec12	75.73
+Cr2	24.43
+Creb1	236.97
+Creb5	53.75
+Crebbp	469.05
+Crp	19.54
+Csf1	852.59
+Csf1r	3703.53
+Csf2	41.53
+Csf2rb	1634.34
+Csf3	34.2
+Csf3r	337.13
+Cspg4	119.71
+Ctla4	239.41
+Ctsg	14.66
+Ctsh	4016.23
+Ctsl	346.9
+Ctss	4465.73
+Ctsw	354.23
+Cx3cl1	122.15
+Cx3cr1	855.04
+Cxcl1	19.54
+Cxcl10	1324.08
+Cxcl11	78.17
+Cxcl12	908.78
+Cxcl13	58.63
+Cxcl14	4895.69
+Cxcl15	26.87
+Cxcl16	935.65
+Cxcl2	7.33
+Cxcl3	14.66
+Cxcl5	349.34
+Cxcl9	3039.04
+Cxcr1	4.89
+Cxcr2	24.43
+Cxcr3	161.24
+Cxcr4	525.24
+Cxcr5	4.89
+Cxcr6	803.73
+Cybb	801.29
+Cyfip2	334.69
+Cyld	212.54
+Ddx58	469.05
+Ddx60	337.13
+Defb1	4.89
+Dll4	171.01
+Dmbt1	4.89
+Dock9	491.03
+Dpp4	476.38
+Dusp4	153.91
+Dusp6	1231.25
+Ebi3	51.3
+Ecsit	34.2
+Egfr	217.42
+Egr1	359.12
+Egr2	92.83
+Egr3	31.76
+Elane	9.77
+Elk1	14.66
+Emr1	681.59
+Eng	610.74
+Entpd1	957.64
+Eomes	39.09
+Ep300	429.96
+Epcam	19.54
+Epsti1	7.33
+Erbb2	119.71
+Ets1	1385.16
+Ewsr1	1179.95
+F12	9.77
+F13a1	268.73
+F2rl1	46.42
+Fadd	17.1
+Fap	95.28
+Fas	244.3
+Fasl	102.6
+Fcer1a	68.4
+Fcer1g	879.47
+Fcer2a	9.77
+Fcgr1	427.52
+Fcgr2b	1587.92
+Fcgr3	385.99
+Fcgr4	1306.98
+Fez1	21.99
+Flt3	36.64
+Flt3l	158.79
+Fn1	3473.89
+Fos	1162.85
+Foxj1	7.33
+Foxp3	78.17
+Fpr2	134.36
+Fut7	149.02
+Fyn	688.91
+Gata3	102.6
+Gbp2b	310.26
+Gbp5	986.96
+Gfi1	122.15
+Glycam1	24.43
+Gpi1	1148.19
+Gpr183	26.87
+Gpr44	36.64
+Gtf3c1	171.01
+Gzma	105.05
+Gzmb	136.81
+Gzmk	61.07
+Gzmm	17.1
+H2-Aa	17877.58
+H2-Ab1	32523.12
+H2-D1	7407.05
+H2-DMb1	415.3
+H2-DMb2	114.82
+H2-Dma	984.51
+H2-Ea-ps	4.89
+H2-Eb1	19248.08
+H2-K1	5017.84
+H2-M3	420.19
+H2-Ob	75.73
+H2-Q1	12.21
+H2-Q10	36.64
+H2-Q2	31.76
+H2-T23	7152.99
+H60a	7.33
+Hamp	24.43
+Havcr2	320.03
+Hc	14.66
+Hck	451.95
+Hcst	749.99
+Herc6	141.69
+Hif1a	1109.1
+Hmgb1	300.48
+Hras	17.1
+Hsd11b1	886.79
+Hspb2	39.09
+Icam1	168.56
+Icam2	141.69
+Icam4	12.21
+Icos	393.32
+Icosl	251.62
+Ido1	29.32
+Ifi27	1394.93
+Ifi35	300.48
+Ifi44	263.84
+Ifi44l	14.66
+Ifih1	263.84
+Ifit1	83.06
+Ifit2	361.56
+Ifit3	3210.05
+Ifitm1	312.7
+Ifitm2	2347.68
+Ifna1	21.99
+Ifna2	7.33
+Ifna4	17.1
+Ifnar1	945.43
+Ifnar2	327.36
+Ifnb1	9.77
+Ifng	53.75
+Ifngr1	1245.91
+Ifnl2	7.33
+Igf1r	344.46
+Igf2r	224.75
+Igll1	17.1
+Ikbkb	852.59
+Ikbke	1734.5
+Ikbkg	202.77
+Ikzf1	244.3
+Ikzf2	141.69
+Il10	14.66
+Il10ra	862.36
+Il11	70.85
+Il11ra1	117.26
+Il12a	21.99
+Il12b	102.6
+Il12rb1	276.05
+Il12rb2	83.06
+Il13	21.99
+Il13ra1	315.14
+Il13ra2	21.99
+Il15	46.42
+Il15ra	139.25
+Il16	168.56
+Il17a	12.21
+Il17b	21.99
+Il17f	2.44
+Il17ra	232.08
+Il17rb	19.54
+Il18	185.66
+Il18r1	569.21
+Il18rap	351.79
+Il19	9.77
+Il1a	139.25
+Il1b	339.57
+Il1r1	730.44
+Il1r2	122.15
+Il1rap	58.63
+Il1rapl2	4.89
+Il1rl1	522.79
+Il1rl2	73.29
+Il1rn	156.35
+Il2	26.87
+Il21	24.43
+Il21r	222.31
+Il22	17.1
+Il22ra1	14.66
+Il22ra2	14.66
+Il23a	4.89
+Il23r	29.32
+Il24	12.21
+Il25	12.21
+Il27	12.21
+Il2ra	151.46
+Il2rb	8176.59
+Il2rg	481.26
+Il3	9.77
+Il34	129.48
+Il3ra	366.44
+Il4	4.89
+Il4ra	1563.49
+Il5	9.77
+Il5ra	24.43
+Il6	53.75
+Il6ra	1145.75
+Il6st	447.06
+Il7	73.29
+Il7r	974.74
+Il9	7.33
+Ilf3	100.16
+Inpp5d	254.07
+Irak1	158.79
+Irak2	525.24
+Irak3	68.4
+Irak4	251.62
+Irf1	2005.67
+Irf2	1253.24
+Irf3	434.85
+Irf4	58.63
+Irf5	447.06
+Irf7	596.08
+Irf8	642.5
+Irgm2	246.74
+Isg15	254.07
+Isg20	591.2
+Itch	1641.67
+Itga1	547.22
+Itga2	14.66
+Itga2b	36.64
+Itga4	158.79
+Itga5	227.2
+Itga6	740.22
+Itgae	156.35
+Itgal	300.48
+Itgam	305.37
+Itgax	407.97
+Itgb1	3139.2
+Itgb2	1013.83
+Itgb3	217.42
+Itgb4	332.24
+Itk	195.44
+Jak1	908.78
+Jak2	478.82
+Jak3	723.12
+Jam3	87.95
+Jun	134.36
+Kdr	276.05
+Kit	109.93
+Klra1	12.21
+Klra15	7.33
+Klra17	73.29
+Klra2	676.7
+Klra20	12.21
+Klra21	4.89
+Klra27	7.33
+Klra3	14.66
+Klra4	29.32
+Klra5	29.32
+Klra6	43.97
+Klra7	29.32
+Klrb1	24.43
+Klrb1c	9.77
+Klrc1	686.47
+Klrc2	151.46
+Klrd1	1133.53
+Klrg1	41.53
+Klrk1	307.81
+Lag3	2144.92
+Lamp1	2533.35
+Lamp2	706.02
+Lamp3	12.21
+Lbp	124.59
+Lck	444.62
+Lcn2	61.07
+Lcp1	1536.62
+Lgals3	2955.98
+Lif	202.77
+Lilra5	87.95
+Litaf	251.62
+Lrp1	1783.36
+Lrrn3	9.77
+Lta	26.87
+Ltb	346.9
+Ltbr	495.92
+Ltf	19.54
+Ltk	43.97
+Ly86	808.62
+Ly9	175.89
+Ly96	212.54
+Lyn	740.22
+Lyve1	31.76
+Lyz2	544.78
+Maf	258.95
+Map2k1	342.01
+Map2k2	381.1
+Map2k4	146.58
+Map3k1	422.63
+Map3k5	312.7
+Map3k7	171.01
+Map4k2	317.58
+Mapk1	283.38
+Mapk11	124.59
+Mapk14	964.97
+Mapk3	664.48
+Mapk8	249.18
+Mapkapk2	410.42
+Marco	12.21
+Masp1	97.72
+Masp2	19.54
+Mavs	139.25
+Mbl2	7.33
+Mcam	771.98
+Mef2c	100.16
+Mefv	85.5
+Mertk	796.4
+Mfge8	73.29
+Mif	1038.26
+Mill2	41.53
+Mme	9.77
+Mmp9	39.09
+Mnx1	2.44
+Mpo	14.66
+Mpped1	7.33
+Mr1	73.29
+Mrc1	1043.14
+Ms4a1	29.32
+Ms4a2	51.3
+Msln	271.17
+Msr1	273.61
+Mst1r	65.96
+Muc1	46.42
+Mx1	17.1
+Mx2	156.35
+Myc	815.95
+Myd88	141.69
+Ncam1	156.35
+Ncf4	994.28
+Ncr1	63.52
+Nefl	9.77
+Nfatc1	415.3
+Nfatc2	229.64
+Nfatc3	46.42
+Nfatc4	161.24
+Nfkb1	456.83
+Nfkb2	803.73
+Nfkbia	251.62
+Nlrc5	1167.73
+Nlrp3	214.98
+Nod1	1258.12
+Nod2	90.39
+Nos2	48.86
+Notch1	320.03
+Nrp1	644.94
+Nt5e	102.6
+Nup107	708.46
+Oas2	454.39
+Oas3	43.97
+Oasl1	417.75
+Osm	75.73
+Pax5	12.21
+Pdcd1	793.96
+Pdcd1lg2	517.91
+Pdgfc	390.87
+Pdgfrb	149.02
+Pecam1	955.2
+Pik3cd	532.57
+Pik3cg	188.11
+Pin1	58.63
+Pla2g1b	12.21
+Pla2g6	197.88
+Plau	508.14
+Plaur	1421.8
+Pmch	2.44
+Pml	517.91
+Pnma1	17.1
+Pou2af1	61.07
+Pou2f2	171.01
+Pparg	31.76
+Ppbp	41.53
+Prdm1	65.96
+Prf1	339.57
+Prg2	56.19
+Prkcd	1602.58
+Prkce	58.63
+Psen1	158.79
+Psen2	361.56
+Psma2	1109.1
+Psmb10	749.99
+Psmb7	295.6
+Psmb8	4521.92
+Psmb9	505.69
+Psmd7	823.28
+Ptgdr2	24.43
+Ptgs2	578.98
+Ptprc	2714.13
+Pvr	417.75
+Pvrl2	129.48
+Pycard	34.2
+Raet1	183.22
+Rag1	9.77
+Rel	190.55
+Rela	280.94
+Relb	205.21
+Reps1	346.9
+Ripk2	80.62
+Rora	197.88
+Rorc	39.09
+Rps6	149.02
+Rrad	65.96
+Rsad2	175.89
+Runx1	351.79
+Runx3	395.76
+S100a8	322.47
+S100b	17.1
+Saa1	2.44
+Sbno2	625.4
+Sele	31.76
+Sell	630.28
+Selplg	1140.86
+Serpinb2	17.1
+Serping1	1692.97
+Sh2b2	87.95
+Sh2d1a	163.68
+Sh2d1b1	119.71
+Sigirr	175.89
+Siglec1	329.8
+Slamf1	43.97
+Slamf6	34.2
+Slamf7	359.12
+Slc11a1	212.54
+Slc7a11	39.09
+Smad2	46.42
+Smad3	378.66
+Smad4	178.34
+Smn1	251.62
+Smpd3	53.75
+Snai1	158.79
+Socs1	119.71
+Socs3	151.46
+Spink5	4.89
+Spn	622.95
+Spp1	2452.73
+St6gal1	43.97
+Stat1	2296.38
+Stat2	388.43
+Stat3	945.43
+Stat4	34.2
+Stat5b	405.53
+Stat6	664.48
+Syk	459.28
+Syt17	34.2
+Tab1	285.83
+Tal1	31.76
+Tank	368.89
+Tap1	1778.47
+Tap2	1419.36
+Tapbp	2157.13
+Tbk1	439.73
+Tbx21	53.75
+Tcf7	46.42
+Tdo2	14.66
+Tek	102.6
+Tfe3	131.92
+Tfeb	344.46
+Tfrc	249.18
+Tgfb1	891.68
+Tgfb2	83.06
+Tgfb3	119.71
+Tgfbr1	513.02
+Tgfbr2	1385.16
+Thbd	92.83
+Thbs1	1148.19
+Thy1	640.06
+Ticam1	41.53
+Ticam2	112.38
+Tie1	522.79
+Tigit	122.15
+Timd4	26.87
+Tirap	34.2
+Tlr1	561.88
+Tlr2	134.36
+Tlr3	87.95
+Tlr4	92.83
+Tlr5	36.64
+Tlr6	56.19
+Tlr7	92.83
+Tlr8	320.03
+Tlr9	80.62
+Tmed1	188.11
+Tmem173	388.43
+Tnf	61.07
+Tnfaip3	586.31
+Tnfrsf10b	131.92
+Tnfrsf11a	195.44
+Tnfrsf11b	14.66
+Tnfrsf12a	246.74
+Tnfrsf13b	92.83
+Tnfrsf13c	4.89
+Tnfrsf14	1800.46
+Tnfrsf17	2.44
+Tnfrsf18	180.78
+Tnfrsf1a	857.48
+Tnfrsf1b	2303.71
+Tnfrsf4	29.32
+Tnfrsf8	12.21
+Tnfrsf9	41.53
+Tnfsf10	156.35
+Tnfsf11	31.76
+Tnfsf12	78.17
+Tnfsf13	14.66
+Tnfsf13b	109.93
+Tnfsf14	53.75
+Tnfsf15	12.21
+Tnfsf18	29.32
+Tnfsf4	2.44
+Tnfsf8	21.99
+Tollip	364
+Tpsab1	53.75
+Traf2	317.58
+Traf3	180.78
+Traf6	158.79
+Trem1	17.1
+Trem2	422.63
+Trp53	1006.5
+Twist1	51.3
+Txk	75.73
+Txnip	1111.55
+Tyk2	539.89
+Ubc	3241.81
+Ulbp1	119.71
+Usp18	195.44
+Usp9y	2.44
+Vcam1	837.94
+Vegfa	200.32
+Vegfc	85.5
+Vhl	70.85
+Vim	7216.5
+Vwf	351.79
+Xaf1	1028.49
+Xbp1	366.44
+Xcl1	26.87
+Xcr1	107.49
+Ythdf2	180.78
+Yy1	376.22
+Zap70	813.51
+Zbp1	1387.6
+Zfp13	21.99
+Abcf1	107.49
+Alas1	214.98
+Edc3	63.52
+Eef1g	1849.32
+Eif2b4	119.71
+G6pdx	119.71
+Gusb	415.3
+Hdac3	332.24
+Hprt	837.94
+Nubp1	236.97
+Oaz1	1321.64
+Polr1b	109.93
+Polr2a	473.93
+Ppia	5379.4
+Rpl19	8885.04
+Sap130	114.82
+Sdha	122.15
+Sf3a3	784.19
+Tbp	112.38
+Tubb5	5550.4
+!sample_table_end
+^SAMPLE = GSM5352767
+!Sample_title = Lyz2-Cre/Myd88 fl/fl 16 Gy 2
+!Sample_geo_accession = GSM5352767
+!Sample_status = Public on Aug 28 2023
+!Sample_submission_date = Jun 02 2021
+!Sample_last_update_date = Aug 28 2023
+!Sample_type = RNA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = Whole tumor RNA isolated from subcutaneous Panc02-SIY pancreatic tumors
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL/6
+!Sample_characteristics_ch1 = genotype: Lyz2-Cre/Myd88 fl/fl
+!Sample_characteristics_ch1 = tissue: Panc02-SIY tumor
+!Sample_characteristics_ch1 = treatment: 7 days post-radiation therapy (16 Gy)
+!Sample_treatment_protocol_ch1 = 14 days-post implantation, mice were given 16 Gy RT using the Small Animal Radiation Research Platform (Xstrahl)
+!Sample_growth_protocol_ch1 = 5.0  x 10^6 Panc02-SIY cells were implanted subcutaneously in syngeneic mice
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = 7 days post-RT (16 Gy), whole tumor RNA was isolated from snap frozen Panc02-SIY tumors. 10-20 mg of snap frozen tumors were crushed on liquid nitrogen and RNA was extracted using the RNeasy Micro Kit (QIAGEN) according to the manufacturer’s instructions
+!Sample_label_ch1 = NA
+!Sample_label_protocol_ch1 = NA
+!Sample_hyb_protocol = Samples were then hybridized with NanoString pan-cancer immune profiling probes for 16 hours and were subsequently loaded into an nCounter FLEX cartridge
+!Sample_scan_protocol = nCounter FLEX Analysis System
+!Sample_description = Pan-Cancer Immune Profiling
+!Sample_data_processing = Raw data were normalized utilizing default settings. Fold changes in gene expression were exported to Ingenuity Pathway Analysis for further analysis
+!Sample_platform_id = GPL22364
+!Sample_contact_name = Michael,J,Gough
+!Sample_contact_laboratory = ITL
+!Sample_contact_department = EACRI
+!Sample_contact_institute = Providence Portland Medical Center
+!Sample_contact_country = USA
+!Sample_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM5352nnn/GSM5352767/suppl/GSM5352767_20180928_2018_09_28_xt_MMV1_CANCER_IMMUNE_TM_LYSM_16_GY_2.RCC.gz
+!Sample_series_id = GSE176014
+!Sample_series_id = GSE176015
+!Sample_data_row_count = 770
+#ID_REF = 
+#VALUE = normalized
+!sample_table_begin
+ID_REF	VALUE
+A2m	85.37
+Abca1	2608.26
+Abcb1a	84.1
+Abcg1	2696.18
+Abl1	235.72
+Ada	44.6
+Adora2a	68.81
+Aicda	5.1
+Aire	17.84
+Akt3	192.4
+Alcam	192.4
+Ambp	7.65
+Amica1	259.93
+Angpt1	33.13
+Angpt2	261.21
+Anp32b	1865.41
+Anxa1	3273.39
+Apoe	52460.9
+App	2669.43
+Arg1	6197.65
+Arg2	43.32
+Atf1	138.89
+Atf2	221.71
+Atg10	103.21
+Atg12	261.21
+Atg16l1	158
+Atg5	131.24
+Atg7	187.31
+Atm	163.1
+Axl	1515.01
+Batf	161.82
+Bax	123.6
+Bcl10	380.98
+Bcl2	57.34
+Bcl2l1	262.48
+Bcl6	113.4
+Bid	180.93
+Birc5	52.24
+Blk	17.84
+Blnk	305.81
+Bmi1	113.4
+Bst1	138.89
+Bst2	1256.35
+Btk	391.18
+Btla	45.87
+C1qa	4035.36
+C1qb	10315.83
+C1qbp	305.81
+C1ra	1416.9
+C1s1	1977.54
+C2	555.55
+C3	8979.21
+C3ar1	2544.56
+C4b	2692.36
+C5ar1	554.27
+C6	93.02
+C7	68.81
+C8a	3.82
+C8b	39.5
+C8g	11.47
+C9	10.19
+CD209e	47.14
+Camp	11.47
+Card11	287.97
+Card9	17.84
+Casp1	553
+Casp3	454.89
+Casp8	355.5
+Ccl1	44.6
+Ccl11	1889.62
+Ccl12	271.4
+Ccl17	136.34
+Ccl19	158
+Ccl2	663.85
+Ccl20	6.37
+Ccl21a	66.26
+Ccl22	656.21
+Ccl24	258.66
+Ccl25	7.65
+Ccl26	20.39
+Ccl27a	20.39
+Ccl28	5.1
+Ccl3	296.89
+Ccl4	58.61
+Ccl5	2915.34
+Ccl6	1600.38
+Ccl7	421.76
+Ccl8	8398.18
+Ccl9	5615.35
+Ccnd3	196.23
+Ccr1	358.05
+Ccr2	1481.88
+Ccr3	711
+Ccr4	24.21
+Ccr5	563.19
+Ccr6	25.48
+Ccr7	332.56
+Ccr8	31.85
+Ccr9	94.29
+Ccrl2	354.22
+Cd14	128.69
+Cd160	56.06
+Cd163	103.21
+Cd164	1233.41
+Cd180	1112.37
+Cd19	33.13
+Cd1d1	279.05
+Cd1d2	8.92
+Cd2	89.19
+Cd200	196.23
+Cd200r1	336.39
+Cd207	10.19
+Cd22	211.52
+Cd244	170.74
+Cd247	284.14
+Cd27	96.84
+Cd274	637.09
+Cd276	183.48
+Cd28	36.95
+Cd33	115.95
+Cd34	1655.17
+Cd36	4710.68
+Cd37	846.06
+Cd38	430.68
+Cd3d	955.64
+Cd3e	423.03
+Cd3eap	48.42
+Cd3g	983.67
+Cd4	382.26
+Cd40	118.5
+Cd40lg	44.6
+Cd44	16.56
+Cd46	6.37
+Cd47	1827.19
+Cd48	876.64
+Cd5	135.06
+Cd53	59.89
+Cd55	158
+Cd59b	8.92
+Cd6	224.26
+Cd63	5421.67
+Cd68	4272.35
+Cd69	118.5
+Cd7	84.1
+Cd70	19.11
+Cd74	45781.6
+Cd79a	8.92
+Cd79b	105.76
+Cd80	282.87
+Cd81	1774.94
+Cd83	735.21
+Cd84	1772.4
+Cd86	333.84
+Cd8a	350.4
+Cd8b1	164.37
+Cd9	1395.24
+Cd96	16.56
+Cd97	861.35
+Cd99	665.13
+Cdh1	174.56
+Cdh5	338.93
+Cdk1	6.37
+Cdkn1a	1199.01
+Ceacam1	44.6
+Cebpb	763.24
+Cfb	640.92
+Cfd	3324.36
+Cfh	516.05
+Cfi	76.45
+Cfp	1145.5
+Chil3	9460.85
+Chit1	5.1
+Chuk	410.29
+Ciita	178.39
+Cklf	47.14
+Clec4a2	261.21
+Clec4n	332.56
+Clec5a	177.11
+Clec7a	3600.86
+Clu	285.42
+Cma1	208.97
+Cmah	145.26
+Cmklr1	550.45
+Cmpk2	193.68
+Col1a1	21995.04
+Col3a1	36508.05
+Col4a1	635.82
+Colec12	351.68
+Cr2	31.85
+Creb1	307.08
+Creb5	95.56
+Crebbp	660.03
+Crp	5.1
+Csf1	948
+Csf1r	4175.52
+Csf2	19.11
+Csf2rb	1149.32
+Csf3	6.37
+Csf3r	170.74
+Cspg4	53.52
+Ctla4	187.31
+Ctsg	19.11
+Ctsh	3970.37
+Ctsl	3569
+Ctss	19970.36
+Ctsw	482.92
+Cx3cl1	44.6
+Cx3cr1	268.85
+Cxcl1	16.56
+Cxcl10	175.84
+Cxcl11	19.11
+Cxcl12	3654.37
+Cxcl13	49.69
+Cxcl14	200.05
+Cxcl15	7.65
+Cxcl16	2149.56
+Cxcl2	24.21
+Cxcl3	12.74
+Cxcl5	45.87
+Cxcl9	426.85
+Cxcr1	8.92
+Cxcr2	33.13
+Cxcr3	289.24
+Cxcr4	815.48
+Cxcr5	15.29
+Cxcr6	1299.67
+Cybb	2042.52
+Cyfip2	597.59
+Cyld	290.52
+Ddx58	393.72
+Ddx60	216.61
+Defb1	5.1
+Dll4	44.6
+Dmbt1	6.37
+Dock9	177.11
+Dpp4	254.84
+Dusp4	179.66
+Dusp6	538.98
+Ebi3	136.34
+Ecsit	48.42
+Egfr	172.02
+Egr1	184.76
+Egr2	71.35
+Egr3	31.85
+Elane	7.65
+Elk1	10.19
+Emr1	1966.07
+Eng	361.87
+Entpd1	888.11
+Eomes	96.84
+Ep300	452.34
+Epcam	30.58
+Epsti1	6.37
+Erbb2	35.68
+Ets1	1099.62
+Ewsr1	954.37
+F12	3.82
+F13a1	681.69
+F2rl1	85.37
+Fadd	58.61
+Fap	169.47
+Fas	170.74
+Fasl	77.73
+Fcer1a	66.26
+Fcer1g	1284.38
+Fcer2a	8.92
+Fcgr1	546.63
+Fcgr2b	5429.32
+Fcgr3	1117.46
+Fcgr4	969.66
+Fez1	36.95
+Flt3	91.74
+Flt3l	95.56
+Fn1	8049.05
+Fos	649.84
+Foxj1	5.1
+Foxp3	79
+Fpr2	28.03
+Fut7	34.4
+Fyn	891.93
+Gata3	98.11
+Gbp2b	33.13
+Gbp5	276.5
+Gfi1	30.58
+Glycam1	15.29
+Gpi1	2743.33
+Gpr183	113.4
+Gpr44	35.68
+Gtf3c1	161.82
+Gzma	73.9
+Gzmb	165.64
+Gzmk	242.1
+Gzmm	12.74
+H2-Aa	34269.31
+H2-Ab1	21975.93
+H2-D1	16476.54
+H2-DMb1	508.4
+H2-DMb2	197.5
+H2-Dma	1028.27
+H2-Ea-ps	6.37
+H2-Eb1	9488.88
+H2-K1	6595.2
+H2-M3	323.64
+H2-Ob	36.95
+H2-Q1	7.65
+H2-Q10	21.66
+H2-Q2	5.1
+H2-T23	4583.26
+H60a	6.37
+Hamp	10.19
+Havcr2	323.64
+Hc	34.4
+Hck	472.72
+Hcst	319.82
+Herc6	150.35
+Hif1a	2135.54
+Hmgb1	386.08
+Hras	8.92
+Hsd11b1	482.92
+Hspb2	26.76
+Icam1	391.18
+Icam2	137.61
+Icam4	7.65
+Icos	510.95
+Icosl	177.11
+Ido1	17.84
+Ifi27	853.71
+Ifi35	300.71
+Ifi44	107.03
+Ifi44l	11.47
+Ifih1	237
+Ifit1	82.82
+Ifit2	332.56
+Ifit3	674.05
+Ifitm1	254.84
+Ifitm2	1401.61
+Ifna1	6.37
+Ifna2	11.47
+Ifna4	3.82
+Ifnar1	809.11
+Ifnar2	716.09
+Ifnb1	3.82
+Ifng	28.03
+Ifngr1	2158.48
+Ifnl2	11.47
+Igf1r	193.68
+Igf2r	377.16
+Igll1	14.02
+Ikbkb	513.5
+Ikbke	355.5
+Ikbkg	119.77
+Ikzf1	182.21
+Ikzf2	256.11
+Il10	5.1
+Il10ra	575.93
+Il11	6.37
+Il11ra1	66.26
+Il12a	14.02
+Il12b	121.05
+Il12rb1	68.81
+Il12rb2	70.08
+Il13	31.85
+Il13ra1	530.06
+Il13ra2	42.05
+Il15	50.97
+Il15ra	71.35
+Il16	338.93
+Il17a	6.37
+Il17b	5.1
+Il17f	5.1
+Il17ra	449.79
+Il17rb	14.02
+Il18	145.26
+Il18r1	486.74
+Il18rap	225.53
+Il19	5.1
+Il1a	52.24
+Il1b	73.9
+Il1r1	341.48
+Il1r2	183.48
+Il1rap	183.48
+Il1rapl2	10.19
+Il1rl1	426.85
+Il1rl2	128.69
+Il1rn	625.63
+Il2	15.29
+Il21	17.84
+Il21r	118.5
+Il22	14.02
+Il22ra1	11.47
+Il22ra2	7.65
+Il23a	6.37
+Il23r	29.31
+Il24	5.1
+Il25	6.37
+Il27	10.19
+Il2ra	286.69
+Il2rb	1902.36
+Il2rg	388.63
+Il3	7.65
+Il34	79
+Il3ra	249.74
+Il4	71.35
+Il4ra	477.82
+Il5	6.37
+Il5ra	99.39
+Il6	28.03
+Il6ra	484.19
+Il6st	440.87
+Il7	8.92
+Il7r	1320.06
+Il9	6.37
+Ilf3	98.11
+Inpp5d	244.64
+Irak1	222.98
+Irak2	252.29
+Irak3	126.14
+Irak4	305.81
+Irf1	946.72
+Irf2	718.64
+Irf3	286.69
+Irf4	121.05
+Irf5	682.97
+Irf7	663.85
+Irf8	686.79
+Irgm2	152.9
+Isg15	131.24
+Isg20	305.81
+Itch	781.08
+Itga1	365.69
+Itga2	52.24
+Itga2b	34.4
+Itga4	617.98
+Itga5	200.05
+Itga6	434.5
+Itgae	98.11
+Itgal	717.37
+Itgam	744.13
+Itgax	607.79
+Itgb1	3651.82
+Itgb2	1851.4
+Itgb3	193.68
+Itgb4	82.82
+Itk	115.95
+Jak1	1397.79
+Jak2	899.58
+Jak3	180.93
+Jam3	81.55
+Jun	474
+Kdr	89.19
+Kit	103.21
+Klra1	10.19
+Klra15	11.47
+Klra17	38.23
+Klra2	133.79
+Klra20	6.37
+Klra21	8.92
+Klra27	1.27
+Klra3	14.02
+Klra4	16.56
+Klra5	15.29
+Klra6	21.66
+Klra7	54.79
+Klrb1	11.47
+Klrb1c	39.5
+Klrc1	927.61
+Klrc2	159.27
+Klrd1	1270.37
+Klrg1	40.77
+Klrk1	708.45
+Lag3	451.06
+Lamp1	6655.09
+Lamp2	3174
+Lamp3	10.19
+Lbp	639.64
+Lck	458.71
+Lcn2	12.74
+Lcp1	4947.67
+Lgals3	19949.97
+Lif	47.14
+Lilra5	62.44
+Litaf	730.11
+Lrp1	2734.41
+Lrrn3	5.1
+Lta	24.21
+Ltb	546.63
+Ltbr	337.66
+Ltf	10.19
+Ltk	3.82
+Ly86	1371.03
+Ly9	545.35
+Ly96	271.4
+Lyn	611.61
+Lyve1	6.37
+Lyz2	725.01
+Maf	220.43
+Map2k1	437.05
+Map2k2	522.42
+Map2k4	249.74
+Map3k1	406.47
+Map3k5	219.16
+Map3k7	219.16
+Map4k2	187.31
+Mapk1	629.45
+Mapk11	24.21
+Mapk14	721.19
+Mapk3	711
+Mapk8	133.79
+Mapkapk2	499.48
+Marco	19.11
+Masp1	58.61
+Masp2	7.65
+Mavs	118.5
+Mbl2	2.55
+Mcam	411.56
+Mef2c	207.69
+Mefv	109.58
+Mertk	740.3
+Mfge8	522.42
+Mif	1058.85
+Mill2	64.98
+Mme	12.74
+Mmp9	150.35
+Mnx1	10.19
+Mpo	16.56
+Mpped1	2.55
+Mr1	172.02
+Mrc1	2009.4
+Ms4a1	48.42
+Ms4a2	31.85
+Msln	8.92
+Msr1	457.43
+Mst1r	29.31
+Muc1	15.29
+Mx1	6.37
+Mx2	36.95
+Myc	243.37
+Myd88	158
+Ncam1	128.69
+Ncf4	644.74
+Ncr1	62.44
+Nefl	3.82
+Nfatc1	211.52
+Nfatc2	142.71
+Nfatc3	173.29
+Nfatc4	71.35
+Nfkb1	454.89
+Nfkb2	380.98
+Nfkbia	160.55
+Nlrc5	498.21
+Nlrp3	47.14
+Nod1	328.74
+Nod2	28.03
+Nos2	103.21
+Notch1	235.72
+Nrp1	1244.88
+Nt5e	96.84
+Nup107	145.26
+Oas2	166.92
+Oas3	33.13
+Oasl1	101.94
+Osm	80.27
+Pax5	25.48
+Pdcd1	428.13
+Pdcd1lg2	316
+Pdgfc	429.4
+Pdgfrb	114.68
+Pecam1	1095.8
+Pik3cd	688.06
+Pik3cg	252.29
+Pin1	17.84
+Pla2g1b	2.55
+Pla2g6	94.29
+Plau	1409.25
+Plaur	725.01
+Pmch	2.55
+Pml	397.55
+Pnma1	2.55
+Pou2af1	17.84
+Pou2f2	52.24
+Pparg	84.1
+Ppbp	22.94
+Prdm1	70.08
+Prf1	172.02
+Prg2	182.21
+Prkcd	2088.4
+Prkce	62.44
+Psen1	527.51
+Psen2	372.06
+Psma2	1113.64
+Psmb10	369.51
+Psmb7	359.32
+Psmb8	2419.68
+Psmb9	480.37
+Psmd7	490.56
+Ptgdr2	26.76
+Ptgs2	61.16
+Ptprc	2111.33
+Pvr	133.79
+Pvrl2	64.98
+Pycard	43.32
+Raet1	48.42
+Rag1	8.92
+Rel	259.93
+Rela	231.9
+Relb	257.39
+Reps1	207.69
+Ripk2	85.37
+Rora	290.52
+Rorc	40.77
+Rps6	71.35
+Rrad	84.1
+Rsad2	124.87
+Runx1	505.85
+Runx3	121.05
+S100a8	98.11
+S100b	15.29
+Saa1	2.55
+Sbno2	257.39
+Sele	22.94
+Sell	791.27
+Selplg	2697.46
+Serpinb2	136.34
+Serping1	2708.93
+Sh2b2	70.08
+Sh2d1a	206.42
+Sh2d1b1	108.31
+Sigirr	115.95
+Siglec1	225.53
+Slamf1	59.89
+Slamf6	70.08
+Slamf7	676.59
+Slc11a1	216.61
+Slc7a11	67.53
+Smad2	113.4
+Smad3	174.56
+Smad4	449.79
+Smn1	212.79
+Smpd3	291.79
+Snai1	33.13
+Socs1	200.05
+Socs3	48.42
+Spink5	7.65
+Spn	495.66
+Spp1	5555.46
+St6gal1	177.11
+Stat1	917.42
+Stat2	423.03
+Stat3	1037.19
+Stat4	131.24
+Stat5b	396.27
+Stat6	916.14
+Syk	1108.54
+Syt17	6.37
+Tab1	140.16
+Tal1	19.11
+Tank	338.93
+Tap1	893.21
+Tap2	372.06
+Tapbp	987.5
+Tbk1	257.39
+Tbx21	48.42
+Tcf7	174.56
+Tdo2	197.5
+Tek	123.6
+Tfe3	196.23
+Tfeb	270.13
+Tfrc	266.31
+Tgfb1	1614.4
+Tgfb2	89.19
+Tgfb3	123.6
+Tgfbr1	869
+Tgfbr2	2159.75
+Thbd	175.84
+Thbs1	779.8
+Thy1	1620.77
+Ticam1	50.97
+Ticam2	145.26
+Tie1	226.81
+Tigit	126.14
+Timd4	17.84
+Tirap	30.58
+Tlr1	314.72
+Tlr2	151.63
+Tlr3	63.71
+Tlr4	345.31
+Tlr5	33.13
+Tlr6	86.64
+Tlr7	207.69
+Tlr8	523.69
+Tlr9	150.35
+Tmed1	71.35
+Tmem173	251.02
+Tnf	26.76
+Tnfaip3	561.92
+Tnfrsf10b	57.34
+Tnfrsf11a	194.95
+Tnfrsf11b	16.56
+Tnfrsf12a	86.64
+Tnfrsf13b	85.37
+Tnfrsf13c	10.19
+Tnfrsf14	434.5
+Tnfrsf17	24.21
+Tnfrsf18	84.1
+Tnfrsf1a	895.75
+Tnfrsf1b	1187.54
+Tnfrsf4	115.95
+Tnfrsf8	17.84
+Tnfrsf9	24.21
+Tnfsf10	186.03
+Tnfsf11	45.87
+Tnfsf12	253.56
+Tnfsf13	35.68
+Tnfsf13b	45.87
+Tnfsf14	168.19
+Tnfsf15	11.47
+Tnfsf18	11.47
+Tnfsf4	12.74
+Tnfsf8	19.11
+Tollip	533.89
+Tpsab1	12.74
+Traf2	285.42
+Traf3	179.66
+Traf6	178.39
+Trem1	8.92
+Trem2	1019.35
+Trp53	186.03
+Twist1	159.27
+Txk	44.6
+Txnip	2531.81
+Tyk2	145.26
+Ubc	4334.79
+Ulbp1	66.26
+Usp18	127.42
+Usp9y	12.74
+Vcam1	500.76
+Vegfa	196.23
+Vegfc	80.27
+Vhl	75.18
+Vim	8232.53
+Vwf	480.37
+Xaf1	261.21
+Xbp1	801.46
+Xcl1	56.06
+Xcr1	28.03
+Ythdf2	373.34
+Yy1	612.88
+Zap70	222.98
+Zbp1	553
+Zfp13	11.47
+Abcf1	115.95
+Alas1	230.63
+Edc3	103.21
+Eef1g	1252.53
+Eif2b4	82.82
+G6pdx	219.16
+Gusb	899.58
+Hdac3	230.63
+Hprt	1209.21
+Nubp1	161.82
+Oaz1	2617.18
+Polr1b	39.5
+Polr2a	806.56
+Ppia	4218.84
+Rpl19	7693.55
+Sap130	175.84
+Sdha	333.84
+Sf3a3	289.24
+Tbp	127.42
+Tubb5	1613.12
+!sample_table_end

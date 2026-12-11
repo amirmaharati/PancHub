@@ -1,0 +1,56 @@
+name: Report a wrong label
+description: A value in PancHub looks wrong or is missing (species, assay, tissue, treatment, year, files, access, link or other).
+title: "[Wrong label] "
+labels: ["wrong label"]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thank you for checking our work. Each report is read against the original record or paper by a curator before anything changes.
+        Please give a source for the correct value: a link, a quote, or the table or figure in the paper.
+  - type: input
+    id: accession
+    attributes:
+      label: Dataset or sample accession
+      description: For example GSE274673 or GSM8454446.
+    validations:
+      required: true
+  - type: input
+    id: dataset
+    attributes:
+      label: Dataset title
+  - type: dropdown
+    id: field
+    attributes:
+      label: Which value is wrong?
+      multiple: true
+      options:
+        - Species
+        - Assay or platform
+        - Tissue or tissue site
+        - Model or material
+        - Patient therapy before sampling
+        - Experimental treatment
+        - Year, sample count, files or access
+        - Title, description or link
+        - The dataset should not be in PancHub
+        - Other
+    validations:
+      required: true
+  - type: input
+    id: shown
+    attributes:
+      label: What PancHub shows
+  - type: input
+    id: correct
+    attributes:
+      label: What it should be
+    validations:
+      required: true
+  - type: textarea
+    id: evidence
+    attributes:
+      label: Source
+      description: A link to the record, paper, supplement or figure, and a short quote if you can.
+    validations:
+      required: true

@@ -1,0 +1,2 @@
+﻿series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE154778,ALL,patient_therapy,Not reported by authors,,biopsies of six patients with metastatic PDAC,"Methods, patient samples; Table S1 is an image without therapy",paper,https://link.springer.com/article/10.1186/s13073-020-00776-9,Rule T4: the paper gives no treatment history for the 10 resected and 6 biopsied patients.,high,curation/papers/GSE154778 PDF and supplements,Claude,2026-12-04,ChatGPT,2026-12-04,

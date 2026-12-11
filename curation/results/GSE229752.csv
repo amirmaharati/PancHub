@@ -1,0 +1,2 @@
+﻿series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE229752,ALL,patient_therapy,Treatment-naive,IPMN resection cohort,Intraductal Papillary Mucinous Neoplasms,Title and Methods (IPMN resections),paper,https://doi.org/10.1038/s41467-024-46994-2,Decision D3: IPMN lesions are resected without treatment before surgery; the paper lists none.,medium,curation/papers/GSE229752/s41467-024-46994-2.pdf,Claude,2026-12-04,Amir,2026-12-04,

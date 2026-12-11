@@ -1,0 +1,2 @@
+﻿series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE220536,ALL,experimental_treatment,Other intervention,CAR T cells stimulated with T3M4 cancer cells.,targeting GPC1 stimulated with T3M4 pancreatic cancer cells,GEO series text,GEO series,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE220536,The series has one sample.,high,GEO series; GEO sample,Claude,2026-12-03,ChatGPT,2026-12-03,

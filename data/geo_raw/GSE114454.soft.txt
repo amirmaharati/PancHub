@@ -1,0 +1,773 @@
+^SERIES = GSE114454
+!Series_title = Organoids derived from pancreatic adenocarcinoma patients share morphological and genetic features with the primary tumor [Drop-seq]
+!Series_geo_accession = GSE114454
+!Series_status = Public on Jun 01 2020
+!Series_submission_date = May 15 2018
+!Series_last_update_date = Jun 03 2020
+!Series_summary = In this study, we applied Drop-seq, a high throughput single cell RNA-seq platform, to characterize the different cell types present in pancreatic cancer organoids. We sequenced the transcriptomes of 7675 single cells from organoids derived from a patient undergoing a Whipple procedure for pancreatic ductal adenocarcinoma (PDAC). We then developed a novel clustering approach based on a class of probabilistic generative models called topic models, leading to the identification of subpopulations of cells.
+!Series_overall_design = Dropseq of organoids derived from patient 1. Mature organoids were pooled, made into single cell suspension and 17 single cell RNAseq libraries were generated starting from 15 separate dropseq runs.
+!Series_type = Expression profiling by high throughput sequencing
+!Series_contributor = Mohana,,Ray
+!Series_contributor = Rajib,,Nandi
+!Series_contributor = Isabel,,Romero-Calvo
+!Series_contributor = Kori,,Kirby
+!Series_sample_id = GSM3142027
+!Series_sample_id = GSM3142028
+!Series_sample_id = GSM3142029
+!Series_sample_id = GSM3142030
+!Series_sample_id = GSM3142031
+!Series_sample_id = GSM3142032
+!Series_sample_id = GSM3142033
+!Series_sample_id = GSM3142034
+!Series_sample_id = GSM3142035
+!Series_sample_id = GSM3142036
+!Series_sample_id = GSM3142037
+!Series_sample_id = GSM3142038
+!Series_sample_id = GSM3142039
+!Series_sample_id = GSM3142040
+!Series_sample_id = GSM3142041
+!Series_sample_id = GSM3142042
+!Series_sample_id = GSM3142043
+!Series_contact_name = Miguel,,Brown
+!Series_contact_institute = The Rockefeller University
+!Series_contact_country = USA
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE114nnn/GSE114454/suppl/GSE114454_RAW.tar
+!Series_platform_id = GPL18573
+!Series_platform_organism = Homo sapiens
+!Series_platform_taxid = 9606
+!Series_sample_organism = Homo sapiens
+!Series_sample_taxid = 9606
+!Series_relation = SubSeries of: GSE114455
+!Series_relation = BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA471422
+!Series_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP145864
+^SAMPLE = GSM3142027
+!Sample_title = P1_1_total
+!Sample_geo_accession = GSM3142027
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209648
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083291
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142027/suppl/GSM3142027_P1_1_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142028
+!Sample_title = P1_2_total
+!Sample_geo_accession = GSM3142028
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209647
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083292
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142028/suppl/GSM3142028_P1_2_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142029
+!Sample_title = P1_5_total
+!Sample_geo_accession = GSM3142029
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209646
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083293
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142029/suppl/GSM3142029_P1_5_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142030
+!Sample_title = P1_6_total
+!Sample_geo_accession = GSM3142030
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209645
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083294
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142030/suppl/GSM3142030_P1_6_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142031
+!Sample_title = P1_7_total
+!Sample_geo_accession = GSM3142031
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209644
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083295
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142031/suppl/GSM3142031_P1_7_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142032
+!Sample_title = P1_8_total
+!Sample_geo_accession = GSM3142032
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209643
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083296
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142032/suppl/GSM3142032_P1_8_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142033
+!Sample_title = P1_9_total
+!Sample_geo_accession = GSM3142033
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209642
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083297
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142033/suppl/GSM3142033_P1_9_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142034
+!Sample_title = P1_10_total
+!Sample_geo_accession = GSM3142034
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209641
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083298
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142034/suppl/GSM3142034_P1_10_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142035
+!Sample_title = P1_11
+!Sample_geo_accession = GSM3142035
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209640
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083299
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142035/suppl/GSM3142035_P1_11-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142036
+!Sample_title = P1_12
+!Sample_geo_accession = GSM3142036
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209639
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083300
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142036/suppl/GSM3142036_P1_12-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142037
+!Sample_title = P1_13
+!Sample_geo_accession = GSM3142037
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209638
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083301
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142037/suppl/GSM3142037_P1_13-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142038
+!Sample_title = P1_14
+!Sample_geo_accession = GSM3142038
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209637
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083302
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142038/suppl/GSM3142038_P1_14-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142039
+!Sample_title = P1_03082016
+!Sample_geo_accession = GSM3142039
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209636
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083303
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142039/suppl/GSM3142039_P1_03082016_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142040
+!Sample_title = P1_03252016
+!Sample_geo_accession = GSM3142040
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209635
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083304
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142040/suppl/GSM3142040_P1_03252016_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142041
+!Sample_title = P1_05182016
+!Sample_geo_accession = GSM3142041
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209634
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083305
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142041/suppl/GSM3142041_P1_05182016_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142042
+!Sample_title = P1_06022016
+!Sample_geo_accession = GSM3142042
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209633
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083306
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142042/suppl/GSM3142042_P1_06022016_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0
+^SAMPLE = GSM3142043
+!Sample_title = P1_06222016
+!Sample_geo_accession = GSM3142043
+!Sample_status = Public on Jun 01 2020
+!Sample_submission_date = May 15 2018
+!Sample_last_update_date = Jun 01 2020
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = PDAC derived organoid
+!Sample_organism_ch1 = Homo sapiens
+!Sample_taxid_ch1 = 9606
+!Sample_characteristics_ch1 = patient id: Patient 1
+!Sample_characteristics_ch1 = tissue: epithelial
+!Sample_characteristics_ch1 = Stage: mature
+!Sample_characteristics_ch1 = cell type: PDAC derived organoid
+!Sample_growth_protocol_ch1 = To establish organoid cultures, a piece of subcutaneous PDX tumors was extracted, minced and digested with collagenase type XI and dispase in DMEM and incubated from 0.5-1 h at 37 ºC with gentle shaking. Cells were spin and dissociated with TrypLE Express and DNase I for 10 min at 37 ºC, and washed with DMEM. For culturing organoids, dissociated cells were washed and embedded in growth-factor-reduced (GFR) Matrigel and cultured in complete media (Intesticult, A83-01 0.5 µM, fibroblast growth factor 10 100 ng/ml, Gastrin I 10 nM, N-acetyl-L-cysteine 10 mM. Nicotinamide 10 mM, B27 supplement 1x, Primocin 1 mg/ml and Y-27632 10.5 µM).
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = The single cell RNA-seq dataset is comprised of 15 separate drop-seq runs. For each run, a total of 2000 fully growth organoids were pooled, typsinized with TrypLE in presence of 10 µM Y-27632, strained into a single cell suspension and counted. The final concentration of the cell suspension varied between 100-120 cells/uL depending on the flow rate at which monodisperse droplets were formed. Organoids were always harvested for drop-seq analysis at same growth size to ensure uniformity from run to run.
+!Sample_extract_protocol_ch1 = The droplets were broken and the beads were collected and reverse-transcribed. The cDNA obtained was then PCR amplified and quantified. Finally, the cDNA was fragmented and amplified using primers that  allow amplification of only the 3’ ends, processed into RNA-seq  libraries using Illumina Nextera XT library prep kit.
+!Sample_extract_protocol_ch1 = As described in Macosko et al Cell (2015)
+!Sample_data_processing = Fastq files are trimmed if needed, such that read1=20bp, read2=50bp;Unaligned BAM file created using picard-tools FastqToSam
+!Sample_data_processing = Drop-seq_alignment.sh (provided by Steve McCarroll lab) is started, which tags cell and molecular barcodes, trims adaptor and polyA sequences, performs alignment, adds gene annotations
+!Sample_data_processing = DetectBeadSynthesisErrors.sh (provided by Steve McCarroll lab) is run with NUM_BARCODES=2x expected no of cells, then DGE matrix generated with MIN_NUM_GENES_PER_CELL=250
+!Sample_data_processing = DGEs for all runs are merged, then normalized, scaled and log transformed. Cell cycle and batch effects are regressed out.Training set created, highly variable gene identified.
+!Sample_data_processing = A topic model is generated from the training set using the highly variable genes as the vocabulary
+!Sample_data_processing = a topic distribution is calculated for the cells not included in the training set and cells are assigned to the topic with the highest probability, and clusters with fewer than 50 cells are removed
+!Sample_data_processing = Pairwise marker genes for each cluster are identified using genes that are expressed in least 10% of the cells in both clusters and have average log fold change >1 between clusters. Clusters that do not have at least 10 unique marker genes are merged
+!Sample_data_processing = Genome_build: hg19
+!Sample_data_processing = Supplementary_files_format_and_content: text files
+!Sample_platform_id = GPL18573
+!Sample_contact_name = Miguel,,Brown
+!Sample_contact_institute = The Rockefeller University
+!Sample_contact_country = USA
+!Sample_instrument_model = NextSeq 500
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN09209632
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX4083307
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3142nnn/GSM3142043/suppl/GSM3142043_P1_06222016_total-min250genes.dge.txt.gz
+!Sample_series_id = GSE114454
+!Sample_series_id = GSE114455
+!Sample_data_row_count = 0

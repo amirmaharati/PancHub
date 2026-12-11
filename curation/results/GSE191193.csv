@@ -1,0 +1,2 @@
+﻿series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE191193,ALL,tissue_group,Subcutaneous tumor,,a subcutaneous xenograft generated from the S2-VP10 PDAC cell line,"Results, first section",paper,https://pmc.ncbi.nlm.nih.gov/articles/PMC10350825/,PDX rule: implant site under the skin.,high,curation/papers/GSE191193 EMBO J PDF,Claude,2026-12-04,ChatGPT,2026-12-04,

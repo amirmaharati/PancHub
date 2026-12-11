@@ -1,0 +1,176 @@
+^SERIES = GSE132582
+!Series_title = KRAS drives immune evasion in a genetic model of pancreatic cancer
+!Series_geo_accession = GSE132582
+!Series_status = Public on Nov 11 2020
+!Series_submission_date = Jun 11 2019
+!Series_last_update_date = Apr 17 2024
+!Series_pubmed_id = 33674596
+!Series_pubmed_id = 37732258
+!Series_pubmed_id = 38573819
+!Series_summary = We used CRISPR/Cas9 genome editing to inactivate KRAS in pancreatic cancer cells and isolated cell populations that still produce tumors in mice. We show that the malignant phenotype of KRAS knockout cells is stable. However, KRAS deficient cancer cells fail to avoid detection and elimination by the host immune system, indicating that a key aspect of tumor maintenance by oncogenic KRAS is to promote immune evasion. Our study uncovers changes both in cancer cells and stromal immunoreactive cells attributable to KRAS expression. Complementation studies indicate that BRAF, AKT and MYC are causative drivers of KRAS-mediated immune suppression. These results show that combination treatments that both target KRAS signaling and boost antitumor immunity will be an effective strategy to treat PDAC.
+!Series_overall_design = scRNAseq was performed on a total of three samples. Tumors were harvested from the pancreas of three sets of syngeneic mice. These mice were injected orthotopically with a) malignant KRASG12D p53R172H/+ b) KRASKO and c) KRAS KO BRAF/MYC cells.
+!Series_type = Expression profiling by high throughput sequencing
+!Series_contributor = Irene,,Ischenko
+!Series_contributor = Stephen,,D'Amico
+!Series_contributor = Manisha,,Rao
+!Series_contributor = Jinyu,,Li
+!Series_contributor = Michael,J,Hayman
+!Series_contributor = Scott,,Powers
+!Series_contributor = Oleksi,,Petrenko
+!Series_contributor = Nancy,C,Reich
+!Series_sample_id = GSM3877995
+!Series_sample_id = GSM3877996
+!Series_sample_id = GSM3877997
+!Series_contact_name = Jinyu,,Li
+!Series_contact_department = Cancer Center
+!Series_contact_institute = Stony Brook University
+!Series_contact_country = USA
+!Series_supplementary_file = ftp://ftp.ncbi.nlm.nih.gov/geo/series/GSE132nnn/GSE132582/suppl/GSE132582_RAW.tar
+!Series_platform_id = GPL21103
+!Series_platform_organism = Mus musculus
+!Series_platform_taxid = 10090
+!Series_sample_organism = Mus musculus
+!Series_sample_taxid = 10090
+!Series_relation = BioProject: https://www.ncbi.nlm.nih.gov/bioproject/PRJNA548394
+!Series_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRP201142
+^SAMPLE = GSM3877995
+!Sample_title = Pancreatic tumors, KRAS G12D intact (scRNAseq)
+!Sample_geo_accession = GSM3877995
+!Sample_status = Public on Nov 11 2020
+!Sample_submission_date = Jun 11 2019
+!Sample_last_update_date = Oct 26 2021
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = mouse pancreas
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL6
+!Sample_characteristics_ch1 = tissue of origin for tumor: pancreas
+!Sample_characteristics_ch1 = genetic alteration: KRAS G12D p53R172/+
+!Sample_growth_protocol_ch1 = Tumor derived KRASG12D p53R172H/+ were cultured on gelatinzed plates in DMEM with 5% FBS supplemented with antibiotics and antimycotics. Syngeneic mice were injected with these cells and tumors were harvested when they were 1cm in size.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Pancreatic tumors for each sample set was pooled in from two mice. These tumors were digested both mechanically and enzymaticaly (collagenase Type II, DNaseI, Accutase) and a single cell suspension of viable cells was prepared. mRNA from each individual cell was captured and tagged with barcodes using 10X Genomics microfluidic platform.
+!Sample_extract_protocol_ch1 = Barcoded cDNA library was prepared using the manufacturer's instructions, 10X Genomics.
+!Sample_data_processing = *I1_001.fastq.gz: contains the 8 nt sample index.
+
+!Sample_data_processing = *R1_001.fastq.gz: contains the cell barcode (first 16 nt) and UMI (next 10 nt)
+
+!Sample_data_processing = *R2_001.fastq.gz: contains the 150  nt RNA sequence.
+
+!Sample_data_processing = Single Cell sequencing data were pre-processed by cellranger 3.0.1 from 10X Genomics using default settings.
+
+!Sample_data_processing = Downstreaming analysis was performed by Seurat 3.0
+
+!Sample_data_processing = Genome_build: mm10
+
+!Sample_data_processing = Supplementary_files_format_and_content: barcodes.tsv, features.tsv, matrix.mtx
+!Sample_platform_id = GPL21103
+!Sample_contact_name = Jinyu,,Li
+!Sample_contact_department = Cancer Center
+!Sample_contact_institute = Stony Brook University
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina HiSeq 4000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN12026755
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX6045932
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3877nnn/GSM3877995/suppl/GSM3877995_KRAS_G12D_barcodes.tsv.gz
+!Sample_supplementary_file_2 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3877nnn/GSM3877995/suppl/GSM3877995_KRAS_G12D_features.tsv.gz
+!Sample_supplementary_file_3 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3877nnn/GSM3877995/suppl/GSM3877995_KRAS_G12D_matrix.mtx.gz
+!Sample_series_id = GSE132582
+!Sample_data_row_count = 0
+^SAMPLE = GSM3877996
+!Sample_title = Pancreatic tumors, KRAS KO (scRNAseq)
+!Sample_geo_accession = GSM3877996
+!Sample_status = Public on Nov 11 2020
+!Sample_submission_date = Jun 11 2019
+!Sample_last_update_date = Oct 26 2021
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = mouse pancreas
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL6
+!Sample_characteristics_ch1 = tissue of origin for tumor: pancreas
+!Sample_characteristics_ch1 = genetic alteration: KRAS-/-
+!Sample_growth_protocol_ch1 = CRISPR/Cas9 was used to generate a KRAS-null derivative of a tumorigenic KRASG12D p53R172H cell line. The KRAS-null cells were cultured on gelatinized plates in DMEM with 5% FBS supplemented with antibiotics and antimycotics. Syngeneic mice were injected with these cells and tumors were harvested when they were 1 cm in size.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Pancreatic tumors for each sample set was pooled in from two mice. These tumors were digested both mechanically and enzymaticaly (collagenase Type II, DNaseI, Accutase) and a single cell suspension of viable cells was prepared. mRNA from each individual cell was captured and tagged with barcodes using 10X Genomics microfluidic platform.
+!Sample_extract_protocol_ch1 = Barcoded cDNA library was prepared using the manufacturer's instructions, 10X Genomics.
+!Sample_data_processing = *I1_001.fastq.gz: contains the 8 nt sample index.
+
+!Sample_data_processing = *R1_001.fastq.gz: contains the cell barcode (first 16 nt) and UMI (next 10 nt)
+
+!Sample_data_processing = *R2_001.fastq.gz: contains the 150  nt RNA sequence.
+
+!Sample_data_processing = Single Cell sequencing data were pre-processed by cellranger 3.0.1 from 10X Genomics using default settings.
+
+!Sample_data_processing = Downstreaming analysis was performed by Seurat 3.0
+
+!Sample_data_processing = Genome_build: mm10
+
+!Sample_data_processing = Supplementary_files_format_and_content: barcodes.tsv, features.tsv, matrix.mtx
+!Sample_platform_id = GPL21103
+!Sample_contact_name = Jinyu,,Li
+!Sample_contact_department = Cancer Center
+!Sample_contact_institute = Stony Brook University
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina HiSeq 4000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN12026754
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX6045933
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3877nnn/GSM3877996/suppl/GSM3877996_KRAS_KO_barcodes.tsv.gz
+!Sample_supplementary_file_2 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3877nnn/GSM3877996/suppl/GSM3877996_KRAS_KO_features.tsv.gz
+!Sample_supplementary_file_3 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3877nnn/GSM3877996/suppl/GSM3877996_KRAS_KO_matrix.mtx.gz
+!Sample_series_id = GSE132582
+!Sample_data_row_count = 0
+^SAMPLE = GSM3877997
+!Sample_title = Pancreatic tumors, KRAS KO BRAF/MYC (scRNAseq)
+!Sample_geo_accession = GSM3877997
+!Sample_status = Public on Nov 11 2020
+!Sample_submission_date = Jun 11 2019
+!Sample_last_update_date = Oct 26 2021
+!Sample_type = SRA
+!Sample_channel_count = 1
+!Sample_source_name_ch1 = mouse pancreas
+!Sample_organism_ch1 = Mus musculus
+!Sample_taxid_ch1 = 10090
+!Sample_characteristics_ch1 = strain: C57BL6
+!Sample_characteristics_ch1 = tissue of origin for tumor: pancreas
+!Sample_characteristics_ch1 = genetic alteration: KRAS-/- BRAFV600E MYCT58A
+!Sample_growth_protocol_ch1 = Sequential transformation with MYC and activated BRAF expression plasmids were used to generate a MYC/BRAF derivative of the KRAS-null cell line.   The MYC/BRAF cells were cultured on gelatinized plates in DMEM with 5% FBS supplemented with antibiotics and antimycotics. Syngeneic mice were injected with these cells and tumors were harvested when they were 1 cm in size.
+!Sample_molecule_ch1 = total RNA
+!Sample_extract_protocol_ch1 = Pancreatic tumors for each sample set was pooled in from two mice. These tumors were digested both mechanically and enzymaticaly (collagenase Type II, DNaseI, Accutase) and a single cell suspension of viable cells was prepared. mRNA from each individual cell was captured and tagged with barcodes using 10X Genomics microfluidic platform.
+!Sample_extract_protocol_ch1 = Barcoded cDNA library was prepared using the manufacturer's instructions, 10X Genomics.
+!Sample_data_processing = *I1_001.fastq.gz: contains the 8 nt sample index.
+
+!Sample_data_processing = *R1_001.fastq.gz: contains the cell barcode (first 16 nt) and UMI (next 10 nt)
+
+!Sample_data_processing = *R2_001.fastq.gz: contains the 150  nt RNA sequence.
+
+!Sample_data_processing = Single Cell sequencing data were pre-processed by cellranger 3.0.1 from 10X Genomics using default settings.
+
+!Sample_data_processing = Downstreaming analysis was performed by Seurat 3.0
+
+!Sample_data_processing = Genome_build: mm10
+
+!Sample_data_processing = Supplementary_files_format_and_content: barcodes.tsv, features.tsv, matrix.mtx
+!Sample_platform_id = GPL21103
+!Sample_contact_name = Jinyu,,Li
+!Sample_contact_department = Cancer Center
+!Sample_contact_institute = Stony Brook University
+!Sample_contact_country = USA
+!Sample_instrument_model = Illumina HiSeq 4000
+!Sample_library_selection = cDNA
+!Sample_library_source = transcriptomic
+!Sample_library_strategy = RNA-Seq
+!Sample_relation = BioSample: https://www.ncbi.nlm.nih.gov/biosample/SAMN12026753
+!Sample_relation = SRA: https://www.ncbi.nlm.nih.gov/sra?term=SRX6045934
+!Sample_supplementary_file_1 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3877nnn/GSM3877997/suppl/GSM3877997_KRAS_KO_BRAF_MYC_barcodes.tsv.gz
+!Sample_supplementary_file_2 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3877nnn/GSM3877997/suppl/GSM3877997_KRAS_KO_BRAF_MYC_features.tsv.gz
+!Sample_supplementary_file_3 = ftp://ftp.ncbi.nlm.nih.gov/geo/samples/GSM3877nnn/GSM3877997/suppl/GSM3877997_KRAS_KO_BRAF_MYC_matrix.mtx.gz
+!Sample_series_id = GSE132582
+!Sample_data_row_count = 0

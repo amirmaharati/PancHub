@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE80032,ALL,tissue_group,Non-malignant tissue,,All mice used in this study were untreated,GEO sample treatment protocol,GEO sample,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE80032,Acinar cells from healthy untreated 12-week C57BL/6 mice (tissue: pancreas); D10 split,high,GEO series and sample records (data/geo_raw),Claude,2026-12-07,ChatGPT,2026-12-11,[A6 pass]
