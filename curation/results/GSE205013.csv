@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE205013,ALL,disease,Pancreatic ductal adenocarcinoma,,primary and metastatic (liver) human PDAC tumors,GEO Overall design,GEO series,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE205013,All retained sample titles and characteristics identify the clinical primary PDAC and liver metastasis series cohort.,high,Saved GEO GSE205013,ChatGPT,2026-12-15,Claude,2026-12-16,

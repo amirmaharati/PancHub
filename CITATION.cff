@@ -6,7 +6,7 @@ authors:
   - family-names: Maharati
     given-names: Amir
 version: "2026.12"
-date-released: 2026-12-11
+date-released: 2026-12-16
 url: "https://amirmaharati.github.io/PancHub/"
 repository-code: "https://github.com/amirmaharati/PancHub"
 license: [MIT, CC-BY-4.0]

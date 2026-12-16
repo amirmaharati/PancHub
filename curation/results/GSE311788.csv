@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE311788,ALL,disease,Pancreatic ductal adenocarcinoma,,129 de-identified primary PDAC patient samples were collected,GEO Overall design,GEO series,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE311788,The six retained open sections are a subset of the explicit primary PDAC cohort.,high,Saved GEO GSE311788,ChatGPT,2026-12-15,Claude,2026-12-16,

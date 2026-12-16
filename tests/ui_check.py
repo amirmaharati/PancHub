@@ -249,7 +249,7 @@ with sync_playwright() as p:
     r4.fill('#search', 'xenium'); r4.select_option('#species', 'Human'); r4.select_option('#sort', 'accession'); settle(r4)
     n_h, _ = count_in(r4)
     url_h = r4.url
-    r4.reload(); r4.wait_for_selector('#results >> *'); settle(r4)
+    r4.reload(); r4.wait_for_selector('#results >> *'); samples_ready(r4); settle(r4)
     n_r, _ = count_in(r4)
     ok = (r4.input_value('#search') == 'xenium' and r4.input_value('#species') == 'Human'
           and r4.input_value('#sort') == 'accession' and n_r == n_h)
@@ -270,7 +270,7 @@ with sync_playwright() as p:
     record('changing the URL hash updates the page', r4.input_value('#search') == 'GSE274673' and ids == ['GSE274673']
            and r4.get_attribute('#catalog-view', 'aria-pressed') == 'true', f'{r4.input_value("#search")!r} {ids}')
 
-    # "View N samples matching this search" uses the Samples tab's kept filters, so the number matches
+    # "View N GEO sample records matching this search": both tabs use the same filters, so the number matches
     r4.click('#samples-view'); settle(r4)
     r4.fill('#search', ''); r4.select_option('#s-species', 'Mouse'); settle(r4)
     r4.click('#catalog-view'); settle(r4)
@@ -293,7 +293,7 @@ with sync_playwright() as p:
 
     # ---- PancHub quick wins (type cards, card facts, year and yes/no filters), added 2026-12-11 ----
     if pg.query_selector('#categories'):
-        q5 = fresh()
+        q5 = fresh(); samples_ready(q5); settle(q5)
         n_all, _ = count_in(q5)
         # Each type card's count equals the result count after clicking it
         bad = []
@@ -305,9 +305,9 @@ with sync_playwright() as p:
                 bad.append((card.query_selector('.cat-title').inner_text(), shown, got))
         record('type card counts match the results they show', not bad, bad)
         q5.click('#clear-all'); settle(q5)
-        # Every card shows Year, Samples, Files and Access
+        # Every card shows Year, GEO records, Files and Access
         labels = q5.eval_on_selector_all('#results .entry:nth-child(-n+20)', 'els => els.map(e => [...e.querySelectorAll(".facts dt")].map(d => d.textContent).join(","))')
-        record('dataset cards show Year, Samples, Files, Access', labels and all(l == 'Year,Samples,Files,Access' for l in labels), labels[:2])
+        record('dataset cards show Year, GEO records, Files, Access', labels and all(l == 'Year,GEO records,Files,Access' for l in labels), labels[:2])
         # Year range: only datasets made public in the range, newest first; kept in the address
         q5.click('.quick-year[data-span="5"]'); q5.select_option('#sort', 'newest'); settle(q5)
         n5, _ = count_in(q5)
@@ -318,7 +318,7 @@ with sync_playwright() as p:
         # Yes/No filter narrows the list, combines with the year, and survives a reload
         q5.check('#flag-raw'); settle(q5)
         n_raw, _ = count_in(q5)
-        q5.reload(); q5.wait_for_selector('#results >> *'); settle(q5)
+        q5.reload(); q5.wait_for_selector('#results >> *'); samples_ready(q5); settle(q5)
         n_back, _ = count_in(q5)
         record('yes/no filter narrows results and survives reload',
                0 < n_raw <= n5 and n_back == n_raw and q5.is_checked('#flag-raw') and q5.input_value('#year-from') == str(lo),
@@ -443,7 +443,7 @@ with sync_playwright() as p:
         q9.select_option('#treatment', picked); settle(q9)
         record('two values in one filter match either (keyboard: arrows and Space)', len(picked) == 2 and max(n_a, n_b) <= n_ab <= n_a + n_b,
                [picked, n_a, n_b, n_ab])
-        q9.reload(); q9.wait_for_selector('#results >> *'); settle(q9)
+        q9.reload(); q9.wait_for_selector('#results >> *'); samples_ready(q9); settle(q9)
         again = q9.eval_on_selector('#treatment', 's => [...s.selectedOptions].map(o => o.value)')
         n_r, _ = count_in(q9)
         record('reload keeps both values of a filter', sorted(again) == sorted(picked) and n_r == n_ab
@@ -513,6 +513,59 @@ with sync_playwright() as p:
         rows = len(q9.query_selector_all('.sample-table tbody tr'))
         record('Samples table follows the page size', rows == 30, [rows, q9.inner_text('.page-range')])
         q9.close()
+
+    # ---- Same answer in both views, record units (Role 4), added 2026-12-16 ----
+    if pg.query_selector('#samples-view'):
+        qa = fresh(); samples_ready(qa); settle(qa, 1200)
+        val = lambda s: qa.eval_on_selector(s, 'x => [...x.selectedOptions].map(o => o.value).filter(Boolean)')
+        shared = {'species': ('Human', 'species'), 'modality': ('Spatial transcriptomics', 'assay'),
+                  'tissue': ('Primary PDAC', 'tissue'), 'treatment': ('Patient: treated before sampling', 'treatment')}
+        for key, (value, _) in shared.items(): qa.select_option('#' + key, value); settle(qa, 150)
+        qa.fill('#search', 'FOLFIRINOX'); settle(qa)
+        n_ds, _ = count_in(qa)
+        with_rec = qa.evaluate("() => [...document.querySelectorAll('#results .entry')].map(e => [e.querySelector('.accession').textContent, e.querySelectorAll('.facts dd')[1].textContent])")
+        n_btn, _ = count_in(qa, '#result-extra')
+        qa.screenshot(path=str(out / 'same-search-catalog.png'))
+        qa.click('#samples-view'); settle(qa)
+        n_sm, _ = count_in(qa)
+        line = qa.inner_text('#result-extra')
+        m_l = re.search(r'([\d,]+) GEO sample records? from ([\d,]+) datasets?', line)
+        kept = {key: val('#s-' + other) for key, (_, other) in shared.items()}
+        qa.screenshot(path=str(out / 'same-search-samples.png'))
+        record('filters move from Catalog to Samples', all(kept[k] == [v] for k, (v, _) in shared.items()), kept)
+        record('FOLFIRINOX spatial search: both views give the same datasets and records',
+               m_l and int(m_l.group(2)) == n_ds == 8 and 'in 6 study groups' in line and n_btn == n_sm == 128, [n_ds, n_btn, n_sm, line[:120], with_rec])
+        record('cards show how many records match', dict(with_rec).get('GSE274557') == '6 of 57 match', with_rec)
+        qa.select_option('#s-species', 'Mouse'); settle(qa); qa.click('#catalog-view'); settle(qa)
+        record('filters move from Samples to Catalog', val('#species') == ['Mouse'], val('#species'))
+        record('a shared filter is in the address once', '&s-' not in qa.url and 'species=Mouse' in qa.url, qa.url.split('#')[-1])
+        qa.click('#clear-all'); settle(qa)
+        # Any single shared filter value: the datasets of the Samples view are all in the Catalog view
+        bad = []
+        for key, other, values in (('tissue', 'tissue', ['Primary PDAC', 'Liver metastasis', 'Metastatic PDAC', 'PanIN / precursor lesion', 'Non-malignant tissue']),
+                                   ('treatment', 'treatment', ['Patient: treatment-naive', 'Patient: treated before sampling', 'Lab model: treated']),
+                                   ('modality', 'assay', ['TCR / BCR sequencing', 'snATAC-seq']), ('model', 'model', ['Organoid', 'Patient specimen'])):
+            for value in values:
+                qa.select_option('#' + key, value); settle(qa, 250)
+                a_n, _ = count_in(qa); a_b, _ = count_in(qa, '#result-extra')
+                qa.click('#samples-view'); settle(qa, 250)
+                s_n, _ = count_in(qa)
+                got = re.search(r'from ([\d,]+) datasets?', qa.inner_text('#result-extra'))
+                s_d = int(got.group(1).replace(',', '')) if got else -1
+                if a_b != s_n or not 0 < s_d <= a_n or val('#s-' + other) != [value]: bad.append([value, a_n, a_b, s_n, s_d])
+                qa.click('#clear-all'); settle(qa, 200); qa.click('#catalog-view'); settle(qa, 200)
+        record('every dataset found by its samples is also in the Catalog view', not bad, bad)
+        # What one record is
+        type_search(qa, 'GSE199102'); settle(qa)
+        card = qa.inner_text('#results .entry')
+        record('GSE199102 card says what its 608 records are', '608' in card and '601 tissue regions' in card and '7 empty control wells' in card, card[-200:])
+        qa.screenshot(path=str(out / 'record-unit-card.png'))
+        qa.click('#clear-all'); settle(qa)
+        qa.fill('#ask-input', 'human primary PDAC spatial transcriptomics datasets following neoadjuvant FOLFIRINOX')
+        qa.click('#ask button[type=submit]'); settle(qa, 600)
+        n_ask, _ = count_in(qa)
+        record('a question in plain words gives the same 8 datasets', n_ask == 8, [n_ask, qa.inner_text('#ask-result')[:200]])
+        qa.close()
 
     # ---- Timings (not pass/fail; written to results.json and printed) ----
     KEY_JS = '''async q => { const s = document.querySelector('#search'), r = document.querySelector('#results');

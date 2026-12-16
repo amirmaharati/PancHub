@@ -1,0 +1,90 @@
+"""Values for the entries outside GEO (data/search_datasets.json), read from curation/outside_geo.csv.
+
+Columns: id, field, value, found_by, found_date, verified_by, verified_date, source, notes.
+field:   species, modality, platform, tissue, model, therapy, experiment, access. Several assays or species: joined with "; ".
+A value with verified_by is an answer. A value without it is shown as "Waiting for second check".
+A deposit with several assays or species gets one record for each. Run by tools/build_catalog.py. Python 3.8 or newer.
+"""
+import copy
+import csv
+import os
+import re
+
+WAIT, TODO = "Waiting for second check", "To check"
+SPATIAL = {"GeoMx", "CosMx", "Visium", "Visium HD", "Xenium", "MERFISH", "Stereo-seq", "Slide-seq", "Curio Seeker",
+           "Molecular Cartography"}
+BULK_TECH = "Not applicable (no single-cell platform)"
+
+
+def platform_fits(assay, platform):
+    """One technology is given for the whole deposit; keep it only for the assay it belongs to."""
+    if platform in (TODO, WAIT, "Mixed or pooled"):
+        return True
+    if assay == "ATAC-seq" or platform == BULK_TECH:
+        return assay == "ATAC-seq" and platform == BULK_TECH
+    return (platform in SPATIAL) == assay.startswith("Spatial")
+
+
+FIELDS = ("species", "modality", "platform", "tissue", "model", "therapy", "experiment")
+NAMES = {"species": "species", "modality": "assay", "platform": "technology", "tissue": "tissue", "model": "model",
+         "therapy": "patient therapy", "experiment": "experimental treatment"}
+COLUMNS = ["id", "field", "value", "found_by", "found_date", "verified_by", "verified_date", "source", "notes"]
+
+
+def apply(entries, path):
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8-sig", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    by_id = {e["id"]: e for e in entries}
+    table = {}
+    for number, row in enumerate(rows, 2):
+        if row["id"] not in by_id or row["field"] not in FIELDS + ("access",) or not row["value"].strip():
+            raise SystemExit("outside_geo.csv line %d: unknown id or field, or no value" % number)
+        if (row["id"], row["field"]) in table:
+            raise SystemExit("outside_geo.csv line %d: %s has two values for %s" % (number, row["id"], row["field"]))
+        table[row["id"], row["field"]] = row
+    done = 0
+    for entry in entries:
+        mine = {f: table[entry["id"], f] for f in FIELDS + ("access",) if (entry["id"], f) in table}
+        if not mine:
+            continue
+        record, proof = entry["records"][0], []
+        assays = [record["modality"]]
+        for field, row in mine.items():
+            checked = bool(row["verified_by"].strip())
+            value = row["value"].strip()
+            if field == "access":
+                if checked:
+                    entry["access"] = value
+                continue
+            if field == "modality" and checked:
+                assays = [v.strip() for v in value.split(";")]
+            else:
+                record[field] = value if checked else WAIT
+                if field == "modality":
+                    assays = [WAIT]
+            if row["notes"].startswith("Values: "):
+                proof.append("%s: %s." % (NAMES[field][0].upper() + NAMES[field][1:], row["notes"][8:].split(" Confirmed")[0].rstrip(". ")))
+            elif not checked:
+                proof.append("Proposed %s: %s." % (NAMES[field], value))
+        values = [record[f] for f in FIELDS if f != "modality"] + assays
+        record["check"] = WAIT if WAIT in values else TODO if TODO in values else "Complete"
+        record["label"] = "Whole deposit"
+        record["detail"] = " ".join(["Values for the whole deposit, not for single samples."] + proof)
+        entry["records"] = []
+        for assay, species in ((a, s.strip()) for a in assays for s in record["species"].split(";")):
+            one = copy.deepcopy(record)
+            one["modality"], one["species"] = assay, species
+            if len(assays) > 1 and not platform_fits(assay, one["platform"]):
+                one["platform"] = BULK_TECH if assay == "ATAC-seq" else TODO
+            entry["records"].append(one)
+        if TODO not in assays and WAIT not in assays:
+            done += 1
+        open_fields = [NAMES[f] for f in FIELDS if f != "modality" and record[f] in (TODO, WAIT)]
+        open_fields = (["assay"] if assays[0] in (TODO, WAIT) else []) + open_fields
+        text = ("Open values: %s." % ", ".join(open_fields)) if open_fields else ""
+        entry["description"] = re.sub(r'Not curated yet: assay, species, tissue, model and treatment are "To check"\.', text,
+                                      entry["description"]).replace("  ", " ")
+        entry["origin"] = "Search of 6 Dec 2026"
+    print("entries outside GEO with values: %d of %d; assay checked: %d" % (len({r["id"] for r in rows}), len(entries), done))

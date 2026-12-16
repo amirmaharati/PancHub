@@ -1,0 +1,2 @@
+series,samples,field,value,detail,quote,location,source_type,source_url,mapping_basis,confidence,checked_sources,found_by,found_date,verified_by,verified_date,notes
+GSE267814,ALL,disease,Pancreatic ductal adenocarcinoma,,tissue: PDAC liver met,GEO Sample Characteristics and phase Ib trial cohort,GEO sample,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267814,"The GEO topic, explicit PDAC-labeled patient samples, and the linked trial sampling confirm the cohort diagnosis for all three biopsy-site groups.",high,Saved GEO GSE267814,ChatGPT,2026-12-15,Claude,2026-12-16,

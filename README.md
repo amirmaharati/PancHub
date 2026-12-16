@@ -31,6 +31,7 @@ A curator checks each report against the original record before anything changes
 | `curation/corrections.csv` | Fixes to labels, each with a quote from the source. |
 | `curation/lab_treatment.csv` | Treated or untreated, for cell, organoid and animal samples. |
 | `curation/results/` | Findings with their proof. A finding is used only after a second reader confirms it. |
+| `curation/outside_geo.csv` | Values for the datasets outside GEO, with their source. A value without a second check is marked as waiting. |
 | `curation/needs_you.csv` | Facts that could not be checked because the source was not open. |
 | `tools/` | The Python scripts that read GEO records, apply curation and build the page. |
 | `tests/ui_check.py` | Browser checks of the page (needs `pip install playwright`). |

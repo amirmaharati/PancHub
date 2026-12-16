@@ -4,6 +4,7 @@ Inputs   data/geo_raw/*.soft.txt     GEO series and sample records, as downloade
          data/new_datasets.json      GEO series to import automatically
          data/search_datasets.json   entries outside GEO from the search of 6 Dec 2026 (tools/search_import.py)
          curation/                   corrections, findings and the help list (see tools/curate.py)
+         curation/outside_geo.csv    checked values for the entries outside GEO (see tools/outside_geo.py)
          index.html
 Outputs  data/samples.csv            one row per GEO sample
          data/series.csv             one row per GEO series
@@ -43,6 +44,7 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import check_results as check  # noqa: E402
+import outside_geo  # noqa: E402
 import curate  # noqa: E402
 import geo_parse as geo  # noqa: E402
 import scope  # noqa: E402
@@ -343,7 +345,9 @@ def main():
     imported.sort(key=lambda e: -int(e["id"][3:]))
     if os.path.exists(SEARCH_LIST):
         with open(SEARCH_LIST, encoding="utf-8") as handle:
-            imported += [e for e in json.load(handle) if e["id"] not in curated_ids]
+            found = [e for e in json.load(handle) if e["id"] not in curated_ids]
+        outside_geo.apply(found, os.path.join(CURATION, "outside_geo.csv"))
+        imported += found
     parent_rows = name_superseries(parents, curated + imported, {e["id"] for e in imported},
                                    series, samples, all_rows)
     write_csv(SUPERSERIES_LIST, ["SuperSeries", "Title", "Single-cell, spatial and ATAC samples",
