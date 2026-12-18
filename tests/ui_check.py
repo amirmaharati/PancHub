@@ -567,6 +567,38 @@ with sync_playwright() as p:
         record('a question in plain words gives the same 8 datasets', n_ask == 8, [n_ask, qa.inner_text('#ask-result')[:200]])
         qa.close()
 
+    # Linked raw deposit: reuse the existing GEO sample rows instead of counting them twice.
+    linked = fresh()
+    samples_ready(linked)
+    total_before = linked.inner_text('#sample-count')
+    type_search(linked, 'PRJNA1464488'); settle(linked)
+    first = linked.locator('#results .entry').first
+    record('raw BioProject is the first accession and shows four records',
+           'PRJNA1464488' in first.inner_text() and bool(re.search(r'GEO records\s+4', first.inner_text(), re.I)), first.inner_text()[:250])
+    first.locator('h3 button').click()
+    linked.wait_for_selector('dialog[open]')
+    detail = linked.inner_text('#detail-content')
+    mapped = ['GSM9435666', 'GSM9435667', 'GSM9435668', 'GSM9435669']
+    runs = ['SRR38495097', 'SRR38495096', 'SRR38495095', 'SRR38495094']
+    record('BioProject detail displays four canonical GSMs and all raw runs',
+           all(x in detail for x in mapped + runs) and '4 linked GEO sample records' in detail and
+           'Whole deposit' not in detail and 'Sample-level records are stored for GEO series only.' not in detail, detail[-400:])
+    linked.screenshot(path=str(out / 'linked-bioproject-detail.png'))
+    linked.keyboard.press('Escape')
+    linked.click('#samples-view'); settle(linked)
+    n_linked, _ = count_in(linked)
+    export = download_rows(linked)
+    record('raw BioProject search and sample CSV use only four existing GEO records',
+           n_linked == 4 and len(export) == 5 and all(x in str(export) for x in mapped + runs), [n_linked, len(export) - 1])
+    type_search(linked, 'SRR38495094'); settle(linked)
+    n_run, _ = count_in(linked)
+    record('SRA run search resolves to its exact GEO record',
+           n_run == 1 and 'GSM9435669' in linked.inner_text('#results'), n_run)
+    linked.click('#clear-all'); settle(linked)
+    record('global sample count does not increase for an alias',
+           linked.inner_text('#sample-count') == total_before, total_before)
+    linked.close()
+
     # ---- Timings (not pass/fail; written to results.json and printed) ----
     KEY_JS = '''async q => { const s = document.querySelector('#search'), r = document.querySelector('#results');
       return await new Promise(res => { let done = false; const t0 = performance.now();

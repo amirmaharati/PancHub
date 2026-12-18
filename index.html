@@ -5561,6 +5561,10 @@ function publicText(text) {
   return unique(' | ')(unique(' / ')(clean)).replace(/\s{2,}/g, ' ').trim();
 }
 
+// LINKED-GEO-SAMPLES START (written by tools/linked_geo.py)
+const linkedGeoDeposits = {"PRJNA1464488":{"canonical":"GSE315716","samples":{"GSM9435666":{"biosample":"SAMN59719482","experiment":"SRX33310208","run":"SRR38495097"},"GSM9435667":{"biosample":"SAMN59719483","experiment":"SRX33310209","run":"SRR38495096"},"GSM9435668":{"biosample":"SAMN59719484","experiment":"SRX33310210","run":"SRR38495095"},"GSM9435669":{"biosample":"SAMN59719485","experiment":"SRX33310211","run":"SRR38495094"}},"verified":false}};
+// LINKED-GEO-SAMPLES END
+
 const allDatasets = datasets.concat(importedDatasets);
 for (const entry of allDatasets) {
   entry.origin = entry.origin || 'Hand-curated';
@@ -5579,6 +5583,26 @@ for (const entry of allDatasets) {
   });
 }
 
+// A raw BioProject companion uses the same canonical GEO libraries, never new sample rows.
+const rawAccessionsByGsm = new Map();
+for (const [id, mapping] of Object.entries(linkedGeoDeposits)) {
+  const entry = allDatasets.find(item => item.id === id);
+  const canonical = allDatasets.find(item => item.id === mapping.canonical);
+  if (!entry || !canonical) continue;
+  entry.linkedGeo = mapping;
+  entry.study = canonical.study || canonical.id;
+  entry.links = [...entry.links, ['Processed GEO data: ' + canonical.id, canonical.url]];
+  canonical.links = [...canonical.links, ['Raw reads: ' + id, entry.url]];
+  entry.description = 'Raw-read companion to ' + canonical.id + '. ' +
+    (mapping.verified ? 'The accession crosswalk was independently checked.' :
+      'Source-supported accession crosswalk awaiting independent review.');
+  entry.fullDescription += ' ' + entry.description;
+  for (const [gsm, accessions] of Object.entries(mapping.samples)) {
+    if (!rawAccessionsByGsm.has(gsm)) rawAccessionsByGsm.set(gsm, []);
+    rawAccessionsByGsm.get(gsm).push({ project: id, canonical: canonical.id, ...accessions });
+  }
+}
+
 // Year, sample count and file formats come from the stored GEO text (entryFacts, written by the build).
 // Entries outside GEO have no year or sample count yet; raw and processed data are read from the
 // access label and the repository type.
@@ -5594,7 +5618,7 @@ function accessGroup(access) {
 function addFacts(entry) {
   const fact = entryFacts[entry.id];
   entry.year = fact?.year || null;
-  entry.sampleCount = fact ? fact.samples : null;
+  entry.sampleCount = fact ? fact.samples : entry.linkedGeo && entry.members ? entry.members.length : null;
   entry.formats = fact?.formats || [];
   entry.place = fact ? [fact.institute, fact.country].filter(Boolean).join(' · ') : '';
   entry.accessGroup = accessGroup(entry.access);
@@ -5844,6 +5868,7 @@ function indexSamples(limit = samples.length) {
       sample.exp, sample.exp_detail, sample.check, sample.check_notes, sample.treatment_written,
       sample.treatment_protocol, sample.characteristics, sample.description, sample.instrument, sample.assembly,
       sample.assembly_written, sample.library_strategy,
+      ...sample.datasets, ...sample.rawAccessions.flatMap(({ biosample, experiment, run }) => [biosample, experiment, run]),
       ...sample.datasets.map(id => entryById.get(id)?.title || '')].join(' '));
     if (indexedSamples === samples.length - 1) performance.mark('pdac-sample-index-ready');
   }
@@ -6074,6 +6099,9 @@ async function loadSamples() {
     samples = data.rows.map(row => {
       const sample = Object.fromEntries(data.columns.map((column, index) => [column, row[index]]));
       sample.datasets = sample.series.split(';');
+      sample.rawAccessions = (rawAccessionsByGsm.get(sample.gsm) || [])
+        .filter(link => sample.datasets.includes(link.canonical));
+      sample.datasets = [...new Set([...sample.datasets, ...sample.rawAccessions.map(link => link.project)])];
       for (const key of ['ptx_detail', 'exp_detail', 'check_notes']) sample[key] = publicText(sample[key]);
       sample.treatment = treatmentValues(sample.ptx, sample.exp);
       sample.unit = recordUnit(sample);
@@ -6092,6 +6120,20 @@ async function loadSamples() {
       if (!entry) continue;
       entry.sampleIds = members.map(sample => sample.gsm).join(' ');
       entry.members = members;
+      if (entry.linkedGeo) {
+        const mapping = entry.linkedGeo;
+        const canonical = entryById.get(mapping.canonical);
+        entry.records = recordsFromSamples(entry, members).map(record => ({
+          ...record,
+          label: record.label.replace('GEO sample record', 'linked GEO sample record'),
+          level: 'Linked GEO samples',
+          source: canonical.url,
+          detail: 'Existing GEO sample labels; same libraries as this raw deposit. ' +
+            (mapping.verified ? 'Accession mapping independently checked.' : 'Accession mapping awaiting independent review.'),
+          check: mapping.verified ? record.check : 'Waiting for second check',
+        }));
+        if (!mapping.verified) entry.check = 'Waiting for second check';
+      }
       addFacts(entry);
     }
     caches.entry = new WeakMap();
@@ -6923,11 +6965,15 @@ function showDetail(entry, records, showAll = false) {
   if (members.length) {
     const back = () => showDetail(entry, records, showAll);
     const shown = showAll ? members : members.slice(0, 40);
-    content.push(node('h3', plural(members.length, 'GEO sample record')),
-      node('p', 'All sample records of this series: ' + unitText(members) + '. A record is not always one patient or one specimen. ' +
-        'Click a record to see it in full.'),
-      buildTable('', ['Sample', 'Assay', 'Material', 'Treatment', 'Instrument', 'Assembly'], shown.map(sample => [
+    const linked = entry.linkedGeo;
+    const rawColumns = linked ? ['BioSample', 'SRA experiment', 'SRA run'] : [];
+    content.push(node('h3', plural(members.length, linked ? 'linked GEO sample record' : 'GEO sample record')),
+      node('p', linked ? 'The same ' + unitText(members) + ' are stored under ' + linked.canonical +
+        '; these are not additional samples. Click a record or raw accession to see it in full.' :
+        'All sample records of this series: ' + unitText(members) + '. A record is not always one patient or one specimen. Click a record to see it in full.'),
+      buildTable('', ['Sample', ...rawColumns, 'Assay', 'Material', 'Treatment', 'Instrument', 'Assembly'], shown.map(sample => [
         sampleName(sample, back),
+        ...(linked ? rawAccessionCells(linked.samples[sample.gsm]) : []),
         [sample.assay, sample.platform].filter(Boolean).join(' · '),
         [sample.species, sample.model, sample.tissue].filter(Boolean).join(' · '),
         treatmentCell(sample),
@@ -6937,8 +6983,8 @@ function showDetail(entry, records, showAll = false) {
     if (shown.length < members.length) {
       content.push(textButton('Show all ' + number(members.length) + ' samples', () => showDetail(entry, records, true)));
     }
-  } else if (entry.repo === 'GEO') {
-    content.push(node('p', sampleState === 'loading' ? 'Samples are still loading.' : 'No GEO sample records are stored for this entry.'));
+  } else if (entry.repo === 'GEO' || entry.linkedGeo) {
+    content.push(node('p', sampleState === 'loading' ? 'Samples are still loading.' : 'No linked GEO sample records are stored for this entry.'));
   } else {
     content.push(node('p', 'Sample-level records are stored for GEO series only.'));
   }
@@ -6955,6 +7001,14 @@ function fileLinks(sample) {
   return list;
 }
 
+function rawAccessionCells(link) {
+  return [
+    externalLink(link.biosample, 'https://www.ncbi.nlm.nih.gov/biosample/' + link.biosample),
+    externalLink(link.experiment, 'https://www.ncbi.nlm.nih.gov/sra/' + link.experiment),
+    externalLink(link.run, 'https://www.ebi.ac.uk/ena/browser/view/' + link.run),
+  ];
+}
+
 function showSample(sample, back) {
   const title = node('h2', sample.gsm + ' · ' + sample.title);
   title.id = 'detail-title';
@@ -6965,6 +7019,7 @@ function showSample(sample, back) {
     const entry = entryById.get(id);
     links.append(entry ? textButton('Dataset ' + id, () => showDetail(entry, entry.records)) : externalLink('Series ' + id, geoUrl(id)));
   }
+  for (const raw of sample.rawAccessions) links.append(...rawAccessionCells(raw));
   links.append(reportLink(sample.gsm, sample.shownSeries.join(', ') + ' · ' + sample.title));
   const group = (heading, keys, note) => {
     const rows = keys.filter(key => sample[key]).map(key => {
@@ -7226,11 +7281,12 @@ function download() {
   let name;
   if (view === 'samples') {
     const keys = Object.keys(sampleResults[0]).filter(key => key in sampleLabels && key !== 'files');
-    const header = [...keys.map(key => sampleLabels[key]), 'Dataset titles', 'GEO sample page'];
+    const header = [...keys.map(key => sampleLabels[key]), 'Dataset titles', 'GEO sample page', 'Linked raw BioProject', 'Linked BioSample', 'Linked SRA experiment', 'Linked SRA run'];
     text = csvText([header, ...sampleResults.map(sample => [
       ...keys.map(key => sample[key]),
       sample.datasets.map(id => entryById.get(id)?.title).filter(Boolean).join(' | '),
       geoUrl(sample.gsm),
+      ...['project', 'biosample', 'experiment', 'run'].map(key => sample.rawAccessions.map(link => link[key]).join('; ')),
     ])]);
     name = 'panchub-samples.csv';
   } else {

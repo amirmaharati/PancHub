@@ -10,11 +10,13 @@ Outputs  data/samples.csv            one row per GEO sample
          data/series.csv             one row per GEO series
          data/superseries_not_listed.csv  SuperSeries with no entry of their own (see below)
          data/samples_left_out.csv    samples left out: not pancreas, or an assay out of scope (tools/scope.py)
-         four generated blocks inside the HTML file (between the START / END marks)
+         generated blocks inside the HTML file (between the START / END marks)
 
 Run from the project folder:   python tools/build_catalog.py
 Only the per-series facts block (year, sample count, file formats, raw reads, institute, country):
                                python tools/build_catalog.py --facts-only
+Only accession-to-GEO sample links (from curation/results):
+                               python tools/build_catalog.py --linked-geo-only
 Needs only Python 3.8 or newer. No internet.
 
 A series that already has an entry in the hand-curated `datasets` list is never
@@ -45,6 +47,7 @@ ROOT = os.path.dirname(HERE)
 sys.path.insert(0, HERE)
 import check_results as check  # noqa: E402
 import outside_geo  # noqa: E402
+import linked_geo  # noqa: E402
 import curate  # noqa: E402
 import geo_parse as geo  # noqa: E402
 import scope  # noqa: E402
@@ -420,6 +423,7 @@ def main():
     wrapped = "\n".join(text[i:i + 160] for i in range(0, len(text), 160))
     html = replace_block(html, SAMPLE_START, SAMPLE_END,
                          '<script type="application/octet-stream" id="sample-data">\n' + wrapped + "\n</script>")
+    html = linked_geo.update_html(html, CURATION)
     with open(HTML, "w", encoding="utf-8", newline="") as handle:
         handle.write(html)
 
@@ -437,4 +441,9 @@ def main():
 
 
 if __name__ == "__main__":
-    facts_only() if "--facts-only" in sys.argv[1:] else main()
+    if "--linked-geo-only" in sys.argv[1:]:
+        linked_geo.rebuild(HTML, CURATION)
+    elif "--facts-only" in sys.argv[1:]:
+        facts_only()
+    else:
+        main()
