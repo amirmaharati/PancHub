@@ -59,7 +59,7 @@
   "id": "10.17632/r9m66rjtxy",
   "study": "search-10.17632/r9m66rjtxy",
   "title": "Molecular Taxonomy of Pancreatic Neuroendocrine Tumors Reveals BEND2 Fusions-Driven Transcriptional Plasticity and Therapeutic Vulnerabilities",
-  "description": "Found by the dataset search of 6 Dec 2026 (DataCite). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: pNET bulk RNA-seq + raw snRNA-seq count matrices (paper PMID 41794038 data statement) [6 Dec full-text check]. Amir's decision (6 Dec 2026): Include Mendeley provides original snRNA-seq count matrices for 11 pancreatic NET samples, of which nine passed the paper’s QC. (data.mendeley.com).",
+  "description": "Found by the dataset search of 6 Dec 2026 (DataCite). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: pNET bulk RNA-seq + raw snRNA-seq count matrices (paper PMID 41794038 data statement) [6 Dec full-text check]. Curator's decision (6 Dec 2026): Include Mendeley provides original snRNA-seq count matrices for 11 pancreatic NET samples, of which nine passed the paper’s QC. (data.mendeley.com).",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -176,7 +176,7 @@
   "id": "10.5061/dryad.qnk98sfr2",
   "study": "search-10.5061/dryad.qnk98sfr2",
   "title": "Development of human pancreatic cancer avatars as a model for dynamic immune landscape profiling and personalised therapy",
-  "description": "Found by the dataset search of 6 Dec 2026 (DataCite; Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: GeoMx of PDAC tumour-slice avatars [6 Dec page check] | was: PDAC avatars immune profiling: data type? | access: restricted or embargoed; kept as include with tag 'restricted access' (Amir 6 Dec) / PDAC avatars GeoMx (= Zenodo 12536701) [6 Dec page check].",
+  "description": "Found by the dataset search of 6 Dec 2026 (DataCite; Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: GeoMx of PDAC tumour-slice avatars [6 Dec page check] | was: PDAC avatars immune profiling: data type? | access: restricted or embargoed; kept as include with tag 'restricted access' (Curator 6 Dec) / PDAC avatars GeoMx (= Zenodo 12536701) [6 Dec page check].",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -209,7 +209,7 @@
   "id": "10.5281/zenodo.10842010",
   "study": "search-10.5281/zenodo.10842010",
   "title": "PLXDC1+ tumor-associated pancreatic stellate cells promote desmoplastic and immunosuppressive niche in pancreatic ductal adenocarcinoma",
-  "description": "Found by the dataset search of 6 Dec 2026 (DataCite; Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: scRNA Seurat object, ICB cohort NCT05201729; restricted [6 Dec page check] | was: PLXDC1+ stellate cells: new single-cell data? | access: restricted or embargoed; kept as include with tag 'restricted access' (Amir 6 Dec) / scRNA Seurat object, ICB cohort NCT05201729; restricted [6 Dec page check] | access: restricted or embargoed; kept with tag 'restricted access' (Amir 6 Dec).",
+  "description": "Found by the dataset search of 6 Dec 2026 (DataCite; Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: scRNA Seurat object, ICB cohort NCT05201729; restricted [6 Dec page check] | was: PLXDC1+ stellate cells: new single-cell data? | access: restricted or embargoed; kept as include with tag 'restricted access' (Curator 6 Dec) / scRNA Seurat object, ICB cohort NCT05201729; restricted [6 Dec page check] | access: restricted or embargoed; kept with tag 'restricted access' (Curator 6 Dec).",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -270,7 +270,7 @@
   "id": "10.5281/zenodo.13145220",
   "study": "search-10.5281/zenodo.13145220",
   "title": "Mechanism of Enhancing Chemotherapy Efficacy in Pancreatic Ductal Adenocarcinoma with Paricalcitol and Hydroxychloroquine: A Single Cell RNA Sequencing - Part1",
-  "description": "Found by the dataset search of 6 Dec 2026 (DataCite; Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: PDAC paricalcitol+HCQ scRNA-seq part 1; restricted access; 4 parts = one dataset [6 Dec page check] | was: paricalcitol + HCQ in PDAC: data type not stated (4 records, group) | access: restricted or embargoed; kept as include with tag 'restricted access' (Amir 6 Dec) / part 2 [6 Dec page check] | was: same study as Zenodo 13145221 | access: restricted or embargoed; kept as include with tag 'restricted access' (Amir 6 Dec).",
+  "description": "Found by the dataset search of 6 Dec 2026 (DataCite; Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: PDAC paricalcitol+HCQ scRNA-seq part 1; restricted access; 4 parts = one dataset [6 Dec page check] | was: paricalcitol + HCQ in PDAC: data type not stated (4 records, group) | access: restricted or embargoed; kept as include with tag 'restricted access' (Curator 6 Dec) / part 2 [6 Dec page check] | was: same study as Zenodo 13145221 | access: restricted or embargoed; kept as include with tag 'restricted access' (Curator 6 Dec).",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -646,7 +646,7 @@
   "id": "10.5281/zenodo.17760848",
   "study": "search-10.5281/zenodo.17760848",
   "title": "Neuro-related tertiary lymphoid structures predict chemotherapy sensitivity in pancreatic cancer",
-  "description": "Found by the dataset search of 6 Dec 2026 (DataCite). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: GeoMx WTA of PDAC TLS (NAT vs surgery); record public 2025-11-29, files dated 2027 (embargo) [6 Dec page check] | access: restricted or embargoed; kept with tag 'restricted access' (Amir 6 Dec).",
+  "description": "Found by the dataset search of 6 Dec 2026 (DataCite). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: GeoMx WTA of PDAC TLS (NAT vs surgery); record public 2025-11-29, files dated 2027 (embargo) [6 Dec page check] | access: restricted or embargoed; kept with tag 'restricted access' (Curator 6 Dec).",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -674,7 +674,7 @@
   "id": "10.5281/zenodo.18652436",
   "study": "search-10.5281/zenodo.18652436",
   "title": "Neutrophil-Driven Trogocytosis in PDAC Liver Metastases Restrains Immunosuppressive Macrophage Polarization and Limits Metastatic Progression",
-  "description": "Found by the dataset search of 6 Dec 2026 (DataCite; Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: 10x scRNA-seq of PDAC liver metastases (metastatic site: confirm under A15 a) [6 Dec page check] | was: neutrophil trogocytosis in PDAC liver metastases: data type? | Amir 6 Dec: PDAC liver-metastasis tissue only, out (A15 a) | A21 (Amir 6 Dec): metastatic site of pancreatic cancer is in scope; tag metastatic site (liver) / scRNA-seq (10x) of PDAC liver metastases; metastasis site (A15a? ask) [6 Dec page check] | Amir 6 Dec (A20): PDAC liver-metastasis tissue only, out | A21 (Amir 6 Dec): metastatic site in scope (= Zenodo 18652437).",
+  "description": "Found by the dataset search of 6 Dec 2026 (DataCite; Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: 10x scRNA-seq of PDAC liver metastases (metastatic site: confirm under A15 a) [6 Dec page check] | was: neutrophil trogocytosis in PDAC liver metastases: data type? | Curator 6 Dec: PDAC liver-metastasis tissue only, out (A15 a) | A21 (Curator 6 Dec): metastatic site of pancreatic cancer is in scope; tag metastatic site (liver) / scRNA-seq (10x) of PDAC liver metastases; metastasis site (A15a? ask) [6 Dec page check] | Curator 6 Dec (A20): PDAC liver-metastasis tissue only, out | A21 (Curator 6 Dec): metastatic site in scope (= Zenodo 18652437).",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -834,7 +834,7 @@
   "id": "10.5281/zenodo.21040228",
   "study": "search-10.5281/zenodo.21040228",
   "title": "Single-cell and spatial omics data from ICB- and chemo-ICB-treated advanced PDAC",
-  "description": "Found by the dataset search of 6 Dec 2026 (DataCite). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: scRNA/TCR/BCR + CosMx + Xenium, ICB-treated advanced PDAC; embargo to 2028 [6 Dec page check] | access: restricted or embargoed; kept with tag 'restricted access' (Amir 6 Dec).",
+  "description": "Found by the dataset search of 6 Dec 2026 (DataCite). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: scRNA/TCR/BCR + CosMx + Xenium, ICB-treated advanced PDAC; embargo to 2028 [6 Dec page check] | access: restricted or embargoed; kept with tag 'restricted access' (Curator 6 Dec).",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -862,7 +862,7 @@
   "id": "phs003141.v2.p1",
   "study": "search-10.5281/zenodo.22062598",
   "title": "Integrative Somatic and Germline Computational Biology to Redefine Clinical Actionability in Solid Tumors",
-  "description": "Found by the dataset search of 6 Dec 2026 (DataCite; Literature (PubMed); Other repositories (Q7-Q10); dbGaP). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: spatial cohort of gastroenteropancreatic NETs (pancreatic samples only); check / GEP-NET RNA + ATAC: check pancreatic NET samples and ATAC type | 4 Dec check: study page: scRNA-seq and scATAC-seq of GEP-NETs incl. 21 pancreatic NETs (other pancreatic tumour). Data accessions named in the paper: phs003141.v2;10.5281/zenodo.22062599. Amir's decision (6 Dec 2026): Include, controlled access The scRNA-seq and scATAC-seq study includes 21 pancreatic NET tumors across primary and metastatic sites. Count the pancreatic subset only. (ncbi.nlm.nih.gov).",
+  "description": "Found by the dataset search of 6 Dec 2026 (DataCite; Literature (PubMed); Other repositories (Q7-Q10); dbGaP). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: spatial cohort of gastroenteropancreatic NETs (pancreatic samples only); check / GEP-NET RNA + ATAC: check pancreatic NET samples and ATAC type | 4 Dec check: study page: scRNA-seq and scATAC-seq of GEP-NETs incl. 21 pancreatic NETs (other pancreatic tumour). Data accessions named in the paper: phs003141.v2;10.5281/zenodo.22062599. Curator's decision (6 Dec 2026): Include, controlled access The scRNA-seq and scATAC-seq study includes 21 pancreatic NET tumors across primary and metastatic sites. Count the pancreatic subset only. (ncbi.nlm.nih.gov).",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -1231,7 +1231,7 @@
   "id": "10.6071/m3238r",
   "study": "search-10.6071/m3238r",
   "title": "Data from: Single-cell transcriptomic analysis of tumor-derived fibroblasts and normal tissue-resident fibroblasts reveals fibroblast heterogeneity in breast cancer",
-  "description": "Found by the dataset search of 6 Dec 2026 (DataCite). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: single-cell of tumour-derived fibroblasts and normal fibroblasts (mouse PDAC). Amir's decision (6 Dec 2026): Include pancreatic subset Despite the breast cancer title, Dryad provides original scRNA-seq counts for CAFs from a subcutaneous mT3 pancreatic tumor model. (datadryad.org).",
+  "description": "Found by the dataset search of 6 Dec 2026 (DataCite). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: single-cell of tumour-derived fibroblasts and normal fibroblasts (mouse PDAC). Curator's decision (6 Dec 2026): Include pancreatic subset Despite the breast cancer title, Dryad provides original scRNA-seq counts for CAFs from a subcutaneous mT3 pancreatic tumor model. (datadryad.org).",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -2648,7 +2648,7 @@
   "id": "HRA003065",
   "study": "search-HRA003065",
   "title": "Tumor-Immune Microenvironmental Remodeling and Resistance to First-Line AG Chemotherapy in Advanced Pancreatic Ductal Adenocarcinoma",
-  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: immune remodelling under AG chemotherapy with BCR/TCR-seq: single-cell? check | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Amir 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA003065; PRJCA011898. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Original human PDAC tumour scRNA-seq and Visium HD, alongside immune repertoire, blood and bulk RNA-seq. Paper links this deposit to PRJCA011898. Secondary Methods (PMC13097352) reports tumour and PBMC collections across 28 patients; assay-specific sample counts require deposit review. Controlled-access BioSamples; exclude PBMC-only material from catalog counts.",
+  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: immune remodelling under AG chemotherapy with BCR/TCR-seq: single-cell? check | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Curator 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA003065; PRJCA011898. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Original human PDAC tumour scRNA-seq and Visium HD, alongside immune repertoire, blood and bulk RNA-seq. Paper links this deposit to PRJCA011898. Secondary Methods (PMC13097352) reports tumour and PBMC collections across 28 patients; assay-specific sample counts require deposit review. Controlled-access BioSamples; exclude PBMC-only material from catalog counts.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -2704,7 +2704,7 @@
   "id": "HRA004376",
   "study": "search-HRA004376",
   "title": "Multi-omics analysis reveals the chemoresistance mechanism of proliferating tissue-resident macrophages in PDAC via metabolic adaptation",
-  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: multi-omics of tissue-resident macrophages (chemoresistance): single-cell? check | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Amir 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA004376; PRJCA013917; CRA009250. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Human PDAC scRNA-seq, two repository sample entries (HRS800261 and HRS800262). GSA labels the runs bulkRNA-Seq, but Cell Reports PMID 37285267 explicitly assigns the human scRNA-seq to this accession. The repository labels access open and flags prior-report registration pending. CRA009250 is the linked mouse companion.",
+  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: multi-omics of tissue-resident macrophages (chemoresistance): single-cell? check | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Curator 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA004376; PRJCA013917; CRA009250. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Human PDAC scRNA-seq, two repository sample entries (HRS800261 and HRS800262). GSA labels the runs bulkRNA-Seq, but Cell Reports PMID 37285267 explicitly assigns the human scRNA-seq to this accession. The repository labels access open and flags prior-report registration pending. CRA009250 is the linked mouse companion.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -2732,7 +2732,7 @@
   "id": "HRA004556",
   "study": "search-HRA004556",
   "title": "Single cell transcriptomic analyses implicate an immunosuppressive tumor microenvironment in pancreatic cancer liver metastasis",
-  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10); SRA/BioProject/ENA). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: single-cell transcriptomics of immunosuppressive TME in pancreatic cancer / single-cell immunosuppressive TME in pancreatic cancer. Amir's decision (6 Dec 2026): include.",
+  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10); SRA/BioProject/ENA). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: single-cell transcriptomics of immunosuppressive TME in pancreatic cancer / single-cell immunosuppressive TME in pancreatic cancer. Curator's decision (6 Dec 2026): include.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -2825,7 +2825,7 @@
   "id": "HRA005643",
   "study": "search-HRA005643",
   "title": "single-nucleus RNA profiling of FFPE biopsy samples",
-  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: snRNA of FFPE biopsies: organ not stated | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Amir 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA005643; PRJCA019001; HRS952550; HRS952554. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Controlled access. Two human PDAC FFPE biopsies among 20 deposit sample entries. Include PACA-1 and PACA-2 (HRS952550, HRS952554). The matching paper identifies optimized snRandom-seq and the umbrella PRJCA019001 (10.1002/advs.202410713).",
+  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: snRNA of FFPE biopsies: organ not stated | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Curator 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA005643; PRJCA019001; HRS952550; HRS952554. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Controlled access. Two human PDAC FFPE biopsies among 20 deposit sample entries. Include PACA-1 and PACA-2 (HRS952550, HRS952554). The matching paper identifies optimized snRandom-seq and the umbrella PRJCA019001 (10.1002/advs.202410713).",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -2881,7 +2881,7 @@
   "id": "HRA006180",
   "study": "search-HRA006180",
   "title": "Alteration of endocrine cell in pancreatic cancer",
-  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: endocrine cells in pancreatic cancer (OTHER): check | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Amir 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA006180; PRJCA021513; CRA013598. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Controlled access. Five human sample entries: four PDAC/paracancer junctions and one chronic pancreatitis specimen. Linked Chen et al. (ScienceDirect S0016508524052259) identifies the mouse companion CRA013598. Validate modality per file; HRA006180 is cited as human snRNA-seq in 10.1038/s41556-026-02057-w.",
+  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: endocrine cells in pancreatic cancer (OTHER): check | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Curator 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA006180; PRJCA021513; CRA013598. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Controlled access. Five human sample entries: four PDAC/paracancer junctions and one chronic pancreatitis specimen. Linked Chen et al. (ScienceDirect S0016508524052259) identifies the mouse companion CRA013598. Validate modality per file; HRA006180 is cited as human snRNA-seq in 10.1038/s41556-026-02057-w.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -2993,7 +2993,7 @@
   "id": "HRA007136",
   "study": "search-HRA007136",
   "title": "TE derived transcript in PAAD",
-  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: TE-derived transcripts in PAAD with ATAC: check ATAC samples | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Amir 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA007136; PRJCA024712. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Controlled-access human bulk ATAC-seq of 67 pancreatic organoids (62 tumour, five normal). NGDC lists 276 overall sample entries across modalities including blood; only the 67 ATAC profiled organoids are in scope. Shi et al., PMID 41506784.",
+  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: TE-derived transcripts in PAAD with ATAC: check ATAC samples | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Curator 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA007136; PRJCA024712. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Controlled-access human bulk ATAC-seq of 67 pancreatic organoids (62 tumour, five normal). NGDC lists 276 overall sample entries across modalities including blood; only the 67 ATAC profiled organoids are in scope. Shi et al., PMID 41506784.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -3021,7 +3021,7 @@
   "id": "HRA007152",
   "study": "search-HRA007152",
   "title": "T lymphocytes mediate inflammatory responses in pancreatic tissues of patients with severe acute pancreatitis in the late phase",
-  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: T lymphocytes in pancreatic tissue of severe acute pancreatitis: single-cell? check | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Amir 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA007152; PRJCA024994. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Six human late-phase severe acute pancreatitis patients. Pancreatic tissue and PBMC are paired in six deposit sample records. Include pancreas only. Controlled access. No linked paper was shown on the record. Description identifies single-cell sequencing despite a bulkRNA-Seq label on displayed PBMC runs; verify pancreas run/library labels during curation.",
+  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: T lymphocytes in pancreatic tissue of severe acute pancreatitis: single-cell? check | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Curator 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA007152; PRJCA024994. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Six human late-phase severe acute pancreatitis patients. Pancreatic tissue and PBMC are paired in six deposit sample records. Include pancreas only. Controlled access. No linked paper was shown on the record. Description identifies single-cell sequencing despite a bulkRNA-Seq label on displayed PBMC runs; verify pancreas run/library labels during curation.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -3077,7 +3077,7 @@
   "id": "HRA007290",
   "study": "search-HRA007290",
   "title": "The Proteogenomic Landscape of pancreatic ductal adenocarcinoma",
-  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: proteogenomic landscape of PDAC with ATAC (label Bulk ATAC). Amir's decision (6 Dec 2026): Include, controlled access, Contains bulk ATAC-seq from patient-derived pancreatic tumor organoids. OEP004966 is a parallel deposit.",
+  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: proteogenomic landscape of PDAC with ATAC (label Bulk ATAC). Curator's decision (6 Dec 2026): Include, controlled access, Contains bulk ATAC-seq from patient-derived pancreatic tumor organoids. OEP004966 is a parallel deposit.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -3400,7 +3400,7 @@
   "id": "HRA014491",
   "study": "search-HRA014491",
   "title": "Integrated analysis of PDAC using 2 Spatial Transcriptomics and 4 scATAC-Seq datasets",
-  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: spatial transcriptomics + scATAC of PDAC. Amir's decision (6 Dec 2026): Include, controlled access, The deposit lists two spatial transcriptomics and four scATAC-seq libraries from a human PDAC study. GSA-Human record.",
+  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: spatial transcriptomics + scATAC of PDAC. Curator's decision (6 Dec 2026): Include, controlled access, The deposit lists two spatial transcriptomics and four scATAC-seq libraries from a human PDAC study. GSA-Human record.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -3530,7 +3530,7 @@
   "id": "HRA019926",
   "study": "search-HRA019926",
   "title": "Data from Pancreatic Cancer",
-  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: \"Data from pancreatic cancer\" (bulk + OTHER): check | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Amir 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA019926; PRJCA065764. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Human PDAC, with tissue and blood. Include pancreatic tissue only. Controlled access, 15 repository sample entries and 30 file-table rows overall. Tissue-only count and any linked publication remain to be verified.",
+  "description": "Found by the dataset search of 6 Dec 2026 (Other repositories (Q7-Q10)). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: \"Data from pancreatic cancer\" (bulk + OTHER): check | 6 Dec: NGDC pages show a security check to the browser; needs a human look (needs_you) | Curator 6 Dec (A20): NGDC page not readable (security check); excluded E6, reported as limitation. Data accessions named in the paper: HRA019926; PRJCA065764. Added after ChatGPT's review of records that could not be opened (7 Dec 2026): Human PDAC, with tissue and blood. Include pancreatic tissue only. Controlled access, 15 repository sample entries and 30 file-table rows overall. Tissue-only count and any linked publication remain to be verified.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -4702,7 +4702,7 @@
   "id": "PRJNA1119173",
   "study": "search-PRJNA1119173",
   "title": "Cattle Cell Atlas - a versatile single-cell/nucleus transcriptomic resource for cattlerus Raw sequence reads",
-  "description": "Found by the dataset search of 6 Dec 2026 (SRA/BioProject/ENA). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: cattle atlas, 59 tissues: include as Atlas - normal pancreas if pancreas sampled (A15 g); sample check [6 Dec page check] | was: cattle single-cell atlas: check for pancreas among organs (A15 g) [SRA check] | Amir 6 Dec: in under A15 g (atlas; pancreas samples only). SRA: Pancreas1, Pancreas2 of adult cow; tag Normal reference.",
+  "description": "Found by the dataset search of 6 Dec 2026 (SRA/BioProject/ENA). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: cattle atlas, 59 tissues: include as Atlas - normal pancreas if pancreas sampled (A15 g); sample check [6 Dec page check] | was: cattle single-cell atlas: check for pancreas among organs (A15 g) [SRA check] | Curator 6 Dec: in under A15 g (atlas; pancreas samples only). SRA: Pancreas1, Pancreas2 of adult cow; tag Normal reference.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -5127,7 +5127,7 @@
   "id": "PRJNA1312332",
   "study": "search-PRJNA1312332",
   "title": "Single-nucleus multiple-organ chromatin accessibility landscape in the adult rat",
-  "description": "Found by the dataset search of 6 Dec 2026 (SRA/BioProject/ENA). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: rat snATAC, nine organs: pancreas among them? sample check [6 Dec page check] | was: rat scATAC organ atlas: check for pancreas (A15 g) [SRA check] | Amir 6 Dec: in under A15 g (atlas; pancreas samples only). SRA: Pancreas_AN37-39 rat snATAC; tag Normal reference.",
+  "description": "Found by the dataset search of 6 Dec 2026 (SRA/BioProject/ENA). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: rat snATAC, nine organs: pancreas among them? sample check [6 Dec page check] | was: rat scATAC organ atlas: check for pancreas (A15 g) [SRA check] | Curator 6 Dec: in under A15 g (atlas; pancreas samples only). SRA: Pancreas_AN37-39 rat snATAC; tag Normal reference.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -5957,7 +5957,7 @@
   "id": "PRJNA851257",
   "study": "search-PRJNA851257",
   "title": "Homo sapiens Raw sequence reads",
-  "description": "Found by the dataset search of 6 Dec 2026 (SRA/BioProject/ENA). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: SRA: single-cell source; PDAC-1 cells with RSL3 (ferroptosis) [SRA check]. Amir's decision (6 Dec 2026): include, Original scRNA-seq of pancreatic tumors from KPC mice.",
+  "description": "Found by the dataset search of 6 Dec 2026 (SRA/BioProject/ENA). Not curated yet: assay, species, tissue, model and treatment are \"To check\". Screening note: SRA: single-cell source; PDAC-1 cells with RSL3 (ferroptosis) [SRA check]. Curator's decision (6 Dec 2026): include, Original scRNA-seq of pancreatic tumors from KPC mice.",
   "records": [
    {
     "label": "Whole deposit (not curated yet)",
@@ -6528,7 +6528,7 @@
   "study": "sennet-pancreas",
   "repo": "SenNet",
   "title": "SenNet spatial sections of the pancreas (Visium, Visium HD, Xenium)",
-  "description": "Found by the dataset search of 6 Dec 2026 (DataCite). 64 spatial sections of human donor and mouse pancreas from the SenNet Consortium, each with its own DOI. Grouped as one normal-reference dataset, as planned in handoff entry 17; the search counted them as 64 datasets. Not curated yet. Amir (6 Dec 2026): Zenodo 15786116 is a processed copy of SenNet adult pancreas Visium dataset SNT544.XHGB.538, which counts as a normal reference; its SenNet record needs a sign-in (token), so it is not yet among the sections listed here.",
+  "description": "Found by the dataset search of 6 Dec 2026 (DataCite). 64 spatial sections of human donor and mouse pancreas from the SenNet Consortium, each with its own DOI. Grouped as one normal-reference dataset, as planned in handoff entry 17; the search counted them as 64 datasets. Not curated yet. Curator (6 Dec 2026): Zenodo 15786116 is a processed copy of SenNet adult pancreas Visium dataset SNT544.XHGB.538, which counts as a normal reference; its SenNet record needs a sign-in (token), so it is not yet among the sections listed here.",
   "records": [
    {
     "label": "12 Visium sections · Mouse pancreas",
