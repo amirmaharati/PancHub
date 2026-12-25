@@ -841,6 +841,41 @@ with sync_playwright() as p:
         record('a short number is not found inside a longer one', apart[1] < apart[0] and apart[2] < apart[3], apart)
         qs.close()
 
+    # ---- Sizes, years, short words, typing mistakes, healthy donors (Role 4), added 2026-12-25 ----
+    if pg.query_selector('#ask-input'):
+        qm = fresh(); samples_ready(qm); settle(qm, 1200)
+        def answer(text):
+            qm.fill('#ask-input', text); qm.click('#ask button[type=submit]'); settle(qm, 250)
+            out = [count_in(qm)[0], qm.input_value('#search'), qm.inner_text('#ask-result')]
+            qm.click('#clear-all'); settle(qm, 100)
+            return out
+        def typed(text):
+            qm.fill('#search', text); settle(qm, 250)
+            return count_in(qm)[0]
+        plain, sized = answer('human scRNA-seq patients'), answer('human scRNA-seq with more than 20 patients')
+        record('patient numbers are not searched as words, and the page says so', plain[0] == sized[0] > 0 and sized[1] == '' and 'no numbers of patients' in sized[2], [plain[0], sized[:2]])
+        years = [answer(q)[0] for q in ('2021 to 2024 human scRNA-seq', '2021-2024 human scRNA-seq', '2021\u20132024 human scRNA-seq')]
+        record('a year range works with a hyphen and a dash', years[0] > 0 and len(set(years)) == 1, years)
+        peri, naive = answer('peritoneal metastasis'), answer('patients not treated with chemotherapy')
+        record('peritoneal metastasis and "not treated with" set filters only', 'Peritoneum / ascites' in peri[2] and peri[1] == '' and 'treatment-naive' in naive[2] and naive[1] == '', [peri[:2], naive[:2]])
+        short = {q: typed(q) for q in ('pig', 'epigenetic', 'rat', 'infiltrating', 'iKras', 'transcriptomics', 'omics')}
+        record('a short word is not found inside another word', 0 < short['pig'] < 10 and 0 < short['rat'] < 10 and short['iKras'] > 0 and short['omics'] >= short['transcriptomics'] > 0, short)
+        wrong = [('xenuim', 'xenium'), ('neutrophills', 'neutrophils'), ('fibroblats', 'fibroblasts'), ('organiod', 'organoid'), ('spacial', 'spatial'), ('humam', 'human')]
+        read = [answer(w) for w, _ in wrong]
+        right = answer('periostin human')
+        record('the Ask box corrects typing mistakes and says so, not rare names', all('\u201c' + good + '\u201d' in r[2] and r[0] > 0 for (_, good), r in zip(wrong, read)) and 'was read as' not in right[2], [r[0] for r in read])
+        typed('neutrophills')
+        hint = qm.query_selector('.empty-hint button')
+        offered = hint.inner_text() if hint else ''
+        if hint:
+            hint.click(); settle(qm, 300)
+        record('the search box offers "Did you mean" when nothing is found', offered == 'neutrophils' and qm.input_value('#search') == 'neutrophils' and count_in(qm)[0] > 0, offered)
+        qm.fill('#search', ''); settle(qm, 250)
+        donors = ['Must include' in answer('normal human pancreas ' + i)[2] for i in ('GSE340918', 'GSE286782', 'GSE172855')]
+        normal = answer('normal human pancreas')
+        record('healthy donor pancreas counts as normal tissue', all(donors) and 'Must include' in normal[2] and normal[0] > 60, [donors, normal[0]])
+        qm.close()
+
     record('no console errors after role 4 checks', not errors, errors[:5])
     b.close()
 

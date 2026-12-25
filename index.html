@@ -948,7 +948,7 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
 <div><h3>The Samples tab</h3><p>The Samples tab lists the pancreas sample records of the stored GEO series: single-cell, single-nucleus, spatial and ATAC-seq samples, with the TCR/BCR and hashtag libraries of single-cell runs. Bulk RNA-seq and other bulk assays are left out. Samples of other organs, other cancers, non-pancreatic cell lines and multi-organ atlases are left out; blood, spleen, bone marrow, lymph node and liver from pancreatic cancer patients or animals stay. Assay, technology, material, tissue group, treatment and genome assembly are first read from the GEO text by simple rules, so confirm important ones in the original text shown with each sample. Datasets from other repositories have no sample records.</p></div>
 <div><h3>Facts on each box</h3><p>Each dataset card shows four facts. Year is the year GEO made the series public. GEO records is the number of pancreas sample records in GEO, with what one record stands for (a library, a cell, a tissue section or a tissue region), read from the technology. It is not the number of patients. With a search or filter, the card also shows how many of these records match. Files lists the file formats in the GEO supplementary files ("Archive" is a packed file whose contents are not listed). Access summarises the access label: Open, Controlled, Restricted or To check. Datasets outside GEO have no year or sample count yet.</p></div>
 <div><h3>Leaving things out</h3><p>"Leave out" hides records and samples with the chosen values; a dataset stays when it has other records. With two or more assays chosen, "All chosen assays in the same dataset" keeps only datasets that have every one of them. "Public raw data" includes GEO series with public files and raw reads in SRA. The access of each run was not opened one by one.</p></div>
-<div><h3>Must include</h3><p>"Must include" filters look at the whole dataset. "Raw reads deposited" is yes for GEO series linked to SRA, for raw-read repositories (BioProject/SRA, ENA, GSA, dbGaP, EGA, JGA, CNGBdb) and for access labels that name raw data; controlled data count. "Processed data files" is yes when GEO lists matrices, objects or tables, for file repositories (Zenodo, figshare, Mendeley Data, Dryad, STOmicsDB, OMIX) and for access labels that name processed data. "Primary tumour and metastasis" means both are in the dataset, not always from the same patients. "New in Dec 2026" marks datasets added by the systematic search closed on 6 December 2026.</p></div>
+<div><h3>Must include</h3><p>"Must include" filters look at the whole dataset. "Raw reads deposited" is yes for GEO series linked to SRA, for raw-read repositories (BioProject/SRA, ENA, GSA, dbGaP, EGA, JGA, CNGBdb) and for access labels that name raw data; controlled data count. "Processed data files" is yes when GEO lists matrices, objects or tables, for file repositories (Zenodo, figshare, Mendeley Data, Dryad, STOmicsDB, OMIX) and for access labels that name processed data. "Normal or adjacent tissue" is yes for tissue beside a tumour and for pancreas or other organ tissue from a donor or control without cancer; blood and pancreatitis do not count. "Primary tumour and metastasis" means both are in the dataset, not always from the same patients. "New in Dec 2026" marks datasets added by the systematic search closed on 6 December 2026.</p></div>
 <div><h3>Ask in plain words</h3><p>"Ask in plain words" runs inside the page, with no AI, no internet and no API key. It looks for fixed words and phrases (species, assay, technology, tissue, model, treatment, data files and years) and sets the matching filters; other words go to the search box. Words that find nothing together with the filters and the other words are left out, and the page says so. A dataset identifier in the question is looked up directly. After "without", "excluding" or "not", the words that follow go to the Leave out filter, or to the search box with a minus sign (-word). The filters it sets can be changed or undone. The search knows common spellings: plurals, PANC-1 and PANC1, tumour and tumor, and short names such as CAF, TAM, EMT and Treg. Results show 20 per page by default; choose 10, 20, 30, 50 or 100 beside Sort.</p></div>
 <div><h3>Study groups</h3><p>The study total groups linked accessions from the same publication. A study group may overlap with another publication's cohort. The access label describes the listed deposit. Linked records may provide an additional route to raw or processed data.</p></div>
 <div><h3>Ask AI</h3><p>This uses the visitor's own API key. The key and the question go from the browser straight to the chosen AI provider, never to PancHub. The AI asks for searches, the page runs them, and the matching rows are sent back to the AI. Answers can be wrong and are not checked by a curator.</p></div></div>
@@ -6709,13 +6709,18 @@ function addFacts(entry) {
 }
 
 const NORMAL_TISSUES = new Set(['Non-malignant tissue', 'Non-malignant liver', 'Mixed tumor and normal']);
+// Organ tissue of a donor or control without cancer is normal tissue too. Blood, pancreatitis and pooled samples are not counted.
+const DONOR = 'Not a cancer patient (donor or control)';
+const DONOR_TISSUES = new Set(['Pancreatic tissue', 'Pancreatic islets', 'Liver', 'Spleen', 'Lymph node']);
+const fromDonor = entry => entry.records.some(record => record.therapy === DONOR && DONOR_TISSUES.has(record.tissue)) ||
+  Boolean(entry.members?.some(sample => sample.ptx === DONOR && DONOR_TISSUES.has(sample.tissue)));
 // Looks at the records of the dataset and, once they are loaded, at its samples.
 const SAMPLE_FIELD = { tissue: 'tissue', therapy: 'ptx', experiment: 'exp' };
 const has = (entry, field, values) => entry.records.some(record => values.includes(record[field])) ||
   Boolean(entry.members?.some(sample => values.includes(sample[SAMPLE_FIELD[field]])));
 // Yes/No filters. Each one looks at the whole dataset, not at one record.
 const FLAGS = {
-  normal: { label: 'Normal or adjacent tissue', test: entry => has(entry, 'tissue', [...NORMAL_TISSUES]) },
+  normal: { label: 'Normal or adjacent tissue', test: entry => has(entry, 'tissue', [...NORMAL_TISSUES]) || fromDonor(entry) },
   metastasis: { label: 'Primary tumour and metastasis', title: 'Both in the same dataset; not always from the same patients.',
     test: entry => has(entry, 'tissue', ['Primary PDAC']) &&
       has(entry, 'tissue', ['Metastatic PDAC', 'Liver metastasis', 'Lymph node metastasis', 'Lung metastasis']) },
@@ -6880,6 +6885,9 @@ const SYNONYMS = [
   ['snatac seq', 'snatac', 'single nucleus atac', 'single nuclei atac'],
   ['atac', 'chromatin accessibility'],
   ['mouse', 'mice', 'murine', 'mus musculus'],
+  ['^rat$', '^rats$', '^rattus'],
+  ['^pig$', '^pigs$', '^porcine'],
+  ['^dog$', '^dogs$', '^canine'],
   ['human', 'homo sapiens'],
   ['organoid', 'pdo', 'patient derived organoid', 'tumoroid'],
   ['xenograft', 'pdx', 'patient derived xenograft'],
@@ -6924,6 +6932,7 @@ const groupOf = phrase => synonymOf.get(phrase) || synonymOf.get(singular(phrase
 const NUMBERED_NAMES = /^(?:pd|panc|il|interleukin|paca|bxpc|aspc|capan|ctla|lag|tim|cd|suit|hpaf|cfpac|psn)$/;
 // Other ways to write one word that is in no group.
 const ID_START = /^(?:gse|gsm|prj[a-z]+|hra|cra|omix|phs|egas|egad|jgas|cnp|stds|stt|oep|scp|ppr|pmid|srr|srx|srp|samn)$/;
+const WORD_ENDS = new Set('rna dna seq omic omics kras kpc virus blast mab tumor cell cells nuclei alpha beta gamma'.split(' '));
 function spellings(unit) {
   if (/^[a-z]$/.test(unit)) return ['^' + unit + '$'];
   // "PANC-1" and "PANC1". "#" at the end means: no other digit follows, so "IL-1" is not found in "IL-10".
@@ -6934,7 +6943,10 @@ function spellings(unit) {
   }
   if (/^[a-z]{4,}ies$/.test(unit) && unit !== 'species' && unit !== 'series') return [unit, unit.slice(0, -3) + 'y'];
   if (/^[a-z]{4,}[^aeiou]y$/.test(unit)) return [unit, unit.slice(0, -1) + 'ies'];
-  return [unit.length > 4 ? singular(unit) : unit];
+  // Word ends that are searched on their own, such as in "iKras", "TNFalpha", "lentivirus" and "transcriptomics".
+  // Any other short word counts only at the start of a word, so "aging" is not found in "imaging" or "myc" in "puromycin".
+  const plain = unit.length > 4 ? singular(unit) : unit;
+  return [/^[a-z]{2,5}$/.test(unit) && !WORD_ENDS.has(unit) ? '^' + plain : plain];
 }
 
 // "PMID 123", "doi:10.1/x" and "https://doi.org/10.1/x" search for the bare identifier.
@@ -8317,6 +8329,16 @@ function noResults(noun, query, fields, prefix, extra) {
   actions.append(textButton('Clear search and filters', clearAll, 'button secondary clear-filters'));
   if (extra) actions.append(' ', extra);
   empty.append(actions);
+  const corrected = query.trim() ? correctText(query) : { changes: [] };
+  if (corrected.changes.length) {
+    const hint = node('p', 'Did you mean ', 'empty-hint');
+    hint.append(textButton(corrected.text.trim(), () => {
+      byId('search').value = corrected.text.trim();
+      changed();
+      byId('search').focus();
+    }), '?');
+    empty.append(hint);
+  }
   if (noun !== 'samples' && query.trim()) {
     const ask = node('p', 'Not in PancHub yet? ', 'empty-submit');
     ask.append(externalLink('Submit it as a missing dataset', issueUrl('missing-dataset.yml',
@@ -8826,7 +8848,8 @@ const ASK_STOP = new Set(('a about after all also an and any are as at available
   'tissue tissues sample samples gsm geo there any each from them per ' +
   // words of the question itself
   'am know known role roles investigate investigating compare comparing comparison between change changes changed use uses ' +
-  'project projects phd thesis want interested learn understand explore download downloaded access').split(' '));
+  'project projects phd thesis want interested learn understand explore download downloaded access ' +
+  'more less fewer than least plus same versus vs several multiple many').split(' '));
 // Words that say little without another one. When not all words fit together, these are given up first.
 const ASK_WEAK = new Set(('signaling signalling pathway pathways expression gene genes cell cells response responses resistance ' +
   'resistant inhibitor inhibitors inhibition therapy therapies treatment loss mutation mutations mutant associated related driven ' +
@@ -8845,9 +8868,11 @@ const ASK_NAMES = [
 // Names with a short number: "PD-1", "PANC-1", "IL-6". With a space they are read only for these known names.
 const ASK_NUMBERED = /\b([a-z]+[a-z0-9]*)-(\d{1,3})\b/g;
 const ASK_NUMBERED_SPACE = /\b([a-z]+) (\d{1,3})\b/g;
+const ASK_SIZE = /\b(?:(?:with|of) )?(?:more than|greater than|over|above|at least|minimum(?: of)?|less than|fewer than|under|around|about) \d[\d ]*k?\+? ((?:single )?(?:patients?|donors?|cells?|nuclei|samples?|tumou?rs?|spots?|people|individuals?|subjects?))\b/;
 // Accessions, PubMed numbers and DOIs, in folded text ("E-MTAB-1" is "e mtab 1").
 const ASK_ID = /\b(?:(?:gse|gsm|prj[a-z]{2}|hra|cra|omix|phs|egas|egad|jgas|cnp|stds|stt|oep|scp|ppr)\d{3,}(?:\.v\d+(?:\.p\d+)?)?|e mtab \d+|(?:zenodo|pmid|pubmed) \d{5,9}|10\.\d{4,9} \S+)(?![a-z0-9])/;
 const SPATIAL_TECHNOLOGIES = new Set(['Visium HD', 'Visium', 'Xenium', 'CosMx', 'GeoMx', 'MERFISH', 'Stereo-seq', 'Slide-seq', 'Curio Seeker', 'Molecular Cartography']);
+const ASK_NAIVE = /\b(treatment|therapy|chemo(?:therapy)?|drug) ?naive\b|\bnaive\b|\buntreated\b|\bnot treated\b|\b(?:no|not|never|without)(?: (?:yet|been|any|previous|previously|prior|neoadjuvant|receiv\w*|given|had|undergo\w*))*(?: (?:treatment|treated|therapy|chemo\w*|radio\w*|neoadjuvant\w*))+\b|\b(?:before|prior to|pre) ?(?:treatment|therapy)\b/;
 const ASK_DRUGS = /\b(gemcitabine|folfirinox|nab paclitaxel|paclitaxel|irinotecan|oxaliplatin|5 fu|fluorouracil|capecitabine|losartan|nivolumab|pembrolizumab|sotorasib|adagrasib|mrtx\w*|trametinib|erlotinib|olaparib)\b/;
 
 // "without", "excluding", "not" and similar: what follows is left out, up to a comma, a stop or a word that
@@ -8863,7 +8888,7 @@ const ASK_FILLER = /\b(?:any|the|a|an|all|data|datasets?|samples?|studies|study|
 
 function readQuestion(question, part = false) {
   // Marks are kept as separate words at first, because they end what is left out.
-  let text = ' ' + fold(question).replace(/[?!;()]|\.(?!\S)/g, ' ; ').replace(/,/g, ' , ').replace(/["'“”‘’\/]/g, ' ').replace(/\s+/g, ' ') + ' ';
+  let text = ' ' + fold(question).replace(/[?!;()]|\.(?!\S)/g, ' ; ').replace(/,/g, ' , ').replace(/["'“”‘’\/–—]/g, ' ').replace(/\s+/g, ' ') + ' ';
   const out = { view: 'catalog', set: {}, sample: {}, flags: [], years: {}, sort: '', words: [], notes: [], not: [], notWords: [], notUsed: [], allAssays: false };
   for (const [pattern, short] of ASK_NAMES) text = text.replace(pattern, short);
   for (let found; !part && (found = text.match(ASK_WITHOUT));) {
@@ -8885,6 +8910,11 @@ function readQuestion(question, part = false) {
     return found;
   };
   const wants = pattern => pattern.test(text);
+  // Sizes: PancHub has no numbers of patients or cells, so the page says that they are not used.
+  if (!part && (/\b(?:largest|biggest)\b/.test(text) || ASK_SIZE.test(text))) {
+    out.notes.push('the size of the dataset (PancHub has no numbers of patients or cells)');
+    text = text.replace(ASK_SIZE, (match, noun) => /patient|tumou?r/.test(noun) ? ' ' + noun : ' ').replace(/\b(?:largest|biggest)\b/, ' ');
+  }
   const id = !part && take(ASK_ID);
   if (id) {
     // Folding splits a DOI at its hyphens, so a DOI is read from the question as written.
@@ -8906,7 +8936,7 @@ function readQuestion(question, part = false) {
 
   // Years and order
   let found;
-  if ((found = take(/\b(?:between|from) (20\d\d) (?:and|to|until) (20\d\d)\b/) || take(/\b(20\d\d) (?:to|until) (20\d\d)\b/))) {
+  if ((found = take(/\b(?:between|from) (20\d\d) (?:and|to|until) (20\d\d)\b/) || take(/\b(20\d\d) (?:(?:to|until|through|and) )?(20\d\d)\b/))) {
     out.years = { from: +found[1], to: +found[2] };
   } else if ((found = take(/\b(?:in the )?(?:last|past|previous) (\d{1,2}|two|three|four|five|ten) years?\b/))) {
     const span = { two: 2, three: 3, four: 4, five: 5, ten: 10 }[found[1]] || +found[1];
@@ -8939,7 +8969,7 @@ function readQuestion(question, part = false) {
   const drug = text.match(ASK_DRUGS);
   if (treatedBoth) flag('treatment');
   else if (take(/\b(sampled )?(during|on|under) (treatment|therapy|chemo\w*)\b/)) out.set.treatment = 'Patient: sampled during treatment';
-  else if (take(/\b(treatment|therapy|chemo(?:therapy)?|drug) ?naive\b|\bnaive\b|\buntreated\b|\bnot treated\b|\b(?:no|not|never|without)(?: (?:yet|been|any|previous|previously|prior|neoadjuvant|receiv\w*|given|had|undergo\w*))*(?: (?:treatment|treated|therapy|chemo\w*|radio\w*|neoadjuvant\w*))+\b|\b(?:before|prior to|pre) ?(?:treatment|therapy)\b/)) {
+  else if (take(new RegExp('(?:' + ASK_NAIVE.source + ')(?: with (?:any |prior |previous )?(?:chemo\\w*|radio\\w*|drugs?|therapy|treatment|' + ASK_DRUGS.source.slice(2, -2) + '))?'))) {
     out.set.treatment = labContext ? 'Lab model: untreated' : 'Patient: treatment-naive';
   } else if (take(/\b(healthy|non cancer|cancer free|without cancer|no cancer)? ?(donors?|controls?|healthy (?:people|individuals|volunteers|subjects))\b/)) {
     out.set.treatment = 'Donor or control (no cancer)';
@@ -8972,6 +9002,7 @@ function readQuestion(question, part = false) {
   // Tissue
   const metastasis = 'metasta(?:sis|ses|tic)|mets';
   if (take(new RegExp('\\bprimary (?:tumou?rs? |pdac |cancer )?(?:and|plus|with|vs|versus) (?:' + metastasis + ')\\b'))) flag('metastasis');
+  else if (take(new RegExp('\\bperitoneal (?:' + metastasis + '|carcinomatosis|dissemination|seeding)\\b|\\b(?:' + metastasis + ') (?:to|in) (?:the )?peritoneum\\b'))) both('tissue', 'Peritoneum / ascites');
   else if (take(new RegExp('\\b(?:liver|hepatic) (?:' + metastasis + ')\\b|\\b(?:' + metastasis + ') (?:to|in) (?:the )?liver\\b'))) both('tissue', 'Liver metastasis');
   else if (take(new RegExp('\\b(?:lymph node|nodal) (?:' + metastasis + ')\\b'))) both('tissue', 'Lymph node metastasis');
   else if (take(new RegExp('\\b(?:lung|pulmonary) (?:' + metastasis + ')\\b'))) both('tissue', 'Lung metastasis');
@@ -9107,6 +9138,67 @@ function wordsThatFit(words, countWith) {
   return kept.flatMap(({ group }) => group);
 }
 
+// Typing mistakes. The known words are those of the titles, summaries and filter values, with the number of datasets.
+let knownWords = null;
+function vocabulary() {
+  if (knownWords) return knownWords;
+  knownWords = new Map();
+  for (const entry of catalogEntries) {
+    const text = [entryHay(entry), summaryHay(entry), ...entry.records.map(recordHay)].join(' ');
+    for (const word of new Set(text.match(/[a-z]{4,}/g))) knownWords.set(word, (knownWords.get(word) || 0) + 1);
+  }
+  return knownWords;
+}
+// Letters to add, drop, change or swap to turn a into b; stops counting above the limit.
+function letterChanges(a, b, limit) {
+  if (Math.abs(a.length - b.length) > limit) return limit + 1;
+  let before = [];
+  let last = [...Array(b.length + 1).keys()];
+  for (let i = 1; i <= a.length; i++) {
+    const row = [i];
+    for (let j = 1; j <= b.length; j++) {
+      row[j] = Math.min(last[j] + 1, row[j - 1] + 1, last[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1));
+      if (i > 1 && j > 1 && a[i - 1] === b[j - 2] && a[i - 2] === b[j - 1]) row[j] = Math.min(row[j], before[j - 2] + 1);
+    }
+    if (Math.min(...row) > limit) return limit + 1;
+    before = last;
+    last = row;
+  }
+  return last[b.length];
+}
+// The known word that a mistyped word stands for, or ''. A word that is found anywhere is not a mistake.
+function correctWord(typed, pasted) {
+  const word = fold(typed).trim();
+  if (!/^[a-z]{5,}$/.test(word) || word.endsWith('rna') || ASK_STOP.has(word) || ASK_WEAK.has(word) || groupOf(word)) return '';
+  const terms = parseQuery(word);
+  // A word used in one dataset or only in samples can be a mistake there; then it must be one letter away from a common word.
+  const found = [...vocabulary()].filter(([known]) => known.includes(singular(word)));
+  const count = found.reduce((sum, [, datasets]) => sum + datasets, 0);
+  if (count > 1 || (count && pasted) || (!count && catalogEntries.some(entry => matchesTerms(terms, entryHay(entry), descriptionHay(entry))))) return '';
+  const rare = count === 1 || (sampleState === 'ready' && filterSamples(samples, { query: word }).length > 0);
+  const limit = word.length > 7 && !rare ? 2 : 1;
+  let best = '';
+  let score = Infinity;
+  for (const [known, datasets] of vocabulary()) {
+    if (datasets < (rare ? 50 : 3) || known[0] !== word[0]) continue;
+    const changes = letterChanges(word, known, limit);
+    if (changes <= limit && changes - datasets / 1e4 < score) [best, score] = [known, changes - datasets / 1e4];
+  }
+  return best;
+}
+function correctText(text) {
+  const changes = [];
+  // A long text can be a pasted title; a mistake that is in the record itself must stay, or the record is not found.
+  const pasted = text.trim().split(/\s+/).length > 6;
+  const fixed = text.replace(/(^|[\s,;(])([a-z]{5,})(?=$|[\s,;.?!)])/gi, (match, space, word) => {
+    const better = correctWord(word, pasted);
+    if (!better) return match;
+    changes.push([word, better]);
+    return space + better;
+  });
+  return { text: fixed, changes };
+}
+
 // Turns the reading into address parameters, so applyState sets every filter in one go.
 function questionParams(reading) {
   const params = new URLSearchParams();
@@ -9135,7 +9227,8 @@ function askQuestion(question) {
     return;
   }
   const before = stateParams();
-  const reading = readQuestion(question);
+  const corrected = correctText(question);
+  const reading = readQuestion(corrected.text);
   const samplesView = reading.view === 'samples';
   const show = params => {
     applyState(params);
@@ -9194,6 +9287,7 @@ function askQuestion(question) {
   if (samplesView && reading.allAssays) skipped.push('“all assays in one dataset” works on datasets');
   const out = [...reading.not, ...reading.notWords.map(word => 'the word “' + word + '”')];
   if (out.length) chip('Leave out', out.join(', '));
+  skipped.push(...reading.notes);
   if (reading.notUsed.length) skipped.push('leaving out ' + reading.notUsed.map(item => '“' + item + '”').join(', '));
   if (reading.sort) chip('Sort', 'Newest first');
   const filters = used.length;
@@ -9210,6 +9304,7 @@ function askQuestion(question) {
     const noun = samplesView ? 'sample' : 'dataset';
     const second = node('p', samplesView && sampleState !== 'ready' ? 'Samples are loading; the results follow. '
       : plural(count(), noun) + (count() === 1 ? ' matches. ' : ' match. '));
+    for (const [typed, better] of corrected.changes) second.append('“' + typed + '” was read as “' + better + '”. ');
     if (idNote) second.append(idNote);
     if (dropped) second.append('“' + dropped + '” found nothing with ' + (reading.words.length ? 'the other words' : 'these filters') + ', so ' + (dropped.includes(' ') ? 'these words were' : 'this word was') + ' left out. ');
     if (!samplesView && reading.not.length) second.append('A dataset stays if it also has other records. ');
