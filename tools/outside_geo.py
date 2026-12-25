@@ -12,7 +12,7 @@ import re
 
 WAIT, TODO = "Waiting for second check", "To check"
 SPATIAL = {"GeoMx", "CosMx", "Visium", "Visium HD", "Xenium", "MERFISH", "Stereo-seq", "Slide-seq", "Curio Seeker",
-           "Molecular Cartography", "HybISS"}
+           "Molecular Cartography", "HybISS", "In situ sequencing", "BaiCreate S1000"}
 BULK_TECH = "Not applicable (no single-cell platform)"
 
 
