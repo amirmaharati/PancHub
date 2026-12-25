@@ -790,7 +790,7 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
   <header class="topbar">
     <div class="container topbar-inner">
       <a class="wordmark" href="#"><span class="mark" aria-hidden="true"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pancreas"/></svg></span> PancHub</a>
-      <nav aria-label="Page"><a href="#browse">Browse</a><a href="#catalog">Find datasets</a><a href="#ai">Ask AI</a><a href="#methods">Methods</a></nav>
+      <nav aria-label="Page"><a href="#browse">Browse</a><a href="#catalog">Find datasets</a><a href="#ai">Ask AI</a><a href="human-studies.html">Human studies</a><a href="#methods">Methods</a></nav>
     </div>
   </header>
   <main>
@@ -8123,6 +8123,14 @@ function buildSampleFacets() {
   }
 }
 
+// Study-level cohort annotations are maintained separately from the generated sample labels.
+const humanStudyAccessions = new Set(["GSE111672","GSE112845","GSE124229","GSE124232","GSE134236","GSE134355","GSE141017","GSE147726","GSE154763","GSE154778","GSE155698","GSE156405","GSE158356","GSE161369","GSE162708","GSE165045","GSE165399","GSE165659","GSE169451","GSE170016","GSE170023","GSE170216","GSE170507","GSE172605","GSE172607","GSE172855","GSE179705","GSE184462","GSE194247","GSE197177","GSE199102","GSE202051","GSE202740","GSE202742","GSE203612","GSE205013","GSE205049","GSE205354","GSE207536","GSE208536","GSE210199","GSE211644","GSE211895","GSE212461","GSE212482","GSE212890","GSE212966","GSE214295","GSE217845","GSE217847","GSE222011","GSE222988","GSE224411","GSE226762","GSE226829","GSE229006","GSE229007","GSE229413","GSE229752","GSE229877","GSE229878","GSE231535","GSE233254","GSE233293","GSE235315","GSE235449","GSE235452","GSE237846","GSE238163","GSE240078","GSE241327","GSE241331","GSE241883","GSE241895","GSE241896","GSE242230","GSE245126","GSE245479","GSE245484","GSE246459","GSE247635","GSE253429","GSE253559","GSE253561","GSE254250","GSE254829","GSE255978","GSE256136","GSE262245","GSE263364","GSE263733","GSE267209","GSE267680","GSE267814","GSE272362","GSE272463","GSE272796","GSE273073","GSE274103","GSE274557","GSE274665","GSE274673","GSE276061","GSE276211","GSE276212","GSE276213","GSE277080","GSE277116","GSE277782","GSE277783","GSE278670","GSE278687","GSE278688","GSE278689","GSE278694","GSE279781","GSE279805","GSE280634","GSE281288","GSE282302","GSE283206","GSE285264","GSE286657","GSE286664","GSE286716","GSE286782","GSE288067","GSE288533","GSE291124","GSE291816","GSE292095","GSE293800","GSE294669","GSE295600","GSE297144","GSE297148","GSE299970","GSE300154","GSE300217","GSE300304","GSE300435","GSE300595","GSE301075","GSE303338","GSE304813","GSE304841","GSE305278","GSE306178","GSE306617","GSE310352","GSE310353","GSE310433","GSE311574","GSE311783","GSE311788","GSE311789","GSE313657","GSE313662","GSE313748","GSE316003","GSE316195","GSE316796","GSE320284","GSE320290","GSE322767","GSE326447","GSE326455","GSE326458","GSE326466","GSE327056","GSE327169","GSE330472","GSE333027","GSE333029","GSE333127","GSE333135","GSE333985","GSE335452","GSE336517","GSE337859","GSE339664","GSE339805","GSE340012","GSE340330","GSE340359","GSE340918","GSE343070","GSE344730","GSE345774","GSE350430","GSE60407","GSE76268","GSE79468","GSE81547"]);
+function humanStudyLink(entry) {
+  if (!humanStudyAccessions.has(entry.id)) return null;
+  const link = node('a', 'Human study annotations', 'source-link');
+  link.href = 'human-studies.html#' + encodeURIComponent(entry.id);
+  return link;
+}
 function entryCard({ entry, records, members }) {
   const card = node('article', null, 'entry');
   const header = node('div', null, 'entry-top');
@@ -8138,6 +8146,8 @@ function entryCard({ entry, records, members }) {
   header.append(titleBlock, externalLink('Source record', entry.url, 'source-link'));
   card.append(header, node('p', entry.summary, 'study-summary'));
   card.append(factRow(entry, members));
+  const studyLink = humanStudyLink(entry);
+  if (studyLink) card.append(studyLink);
 
   const chips = node('div', null, 'chips');
   const assays = new Set(records.map(record => [record.modality, record.platform].filter(value => value && !value.startsWith(NOT_APPLICABLE)).join(' · ')).filter(Boolean));
@@ -8234,6 +8244,8 @@ function showDetail(entry, records, showAll = false) {
   const links = node('p', null, 'detail-links');
   links.append(externalLink('Source record', entry.url));
   for (const [label, url] of entry.links) links.append(externalLink(label, url));
+  const studyLink = humanStudyLink(entry);
+  if (studyLink) links.append(studyLink);
   links.append(reportLink(entry.id, entry.title));
 
   const content = [title, node('p', entry.summary, 'study-summary'), links];
