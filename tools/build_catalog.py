@@ -349,7 +349,8 @@ def main():
     if os.path.exists(SEARCH_LIST):
         with open(SEARCH_LIST, encoding="utf-8") as handle:
             found = [e for e in json.load(handle) if e["id"] not in curated_ids]
-        outside_geo.apply(found, os.path.join(CURATION, "outside_geo.csv"))
+        outside_geo.apply(found, os.path.join(CURATION, "outside_geo.csv"),
+                          os.path.join(CURATION, "assay_values.csv"))
         imported += found
     outside_geo.apply_access(curated, imported, os.path.join(CURATION, "access_other.csv"))
     parent_rows = name_superseries(parents, curated + imported, {e["id"] for e in imported},

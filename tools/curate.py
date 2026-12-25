@@ -384,7 +384,9 @@ def curated_values(entry, record, rows, members, outside):
         if model in ("Cell line", "Mouse model", "Other animal model") or mouse_only:
             therapy = NA
         else:
-            therapy = combine([r["ptx"] for r in matched], "ptx") if matched else TODO
+            written = record.get("therapy", "")
+            therapy = combine([r["ptx"] for r in matched], "ptx") if matched else (
+                written if written in check.VALUES["patient_therapy"] else TODO)
         test = combine([r["exp"] for r in matched], "exp") if matched else (
             hand if hand in (TREATED, UNTREATED, BOTH) else TODO)
 

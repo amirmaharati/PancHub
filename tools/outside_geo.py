@@ -12,7 +12,7 @@ import re
 
 WAIT, TODO = "Waiting for second check", "To check"
 SPATIAL = {"GeoMx", "CosMx", "Visium", "Visium HD", "Xenium", "MERFISH", "Stereo-seq", "Slide-seq", "Curio Seeker",
-           "Molecular Cartography"}
+           "Molecular Cartography", "HybISS"}
 BULK_TECH = "Not applicable (no single-cell platform)"
 
 
@@ -31,7 +31,28 @@ NAMES = {"species": "species", "modality": "assay", "platform": "technology", "t
 COLUMNS = ["id", "field", "value", "found_by", "found_date", "verified_by", "verified_date", "source", "notes"]
 
 
-def apply(entries, path):
+def assay_values(path, by_id):
+    """Checked values for one assay of a deposit, where the assays differ (for example human ATAC-seq and mouse
+    scRNA-seq). Read from curation/assay_values.csv. Returns {id: {assay: {field: value}}}."""
+    table = {}
+    if not os.path.exists(path):
+        return table
+    with open(path, encoding="utf-8-sig", newline="") as handle:
+        for number, row in enumerate(csv.DictReader(handle), 2):
+            fields = table.setdefault(row["id"], {}).setdefault(row["assay"], {})
+            if row["id"] not in by_id or row["field"] not in FIELDS or row["field"] in ("modality",) or \
+                    row["field"] in fields or not row["value"].strip():
+                raise SystemExit("assay_values.csv line %d: unknown id or field, repeated, or no value" % number)
+            fields[row["field"]] = row["value"].strip() if row["verified_by"].strip() else WAIT
+    return table
+
+
+def check_of(record):
+    values = [record[f] for f in FIELDS]
+    return WAIT if WAIT in values else TODO if TODO in values else "Complete"
+
+
+def apply(entries, path, assay_path=""):
     if not os.path.exists(path):
         return
     with open(path, encoding="utf-8-sig", newline="") as handle:
@@ -44,6 +65,7 @@ def apply(entries, path):
         if (row["id"], row["field"]) in table:
             raise SystemExit("outside_geo.csv line %d: %s has two values for %s" % (number, row["id"], row["field"]))
         table[row["id"], row["field"]] = row
+    by_assay = assay_values(assay_path, by_id)
     done = 0
     for entry in entries:
         mine = {f: table[entry["id"], f] for f in FIELDS + ("access",) if (entry["id"], f) in table}
@@ -78,10 +100,19 @@ def apply(entries, path):
             one["modality"], one["species"] = assay, species
             if len(assays) > 1 and not platform_fits(assay, one["platform"]):
                 one["platform"] = BULK_TECH if assay == "ATAC-seq" else TODO
-            entry["records"].append(one)
+            own = by_assay.get(entry["id"], {}).get(assay)
+            if own:
+                one.update(own)
+                one["check"] = check_of(one)
+            if one not in entry["records"]:
+                entry["records"].append(one)
+        unknown = set(by_assay.get(entry["id"], {})) - {r["modality"] for r in entry["records"]}
+        if unknown:
+            raise SystemExit("assay_values.csv: %s has no record for %s" % (entry["id"], ", ".join(sorted(unknown))))
         if TODO not in assays and WAIT not in assays:
             done += 1
-        open_fields = [NAMES[f] for f in FIELDS if f != "modality" and record[f] in (TODO, WAIT)]
+        shown = entry["records"] if entry["id"] in by_assay else [record]
+        open_fields = [NAMES[f] for f in FIELDS if f != "modality" and any(r[f] in (TODO, WAIT) for r in shown)]
         open_fields = (["assay"] if assays[0] in (TODO, WAIT) else []) + open_fields
         text = ("Open values: %s." % ", ".join(open_fields)) if open_fields else ""
         entry["description"] = re.sub(r'Not curated yet: assay, species, tissue, model and treatment are "To check"\.', text,
