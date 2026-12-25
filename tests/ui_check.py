@@ -707,6 +707,44 @@ with sync_playwright() as p:
             qb.fill('#search', ''); settle(qb, 300)
         qb.close()
 
+    # ---- Study summaries under the title, added 2026-12-25 ----
+    if pg.query_selector('.study-summary'):
+        sm = fresh(); samples_ready(sm); settle(sm, 800)
+        def find(text):
+            sm.fill('#search', text); settle(sm, 400)
+            return count_in(sm)[0]
+        rows = download_rows(sm)
+        acc_at, sum_at, title_at = (rows[0].index(x) for x in ('Accession', 'Study summary', 'Title'))
+        summaries = {r[acc_at]: r[sum_at] for r in rows[1:]}
+        bad = [a for a, t in summaries.items() if len(t) < 40 or 'No summary has been written' in t]
+        record('every dataset has a study summary (page and CSV)', summaries and not bad, [len(summaries), bad[:5]])
+        note = re.compile(r'Open values|[Ss]creening note|curat|annotations? (was|were)|Amir|Claude|ChatGPT|GEO samples \(')
+        noted = [a for a, t in summaries.items() if note.search(t)]
+        record('summaries have no notes about the curation', not noted, noted[:5])
+        find('GSE205013')
+        card = sm.locator('#results .entry').first
+        record('the summary is under the title', card.locator('.study-summary').inner_text() == summaries['GSE205013']
+               and 'annotations were checked' not in card.inner_text(), card.inner_text()[:200])
+        card.locator('h3 button').click(); sm.wait_for_selector('dialog[open]')
+        text = sm.inner_text('#detail-content')
+        record('details show the summary first and the curation note last', summaries['GSE205013'] in text
+               and text.index(summaries['GSE205013']) < text.lower().index('curation note'), text[-200:])
+        sm.keyboard.press('Escape')
+        # 'tadalafil' is in the summary of a dataset and not in its title.
+        only = [a for a, t in summaries.items() if 'tadalafil' in t.lower()]
+        titles = {r[acc_at]: r[title_at] for r in rows[1:]}
+        find('tadalafil'); got = {r[0] for r in download_rows(sm)[1:]}
+        record('a word that is only in the summary finds the dataset', only and set(only) <= got
+               and any('tadalafil' not in titles[a].lower() for a in only), [only, sorted(got)])
+        n_all, n_left = find(''), find('-asks')
+        n_asks = sum('asks' in t.lower() for t in summaries.values())
+        record('words to leave out are not looked up in the summary', n_asks > 100 and n_left > n_all - n_asks / 2, [n_all, n_asks, n_left])
+        n = find('xenium'); order = [e.inner_text() for e in sm.query_selector_all('#results .entry .entry-meta .accession')]
+        first = sm.locator('#results .entry').first.inner_text()
+        record('datasets found only by their summary come after the others', 'Xenium' in first.replace(
+               sm.locator('#results .entry').first.locator('.study-summary').inner_text(), ''), [n, order[:3]])
+        sm.close()
+
     record('no console errors after role 4 checks', not errors, errors[:5])
     b.close()
 

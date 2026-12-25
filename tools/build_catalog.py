@@ -69,6 +69,9 @@ CURATED_START = "// CURATED-VALUES START (written by tools/build_catalog.py)"
 CURATED_END = "// CURATED-VALUES END"
 FACTS_START = "// ENTRY-FACTS START (written by tools/build_catalog.py)"
 FACTS_END = "// ENTRY-FACTS END"
+SUMMARIES = os.path.join(ROOT, "data", "study_summaries.json")
+SUMMARY_START = "// STUDY-SUMMARIES START (written by tools/build_catalog.py)"
+SUMMARY_END = "// STUDY-SUMMARIES END"
 GEO_URL = "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc="
 IMPORTED_ORIGIN = "Auto-imported from GEO"
 
@@ -294,6 +297,22 @@ def facts_block(series, samples, members):
                                                separators=(",", ":")).replace("</", "<\\/") + ";"
 
 
+def summaries_block(ids):
+    """The plain summary of each study (data/study_summaries.json), shown under its title and searchable."""
+    with open(SUMMARIES, encoding="utf-8") as handle:
+        written = json.load(handle)
+    missing = [i for i in ids if not written.get(i, {}).get("summary")]
+    if missing:
+        print("warning: no study summary for %d entries; add them to data/study_summaries.json: %s" %
+              (len(missing), ", ".join(missing)))
+    unused = sorted(set(written) - set(ids))
+    if unused:
+        print("study summaries without a catalog entry: " + ", ".join(unused))
+    lines = [json.dumps(i) + ": " + json.dumps(written[i]["summary"], ensure_ascii=False)
+             for i in ids if i not in missing]
+    return "const studySummaries = {\n" + ",\n".join(lines).replace("</", "<\\/") + "\n};"
+
+
 def facts_only():
     series, samples = geo.load_all(RAW)
     rows = {gsm: geo.sample_row(gsm, sample, series) for gsm, sample in samples.items()}
@@ -409,6 +428,7 @@ def main():
     html = replace_block(html, DATA_START, DATA_END, "const importedDatasets = [\n" + ",\n".join(lines) + "\n];")
 
     html = replace_block(html, FACTS_START, FACTS_END, facts_block(series, samples, members))
+    html = replace_block(html, SUMMARY_START, SUMMARY_END, summaries_block([e["id"] for e in curated + imported]))
     html = replace_block(html, CURATED_START, CURATED_END, "const curatedValues = " +
                          json.dumps(values, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";")
 
