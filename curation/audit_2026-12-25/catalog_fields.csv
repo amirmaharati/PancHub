@@ -1,0 +1,196 @@
+accession,repository,catalog_status,record_index_1_based,record_label,field,value,ledger_ids,entry_url,disposition
+GSE274673,GEO,Catalog,1,GSM8454446 · PDAC_1,tissue,PDAC tissue (site to check),N73,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274673,Open at snapshot; individual source adjudication required
+GSE274673,GEO,Catalog,2,GSM8454447 · PDAC_2,tissue,PDAC tissue (site to check),N73,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274673,Open at snapshot; individual source adjudication required
+GSE274673,GEO,Catalog,3,GSM8454448 · PDAC_3,tissue,PDAC tissue (site to check),N73,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274673,Open at snapshot; individual source adjudication required
+GSE274673,GEO,Catalog,4,GSM8454449 · PDAC_4,tissue,PDAC tissue (site to check),N73,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274673,Open at snapshot; individual source adjudication required
+GSE274673,GEO,Catalog,5,GSM8454450 · PDAC_5,tissue,PDAC tissue (site to check),N73,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274673,Open at snapshot; individual source adjudication required
+GSE274673,GEO,Catalog,6,GSM8454451 · PDAC_6,tissue,PDAC tissue (site to check),N73,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274673,Open at snapshot; individual source adjudication required
+GSE194247,GEO,Catalog,1,Non-immune tumor cell data,tissue,PDAC tissue (site to check),,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194247,Source correction in this PR; rebuild required
+GSE235315,GEO,Catalog,1,Seven paired tumor samples,tissue,PDAC tissue (site to check),N86,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235315,Source correction in this PR; rebuild required
+GSE211644,GEO,Catalog,1,Tumor-infiltrating T cells,tissue,PDAC tissue (site to check),,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211644,Source correction in this PR; rebuild required
+GSE211895,GEO,Catalog,1,GSM6505133 · Donor A,tissue,PDAC tissue (site to check),,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211895,Source correction in this PR; rebuild required
+GSE211895,GEO,Catalog,2,GSM6505134 · Donor B,tissue,PDAC tissue (site to check),,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211895,Source correction in this PR; rebuild required
+GSE211895,GEO,Catalog,3,GSM6505135 · Donor C,tissue,PDAC tissue (site to check),,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211895,Source correction in this PR; rebuild required
+GSE211895,GEO,Catalog,4,15 samples · Other organ or cancer,experiment,To check,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211895,Source correction in this PR; rebuild required
+GSE211895,GEO,Catalog,5,"11 samples · Tumor, organ not stated",tissue,Tumor (organ to check),,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211895,Source correction in this PR; rebuild required
+GSE292095,GEO,Catalog,1,Six surgical tumor specimens,therapy,Needs your help,N84,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE292095,Open at snapshot; individual source adjudication required
+GSE292095,GEO,Catalog,2,Six surgical tumor specimens,therapy,Needs your help,N84,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE292095,Open at snapshot; individual source adjudication required
+GSE318413,GEO,Catalog,2,4 orthotopic xenograft (PDOX) samples,tissue,To check,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318413,Source correction in this PR; rebuild required
+GSE241327,GEO,Catalog,1,Pancreatic tumor specimens,tissue,PDAC tissue (site to check),N90,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE241327,Source correction in this PR; rebuild required
+GSE267680,GEO,Catalog,1,Five sections from three primary resections,therapy,Needs your help,N112,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267680,Open at snapshot; individual source adjudication required
+HRA010432,GSA-Human,Catalog,1,PDAC subset of the spatial experiment,tissue,PDAC tissue (site to check),N137,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA010432,Open at snapshot; individual source adjudication required
+GSE299970,GEO,Catalog,1,Pancreatic cancer specimen,tissue,PDAC tissue (site to check),N96,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299970,Source correction in this PR; rebuild required
+GSE158356,GEO,Catalog,2,2 samples · Mouse model,tissue,To check,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158356,Source correction in this PR; rebuild required
+GSE158356,GEO,Catalog,3,"6 samples · PDAC tissue, site unspecified",tissue,PDAC tissue (site to check),,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158356,Source correction in this PR; rebuild required
+SCP1644,Single Cell Portal,Catalog,2,Other metastatic biopsies,therapy,To check,N265,https://singlecell.broadinstitute.org/single_cell/study/SCP1644/microenvironment-drives-cell-state-plasticity-and-drug-response-in-pancreatic-cancer,Open at snapshot; individual source adjudication required
+OMIX002487,OMIX,Catalog,1,Primary pancreatic tumors,therapy,To check,N347,https://ngdc.cncb.ac.cn/omix/release/OMIX002487,Open at snapshot; individual source adjudication required
+OMIX002487,OMIX,Catalog,2,Matched liver metastases,therapy,To check,N347,https://ngdc.cncb.ac.cn/omix/release/OMIX002487,Open at snapshot; individual source adjudication required
+OMIX002487,OMIX,Catalog,3,Matched portal blood,therapy,To check,N347,https://ngdc.cncb.ac.cn/omix/release/OMIX002487,Open at snapshot; individual source adjudication required
+zgjntrsmmv.1,Mendeley Data,Catalog,1,4 primary tumors,platform,To check,N345,https://data.mendeley.com/datasets/zgjntrsmmv,Open at snapshot; individual source adjudication required
+zgjntrsmmv.1,Mendeley Data,Catalog,1,4 primary tumors,therapy,To check,N345,https://data.mendeley.com/datasets/zgjntrsmmv,Open at snapshot; individual source adjudication required
+zgjntrsmmv.1,Mendeley Data,Catalog,2,8 liver metastases,platform,To check,N345,https://data.mendeley.com/datasets/zgjntrsmmv,Open at snapshot; individual source adjudication required
+zgjntrsmmv.1,Mendeley Data,Catalog,2,8 liver metastases,therapy,To check,N345,https://data.mendeley.com/datasets/zgjntrsmmv,Open at snapshot; individual source adjudication required
+zgjntrsmmv.1,Mendeley Data,Catalog,3,4 primary tumors,platform,To check,N345,https://data.mendeley.com/datasets/zgjntrsmmv,Open at snapshot; individual source adjudication required
+zgjntrsmmv.1,Mendeley Data,Catalog,3,4 primary tumors,therapy,To check,N345,https://data.mendeley.com/datasets/zgjntrsmmv,Open at snapshot; individual source adjudication required
+zgjntrsmmv.1,Mendeley Data,Catalog,4,8 liver metastases,platform,To check,N345,https://data.mendeley.com/datasets/zgjntrsmmv,Open at snapshot; individual source adjudication required
+zgjntrsmmv.1,Mendeley Data,Catalog,4,8 liver metastases,therapy,To check,N345,https://data.mendeley.com/datasets/zgjntrsmmv,Open at snapshot; individual source adjudication required
+STT0000061,STOmicsDB,Catalog,1,Spatial sections,therapy,To check,N346,https://db.genomics.cn/stomics/project/STT0000061,Open at snapshot; individual source adjudication required
+STT0000061,STOmicsDB,Catalog,2,Single-cell arm,platform,To check,N346,https://db.genomics.cn/stomics/project/STT0000061,Open at snapshot; individual source adjudication required
+STT0000061,STOmicsDB,Catalog,2,Single-cell arm,therapy,To check,N346,https://db.genomics.cn/stomics/project/STT0000061,Open at snapshot; individual source adjudication required
+GSE345774,GEO,Catalog,1,2 samples · PDAC tissue (site to check),tissue,PDAC tissue (site to check),N144,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE345774,Open at snapshot; individual source adjudication required
+GSE345774,GEO,Catalog,2,3 samples · PDAC tissue (site to check),tissue,PDAC tissue (site to check),N144,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE345774,Open at snapshot; individual source adjudication required
+GSE344730,GEO,Catalog,1,2 samples · Primary PDAC,therapy,Needs your help,N113,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE344730,Open at snapshot; individual source adjudication required
+GSE326466,GEO,Catalog,1,3 samples · Other pancreatic tumor,therapy,Needs your help,N348,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326466,Open at snapshot; individual source adjudication required
+GSE326458,GEO,Catalog,1,GSM9632025 · NYU45_RNA,therapy,Needs your help,N349,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326458,Open at snapshot; individual source adjudication required
+GSE326458,GEO,Catalog,2,GSM9632026 · NYU45_ATAC,therapy,Needs your help,N349,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326458,Open at snapshot; individual source adjudication required
+GSE326455,GEO,Catalog,1,2 samples · Other pancreatic tumor,therapy,Needs your help,N350,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326455,Open at snapshot; individual source adjudication required
+GSE326447,GEO,Catalog,2,4 samples · Other pancreatic tumor,therapy,Needs your help,N351,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326447,Open at snapshot; individual source adjudication required
+GSE300217,GEO,Catalog,3,2 samples · Other pancreatic tumor,therapy,Needs your help,N352,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE300217,Open at snapshot; individual source adjudication required
+GSE300217,GEO,Catalog,4,"GSM9055920 · PanNET 2, 10x",therapy,Needs your help,N352,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE300217,Open at snapshot; individual source adjudication required
+GSE300154,GEO,Catalog,1,GSM9054595 · CD33+cells from pancreatic cancer tissue.,therapy,Needs your help,N95,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE300154,Open at snapshot; individual source adjudication required
+GSE297148,GEO,Catalog,1,2 samples · Primary PDAC,therapy,Needs your help,N109,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297148,Open at snapshot; individual source adjudication required
+GSE297148,GEO,Catalog,3,"GSM8984697 · HCM-CSHL-0078-C25 (tumor, metastatic), HCM-CSHL-0089-C25 (tumor, metastatic)",therapy,Needs your help,N109,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297148,Open at snapshot; individual source adjudication required
+GSE291816,GEO,Catalog,2,5 samples · Other pancreatic tumor,therapy,Needs your help,N257,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291816,Open at snapshot; individual source adjudication required
+GSE276213,GEO,Catalog,1,3 samples · Other pancreatic tumor,therapy,Needs your help,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276213,Open at snapshot; individual source adjudication required
+GSE276213,GEO,Catalog,2,2 samples · Not reported,therapy,Needs your help,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276213,Open at snapshot; individual source adjudication required
+GSE276213,GEO,Catalog,3,3 samples · Other pancreatic tumor,therapy,Needs your help,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276213,Open at snapshot; individual source adjudication required
+GSE276213,GEO,Catalog,4,2 samples · Not reported,therapy,Needs your help,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276213,Open at snapshot; individual source adjudication required
+GSE276212,GEO,Catalog,1,3 samples · Other pancreatic tumor,therapy,Needs your help,N110;N134;N259,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276212,Open at snapshot; individual source adjudication required
+GSE276212,GEO,Catalog,2,2 samples · Not reported,therapy,Needs your help,N110;N134;N259,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276212,Open at snapshot; individual source adjudication required
+GSE276211,GEO,Catalog,1,3 samples · Other pancreatic tumor,therapy,Needs your help,N111;N135,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276211,Open at snapshot; individual source adjudication required
+GSE276211,GEO,Catalog,2,2 samples · Not reported,therapy,Needs your help,N111;N135,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276211,Open at snapshot; individual source adjudication required
+GSE272796,GEO,Catalog,1,2 samples · Primary PDAC,therapy,Needs your help,N92,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE272796,Open at snapshot; individual source adjudication required
+GSE272463,GEO,Catalog,1,14 samples · PDAC tissue (site to check),tissue,PDAC tissue (site to check),N147,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE272463,Open at snapshot; individual source adjudication required
+GSE272463,GEO,Catalog,1,14 samples · PDAC tissue (site to check),therapy,Needs your help,N147,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE272463,Open at snapshot; individual source adjudication required
+GSE253559,GEO,Catalog,1,GSM8023252 · PC52_Tissue,therapy,Needs your help,N119,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253559,Open at snapshot; individual source adjudication required
+GSE203612,GEO,Catalog,1,GSM6177618 · NYU_PDAC1_Vis 10x Genomics Visium,therapy,Needs your help,N353,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203612,Open at snapshot; individual source adjudication required
+GSE165399,GEO,Catalog,1,GSM5032771 · Sample 1_IPMN_ZX-2,therapy,Needs your help,N94;N139,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165399,Open at snapshot; individual source adjudication required
+GSE154763,GEO,Catalog,1,4 samples · Tumor (organ to check),tissue,Tumor (organ to check),N57;N255,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154763,Open at snapshot; individual source adjudication required
+GSE143563,GEO,Catalog,2,3 samples · PDX / xenograft,tissue,Waiting for second check,N132,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143563,Open at snapshot; individual source adjudication required
+10.17632/52hc7f6shv,Mendeley Data,Catalog,1,Whole deposit,platform,To check,N281,https://doi.org/10.17632/52hc7f6shv,Open at snapshot; individual source adjudication required
+10.17632/r9m66rjtxy,Mendeley Data,Catalog,1,Whole deposit,therapy,To check,N282,https://doi.org/10.17632/r9m66rjtxy,Open at snapshot; individual source adjudication required
+10.5061/dryad.kkwh70shs,Dryad,Catalog,1,Whole deposit,platform,To check,N284,https://datadryad.org/dataset/doi:10.5061/dryad.kkwh70shs,Open at snapshot; individual source adjudication required
+10.5061/dryad.qnk98sfr2,Dryad,Catalog,1,Whole deposit,therapy,To check,N354,https://doi.org/10.5061/dryad.qnk98sfr2,Open at snapshot; individual source adjudication required
+10.5281/zenodo.10842010,Zenodo,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),,https://doi.org/10.5281/zenodo.10842010,Open at snapshot; individual source adjudication required
+10.5281/zenodo.13322859,Zenodo,Catalog,1,Whole deposit,platform,To check,N249,https://doi.org/10.5281/zenodo.13322859,Open at snapshot; individual source adjudication required
+10.5281/zenodo.13322859,Zenodo,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N249,https://doi.org/10.5281/zenodo.13322859,Open at snapshot; individual source adjudication required
+10.5281/zenodo.13322859,Zenodo,Catalog,1,Whole deposit,therapy,To check,N249,https://doi.org/10.5281/zenodo.13322859,Open at snapshot; individual source adjudication required
+10.5281/zenodo.14051631,Zenodo,Catalog,1,Whole deposit,therapy,To check,N285,https://doi.org/10.5281/zenodo.14051631,Open at snapshot; individual source adjudication required
+10.5281/zenodo.17108058,Zenodo,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),,https://doi.org/10.5281/zenodo.17108058,Open at snapshot; individual source adjudication required
+10.5281/zenodo.17108058,Zenodo,Catalog,2,Whole deposit,tissue,PDAC tissue (site to check),,https://doi.org/10.5281/zenodo.17108058,Open at snapshot; individual source adjudication required
+10.5281/zenodo.17760848,Zenodo,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),,https://doi.org/10.5281/zenodo.17760848,Open at snapshot; individual source adjudication required
+10.5281/zenodo.18652436,Zenodo,Catalog,1,Whole deposit,experiment,To check,N234,https://doi.org/10.5281/zenodo.18652436,Open at snapshot; individual source adjudication required
+10.5281/zenodo.20155068,Zenodo,Catalog,1,Whole deposit,therapy,To check,N186,https://doi.org/10.5281/zenodo.20155068,Open at snapshot; individual source adjudication required
+10.5281/zenodo.20202632,Zenodo,Catalog,1,Whole deposit,therapy,To check,N274,https://doi.org/10.5281/zenodo.20202632,Open at snapshot; individual source adjudication required
+10.5281/zenodo.21040228,Zenodo,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N188,https://doi.org/10.5281/zenodo.21040228,Open at snapshot; individual source adjudication required
+10.5281/zenodo.21040228,Zenodo,Catalog,2,Whole deposit,experiment,To check,N188,https://doi.org/10.5281/zenodo.21040228,Open at snapshot; individual source adjudication required
+10.5281/zenodo.21040228,Zenodo,Catalog,3,Whole deposit,tissue,PDAC tissue (site to check),N188,https://doi.org/10.5281/zenodo.21040228,Open at snapshot; individual source adjudication required
+10.5281/zenodo.21040228,Zenodo,Catalog,4,Whole deposit,experiment,To check,N188,https://doi.org/10.5281/zenodo.21040228,Open at snapshot; individual source adjudication required
+10.5281/zenodo.21040228,Zenodo,Catalog,5,Whole deposit,tissue,PDAC tissue (site to check),N188,https://doi.org/10.5281/zenodo.21040228,Open at snapshot; individual source adjudication required
+10.5281/zenodo.22246344,Zenodo,Catalog,1,Whole deposit,species,Waiting for second check,N273,https://doi.org/10.5281/zenodo.22246344,Open at snapshot; individual source adjudication required
+10.5281/zenodo.22246344,Zenodo,Catalog,1,Whole deposit,tissue,Waiting for second check,N273,https://doi.org/10.5281/zenodo.22246344,Open at snapshot; individual source adjudication required
+10.5281/zenodo.22246344,Zenodo,Catalog,1,Whole deposit,model,Waiting for second check,N273,https://doi.org/10.5281/zenodo.22246344,Open at snapshot; individual source adjudication required
+10.5281/zenodo.22246344,Zenodo,Catalog,1,Whole deposit,therapy,Waiting for second check,N273,https://doi.org/10.5281/zenodo.22246344,Open at snapshot; individual source adjudication required
+10.5281/zenodo.23933322,Zenodo,Catalog,1,Whole deposit,platform,To check,N190,https://doi.org/10.5281/zenodo.23933322,Open at snapshot; individual source adjudication required
+10.5281/zenodo.23933322,Zenodo,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N190,https://doi.org/10.5281/zenodo.23933322,Open at snapshot; individual source adjudication required
+10.5281/zenodo.23933322,Zenodo,Catalog,1,Whole deposit,therapy,To check,N190,https://doi.org/10.5281/zenodo.23933322,Open at snapshot; individual source adjudication required
+10.5281/zenodo.23933322,Zenodo,Catalog,2,Whole deposit,tissue,PDAC tissue (site to check),N190,https://doi.org/10.5281/zenodo.23933322,Open at snapshot; individual source adjudication required
+10.5281/zenodo.23933322,Zenodo,Catalog,2,Whole deposit,therapy,To check,N190,https://doi.org/10.5281/zenodo.23933322,Open at snapshot; individual source adjudication required
+10.5281/zenodo.24068169,Zenodo,Catalog,1,Whole deposit,therapy,To check,N191,https://doi.org/10.5281/zenodo.24068169,Open at snapshot; individual source adjudication required
+10.57760/sciencedb.015jp,Science Data Bank,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N287,https://doi.org/10.57760/sciencedb.015jp,Open at snapshot; individual source adjudication required
+10.57760/sciencedb.015jp,Science Data Bank,Catalog,1,Whole deposit,therapy,To check,N287,https://doi.org/10.57760/sciencedb.015jp,Open at snapshot; individual source adjudication required
+10.6084/m9.figshare.28299497,figshare,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N289,https://doi.org/10.6084/m9.figshare.28299497,Open at snapshot; individual source adjudication required
+10.6084/m9.figshare.28299497,figshare,Catalog,1,Whole deposit,therapy,To check,N289,https://doi.org/10.6084/m9.figshare.28299497,Open at snapshot; individual source adjudication required
+10.6084/m9.figshare.28618349,figshare,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N290,https://doi.org/10.6084/m9.figshare.28618349,Open at snapshot; individual source adjudication required
+10.6084/m9.figshare.28618349,figshare,Catalog,1,Whole deposit,therapy,To check,N290,https://doi.org/10.6084/m9.figshare.28618349,Open at snapshot; individual source adjudication required
+10.6084/m9.figshare.31829614,figshare,Catalog,1,Whole deposit,therapy,To check,N192,https://doi.org/10.6084/m9.figshare.31829614,Open at snapshot; individual source adjudication required
+Zenodo 22231721,Zenodo,Catalog,1,Whole deposit,therapy,To check,N194,https://zenodo.org/records/22231721,Open at snapshot; individual source adjudication required
+Zenodo 22231721,Zenodo,Catalog,2,Whole deposit,therapy,To check,N194,https://zenodo.org/records/22231721,Open at snapshot; individual source adjudication required
+phs003035.v1.p1,dbGaP,Catalog,1,Whole deposit,therapy,To check,N355,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003035.v1.p1,Open at snapshot; individual source adjudication required
+PMID 40605033,PubMed,Catalog,1,Whole deposit,platform,To check,N225,https://pubmed.ncbi.nlm.nih.gov/40605033/,Open at snapshot; individual source adjudication required
+PMID 41571445,PubMed,Catalog,1,Whole deposit,platform,To check,N299,https://pubmed.ncbi.nlm.nih.gov/41571445/,Open at snapshot; individual source adjudication required
+PMID 41794038,PubMed,Catalog,1,Whole deposit,therapy,To check,N300,https://pubmed.ncbi.nlm.nih.gov/41794038/,Open at snapshot; individual source adjudication required
+PMID 41803885,PubMed,Catalog,1,Whole deposit,tissue,Waiting for second check,N227,https://pubmed.ncbi.nlm.nih.gov/41803885/,Open at snapshot; individual source adjudication required
+PMID 41803885,PubMed,Catalog,1,Whole deposit,therapy,To check,N227,https://pubmed.ncbi.nlm.nih.gov/41803885/,Open at snapshot; individual source adjudication required
+PMID 42028248,PubMed,Catalog,1,Whole deposit,therapy,To check,N228,https://pubmed.ncbi.nlm.nih.gov/42028248/,Open at snapshot; individual source adjudication required
+PMID 42208978,PubMed,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N302,https://pubmed.ncbi.nlm.nih.gov/42208978/,Open at snapshot; individual source adjudication required
+PMID 42463423,PubMed,Catalog,1,Whole deposit,platform,To check,N261,https://pubmed.ncbi.nlm.nih.gov/42463423/,Open at snapshot; individual source adjudication required
+CNP0001144,CNGBdb,Catalog,1,Whole deposit,platform,To check,N230,https://db.genomics.cn/data_resources/project/CNP0001144,Open at snapshot; individual source adjudication required
+CNP0001144,CNGBdb,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N230,https://db.genomics.cn/data_resources/project/CNP0001144,Open at snapshot; individual source adjudication required
+CNP0001144,CNGBdb,Catalog,1,Whole deposit,therapy,To check,N230,https://db.genomics.cn/data_resources/project/CNP0001144,Open at snapshot; individual source adjudication required
+CNP0006821,CNGBdb,Catalog,1,Whole deposit,platform,To check,N233,https://db.genomics.cn/data_resources/project/CNP0006821,Open at snapshot; individual source adjudication required
+CNP0006821,CNGBdb,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N233,https://db.genomics.cn/data_resources/project/CNP0006821,Open at snapshot; individual source adjudication required
+CNP0006821,CNGBdb,Catalog,1,Whole deposit,therapy,To check,N233,https://db.genomics.cn/data_resources/project/CNP0006821,Open at snapshot; individual source adjudication required
+GSE288860,GEO,Catalog,1,Whole deposit,platform,To check,N268,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288860,Open at snapshot; individual source adjudication required
+HRA000075,GSA-Human,Catalog,1,Whole deposit,platform,To check,N150,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA000075,Open at snapshot; individual source adjudication required
+HRA000075,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N150,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA000075,Open at snapshot; individual source adjudication required
+HRA002554,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N153,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA002554,Open at snapshot; individual source adjudication required
+HRA004163,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N155,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA004163,Open at snapshot; individual source adjudication required
+HRA005010,GSA-Human,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N158,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005010,Open at snapshot; individual source adjudication required
+HRA005010,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N158,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005010,Open at snapshot; individual source adjudication required
+HRA005643,GSA-Human,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N356,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005643,Open at snapshot; individual source adjudication required
+HRA005643,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N356,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005643,Open at snapshot; individual source adjudication required
+HRA006180,GSA-Human,Catalog,1,Whole deposit,platform,To check,N161,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA006180,Open at snapshot; individual source adjudication required
+HRA006180,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N161,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA006180,Open at snapshot; individual source adjudication required
+HRA007152,GSA-Human,Catalog,1,Whole deposit,platform,To check,N166,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007152,Open at snapshot; individual source adjudication required
+HRA007335,GSA-Human,Catalog,1,Whole deposit,platform,To check,N169,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007335,Open at snapshot; individual source adjudication required
+HRA007335,GSA-Human,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N169,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007335,Open at snapshot; individual source adjudication required
+HRA007335,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N169,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007335,Open at snapshot; individual source adjudication required
+HRA007335,GSA-Human,Catalog,2,Whole deposit,tissue,PDAC tissue (site to check),N169,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007335,Open at snapshot; individual source adjudication required
+HRA007335,GSA-Human,Catalog,2,Whole deposit,therapy,To check,N169,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007335,Open at snapshot; individual source adjudication required
+HRA007775,GSA-Human,Catalog,1,Whole deposit,platform,To check,N170,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007775,Open at snapshot; individual source adjudication required
+HRA007775,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N170,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007775,Open at snapshot; individual source adjudication required
+HRA010262,GSA-Human,Catalog,1,Whole deposit,platform,To check,N172,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA010262,Open at snapshot; individual source adjudication required
+HRA010262,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N172,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA010262,Open at snapshot; individual source adjudication required
+HRA010740,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N174,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA010740,Open at snapshot; individual source adjudication required
+HRA011374,GSA-Human,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N176,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA011374,Open at snapshot; individual source adjudication required
+HRA011374,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N176,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA011374,Open at snapshot; individual source adjudication required
+HRA012047,GSA-Human,Catalog,1,Whole deposit,platform,To check,N177,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA012047,Open at snapshot; individual source adjudication required
+HRA012047,GSA-Human,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N177,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA012047,Open at snapshot; individual source adjudication required
+HRA014491,GSA-Human,Catalog,1,Whole deposit,platform,To check,N179,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA014491,Open at snapshot; individual source adjudication required
+HRA014491,GSA-Human,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N179,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA014491,Open at snapshot; individual source adjudication required
+HRA014491,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N179,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA014491,Open at snapshot; individual source adjudication required
+HRA014491,GSA-Human,Catalog,2,Whole deposit,platform,To check,N179,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA014491,Open at snapshot; individual source adjudication required
+HRA014491,GSA-Human,Catalog,2,Whole deposit,tissue,PDAC tissue (site to check),N179,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA014491,Open at snapshot; individual source adjudication required
+HRA014491,GSA-Human,Catalog,2,Whole deposit,therapy,To check,N179,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA014491,Open at snapshot; individual source adjudication required
+HRA019223,GSA-Human,Catalog,1,Whole deposit,therapy,To check,N181,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA019223,Open at snapshot; individual source adjudication required
+HRA019926,GSA-Human,Catalog,1,Whole deposit,platform,To check,N183,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA019926,Open at snapshot; individual source adjudication required
+HRA022390,GSA-Human,Catalog,1,Whole deposit,platform,To check,N184,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA022390,Open at snapshot; individual source adjudication required
+OEP00005232,NODE,Catalog,1,Whole deposit,platform,To check,N304,https://www.biosino.org/node/project/detail/OEP00005232,Open at snapshot; individual source adjudication required
+OEP00005232,NODE,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N304,https://www.biosino.org/node/project/detail/OEP00005232,Open at snapshot; individual source adjudication required
+OEP00005232,NODE,Catalog,1,Whole deposit,experiment,To check,N304,https://www.biosino.org/node/project/detail/OEP00005232,Open at snapshot; individual source adjudication required
+OMIX004524,OMIX,Catalog,1,Whole deposit,tissue,Waiting for second check,N196,https://ngdc.cncb.ac.cn/omix/release/OMIX004524,Open at snapshot; individual source adjudication required
+OMIX004524,OMIX,Catalog,1,Whole deposit,therapy,To check,N196,https://ngdc.cncb.ac.cn/omix/release/OMIX004524,Open at snapshot; individual source adjudication required
+OMIX005618,OMIX,Catalog,1,Whole deposit,platform,To check,N197,https://ngdc.cncb.ac.cn/omix/release/OMIX005618,Open at snapshot; individual source adjudication required
+OMIX010176,OMIX,Catalog,1,Whole deposit,therapy,To check,N307,https://ngdc.cncb.ac.cn/omix/release/OMIX010176,Open at snapshot; individual source adjudication required
+OMIX019617,OMIX,Catalog,1,Whole deposit,tissue,Waiting for second check,N198,https://ngdc.cncb.ac.cn/omix/release/OMIX019617,Open at snapshot; individual source adjudication required
+OMIX019617,OMIX,Catalog,1,Whole deposit,therapy,To check,N198,https://ngdc.cncb.ac.cn/omix/release/OMIX019617,Open at snapshot; individual source adjudication required
+PRJCA025850,NGDC BioProject,Catalog,1,Whole deposit,platform,To check,N309,https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA025850,Open at snapshot; individual source adjudication required
+PRJCA025850,NGDC BioProject,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N309,https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA025850,Open at snapshot; individual source adjudication required
+PRJCA025850,NGDC BioProject,Catalog,1,Whole deposit,therapy,To check,N309,https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA025850,Open at snapshot; individual source adjudication required
+PRJDB11730,BioProject,Catalog,1,Whole deposit,tissue,Waiting for second check,N199,https://www.ncbi.nlm.nih.gov/bioproject/PRJDB11730,Open at snapshot; individual source adjudication required
+PRJEB106112,ENA,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N315,https://www.ebi.ac.uk/ena/browser/view/PRJEB106112,Open at snapshot; individual source adjudication required
+PRJEB42275,ENA,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),,https://www.ebi.ac.uk/ena/browser/view/PRJEB42275,Open at snapshot; individual source adjudication required
+PRJNA1299074,BioProject,Catalog,1,Whole deposit,therapy,To check,N245,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1299074,Open at snapshot; individual source adjudication required
+PRJNA1464488,BioProject,Catalog,1,Whole deposit,platform,To check,,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1464488,Open at snapshot; individual source adjudication required
+PRJNA1464488,BioProject,Catalog,1,Whole deposit,tissue,To check,,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1464488,Open at snapshot; individual source adjudication required
+PRJNA1464488,BioProject,Catalog,1,Whole deposit,model,To check,,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1464488,Open at snapshot; individual source adjudication required
+PRJNA1464488,BioProject,Catalog,1,Whole deposit,therapy,To check,,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1464488,Open at snapshot; individual source adjudication required
+PRJNA1464488,BioProject,Catalog,1,Whole deposit,experiment,To check,,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1464488,Open at snapshot; individual source adjudication required
+PRJNA600959,BioProject,Catalog,1,Whole deposit,tissue,PDAC tissue (site to check),N341,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA600959,Open at snapshot; individual source adjudication required
+PRJNA839155,BioProject,Catalog,1,Whole deposit,therapy,To check,N213,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA839155,Open at snapshot; individual source adjudication required
+PRJNA891763,BioProject,Catalog,1,Whole deposit,platform,Waiting for second check,N215,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA891763,Open at snapshot; individual source adjudication required
+PRJNA891763,BioProject,Catalog,1,Whole deposit,tissue,Waiting for second check,N215,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA891763,Open at snapshot; individual source adjudication required
+PRJNA891763,BioProject,Catalog,1,Whole deposit,therapy,To check,N215,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA891763,Open at snapshot; individual source adjudication required
+PRJNA903100,BioProject,Catalog,1,Whole deposit,therapy,To check,N216,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA903100,Open at snapshot; individual source adjudication required
+PRJNA972437,BioProject,Catalog,2,Whole deposit,tissue,PDAC tissue (site to check),N217,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA972437,Open at snapshot; individual source adjudication required
+STT0000056,CNGBdb,Catalog,1,Whole deposit,tissue,Waiting for second check,N253,https://db.genomics.cn/stomics/project/STT0000056,Open at snapshot; individual source adjudication required
+STT0000056,CNGBdb,Catalog,1,Whole deposit,therapy,To check,N253,https://db.genomics.cn/stomics/project/STT0000056,Open at snapshot; individual source adjudication required
+phs002765.v1.p1,dbGaP,Catalog,1,Whole deposit,therapy,To check,N357,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002765.v1.p1,Open at snapshot; individual source adjudication required
+phs003887.v1.p1,dbGaP,Catalog,1,Whole deposit,therapy,To check,N254,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003887.v1.p1,Open at snapshot; individual source adjudication required
+phs004257.v1.p1,dbGaP,Catalog,1,Whole deposit,therapy,Waiting for second check,N262,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs004257.v1.p1,Open at snapshot; individual source adjudication required
+phs004257.v1.p1,dbGaP,Catalog,2,Whole deposit,therapy,Waiting for second check,N262,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs004257.v1.p1,Open at snapshot; individual source adjudication required
+phs004257.v1.p1,dbGaP,Catalog,3,Whole deposit,therapy,Waiting for second check,N262,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs004257.v1.p1,Open at snapshot; individual source adjudication required
+phs004593.v1.p1,dbGaP,Catalog,1,Whole deposit,therapy,To check,N238,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs004593.v1.p1,Open at snapshot; individual source adjudication required
+phs004593.v1.p1,dbGaP,Catalog,2,Whole deposit,therapy,To check,N238,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs004593.v1.p1,Open at snapshot; individual source adjudication required
+SenNet pancreas sections,SenNet,Catalog,1,12 Visium sections · Mouse pancreas,experiment,To check,N267,https://data.sennetconsortium.org/,Open at snapshot; individual source adjudication required

@@ -1,0 +1,208 @@
+accession,repository,catalog_status,entry_check,ledger_ids,entry_url,record_field_flags,disposition
+GSE274673,GEO,Catalog,,N73,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE274673,6,Open or flagged in baseline; see ledger
+GSE194247,GEO,Catalog,,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE194247,1,Record source correction in this PR; other checks may remain
+GSE235315,GEO,Catalog,,N86,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235315,1,Record source correction in this PR; other checks may remain
+GSE211644,GEO,Catalog,,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211644,1,Record source correction in this PR; other checks may remain
+GSE211895,GEO,Catalog,,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE211895,5,Record source correction in this PR; other checks may remain
+GSE292095,GEO,Catalog,,N84,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE292095,2,Open or flagged in baseline; see ledger
+GSE318413,GEO,Catalog,,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE318413,1,Record source correction in this PR; other checks may remain
+GSE241327,GEO,Catalog,,N90,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE241327,1,Record source correction in this PR; other checks may remain
+GSE267680,GEO,Catalog,,N112,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE267680,1,Open or flagged in baseline; see ledger
+HRA010432,GSA-Human,Catalog,Needs your help,N137,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA010432,1,Open or flagged in baseline; see ledger
+GSE299970,GEO,Catalog,,N96,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE299970,1,Record source correction in this PR; other checks may remain
+GSE158356,GEO,Catalog,,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE158356,2,Record source correction in this PR; other checks may remain
+phs004079.v1.p1,dbGaP,Catalog,Needs your help,N138,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs004079.v1.p1,0,Open or flagged in baseline; see ledger
+SCP1644,Single Cell Portal,Catalog,Needs your help,N265,https://singlecell.broadinstitute.org/single_cell/study/SCP1644/microenvironment-drives-cell-state-plasticity-and-drug-response-in-pancreatic-cancer,1,Open or flagged in baseline; see ledger
+OMIX002487,OMIX,Catalog,Needs your help,N347,https://ngdc.cncb.ac.cn/omix/release/OMIX002487,3,Open or flagged in baseline; see ledger
+zgjntrsmmv.1,Mendeley Data,Catalog,Needs your help,N345,https://data.mendeley.com/datasets/zgjntrsmmv,8,Open or flagged in baseline; see ledger
+STT0000061,STOmicsDB,Catalog,Needs your help,N346,https://db.genomics.cn/stomics/project/STT0000061,3,Open or flagged in baseline; see ledger
+E-MTAB-9954,ArrayExpress,Needs check,,,https://www.ebi.ac.uk/gxa/sc/experiments/E-MTAB-9954,0,Open or flagged in baseline; see ledger
+HRA005030,GSA-Human,Needs check,Needs your help,N15,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005030,0,Open or flagged in baseline; see ledger
+HRA014327,GSA-Human,Needs check,,,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA014327,0,Open or flagged in baseline; see ledger
+GSE352671,GEO,Catalog,,N133,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE352671,0,Open or flagged in baseline; see ledger
+GSE350430,GEO,Catalog,,N145,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE350430,0,Open or flagged in baseline; see ledger
+GSE345774,GEO,Catalog,,N144,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE345774,2,Open or flagged in baseline; see ledger
+GSE344730,GEO,Catalog,,N113,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE344730,1,Open or flagged in baseline; see ledger
+GSE335777,GEO,Catalog,,N80;N99,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE335777,0,Open or flagged in baseline; see ledger
+GSE335281,GEO,Catalog,,N256,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE335281,0,Open or flagged in baseline; see ledger
+GSE326466,GEO,Catalog,,N348,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326466,1,Open or flagged in baseline; see ledger
+GSE326458,GEO,Catalog,,N349,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326458,2,Open or flagged in baseline; see ledger
+GSE326455,GEO,Catalog,,N350,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326455,1,Open or flagged in baseline; see ledger
+GSE326447,GEO,Catalog,,N351,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326447,1,Open or flagged in baseline; see ledger
+GSE316796,GEO,Catalog,,N91,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316796,0,Open or flagged in baseline; see ledger
+GSE316003,GEO,Catalog,,N122,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE316003,0,Open or flagged in baseline; see ledger
+GSE314765,GEO,Catalog,,N124,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE314765,0,Open or flagged in baseline; see ledger
+GSE311574,GEO,Catalog,,N76,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE311574,0,Open or flagged in baseline; see ledger
+GSE310925,GEO,Catalog,,N136,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE310925,0,Open or flagged in baseline; see ledger
+GSE309560,GEO,Catalog,,N108,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309560,0,Open or flagged in baseline; see ledger
+GSE309537,GEO,Catalog,,N118,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309537,0,Open or flagged in baseline; see ledger
+GSE306617,GEO,Catalog,,N85,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE306617,0,Open or flagged in baseline; see ledger
+GSE300435,GEO,Needs check,,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE300435,0,Open or flagged in baseline; see ledger
+GSE300217,GEO,Catalog,,N352,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE300217,2,Open or flagged in baseline; see ledger
+GSE300154,GEO,Catalog,,N95,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE300154,1,Open or flagged in baseline; see ledger
+GSE297148,GEO,Catalog,,N109,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297148,2,Open or flagged in baseline; see ledger
+GSE297058,GEO,Catalog,,N123,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE297058,0,Open or flagged in baseline; see ledger
+GSE293004,GEO,Needs check,,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE293004,0,Open or flagged in baseline; see ledger
+GSE291816,GEO,Catalog,,N257,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE291816,1,Open or flagged in baseline; see ledger
+GSE285264,GEO,Catalog,,N130,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE285264,0,Open or flagged in baseline; see ledger
+GSE278961,GEO,Catalog,,N126,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278961,0,Open or flagged in baseline; see ledger
+GSE277080,GEO,Catalog,,N146,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE277080,0,Open or flagged in baseline; see ledger
+GSE276213,GEO,Catalog,,,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276213,4,Open or flagged in baseline; see ledger
+GSE276212,GEO,Catalog,,N110;N134;N259,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276212,2,Open or flagged in baseline; see ledger
+GSE276211,GEO,Catalog,,N111;N135,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276211,2,Open or flagged in baseline; see ledger
+GSE272796,GEO,Catalog,,N92,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE272796,1,Open or flagged in baseline; see ledger
+GSE272463,GEO,Catalog,,N147,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE272463,2,Open or flagged in baseline; see ledger
+GSE253559,GEO,Catalog,,N119,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE253559,1,Open or flagged in baseline; see ledger
+GSE235449,GEO,Catalog,,N97,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE235449,0,Open or flagged in baseline; see ledger
+GSE229877,GEO,Catalog,,N127,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE229877,0,Open or flagged in baseline; see ledger
+GSE224941,GEO,Catalog,,N31,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE224941,0,Open or flagged in baseline; see ledger
+GSE209629,GEO,Catalog,,N128,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE209629,0,Open or flagged in baseline; see ledger
+GSE203612,GEO,Catalog,,N353,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE203612,1,Open or flagged in baseline; see ledger
+GSE199515,GEO,Catalog,,N117,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE199515,0,Open or flagged in baseline; see ledger
+GSE191203,GEO,Catalog,,N75,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE191203,0,Ledger source correction in this PR; rebuild required
+GSE191193,GEO,Catalog,,N78,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE191193,0,Ledger source correction in this PR; rebuild required
+GSE179705,GEO,Catalog,,N114,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE179705,0,Open or flagged in baseline; see ledger
+GSE171603,GEO,Catalog,,N270,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE171603,0,Ledger source correction in this PR; rebuild required
+GSE165399,GEO,Catalog,,N94;N139,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE165399,1,Open or flagged in baseline; see ledger
+GSE154763,GEO,Catalog,,N57;N255,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE154763,1,Open or flagged in baseline; see ledger
+GSE143563,GEO,Catalog,,N132,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE143563,1,Open or flagged in baseline; see ledger
+GSE141017,GEO,Catalog,,N98,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE141017,0,Open or flagged in baseline; see ledger
+GSE134230,GEO,Catalog,,N125,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134230,0,Open or flagged in baseline; see ledger
+GSE76268,GEO,Catalog,,N148,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE76268,0,Open or flagged in baseline; see ledger
+GSE60407,GEO,Catalog,,N87,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE60407,0,Open or flagged in baseline; see ledger
+10.17632/52hc7f6shv,Mendeley Data,Catalog,,N281,https://doi.org/10.17632/52hc7f6shv,1,Open or flagged in baseline; see ledger
+10.17632/r9m66rjtxy,Mendeley Data,Catalog,,N282,https://doi.org/10.17632/r9m66rjtxy,1,Open or flagged in baseline; see ledger
+10.17632/t98pjcd7t6,Mendeley Data,Catalog,,N283,https://doi.org/10.17632/t98pjcd7t6,0,Open or flagged in baseline; see ledger
+10.5061/dryad.kkwh70shs,Dryad,Catalog,,N284,https://datadryad.org/dataset/doi:10.5061/dryad.kkwh70shs,1,Open or flagged in baseline; see ledger
+10.5061/dryad.qnk98sfr2,Dryad,Catalog,,N354,https://doi.org/10.5061/dryad.qnk98sfr2,1,Open or flagged in baseline; see ledger
+10.5281/zenodo.10842010,Zenodo,Catalog,,,https://doi.org/10.5281/zenodo.10842010,1,Open or flagged in baseline; see ledger
+10.5281/zenodo.13322859,Zenodo,Catalog,,N249,https://doi.org/10.5281/zenodo.13322859,3,Open or flagged in baseline; see ledger
+10.5281/zenodo.14051631,Zenodo,Catalog,,N285,https://doi.org/10.5281/zenodo.14051631,1,Open or flagged in baseline; see ledger
+10.5281/zenodo.15621033,Zenodo,Catalog,,N185,https://doi.org/10.5281/zenodo.15621033,0,Open or flagged in baseline; see ledger
+10.5281/zenodo.16636352,Zenodo,Catalog,,N239,https://doi.org/10.5281/zenodo.16636352,0,Open or flagged in baseline; see ledger
+10.5281/zenodo.16940156,Zenodo,Catalog,,N271,https://doi.org/10.5281/zenodo.16940156,0,Open or flagged in baseline; see ledger
+10.5281/zenodo.17108058,Zenodo,Catalog,,,https://doi.org/10.5281/zenodo.17108058,2,Open or flagged in baseline; see ledger
+10.5281/zenodo.17519495,Zenodo,Catalog,,N286,https://doi.org/10.5281/zenodo.17519495,0,Open or flagged in baseline; see ledger
+10.5281/zenodo.17760848,Zenodo,Catalog,,,https://doi.org/10.5281/zenodo.17760848,1,Open or flagged in baseline; see ledger
+10.5281/zenodo.18652436,Zenodo,Catalog,,N234,https://doi.org/10.5281/zenodo.18652436,1,Open or flagged in baseline; see ledger
+10.5281/zenodo.18882156,Zenodo,Catalog,,N240,https://doi.org/10.5281/zenodo.18882156,0,Open or flagged in baseline; see ledger
+10.5281/zenodo.20155068,Zenodo,Catalog,,N186,https://doi.org/10.5281/zenodo.20155068,1,Open or flagged in baseline; see ledger
+10.5281/zenodo.20202632,Zenodo,Catalog,,N274,https://doi.org/10.5281/zenodo.20202632,1,Open or flagged in baseline; see ledger
+10.5281/zenodo.21022119,Zenodo,Catalog,,N187,https://doi.org/10.5281/zenodo.21022119,0,Open or flagged in baseline; see ledger
+10.5281/zenodo.21040228,Zenodo,Catalog,,N188,https://doi.org/10.5281/zenodo.21040228,5,Open or flagged in baseline; see ledger
+10.5281/zenodo.22246344,Zenodo,Catalog,,N273,https://doi.org/10.5281/zenodo.22246344,4,Open or flagged in baseline; see ledger
+10.5281/zenodo.23445309,Zenodo,Catalog,,N250,https://doi.org/10.5281/zenodo.23445309,0,Open or flagged in baseline; see ledger
+10.5281/zenodo.23933322,Zenodo,Catalog,,N190,https://doi.org/10.5281/zenodo.23933322,5,Open or flagged in baseline; see ledger
+10.5281/zenodo.24068169,Zenodo,Catalog,,N191,https://doi.org/10.5281/zenodo.24068169,1,Open or flagged in baseline; see ledger
+10.57760/sciencedb.015jp,Science Data Bank,Catalog,,N287,https://doi.org/10.57760/sciencedb.015jp,2,Open or flagged in baseline; see ledger
+10.6084/m9.figshare.28299497,figshare,Catalog,,N289,https://doi.org/10.6084/m9.figshare.28299497,2,Open or flagged in baseline; see ledger
+10.6084/m9.figshare.28618349,figshare,Catalog,,N290,https://doi.org/10.6084/m9.figshare.28618349,2,Open or flagged in baseline; see ledger
+10.6084/m9.figshare.31829614,figshare,Catalog,,N192,https://doi.org/10.6084/m9.figshare.31829614,1,Open or flagged in baseline; see ledger
+10.7910/dvn/cqptsi,Harvard Dataverse,Catalog,,N291,https://doi.org/10.7910/dvn/cqptsi,0,Open or flagged in baseline; see ledger
+Zenodo 22231721,Zenodo,Catalog,,N194,https://zenodo.org/records/22231721,2,Open or flagged in baseline; see ledger
+PRJNA630992,BioProject,Catalog,,N292,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA630992,0,Open or flagged in baseline; see ledger
+phs003035.v1.p1,dbGaP,Catalog,,N355,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003035.v1.p1,1,Open or flagged in baseline; see ledger
+PMID 36930707,PubMed,Catalog,,N219,https://pubmed.ncbi.nlm.nih.gov/36930707/,0,Open or flagged in baseline; see ledger
+PMID 38097870,PubMed,Catalog,,N221,https://pubmed.ncbi.nlm.nih.gov/38097870/,0,Open or flagged in baseline; see ledger
+PMID 38816396,PubMed,Catalog,,N295,https://pubmed.ncbi.nlm.nih.gov/38816396/,0,Open or flagged in baseline; see ledger
+PMID 38903082,PubMed,Catalog,,N296,https://pubmed.ncbi.nlm.nih.gov/38903082/,0,Open or flagged in baseline; see ledger
+PRJNA960830,BioProject,Catalog,,N222,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA960830,0,Open or flagged in baseline; see ledger
+PRJEB86016,ENA,Catalog,,N297,https://www.ebi.ac.uk/ena/browser/view/PRJEB86016,0,Open or flagged in baseline; see ledger
+PRJNA1209794,BioProject,Catalog,,N298,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1209794,0,Open or flagged in baseline; see ledger
+PMID 40605033,PubMed,Catalog,,N225,https://pubmed.ncbi.nlm.nih.gov/40605033/,1,Open or flagged in baseline; see ledger
+PMID 41249153,PubMed,Catalog,,N226,https://pubmed.ncbi.nlm.nih.gov/41249153/,0,Open or flagged in baseline; see ledger
+PMID 41571445,PubMed,Catalog,,N299,https://pubmed.ncbi.nlm.nih.gov/41571445/,1,Open or flagged in baseline; see ledger
+PMID 41794038,PubMed,Catalog,,N300,https://pubmed.ncbi.nlm.nih.gov/41794038/,1,Open or flagged in baseline; see ledger
+PMID 41803885,PubMed,Catalog,,N227,https://pubmed.ncbi.nlm.nih.gov/41803885/,2,Open or flagged in baseline; see ledger
+PMID 42028248,PubMed,Catalog,,N228,https://pubmed.ncbi.nlm.nih.gov/42028248/,1,Open or flagged in baseline; see ledger
+PMID 42208978,PubMed,Catalog,,N302,https://pubmed.ncbi.nlm.nih.gov/42208978/,1,Open or flagged in baseline; see ledger
+PMID 42242222,PubMed,Catalog,,N303,https://pubmed.ncbi.nlm.nih.gov/42242222/,0,Open or flagged in baseline; see ledger
+PMID 42463423,PubMed,Catalog,,N261,https://pubmed.ncbi.nlm.nih.gov/42463423/,1,Open or flagged in baseline; see ledger
+PMID 42805762,PubMed,Catalog,,N229,https://pubmed.ncbi.nlm.nih.gov/42805762/,0,Open or flagged in baseline; see ledger
+CNP0001144,CNGBdb,Catalog,,N230,https://db.genomics.cn/data_resources/project/CNP0001144,3,Open or flagged in baseline; see ledger
+CNP0006821,CNGBdb,Catalog,,N233,https://db.genomics.cn/data_resources/project/CNP0006821,3,Open or flagged in baseline; see ledger
+E-MTAB-11730,ArrayExpress,Catalog,,N278,https://www.ebi.ac.uk/biostudies/arrayexpress/studies/E-MTAB-11730,0,Open or flagged in baseline; see ledger
+GSE288860,GEO,Catalog,,N268,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288860,1,Open or flagged in baseline; see ledger
+GSE325036,GEO,Catalog,,N235,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE325036,0,Open or flagged in baseline; see ledger
+HRA000075,GSA-Human,Catalog,,N150,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA000075,2,Open or flagged in baseline; see ledger
+HRA002013,GSA-Human,Catalog,,N152,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA002013,0,Open or flagged in baseline; see ledger
+HRA002554,GSA-Human,Catalog,,N153,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA002554,1,Open or flagged in baseline; see ledger
+HRA003065,GSA-Human,Catalog,,N154,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA003065,0,Open or flagged in baseline; see ledger
+HRA004163,GSA-Human,Catalog,,N155,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA004163,1,Open or flagged in baseline; see ledger
+HRA005010,GSA-Human,Catalog,,N158,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005010,2,Open or flagged in baseline; see ledger
+HRA005520,GSA-Human,Catalog,,N159,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005520,0,Open or flagged in baseline; see ledger
+HRA005643,GSA-Human,Catalog,,N356,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005643,2,Open or flagged in baseline; see ledger
+HRA005763,GSA-Human,Catalog,,N160,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA005763,0,Open or flagged in baseline; see ledger
+HRA006180,GSA-Human,Catalog,,N161,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA006180,2,Open or flagged in baseline; see ledger
+HRA007136,GSA-Human,Catalog,,N165,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007136,0,Open or flagged in baseline; see ledger
+HRA007152,GSA-Human,Catalog,,N166,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007152,1,Open or flagged in baseline; see ledger
+HRA007288,GSA-Human,Catalog,,N167,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007288,0,Open or flagged in baseline; see ledger
+HRA007290,GSA-Human,Catalog,,N168,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007290,0,Open or flagged in baseline; see ledger
+HRA007335,GSA-Human,Catalog,,N169,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007335,5,Open or flagged in baseline; see ledger
+HRA007775,GSA-Human,Catalog,,N170,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA007775,2,Open or flagged in baseline; see ledger
+HRA010262,GSA-Human,Catalog,,N172,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA010262,2,Open or flagged in baseline; see ledger
+HRA010277,GSA-Human,Catalog,,N173,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA010277,0,Open or flagged in baseline; see ledger
+HRA010740,GSA-Human,Catalog,,N174,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA010740,1,Open or flagged in baseline; see ledger
+HRA011374,GSA-Human,Catalog,,N176,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA011374,2,Open or flagged in baseline; see ledger
+HRA012047,GSA-Human,Catalog,,N177,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA012047,2,Open or flagged in baseline; see ledger
+HRA012463,GSA-Human,Catalog,,N178,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA012463,0,Open or flagged in baseline; see ledger
+HRA014491,GSA-Human,Catalog,,N179,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA014491,6,Open or flagged in baseline; see ledger
+HRA018263,GSA-Human,Catalog,,N180,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA018263,0,Open or flagged in baseline; see ledger
+HRA019223,GSA-Human,Catalog,,N181,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA019223,1,Open or flagged in baseline; see ledger
+HRA019926,GSA-Human,Catalog,,N183,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA019926,1,Open or flagged in baseline; see ledger
+HRA022390,GSA-Human,Catalog,,N184,https://ngdc.cncb.ac.cn/gsa-human/browse/HRA022390,1,Open or flagged in baseline; see ledger
+OEP00005232,NODE,Catalog,,N304,https://www.biosino.org/node/project/detail/OEP00005232,3,Open or flagged in baseline; see ledger
+OEP00006497,NODE,Catalog,,N305,https://www.biosino.org/node/project/detail/OEP00006497,0,Open or flagged in baseline; see ledger
+OMIX003774,OMIX,Catalog,,N306,https://ngdc.cncb.ac.cn/omix/release/OMIX003774,0,Open or flagged in baseline; see ledger
+OMIX004524,OMIX,Catalog,,N196,https://ngdc.cncb.ac.cn/omix/release/OMIX004524,2,Open or flagged in baseline; see ledger
+OMIX005618,OMIX,Catalog,,N197,https://ngdc.cncb.ac.cn/omix/release/OMIX005618,1,Open or flagged in baseline; see ledger
+OMIX010176,OMIX,Catalog,,N307,https://ngdc.cncb.ac.cn/omix/release/OMIX010176,1,Open or flagged in baseline; see ledger
+OMIX019617,OMIX,Catalog,,N198,https://ngdc.cncb.ac.cn/omix/release/OMIX019617,2,Open or flagged in baseline; see ledger
+PPR717676,Europe PMC preprint,Catalog,,N260,https://europepmc.org/article/PPR/PPR717676,0,Open or flagged in baseline; see ledger
+PPR957359,Europe PMC preprint,Catalog,,N308,https://europepmc.org/article/PPR/PPR957359,0,Open or flagged in baseline; see ledger
+PRJCA025850,NGDC BioProject,Catalog,,N309,https://ngdc.cncb.ac.cn/bioproject/browse/PRJCA025850,3,Open or flagged in baseline; see ledger
+PRJDB11730,BioProject,Catalog,,N199,https://www.ncbi.nlm.nih.gov/bioproject/PRJDB11730,1,Open or flagged in baseline; see ledger
+PRJDB19655,BioProject,Catalog,,N200,https://www.ncbi.nlm.nih.gov/bioproject/PRJDB19655,0,Open or flagged in baseline; see ledger
+PRJDB45498,BioProject,Catalog,,N201,https://www.ncbi.nlm.nih.gov/bioproject/PRJDB45498,0,Open or flagged in baseline; see ledger
+PRJEB106112,ENA,Catalog,,N315,https://www.ebi.ac.uk/ena/browser/view/PRJEB106112,1,Open or flagged in baseline; see ledger
+PRJEB39828,ENA,Catalog,,N241,https://www.ebi.ac.uk/ena/browser/view/PRJEB39828,0,Open or flagged in baseline; see ledger
+PRJEB40292,ENA,Catalog,,N251,https://www.ebi.ac.uk/ena/browser/view/PRJEB40292,0,Open or flagged in baseline; see ledger
+PRJEB42275,ENA,Catalog,,,https://www.ebi.ac.uk/ena/browser/view/PRJEB42275,1,Open or flagged in baseline; see ledger
+PRJEB47593,ENA,Catalog,,N319,https://www.ebi.ac.uk/ena/browser/view/PRJEB47593,0,Open or flagged in baseline; see ledger
+PRJEB85162,ENA,Catalog,,N320,https://www.ebi.ac.uk/ena/browser/view/PRJEB85162,0,Open or flagged in baseline; see ledger
+PRJEB87258,ENA,Catalog,,N321,https://www.ebi.ac.uk/ena/browser/view/PRJEB87258,0,Open or flagged in baseline; see ledger
+PRJEB87408,ENA,Catalog,,N242,https://www.ebi.ac.uk/ena/browser/view/PRJEB87408,0,Open or flagged in baseline; see ledger
+PRJEB87411,ENA,Catalog,,N243,https://www.ebi.ac.uk/ena/browser/view/PRJEB87411,0,Open or flagged in baseline; see ledger
+PRJEB89700,ENA,Catalog,,N322,https://www.ebi.ac.uk/ena/browser/view/PRJEB89700,0,Open or flagged in baseline; see ledger
+PRJNA1066994,BioProject,Catalog,,N202,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1066994,0,Open or flagged in baseline; see ledger
+PRJNA1085291,BioProject,Catalog,,N244,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1085291,0,Open or flagged in baseline; see ledger
+PRJNA1095888,BioProject,Catalog,,N324,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1095888,0,Open or flagged in baseline; see ledger
+PRJNA1147010,BioProject,Catalog,,N326,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1147010,0,Open or flagged in baseline; see ledger
+PRJNA1182991,BioProject,Catalog,,N327,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1182991,0,Open or flagged in baseline; see ledger
+PRJNA1254428,BioProject,Catalog,,N330,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1254428,0,Open or flagged in baseline; see ledger
+PRJNA1271597,BioProject,Catalog,,N205,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1271597,0,Open or flagged in baseline; see ledger
+PRJNA1278881,BioProject,Catalog,,N206,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1278881,0,Open or flagged in baseline; see ledger
+PRJNA1299074,BioProject,Catalog,,N245,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1299074,1,Open or flagged in baseline; see ledger
+PRJNA1393851,BioProject,Catalog,,N246,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1393851,0,Open or flagged in baseline; see ledger
+PRJNA1464488,BioProject,Catalog,,,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1464488,5,Open or flagged in baseline; see ledger
+PRJNA1509429,BioProject,Catalog,,N338,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1509429,0,Open or flagged in baseline; see ledger
+PRJNA1534447,BioProject,Catalog,,N208,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA1534447,0,Open or flagged in baseline; see ledger
+PRJNA496487,BioProject,Catalog,,N209,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA496487,0,Open or flagged in baseline; see ledger
+PRJNA600959,BioProject,Catalog,,N341,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA600959,1,Open or flagged in baseline; see ledger
+PRJNA605101,BioProject,Catalog,,N210,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA605101,0,Open or flagged in baseline; see ledger
+PRJNA611464,BioProject,Catalog,,N248,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA611464,0,Open or flagged in baseline; see ledger
+PRJNA655483,BioProject,Catalog,,N342,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA655483,0,Open or flagged in baseline; see ledger
+PRJNA698630,BioProject,Catalog,,N211,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA698630,0,Open or flagged in baseline; see ledger
+PRJNA783473,BioProject,Catalog,,N212,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA783473,0,Open or flagged in baseline; see ledger
+PRJNA839155,BioProject,Catalog,,N213,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA839155,1,Open or flagged in baseline; see ledger
+PRJNA885258,BioProject,Catalog,,N344,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA885258,0,Open or flagged in baseline; see ledger
+PRJNA891763,BioProject,Catalog,,N215,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA891763,3,Open or flagged in baseline; see ledger
+PRJNA903100,BioProject,Catalog,,N216,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA903100,1,Open or flagged in baseline; see ledger
+PRJNA972437,BioProject,Catalog,,N217,https://www.ncbi.nlm.nih.gov/bioproject/PRJNA972437,1,Open or flagged in baseline; see ledger
+STDS0000334,STOmicsDB,Catalog,,N237,https://db.genomics.cn/stomics/datasets/STDS0000334,0,Open or flagged in baseline; see ledger
+STT0000056,CNGBdb,Catalog,,N253,https://db.genomics.cn/stomics/project/STT0000056,2,Open or flagged in baseline; see ledger
+phs002765.v1.p1,dbGaP,Catalog,,N357,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs002765.v1.p1,1,Open or flagged in baseline; see ledger
+phs003887.v1.p1,dbGaP,Catalog,,N254,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs003887.v1.p1,1,Open or flagged in baseline; see ledger
+phs004257.v1.p1,dbGaP,Catalog,,N262,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs004257.v1.p1,3,Open or flagged in baseline; see ledger
+phs004593.v1.p1,dbGaP,Catalog,,N238,https://www.ncbi.nlm.nih.gov/projects/gap/cgi-bin/study.cgi?study_id=phs004593.v1.p1,2,Open or flagged in baseline; see ledger
+SenNet pancreas sections,SenNet,Catalog,,N267,https://data.sennetconsortium.org/,1,Open or flagged in baseline; see ledger
