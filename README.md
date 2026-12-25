@@ -4,6 +4,8 @@ PancHub is a searchable catalog of single-cell, spatial and chromatin accessibil
 
 **Open PancHub:** https://amirmaharati.github.io/PancHub/
 
+**Human study annotations:** [Human study curation](human-studies.html) — clinical therapy and collection context, specimens, overlap, annotation-file availability, and evidence-linked correction decisions. Use the CSV or JSON export from that page. These are study-level annotations, not silently applied sample-level findings.
+
 ## Use it offline
 
 Download this repository and double-click `index.html`. It runs in any modern browser, with no server or install. Links to studies and repositories open online.
@@ -47,6 +49,15 @@ python tools/build_catalog.py
 It rebuilds the CSV files and the generated parts of `index.html` from `data/` and `curation/`. Do not edit the generated blocks in `index.html` by hand (they sit between `START` and `END` comments).
 
 Labels for assay, material, tissue, treatment and genome assembly are first read by rules from the record text. Most are not hand-checked; the original text is kept beside them.
+
+To rebuild the human study curation page and its CSV from the reviewed JSON:
+
+```sh
+python tools/build_human_studies.py
+python tests/human_study_check.py
+```
+
+The JSON retains the submitted workbook evidence, original values for edited fields, a follow-up source-search audit, and adjudication notes. A source-confirmed review note does not imply that every field is independently verified. Canonical sample-level corrections still require the existing result-review and rebuild workflow.
 
 ## License
 
