@@ -949,7 +949,7 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
 <div><h3>Facts on each box</h3><p>Each dataset card shows four facts. Year is the year GEO made the series public. GEO records is the number of pancreas sample records in GEO, with what one record stands for (a library, a cell, a tissue section or a tissue region), read from the technology. It is not the number of patients. With a search or filter, the card also shows how many of these records match. Files lists the file formats in the GEO supplementary files ("Archive" is a packed file whose contents are not listed). Access summarises the access label: Open, Controlled, Restricted or To check. Datasets outside GEO have no year or sample count yet.</p></div>
 <div><h3>Leaving things out</h3><p>"Leave out" hides records and samples with the chosen values; a dataset stays when it has other records. With two or more assays chosen, "All chosen assays in the same dataset" keeps only datasets that have every one of them. "Public raw data" includes GEO series with public files and raw reads in SRA. The access of each run was not opened one by one.</p></div>
 <div><h3>Must include</h3><p>"Must include" filters look at the whole dataset. "Raw reads deposited" is yes for GEO series linked to SRA, for raw-read repositories (BioProject/SRA, ENA, GSA, dbGaP, EGA, JGA, CNGBdb) and for access labels that name raw data; controlled data count. "Processed data files" is yes when GEO lists matrices, objects or tables, for file repositories (Zenodo, figshare, Mendeley Data, Dryad, STOmicsDB, OMIX) and for access labels that name processed data. "Normal or adjacent tissue" is yes for tissue beside a tumour and for pancreas or other organ tissue from a donor or control without cancer; blood and pancreatitis do not count. "Primary tumour and metastasis" means both are in the dataset, not always from the same patients. "New in Dec 2026" marks datasets added by the systematic search closed on 6 December 2026.</p></div>
-<div><h3>Ask in plain words</h3><p>"Ask in plain words" runs inside the page, with no AI, no internet and no API key. It looks for fixed words and phrases (species, assay, technology, tissue, model, treatment, data files and years) and sets the matching filters; other words go to the search box. Words that find nothing together with the filters and the other words are left out, and the page says so. A dataset identifier in the question is looked up directly. After "without", "excluding" or "not", the words that follow go to the Leave out filter, or to the search box with a minus sign (-word). The filters it sets can be changed or undone. The search knows common spellings: plurals, PANC-1 and PANC1, tumour and tumor, and short names such as CAF, TAM, EMT and Treg. Results show 20 per page by default; choose 10, 20, 30, 50 or 100 beside Sort.</p></div>
+<div><h3>Ask in plain words</h3><p>"Ask in plain words" runs inside the page, with no AI, no internet and no API key. It looks for fixed words and phrases (species, assay, technology, tissue, model, treatment, data files and years) and sets the matching filters; other words go to the search box. Words that find nothing together with the filters and the other words are left out, and the page says so. A dataset identifier in the question is looked up directly. When a question names two species, technologies, models or metastasis sites ("human and mouse"), datasets with either one are shown. Several dataset identifiers are looked up together. A country or institute can be searched too, for example Germany or Stanford; it is known only for part of the datasets. After "without", "excluding" or "not", the words that follow go to the Leave out filter, or to the search box with a minus sign (-word). The filters it sets can be changed or undone. The search knows common spellings: plurals, PANC-1 and PANC1, tumour and tumor, and short names such as CAF, TAM, EMT and Treg. Results show 20 per page by default; choose 10, 20, 30, 50 or 100 beside Sort.</p></div>
 <div><h3>Study groups</h3><p>The study total groups linked accessions from the same publication. A study group may overlap with another publication's cohort. The access label describes the listed deposit. Linked records may provide an additional route to raw or processed data.</p></div>
 <div><h3>Ask AI</h3><p>This uses the visitor's own API key. The key and the question go from the browser straight to the chosen AI provider, never to PancHub. The AI asks for searches, the page runs them, and the matching rows are sent back to the AI. Answers can be wrong and are not checked by a curator.</p></div></div>
           <button class="button secondary" id="methods-toggle" type="button" aria-expanded="false" aria-controls="methods-more">Show more</button>
@@ -6895,6 +6895,7 @@ function matchesOne(field, actual, selected) {
 // so "scRNA-seq" finds "scRNA seq" and "naive" finds "naïve".
 function fold(text) {
   return String(text ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
+    .replace(/[αβγδκ]/g, letter => ({ α: 'alpha', β: 'beta', γ: 'gamma', δ: 'delta', κ: 'kappa' })[letter])
     .replace(/[\s\-_:]+/g, ' ')
     // British and American spelling
     .replace(/tumour/g, 'tumor').replace(/ageing/g, 'aging').replace(/signalling/g, 'signaling').replace(/caerulein/g, 'cerulein');
@@ -6924,8 +6925,20 @@ const SYNONYMS = [
   ['g12d', 'kras g12d', 'krasg12d'],
   ['g12c', 'kras g12c', 'krasg12c'],
   ['mia paca', 'miapaca', 'mia paca 2', 'mia paca2', 'miapaca 2', 'miapaca2'],
-  ['tgf beta', 'tgfbeta', 'tgfb', 'tgf b', 'tgf β', 'tgfβ', 'transforming growth factor beta'],
+  ['tgf beta', 'tgfbeta', 'tgfb', 'tgf b', 'transforming growth factor beta'],
   ['pd l1', 'pdl1', 'cd274'],
+  ['tnf alpha', 'tnfalpha', '^tnfa$', 'tnf a'],
+  ['ifn gamma', 'ifngamma', '^ifng', 'interferon gamma'],
+  ['nf kappa b', 'nf kappab', 'nfkappab', 'nfkb', 'nf kb'],
+  ['beta catenin', 'ctnnb1'],
+  // Countries and institutes, for the place of a dataset
+  ['united kingdom', '^uk$'],
+  ['^usa$', 'united states'],
+  ['korea', 'south korea', 'korean'],
+  ['china', 'chinese'],
+  ['japan', 'japanese'],
+  ['italy', 'italian'],
+  ['cshl', 'cold spring harbor'],
   ['mdsc', 'myeloid derived suppressor', 'myeloid derived suppressor cell'],
   ['chemoresistance', 'chemo resistance', 'chemoresistant', 'chemo resistant'],
   // A leading "^" means: only at the start of a word, so "t cell" is not found in "adult cell".
@@ -6956,6 +6969,7 @@ const groupOf = phrase => synonymOf.get(phrase) || synonymOf.get(singular(phrase
 // Names that are also written with a space before their number.
 const NUMBERED_NAMES = /^(?:pd|panc|il|interleukin|paca|bxpc|aspc|capan|ctla|lag|tim|cd|suit|hpaf|cfpac|psn)$/;
 // Other ways to write one word that is in no group.
+const LISTED_ID = /^(?:gse|gsm|prj[a-z]{2}|hra|cra|omix|phs|egas|egad|jgas|cnp|stds|stt|oep|scp)\d{3,}(?:\.[\w.]+)?$/;
 const ID_START = /^(?:gse|gsm|prj[a-z]+|hra|cra|omix|phs|egas|egad|jgas|cnp|stds|stt|oep|scp|ppr|pmid|srr|srx|srp|samn)$/;
 const WORD_ENDS = new Set('rna dna seq omic omics kras kpc virus blast mab tumor cell cells nuclei alpha beta gamma'.split(' '));
 function spellings(unit) {
@@ -6995,9 +7009,11 @@ function parseQuery(query) {
 }
 function queryTerms(query) {
   // "CD8+" is searched as "CD8".
-  const units = query.split(/\s+/).map(word => fold(word).replace(/([a-z0-9])\++$/, '$1').trim()).filter(Boolean);
+  const units = query.split(/[\s,;]+/).map(word => fold(word).replace(/([a-z0-9])\++$/, '$1').trim()).filter(Boolean);
   // "PANC 1" and "interleukin 6" are one name.
   for (let i = units.length - 1; i > 0; i--) if (/^\d{1,3}$/.test(units[i]) && NUMBERED_NAMES.test(units[i - 1])) units.splice(i - 1, 2, units[i - 1] + ' ' + units[i]);
+  // Several identifiers are a list: every dataset that has one of them is found.
+  if (units.length > 1 && units.every(unit => LISTED_ID.test(unit))) return [units];
   const terms = [];
   for (let i = 0; i < units.length;) {
     let length = Math.min(4, units.length - i);
@@ -7055,8 +7071,11 @@ function cached(cache, object, make) {
 }
 const entryIds = entry => cached(caches.ids, entry, () => fold([entry.id, entry.url, ...entry.links.map(([, url]) => url),
   ...entry.links.flatMap(([, url]) => idsIn(url)), ...idsIn(entry.fullDescription)].join(' ')));
+// Country and institute of the submitter, without words that would also match a topic ("Center for Stem Cell Medicine").
+const PLACE_COMMON = /\b(?:of|for|and|the|in|at|centers?|centre|cancer|medicines?|medical|research|national|health|sciences?|scientific|laborator(?:y|ies)|lab|cells?|stem|regenerative|genes?|therapy|state|union|affiliated|molecular|advanced|genom(?:e|ics?)|technology|technical|general|first|oncology|clinical|clinic|key|inc|comprehensive|diseases?|studies|biological|children|people|women|network|translational|graduate|normal|life|liver|tumor|immunology|immunoregulation|infection|neuroscience|foundation|basic|case|system|public|excellence|discovery|regulation|computational|central|western|dcc|city|provincial|bay|electronic|consulting)\b/g;
+const placeHay = entry => fold(entry.place).replace('cold spring harbor', 'cshl').replace(PLACE_COMMON, ' ');
 const entryHay = entry => cached(caches.entry, entry, () => fold([entry.id, entry.title, entry.repo, entry.status, entry.sampleIds || '',
-  ...idsIn(entry.url), ...entry.links.flatMap(([, url]) => idsIn(url)), ...idsIn(entry.fullDescription)].join(' ')));
+  placeHay(entry), ...idsIn(entry.url), ...entry.links.flatMap(([, url]) => idsIn(url)), ...idsIn(entry.fullDescription)].join(' ')));
 const recordHay = record => cached(caches.record, record, () => fold([record.label, record.species, record.modality, record.platform,
   record.tissue, record.model, record.therapy, record.experiment, record.check, record.detail || ''].join(' ')));
 // Sample search text is folded in small steps after the samples show, so the page answers at once.
@@ -7071,7 +7090,7 @@ function indexSamples(limit = samples.length) {
       sample.treatment_protocol, sample.characteristics, sample.description, sample.instrument, sample.assembly,
       sample.assembly_written, sample.library_strategy,
       ...sample.datasets, ...sample.rawAccessions.flatMap(({ biosample, experiment, run }) => [biosample, experiment, run]),
-      ...sample.datasets.map(id => entryById.get(id)?.title || '')].join(' '));
+      ...sample.datasets.map(id => entryById.get(id)).filter(Boolean).flatMap(entry => [entry.title, placeHay(entry)])].join(' '));
     if (indexedSamples === samples.length - 1) performance.mark('pdac-sample-index-ready');
   }
 }
@@ -8874,13 +8893,15 @@ const ASK_STOP = new Set(('a about after all also an and any are as at available
   // words of the question itself
   'am know known role roles investigate investigating compare comparing comparison between change changes changed use uses ' +
   'project projects phd thesis want interested learn understand explore download downloaded access ' +
-  'more less fewer than least plus same versus vs several multiple many').split(' '));
+  'never more less fewer than least plus same versus vs several multiple many').split(' '));
 // Words that say little without another one. When not all words fit together, these are given up first.
 const ASK_WEAK = new Set(('signaling signalling pathway pathways expression gene genes cell cells response responses resistance ' +
   'resistant inhibitor inhibitors inhibition therapy therapies treatment loss mutation mutations mutant associated related driven ' +
   'function functions mechanism mechanisms effect effects interaction interactions activity model models type types subtype subtypes ' +
   'state states marker markers level levels development progression formation shape affect influence regulate drive promote ' +
   'analysis profile atlas different new more most than same plus versus vs largest least non long early late high low ' +
+  'express expressed expresses expressing higher lower detected detect across plot test own panel panels captured score report reports reported status size file ' +
+  'script command query lab author authors two side one month tell when link most table plan paper cited protein feed metadata nature depth quality trail median ' +
   'whole overall older younger matched paired joint reference head tail wild type images image imaging files arrays et al').split(' '));
 // Names that hold a word that is dropped or read as a filter below ("cancer", "chemo"); the search knows the short form.
 const ASK_NAMES = [
@@ -8904,7 +8925,7 @@ const ASK_DRUGS = /\b(gemcitabine|folfirinox|nab paclitaxel|paclitaxel|irinoteca
 // starts a new part. "Not treated" and "without chemotherapy" are treatment answers and are read later.
 const ASK_WITHOUT = new RegExp('\\b(?:' +
   '(?:but )?(?:excluding|excludes?|except(?: for)?|leav(?:e|ing) out|minus|other than|rather than|instead of|apart from|ignor(?:e|ing))|' +
-  '(?:but |and |that (?:do|does|are|is) |which (?:do|does|are|is) |do |does |are |is )?(?:not|no|without|lacking|never)(?: (?:any|from|in|include|including|contain|containing|have|having|use|using|the|a))*' +
+  '(?:but |and |that (?:do|does|are|is) |which (?:do|does|are|is) |do |does |are |is )?(?:not|no|without|lacking|neither)(?: (?:any|from|in|include|including|contain|containing|have|having|use|using|the|a))*' +
   '(?! (?:only|just|reported|applicable|necessarily|(?:yet |been |previously |prior |neoadjuvant |receiv\\w* |giv\\w* |had |undergo\\w* )*(?:treat\\w*|therap\\w*|chemo\\w*|radio\\w*|neoadjuvant|receiv\\w*|cancer)\\b))|' +
   'non(?= (?:mouse|mice|murine|human|metasta\\w+|organoids?|cell lines?|spatial|xenografts?|pdx)\\b)' +
   ')(?= )');
@@ -8946,16 +8967,32 @@ function readQuestion(question, part = false) {
     const doi = id[0].startsWith('10.') && /10\.\d{4,9}\/[^\s"'<>?;,)]+/.exec(question.toLowerCase());
     out.id = doi ? doi[0].replace(/\.$/, '') : id[0].replace(/^(?:pmid|pubmed) /, '');
   }
+  // More identifiers in one question are looked up together.
+  if (out.id && LISTED_ID.test(out.id)) {
+    const more = [out.id];
+    for (let next; (next = text.match(ASK_ID)) && LISTED_ID.test(next[0]);) more.push(take(ASK_ID)[0]);
+    out.id = [...new Set(more)].join(' ');
+  }
   const both = (field, value) => {
     if (!out.set[field]) out.set[field] = value;
     const sampleField = { modality: 'assay', model: 'model', tissue: 'tissue' }[field] || field;
     if (!out.sample[sampleField]) out.sample[sampleField] = value;
   };
+  // A second value of a field that the question also names: "human and mouse", "Visium or Xenium". Either one counts.
+  const also = (field, value) => {
+    const sampleField = { model: 'model', tissue: 'tissue' }[field] || field;
+    for (const [target, key] of [[out.set, field], [out.sample, sampleField]]) {
+      if (!target[key]) target[key] = value;
+      else if (!picks(target[key]).includes(value)) target[key] = [...picks(target[key]), value];
+    }
+  };
   const flag = key => { if (!out.flags.includes(key)) out.flags.push(key); };
 
   if (wants(/\b(samples?|gsm\w*|libraries|library)\b/)) out.view = 'samples';
-  const patientWords = /\b(patients?|people|persons?|humans? (?:subjects?|donors?)|cohort|resected|resections?|surgical|surgery|biops(?:y|ies))\b/;
-  const labWords = /\b(organoids?|pdos?|tumoroids?|cell lines?|cultured|cultures?|in vitro|xenografts?|pdx|mice|mouse|murine|rats?|hamsters?|zebrafish|animals?|gemms?|kpc|lab models?)\b/;
+  const patientWords = /\b(patients?|people|persons?|humans? (?:subjects?|donors?)|cohorts?|resected|resections?|surgical|surgery|biops(?:y|ies))\b/;
+  const labWords = /\b(organoids?|pdos?|tumoroids?|cell lines?|cultured|cultures?|in vitro|xenografts?|pdx|mice|mouse|murine|rats?|hamsters?|zebrafish|animals?|gemms?|kpc|lab models?|cells? treated|panc ?1|mia ?paca|[ab][sx]pc ?3?|capan|cfpac|hpaf|suit ?2)\b/;
+  // A cohort of mice is not a group of patients.
+  if (wants(labWords)) text = text.replace(/\bcohorts?\b/g, ' ');
   const patientContext = wants(patientWords);
   const labContext = wants(labWords) && !patientContext;
 
@@ -8982,6 +9019,7 @@ function readQuestion(question, part = false) {
 
   // Data files and access (dataset-level)
   if (take(/\bcontrolled(?: access)?(?: (?:raw|processed))?\b/)) out.set.access = wants(/\bprocessed\b/) ? 'Controlled processed data' : 'Controlled raw data';
+  if (take(/\braw (?:umi )?(?:counts?|expression|matri(?:x|ces))(?: (?:matri(?:x|ces)|tables?|data|files?))*\b/)) flag('processed');
   if (take(/\b(raw (?:reads?|data|sequencing|files?|fastq)|fastqs?|raw|bams?|sra)\b/)) flag('raw');
   if (take(/\b(processed(?: data| files?)?|count matri(?:x|ces)|matri(?:x|ces)|h5ad|rds|seurat(?: objects?)?|anndata|loom)\b/)) flag('processed');
   if (take(/\b(open|public|publicly available|freely available)(?: access| data)?\b/) && out.flags.includes('raw') && !out.set.access) {
@@ -8990,20 +9028,31 @@ function readQuestion(question, part = false) {
   }
 
   // Treatment
-  const treatedBoth = take(/\b((?:chemo\w* )?treated (?:and|or|vs|versus) (?:untreated|(?:treatment )?naive)|untreated (?:and|or|vs|versus) treated|before and after (?:treatment|therapy|chemo\w*)|pre and post (?:treatment|therapy))\b/);
+  take(/\bquality controls?\b/);
+  const treatedBoth = take(/\b((?:chemo\w* )?treated (?:and|or|vs|versus) (?:untreated|(?:treatment )?naive|controls?)|controls? (?:and|or|vs|versus) treated|untreated (?:and|or|vs|versus) treated|before and after (?:treatment|therapy|chemo\w*)|pre and post (?:treatment|therapy))\b/);
   const drug = text.match(ASK_DRUGS);
   if (treatedBoth) flag('treatment');
   else if (take(/\b(sampled )?(during|on|under) (treatment|therapy|chemo\w*)\b/)) out.set.treatment = 'Patient: sampled during treatment';
   else if (take(new RegExp('(?:' + ASK_NAIVE.source + ')(?: with (?:any |prior |previous )?(?:chemo\\w*|radio\\w*|drugs?|therapy|treatment|' + ASK_DRUGS.source.slice(2, -2) + '))?'))) {
     out.set.treatment = labContext ? 'Lab model: untreated' : 'Patient: treatment-naive';
-  } else if (take(/\b(healthy|non cancer|cancer free|without cancer|no cancer)? ?(donors?|controls?|healthy (?:people|individuals|volunteers|subjects))\b/)) {
+  } else if (take(/\b(healthy|non cancer|cancer free|without cancer|no cancer)? ?(donors?|(?:healthy|normal) controls?|healthy (?:people|individuals|volunteers|subjects))\b/)) {
     out.set.treatment = 'Donor or control (no cancer)';
+  } else if (take(/\b(?:vehicle )?controls?\b/)) {
+    // In mice and cell lines a control is the untreated group.
+    out.set.treatment = labContext ? 'Lab model: untreated' : 'Donor or control (no cancer)';
   } else if (take(/\b(pre ?treated|treated(?: with(?: (?:chemo\w*|radio\w*|radiation|drugs?|neoadjuvant(?: \w*therapy)?))?\b)?|after (?:treatment|therapy|chemo\w*)|post ?(?:treatment|therapy|chemo\w*|neoadjuvant)|neoadjuvant(?: \w*therapy)?|chemo ?radio\w*|chemo(?:therapy)?|radio(?:therapy|chemotherapy)|radiation|drug treated|received (?:treatment|therapy))\b/) || drug) {
     out.set.treatment = labContext ? 'Lab model: treated' : 'Patient: treated before sampling';
   }
   if (out.set.treatment) out.sample.treatment = out.set.treatment;
 
   // Material / model
+  const models = [['organoids?', 'Organoid'], ['cell lines?', 'Cell line'], ['xenografts?|pdxs?', 'PDX / xenograft'], ['mouse models?|gemms?', 'Mouse model'], ['patients?|biopsies', 'Patient specimen']];
+  for (const [first, one] of models) for (const [second, other] of models) {
+    if (one !== other && take(new RegExp('\\b(?:' + first + ') (?:and|or|vs|versus) (?=(?:' + second + ')\\b)'))) {
+      also('model', one);
+      also('model', other);
+    }
+  }
   if (take(/\b(patient derived )?(organoids?|pdos?|tumoroids?)\b/)) both('model', 'Organoid');
   else if (take(/\b(patient derived )?(xenografts?|pdx|pdxs)\b/)) both('model', 'PDX / xenograft');
   else if (take(/\bcell lines?\b/)) both('model', 'Cell line');
@@ -9018,19 +9067,25 @@ function readQuestion(question, part = false) {
   while (take(patientWords));
 
   // Species
-  if (take(/\b(humans?|homo sapiens)\b/)) both('species', 'Human');
-  if (take(/\b(mouse|mice|murine|mus musculus)\b/)) both('species', 'Mouse');
-  if (take(/\b(rats?)\b/)) both('species', 'Rat');
-  if (take(/\b(hamsters?)\b/)) both('species', 'Hamster');
-  if (take(/\b(zebrafish)\b/)) both('species', 'Zebrafish');
+  // "Human cells in mice" is one kind of material, not a choice of two.
+  if (wants(/\bhumans?\b.* (?:in|into) (?:\w+ )?(?:mouse|mice)\b/)) take(/\b(?:in|into) (?:\w+ )?(?:mouse|mice)\b/);
+  for (const [pattern, value] of [[/\b(humans?|homo sapiens)\b/, 'Human'], [/\b(mouse|mice|murine|mus musculus)\b/, 'Mouse'],
+    [/\b(rats?)\b/, 'Rat'], [/\b(hamsters?)\b/, 'Hamster'], [/\b(zebrafish)\b/, 'Zebrafish']]) {
+    if (take(pattern)) also('species', value);
+  }
 
   // Tissue
   const metastasis = 'metasta(?:sis|ses|tic)|mets';
+  // "Lung and liver metastases"
+  const organs = [['liver|hepatic', 'Liver metastasis'], ['lung|pulmonary', 'Lung metastasis'], ['lymph node|nodal', 'Lymph node metastasis']];
+  for (const [first, one] of organs) for (const [second, other] of organs) {
+    if (one !== other && take(new RegExp('\\b(?:' + first + ')(?: (?:' + metastasis + '))? (?:and|or|vs|versus) (?=(?:' + second + ') (?:' + metastasis + ')\\b)'))) also('tissue', one);
+  }
   if (take(new RegExp('\\bprimary (?:tumou?rs? |pdac |cancer )?(?:and|plus|with|vs|versus) (?:' + metastasis + ')\\b'))) flag('metastasis');
   else if (take(new RegExp('\\bperitoneal (?:' + metastasis + '|carcinomatosis|dissemination|seeding)\\b|\\b(?:' + metastasis + ') (?:to|in) (?:the )?peritoneum\\b'))) both('tissue', 'Peritoneum / ascites');
-  else if (take(new RegExp('\\b(?:liver|hepatic) (?:' + metastasis + ')\\b|\\b(?:' + metastasis + ') (?:to|in) (?:the )?liver\\b'))) both('tissue', 'Liver metastasis');
-  else if (take(new RegExp('\\b(?:lymph node|nodal) (?:' + metastasis + ')\\b'))) both('tissue', 'Lymph node metastasis');
-  else if (take(new RegExp('\\b(?:lung|pulmonary) (?:' + metastasis + ')\\b'))) both('tissue', 'Lung metastasis');
+  else if (take(new RegExp('\\b(?:liver|hepatic) (?:' + metastasis + ')\\b|\\b(?:' + metastasis + ') (?:to|in) (?:the )?liver\\b'))) also('tissue', 'Liver metastasis');
+  else if (take(new RegExp('\\b(?:lymph node|nodal) (?:' + metastasis + ')\\b'))) also('tissue', 'Lymph node metastasis');
+  else if (take(new RegExp('\\b(?:lung|pulmonary) (?:' + metastasis + ')\\b'))) also('tissue', 'Lung metastasis');
   else if (take(new RegExp('\\b(?:' + metastasis + ')\\b'))) both('tissue', 'Metastatic PDAC');
   else if (take(/\bprimary (?:tumou?rs?|pdac|cancers?|sites?|lesions?)\b/)) both('tissue', 'Primary PDAC');
   else if (take(/\b(panins?|precursors?(?: lesions?)?|pre ?neoplastic|pre ?malignant)\b/)) both('tissue', 'PanIN / precursor lesion');
@@ -9078,12 +9133,13 @@ function readQuestion(question, part = false) {
     [/\b(10x(?: genomics)?(?: chromium)?|chromium)\b/, '10x Chromium'],
   ];
   for (const [pattern, value] of technologies) {
-    if (out.set.platform) take(pattern);
-    else if (take(pattern)) both('platform', value);
+    // "10x" beside another technology is only the name of the company.
+    if (value === '10x Chromium' && out.set.platform && !wants(/\bchromium\b/)) take(pattern);
+    else if (take(pattern)) also('platform', value);
   }
   if (!assays.includes('Spatial ATAC-seq')) assay(/\bspatial(?:ly resolved)?(?: transcriptom\w*| rna| gene expression)?\b/, 'Spatial transcriptomics');
   // "scRNA-seq and Visium" names a second assay through its technology.
-  if (assays.length && !assays.some(value => value.startsWith('Spatial')) && SPATIAL_TECHNOLOGIES.has(out.set.platform)) assays.push('Spatial transcriptomics');
+  if (assays.length && !assays.some(value => value.startsWith('Spatial')) && picks(out.set.platform).some(value => SPATIAL_TECHNOLOGIES.has(value))) assays.push('Spatial transcriptomics');
   if (assays.length) {
     out.set.modality = assays;
     out.sample.assay ||= assays;
@@ -9121,7 +9177,7 @@ function readLeftOut(out) {
     if (found.model === 'Mouse model') delete found.species;
     const lab = { 'Patient: treated before sampling': 'Lab model: treated', 'Patient: treatment-naive': 'Lab model: untreated' }[found.treatment];
     if (lab && !/patient/.test(item) && out.set.model !== 'Patient specimen' && (out.set.model || out.set.species === 'Mouse')) found.treatment = lab;
-    if (SPATIAL_TECHNOLOGIES.has(found.platform)) delete found.modality;
+    if (picks(found.platform).some(value => SPATIAL_TECHNOLOGIES.has(value))) delete found.modality;
     // "human scRNA-seq without human cell lines": human is already asked for.
     if (Object.keys(found).length > 1 && found.species && found.species === out.set.species) delete found.species;
     const words = read.words.filter(word => word !== 'bulk' && /^[a-z]/.test(word));
@@ -9201,11 +9257,12 @@ function correctWord(typed, pasted) {
   const count = found.reduce((sum, [, datasets]) => sum + datasets, 0);
   if (count > 1 || (count && pasted) || (!count && catalogEntries.some(entry => matchesTerms(terms, entryHay(entry), descriptionHay(entry))))) return '';
   const rare = count === 1 || (sampleState === 'ready' && filterSamples(samples, { query: word }).length > 0);
-  const limit = word.length > 7 && !rare ? 2 : 1;
+  const limit = word.length > 9 && !rare ? 2 : 1;
   let best = '';
   let score = Infinity;
   for (const [known, datasets] of vocabulary()) {
-    if (datasets < (rare ? 50 : 3) || known[0] !== word[0]) continue;
+    // One letter makes another word of a short word ("depth", "death"), so only common words are offered for it.
+    if (datasets < (rare ? 50 : word.length < 7 ? 15 : 3) || known.length < 5 || known.startsWith('prj') || known[0] !== word[0]) continue;
     const changes = letterChanges(word, known, limit);
     if (changes <= limit && changes - datasets / 1e4 < score) [best, score] = [known, changes - datasets / 1e4];
   }
@@ -9216,7 +9273,8 @@ function correctText(text) {
   // A long text can be a pasted title; a mistake that is in the record itself must stay, or the record is not found.
   const pasted = text.trim().split(/\s+/).length > 6;
   const fixed = text.replace(/(^|[\s,;(])([a-z]{5,})(?=$|[\s,;.?!)])/gi, (match, space, word) => {
-    const better = correctWord(word, pasted);
+    // Capitals are the name of a gene or a method, such as "POSTN".
+    const better = word === word.toUpperCase() && text !== text.toUpperCase() ? '' : correctWord(word, pasted);
     if (!better) return match;
     changes.push([word, better]);
     return space + better;

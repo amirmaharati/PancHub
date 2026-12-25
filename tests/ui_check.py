@@ -876,6 +876,36 @@ with sync_playwright() as p:
         record('healthy donor pancreas counts as normal tissue', all(donors) and 'Must include' in normal[2] and normal[0] > 60, [donors, normal[0]])
         qm.close()
 
+    # ---- Bugs of the second researcher test (Role 4), added 2026-12-25 ----
+    if pg.query_selector('#ask-input'):
+        q2 = fresh(); samples_ready(q2); settle(q2, 1200)
+        def reply(text):
+            q2.fill('#ask-input', text); q2.click('#ask button[type=submit]'); settle(q2, 250)
+            out = [count_in(q2)[0], q2.input_value('#search'), ' '.join(q2.inner_text('#ask-result').split())]
+            q2.click('#clear-all'); settle(q2, 100)
+            return out
+        def box_n(text):
+            q2.fill('#search', text); settle(q2, 250)
+            n = count_in(q2)[0]; q2.fill('#search', ''); settle(q2, 100)
+            return n
+        two = {q: reply(q) for q in ('human and mouse scRNA-seq', 'Visium or Xenium human', 'organoids or cell lines', 'lung and liver metastases')}
+        one = [reply('human scRNA-seq')[0], reply('mouse scRNA-seq')[0]]
+        record('both choices of a question are used', all(' or ' in r[2] and r[0] > 0 for r in two.values()) and two['human and mouse scRNA-seq'][0] > max(one), [[r[0] for r in two.values()], one])
+        ids = [reply('GSE205013')[0], reply('GSE155698')[0], reply('GSE205013 and GSE155698')[0], box_n('GSE205013, GSE155698')]
+        record('several identifiers are looked up together', ids[2] == ids[3] and max(ids[:2]) < ids[2] <= ids[0] + ids[1], ids)
+        kept = [reply(q) for q in ('POSTN human', 'sequencing depth human', 'xenuim', 'humam scRNA-seq')]
+        record('gene names and ordinary words are not "corrected"', 'was read as' not in kept[0][2] + kept[1][2] and 'was read as' in kept[2][2] and 'was read as' in kept[3][2], [k[2][:120] for k in kept[:2]])
+        ctrl = [reply(q) for q in ('control mice', 'quality control human scRNA-seq', 'healthy controls human', 'largest mouse cohort', 'PANC-1 treated with gemcitabine')]
+        record('"control", "cohort" and treated cell lines are read by their context', 'Lab model: untreated' in ctrl[0][2] and 'Donor' not in ctrl[1][2] and 'Donor or control' in ctrl[2][2]
+               and 'Patient specimen' not in ctrl[3][2] and 'Lab model: treated' in ctrl[4][2] and all(c[0] > 0 for c in ctrl), [c[0] for c in ctrl])
+        raw, gene = reply('raw count matrix human snRNA-seq'), reply('Which cells express CEACAM5 in human tumors?')
+        record('a raw count matrix is a processed file; weak words are not kept without the gene', 'Raw reads' not in raw[2] and 'Processed data files' in raw[2] and gene[1] == '' and 'left out' in gene[2].lower(), [raw[0], gene[:2]])
+        place = [box_n('Germany'), reply('mouse data from Germany')[0], box_n('Stanford'), box_n('TNF-\u03b1'), box_n('TNF-alpha')]
+        record('country, institute and Greek letters can be searched', place[0] > 30 and 0 < place[1] < place[0] and place[2] > 10 and place[3] == place[4] > 0, place)
+        neither, never = reply('neither human nor mouse'), reply('human smokers versus never smokers')
+        record('"neither" leaves out both, "never" leaves out nothing', 'Species: Human, Species: Mouse' in neither[2] and 'Leave out' not in never[2], [neither[0], never[0]])
+        q2.close()
+
     record('no console errors after role 4 checks', not errors, errors[:5])
     b.close()
 
