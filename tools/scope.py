@@ -83,6 +83,7 @@ KEEP = {
 # data/search_datasets.json and curation/outside_geo.csv; the build leaves them off the page.
 ENTRIES_LEFT_OUT = {
     "PRJNA851257": "bulk RNA-seq of PANC-1 cells with or without RSL3 (R7)",
+    "PRJNA1420969": "bulk RNA-seq of capan-1 cells with or without HAS2 overexpression (R7); no cell barcodes in the raw reads",
 }
 
 
