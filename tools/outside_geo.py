@@ -33,7 +33,8 @@ COLUMNS = ["id", "field", "value", "found_by", "found_date", "verified_by", "ver
 
 def assay_values(path, by_id):
     """Checked values for one assay of a deposit, where the assays differ (for example human ATAC-seq and mouse
-    scRNA-seq). Read from curation/assay_values.csv. Returns {id: {assay: {field: value}}}."""
+    scRNA-seq). Read from curation/assay_values.csv. Returns {id: {assay: {field: value}}}.
+    The assay may start with the species ("Mouse scRNA-seq"); such a value wins over one for the assay alone."""
     table = {}
     if not os.path.exists(path):
         return table
@@ -45,6 +46,23 @@ def assay_values(path, by_id):
                 raise SystemExit("assay_values.csv line %d: unknown id or field, repeated, or no value" % number)
             fields[row["field"]] = row["value"].strip() if row["verified_by"].strip() else WAIT
     return table
+
+
+def own_values(own, record):
+    """Values for this record: those of its assay, then those of its species and assay."""
+    found = dict(own.get(record["modality"], {}))
+    found.update(own.get("%s %s" % (record["species"], record["modality"]), {}))
+    return found
+
+
+def check_unused(entry_id, own, seen):
+    unknown = set(own) - seen
+    if unknown:
+        raise SystemExit("assay_values.csv: %s has no record for %s" % (entry_id, ", ".join(sorted(unknown))))
+
+
+def names_of(record):
+    return {record["modality"], "%s %s" % (record["species"], record["modality"])}
 
 
 def check_of(record):
@@ -69,7 +87,13 @@ def apply(entries, path, assay_path=""):
     done = 0
     for entry in entries:
         mine = {f: table[entry["id"], f] for f in FIELDS + ("access",) if (entry["id"], f) in table}
+        own = by_assay.get(entry["id"], {})
         if not mine:
+            # An entry with ready record groups (SenNet) keeps them; only the given values change.
+            check_unused(entry["id"], own, set().union(*(names_of(r) for r in entry["records"])) if own else set())
+            for one in entry["records"] if own else []:
+                one.update(own_values(own, one))
+                one["check"] = check_of(one)
             continue
         record, proof = entry["records"][0], []
         assays = [record["modality"]]
@@ -94,21 +118,20 @@ def apply(entries, path, assay_path=""):
         record["check"] = WAIT if WAIT in values else TODO if TODO in values else "Complete"
         record["label"] = "Whole deposit"
         record["detail"] = " ".join(["Values for the whole deposit, not for single samples."] + proof)
-        entry["records"] = []
+        entry["records"], seen = [], set()
         for assay, species in ((a, s.strip()) for a in assays for s in record["species"].split(";")):
             one = copy.deepcopy(record)
             one["modality"], one["species"] = assay, species
             if len(assays) > 1 and not platform_fits(assay, one["platform"]):
                 one["platform"] = BULK_TECH if assay == "ATAC-seq" else TODO
-            own = by_assay.get(entry["id"], {}).get(assay)
-            if own:
-                one.update(own)
+            seen |= names_of(one)
+            values = own_values(own, one)
+            if values:
+                one.update(values)
                 one["check"] = check_of(one)
             if one not in entry["records"]:
                 entry["records"].append(one)
-        unknown = set(by_assay.get(entry["id"], {})) - {r["modality"] for r in entry["records"]}
-        if unknown:
-            raise SystemExit("assay_values.csv: %s has no record for %s" % (entry["id"], ", ".join(sorted(unknown))))
+        check_unused(entry["id"], own, seen)
         if TODO not in assays and WAIT not in assays:
             done += 1
         shown = entry["records"] if entry["id"] in by_assay else [record]
