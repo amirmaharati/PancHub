@@ -1558,12 +1558,12 @@ const datasets = [
         "label": "Non-immune tumor cell data",
         "modality": "scRNA-seq",
         "platform": "10x Chromium",
-        "tissue": "PDAC tissue, site unspecified",
+        "tissue": "Primary PDAC",
         "model": "Patient specimen",
         "treatment": "",
         "level": "Accession",
         "source": "",
-        "detail": ""
+        "detail": "Tissue matches the independently verified sample-level findings in curation/results/GSE194247.csv."
       }
     ],
     "status": "Catalog",
@@ -1591,12 +1591,12 @@ const datasets = [
         "label": "Seven paired tumor samples",
         "modality": "Spatial transcriptomics",
         "platform": "Visium",
-        "tissue": "PDAC tissue, site unspecified",
+        "tissue": "Primary PDAC",
         "model": "Patient specimen",
         "treatment": "",
         "level": "Cohort",
         "source": "",
-        "detail": ""
+        "detail": "Tissue matches the independently verified sample-level findings in curation/results/GSE235315.csv."
       }
     ],
     "status": "Catalog",
@@ -1624,12 +1624,23 @@ const datasets = [
         "label": "Tumor-infiltrating T cells",
         "modality": "scRNA-seq",
         "platform": "",
-        "tissue": "PDAC tissue, site unspecified",
+        "tissue": "Primary PDAC",
         "model": "Patient specimen",
         "treatment": "",
         "level": "Cohort",
         "source": "",
-        "detail": ""
+        "detail": "Surgically resected primary PDAC; excludes the IPMN and duodenal adenocarcinoma. See curation/results/GSE211644.csv."
+      },
+      {
+        "label": "GSM6481925 · IPMN without invasive carcinoma",
+        "modality": "scRNA-seq",
+        "platform": "",
+        "tissue": "PanIN / precursor lesion",
+        "model": "Patient specimen",
+        "treatment": "",
+        "level": "Sample",
+        "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6481925",
+        "detail": "MDA2_T24: supplementary Table S2 identifies IPMN with low and focal high-grade dysplasia, without invasive carcinoma. PMC9547957."
       },
       {
         "label": "Uninvolved or normal tissue",
@@ -1808,64 +1819,40 @@ const datasets = [
     "id": "GSE211895",
     "study": "spatial-benchmark",
     "title": "Spatial genomics technology benchmark",
-    "description": "The mixed-species benchmark includes three human pancreatic adenocarcinoma FFPE Visium specimens. Human samples are indexed here.",
+    "description": "The mixed-species benchmark includes three human pancreatic adenocarcinoma FFPE Visium specimens. Only these are in PancHub; rat specimens and B16 melanoma / MC38 colorectal allografts are outside its pancreas scope.",
     "records": [
       {
         "label": "GSM6505133 · Donor A",
         "modality": "Spatial transcriptomics",
         "platform": "Visium",
-        "tissue": "PDAC tissue, site unspecified",
+        "tissue": "Primary PDAC",
         "model": "Patient specimen",
         "treatment": "",
         "level": "Sample",
         "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6505133",
-        "detail": ""
+        "detail": "Verified human pancreatic resection; see curation/results/GSE211895.csv."
       },
       {
         "label": "GSM6505134 · Donor B",
         "modality": "Spatial transcriptomics",
         "platform": "Visium",
-        "tissue": "PDAC tissue, site unspecified",
+        "tissue": "Primary PDAC",
         "model": "Patient specimen",
         "treatment": "",
         "level": "Sample",
         "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6505134",
-        "detail": ""
+        "detail": "Verified human pancreatic resection; see curation/results/GSE211895.csv."
       },
       {
         "label": "GSM6505135 · Donor C",
         "modality": "Spatial transcriptomics",
         "platform": "Visium",
-        "tissue": "PDAC tissue, site unspecified",
+        "tissue": "Primary PDAC",
         "model": "Patient specimen",
         "treatment": "",
         "level": "Sample",
         "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM6505135",
-        "detail": ""
-      },
-      {
-        "label": "15 samples · Other organ or cancer",
-        "species": "Rat",
-        "modality": "Spatial transcriptomics",
-        "platform": "Visium",
-        "tissue": "Other organ or cancer",
-        "model": "Other animal model",
-        "treatment": "Not applicable",
-        "level": "Sample group",
-        "source": "",
-        "detail": "Read automatically from GEO sample records."
-      },
-      {
-        "label": "11 samples · Tumor, organ not stated",
-        "species": "Mouse",
-        "modality": "Spatial transcriptomics",
-        "platform": "Visium",
-        "tissue": "Tumor, organ not stated",
-        "model": "Mouse model",
-        "treatment": "Not applicable",
-        "level": "Sample group",
-        "source": "",
-        "detail": "Read automatically from GEO sample records."
+        "detail": "Verified human pancreatic resection; see curation/results/GSE211895.csv."
       }
     ],
     "status": "Catalog",
@@ -2279,7 +2266,7 @@ const datasets = [
     "id": "GSE318413",
     "study": "peritoneal-pdox",
     "title": "RNA profiling of peritoneal PDAC organoids and xenografts",
-    "description": "RNA series of the peritoneal dissemination study: single-cell RNA-seq of 15 patient-derived organoid samples and single-nucleus RNA-seq of 4 orthotopic xenograft (PDOX) samples.",
+    "description": "RNA series of the peritoneal dissemination study: single-cell RNA-seq of 16 deposited patient-derived organoid libraries and single-nucleus RNA-seq of 4 orthotopic xenograft (PDOX) samples, including one peritoneal lesion.",
     "records": [
       {
         "species": "Human",
@@ -2288,7 +2275,7 @@ const datasets = [
         "treatment": "Not applicable",
         "level": "Sample group",
         "source": "",
-        "label": "15 patient-derived organoid samples",
+        "label": "16 patient-derived organoid libraries",
         "modality": "scRNA-seq",
         "model": "Organoid",
         "detail": "GEO sample titles: PDO… scRNA-seq. Corrected on 3 Dec 2026."
@@ -2296,14 +2283,26 @@ const datasets = [
       {
         "species": "Human",
         "platform": "10x Chromium",
-        "tissue": "",
+        "tissue": "Primary PDAC",
         "treatment": "Not applicable",
         "level": "Sample group",
         "source": "",
-        "label": "4 orthotopic xenograft (PDOX) samples",
+        "label": "3 pancreatic orthotopic xenograft samples",
         "modality": "snRNA-seq",
         "model": "PDX / xenograft",
-        "detail": "GEO sample titles: PDOX12… snRNA-seq. Corrected on 3 Dec 2026."
+        "detail": "GSM9494061, GSM9494065 and GSM9494066; confirmed by Figure 4A, PMC12998334."
+      },
+      {
+        "species": "Human",
+        "platform": "10x Chromium",
+        "tissue": "Peritoneum / ascites",
+        "treatment": "Not applicable",
+        "level": "Sample",
+        "source": "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSM9494064",
+        "label": "GSM9494064 · PDOX12-A-A peritoneal lesion",
+        "modality": "snRNA-seq",
+        "model": "PDX / xenograft",
+        "detail": "Peritoneal metastatic lesion; confirmed by Figure 4A, PMC12998334."
       }
     ],
     "status": "Catalog",
@@ -2331,12 +2330,12 @@ const datasets = [
         "label": "Pancreatic tumor specimens",
         "modality": "ATAC-seq",
         "platform": "",
-        "tissue": "PDAC tissue, site unspecified",
+        "tissue": "Primary PDAC",
         "model": "Patient specimen",
         "treatment": "",
         "level": "Cohort",
         "source": "",
-        "detail": ""
+        "detail": "Tissue matches the independently verified sample-level findings in curation/results/GSE241327.csv."
       },
       {
         "label": "Associated adjacent tissue",
@@ -3194,12 +3193,12 @@ const datasets = [
         "label": "Pancreatic cancer specimen",
         "modality": "Spatial transcriptomics",
         "platform": "Visium",
-        "tissue": "PDAC tissue, site unspecified",
+        "tissue": "Primary PDAC",
         "model": "Patient specimen",
         "treatment": "",
         "level": "Cohort",
         "source": "",
-        "detail": ""
+        "detail": "Tissue matches the independently verified sample-level findings in curation/results/GSE299970.csv."
       }
     ],
     "status": "Catalog",
@@ -3537,7 +3536,7 @@ const datasets = [
     "id": "GSE158356",
     "study": "pdac-metastasis-liver-scrna",
     "title": "Single-cell RNA-seq of human PDAC liver metastases",
-    "description": "Five human metastatic biopsies are indexed here. The GEO accession also includes mouse model data.",
+    "description": "Five human metastatic biopsies, four mouse primary pancreatic tumors and two mouse non-malignant pancreas controls are indexed. Subcutaneous scaffold libraries are excluded.",
     "records": [
       {
         "label": "Five human liver metastasis biopsies",
@@ -3551,28 +3550,16 @@ const datasets = [
         "detail": ""
       },
       {
-        "label": "2 samples · Mouse model",
+        "label": "4 samples · Primary PDAC",
         "species": "Mouse",
         "modality": "scRNA-seq",
         "platform": "10x Chromium",
-        "tissue": "",
+        "tissue": "Primary PDAC",
         "model": "Mouse model",
         "treatment": "Not applicable",
         "level": "Sample group",
         "source": "",
-        "detail": "Read automatically from GEO sample records. Treatment as written: doxycycline treatment duration: 18 weeks."
-      },
-      {
-        "label": "6 samples · PDAC tissue, site unspecified",
-        "species": "Mouse",
-        "modality": "scRNA-seq",
-        "platform": "10x Chromium",
-        "tissue": "PDAC tissue, site unspecified",
-        "model": "Mouse model",
-        "treatment": "Not applicable",
-        "level": "Sample group",
-        "source": "",
-        "detail": "Read automatically from GEO sample records. Treatment as written: doxycycline treatment duration: 18 weeks / doxycycline treatment duration: 14 weeks."
+        "detail": "GSM4798242/3 (orthotopic) and GSM5011582/3 (iKras/p53 spontaneous pancreatic tumors); verified in curation/results/GSE158356.csv. Four scaffold samples are outside scope."
       },
       {
         "label": "2 samples · Non-malignant tissue",
