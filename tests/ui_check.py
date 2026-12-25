@@ -745,6 +745,58 @@ with sync_playwright() as p:
                sm.locator('#results .entry').first.locator('.study-summary').inner_text(), ''), [n, order[:3]])
         sm.close()
 
+    # ---- Ask AI, two columns, page size beside Sort, separate sections, Methods with Show more, added 2026-12-25 ----
+    # The AI providers are replaced by stand-ins: no key and no money is used.
+    if pg.query_selector('#ai'):
+        ai = fresh(); samples_ready(ai); settle(ai, 600)
+        order = ai.evaluate("['.hero', '#browse', '#catalog', '#ai', '#contribute', '#methods'].map(s => document.querySelector(s).getBoundingClientRect().top)")
+        nested = ai.evaluate("!!document.querySelector('#catalog #ai, #catalog #contribute, #catalog #browse, #ai #contribute')")
+        record('each section stands on its own, in order', order == sorted(order) and not nested, [order, nested])
+        lefts = ai.eval_on_selector_all('#results .entry', 'els => [...new Set(els.map(e => Math.round(e.getBoundingClientRect().left)))]')
+        record('studies are in two columns on a wide screen', len(lefts) == 2, lefts)
+        tops = ai.evaluate("['#sort-button', '#per-page-button'].map(s => document.querySelector(s).getBoundingClientRect().top)")
+        record('results per page sits beside Sort', abs(tops[0] - tops[1]) < 12, tops)
+        short = not ai.is_visible('#methods-more')
+        ai.click('#methods-toggle')
+        record('Methods start short and Show more opens them', short and ai.is_visible('#methods-more')
+               and ai.get_attribute('#methods-toggle', 'aria-expanded') == 'true')
+        cors = {'access-control-allow-origin': '*', 'access-control-allow-headers': '*'}
+        look = 'Let me look. {"search": {"species": ["Human"], "platform": ["Xenium"]}}'
+        final = 'Two fit:\n- **GSE274673** is open\n- GSE999999999 is invented\n<img src=x onerror="window.hacked=1">'
+        chat = lambda t: {'choices': [{'message': {'content': t}, 'finish_reason': 'stop'}]}
+        stand_ins = {
+            'anthropic': ('https://api.anthropic.com/**', {'data': [{'id': 'test'}]}, lambda t: {'content': [{'type': 'text', 'text': t}], 'stop_reason': 'end_turn'}),
+            'openai': ('https://api.openai.com/**', {'data': [{'id': 'gpt-test'}]}, chat),
+            'google': ('https://generativelanguage.googleapis.com/**', {'models': [{'name': 'models/gemini-test', 'supportedGenerationMethods': ['generateContent']}]},
+                       lambda t: {'candidates': [{'content': {'role': 'model', 'parts': [{'text': t}]}, 'finishReason': 'STOP'}]}),
+            'openrouter': ('https://openrouter.ai/**', {'data': [{'id': 'any/test'}]}, chat)}
+        bad, seen = [], []
+        for name, (url, models, reply) in stand_ins.items():
+            def answer(route, *, name=name, models=models, reply=reply):
+                body = route.request.post_data or ''
+                seen.append((name, route.request.url, json.dumps(route.request.headers), body))
+                route.fulfill(status=200, headers=cors, content_type='application/json',
+                              body=json.dumps(models if not body else reply(final if 'GSE274673' in body else look)))
+            ai.route(url, answer)
+            ai.select_option('#ai-provider', name); ai.fill('#ai-key', 'SECRET-' + name); ai.click('#ai-connect')
+            ai.wait_for_selector('#ai-ready:not([hidden])')
+            ai.fill('#ai-question', 'Which Xenium datasets are there?'); ai.press('#ai-question', 'Enter')
+            ai.wait_for_function("document.querySelector('#ai-send').textContent === 'Ask' && document.querySelector('#ai-log .a')")
+            text = ai.inner_text('#ai-log')
+            if not (re.search(r'Searched: Human, Xenium\. Found \d+ datasets', text) and 'Two fit' in text and 'GSE999999999 (not in PancHub)' in text
+                    and len(ai.query_selector_all('#ai-log .a button')) == 1): bad.append([name, text[:200]])
+            if ai.evaluate("(JSON.stringify(localStorage) + document.documentElement.outerHTML + location.href + document.querySelector('#ai-key').value).includes('SECRET')"):
+                bad.append([name, 'key left on the page'])
+            ai.click('#ai-forget')
+        record('Ask AI looks up the catalog and answers, with every provider', not bad and not ai.evaluate('window.hacked'), bad)
+        record('an AI key goes only to its own provider, in a header', seen and all('SECRET-' + n in h and 'SECRET' not in u + b_ for n, u, h, b_ in seen))
+        ai.fill('#ai-key', 'SECRET-saved'); ai.check('#ai-remember'); ai.click('#ai-connect'); ai.wait_for_selector('#ai-ready:not([hidden])')
+        ai.reload(); ai.wait_for_selector('#ai-status', state='attached')
+        kept = ai.evaluate("JSON.stringify(localStorage).includes('SECRET-saved')")
+        ai.wait_for_selector('#ai-ready:not([hidden])'); ai.click('#ai-forget')
+        record('Remember keeps the key; Delete my key removes it', kept and not ai.evaluate("JSON.stringify(localStorage).includes('SECRET')"))
+        ai.close()
+
     record('no console errors after role 4 checks', not errors, errors[:5])
     b.close()
 
