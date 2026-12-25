@@ -79,6 +79,13 @@ KEEP = {
     "GSM7957064": "macrophages co-cultured with patient PDAC organoids (FPCO, GSE249673)",
 }
 
+# Entries outside GEO taken out of PancHub, with the reason (Amir, 25 Dec 2026). They stay in
+# data/search_datasets.json and curation/outside_geo.csv; the build leaves them off the page.
+ENTRIES_LEFT_OUT = {
+    "PRJCA025850": "bulk RNA-seq of HPNE cells (R7); the archive lists bulkRNA-Seq for HRA007360",
+    "PRJNA851257": "bulk RNA-seq of PANC-1 cells with or without RSL3 (R7)",
+}
+
 
 def _text(row):
     return " ".join(row.get(k, "") for k in ("title", "source_name", "cell_type", "cell_line", "disease",

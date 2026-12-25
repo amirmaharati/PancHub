@@ -351,7 +351,7 @@ def main():
             found = [e for e in json.load(handle) if e["id"] not in curated_ids]
         outside_geo.apply(found, os.path.join(CURATION, "outside_geo.csv"),
                           os.path.join(CURATION, "assay_values.csv"))
-        imported += found
+        imported += [e for e in found if e["id"] not in scope.ENTRIES_LEFT_OUT]
     outside_geo.apply_access(curated, imported, os.path.join(CURATION, "access_other.csv"))
     parent_rows = name_superseries(parents, curated + imported, {e["id"] for e in imported},
                                    series, samples, all_rows)
