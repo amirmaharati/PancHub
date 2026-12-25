@@ -644,6 +644,69 @@ with sync_playwright() as p:
         timings[f'csv_all_{tab}_ms'] = round(statistics.median(vals))
     tp.close()
 
+    # ---- Leave out, all assays in one dataset, public raw data, "T cell" search, added 2026-12-25 ----
+    if pg.query_selector('#leave-out'):
+        qb = fresh(); samples_ready(qb); settle(qb, 800)
+        vals = lambda sel: qb.eval_on_selector(sel, 's => [...s.selectedOptions].map(o => o.value).filter(Boolean)')
+        def ask(text):
+            qb.fill('#ask-input', text); qb.click('#ask button[type=submit]'); settle(qb, 500)
+            return count_in(qb)[0]
+        def csv_col(name):
+            rows = download_rows(qb); at = rows[0].index(name)
+            return [(row[0], row[at]) for row in rows[1:]]
+        n = ask('human scRNA-seq excluding cell lines')
+        models = {v for _, v in csv_col('Model')}
+        record('"excluding cell lines" leaves cell lines out', n and 'Cell line' not in models and vals('#model') == []
+               and vals('#leave-out') == ['Model: Cell line'], [n, sorted(models)])
+        qb.reload(); qb.wait_for_selector('#results >> *'); samples_ready(qb); settle(qb, 800)
+        record('Leave out survives a reload', count_in(qb)[0] == n and vals('#leave-out') == ['Model: Cell line'], count_in(qb))
+        qb.click('#samples-view'); settle(qb)
+        models = {v for _, v in csv_col('Material (read from record)')}
+        record('Leave out also works in Samples', models and 'Cell line' not in models, sorted(models))
+        qb.click('#catalog-view'); settle(qb)
+        ask('patients who did not receive chemotherapy')
+        record('"did not receive chemotherapy" is treatment-naive, not left out',
+               vals('#treatment') == ['Patient: treatment-naive'] and not vals('#leave-out'), vals('#treatment'))
+        ask('scRNA-seq excluding neuroendocrine tumors')
+        titles = csv_col('Title')
+        record('other words to leave out go to the search with a minus sign', qb.input_value('#search') == '-neuroendocrine'
+               and titles and not any('neuroendocrine' in t.lower() for _, t in titles), qb.input_value('#search'))
+
+        n_both = ask('human datasets with both scRNA-seq and spatial transcriptomics')
+        assays = {}
+        for acc_id, v in csv_col('Assay'): assays.setdefault(acc_id, set()).add(v)
+        record('"both scRNA-seq and spatial" gives only datasets with both', n_both and qb.is_checked('#all-assays')
+               and all({'scRNA-seq', 'Spatial transcriptomics'} <= v for v in assays.values()) and len(assays) == n_both, n_both)
+        url_b = qb.url
+        qb.uncheck('#all-assays'); settle(qb)
+        n_any = count_in(qb)[0]
+        shared = fresh(url_b); samples_ready(shared); settle(shared, 800)
+        record('unticking it shows datasets with either assay; a shared link keeps it', n_any > n_both == count_in(shared)[0], [n_both, n_any])
+        shared.close()
+        qb.click('#clear-all'); settle(qb)
+
+        n_all, _ = count_in(qb)
+        qb.select_option('#access', 'Public raw data'); settle(qb)
+        n_pub, _ = count_in(qb)
+        got = csv_col('Data access')
+        ids = {acc_id for acc_id, _ in got}
+        qb.check('#flag-raw'); settle(qb)
+        n_raw, _ = count_in(qb)
+        record('Public raw data includes GEO series with raw reads in SRA, and all of it counts as raw',
+               'GSE205013' in ids and n_pub == n_raw < n_all and all('Public raw data' in v for _, v in got), [n_pub, n_raw])
+        qb.click('#clear-all'); settle(qb)
+
+        for tab in ('catalog', 'samples'):
+            qb.click(f'#{tab}-view'); settle(qb)
+            total, _ = count_in(qb)
+            found = []
+            for text in ('T cell', 'T cells', 'T-cell', 'T lymphocyte'):
+                qb.fill('#search', text); settle(qb, 300); found.append(count_in(qb)[0])
+            qb.fill('#search', 'cell'); settle(qb, 300)
+            record(f'"T cell" is one term, not the letter t ({tab})', len(set(found)) == 1 and 0 < found[0] < count_in(qb)[0] / 3, [found, count_in(qb)[0], total])
+            qb.fill('#search', ''); settle(qb, 300)
+        qb.close()
+
     record('no console errors after role 4 checks', not errors, errors[:5])
     b.close()
 

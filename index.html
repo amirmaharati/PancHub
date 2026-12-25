@@ -394,9 +394,11 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
 .year-note { margin: .45rem 0 0; color: var(--muted); font-size: var(--fs-xs); line-height: 1.4; }
 
 /* yes/no filters */
-.flag-filter .check-row { clear: both; display: flex; align-items: center; gap: .5rem; margin: 0; padding: .3rem .2rem; border-radius: 8px; color: var(--ink-2); font-size: var(--fs-sm); font-weight: 600; line-height: 1.3; cursor: pointer; transition: background-color .2s; }
-.flag-filter .check-row:hover { background: var(--accent-soft); }
-.flag-filter input[type='checkbox'] { flex-shrink: 0; width: 18px; height: 18px; min-height: 0; margin: 0; padding: 0; accent-color: var(--sun-deep); }
+.check-row.all-assays { margin: .45rem 0 0; }
+.check-row.all-assays[hidden] { display: none; }
+.check-row.all-assays, .flag-filter .check-row { clear: both; display: flex; align-items: center; gap: .5rem; margin: 0; padding: .3rem .2rem; border-radius: 8px; color: var(--ink-2); font-size: var(--fs-sm); font-weight: 600; line-height: 1.3; cursor: pointer; transition: background-color .2s; }
+.check-row.all-assays:hover, .flag-filter .check-row:hover { background: var(--accent-soft); }
+.check-row.all-assays input, .flag-filter input[type='checkbox'] { flex-shrink: 0; width: 18px; height: 18px; min-height: 0; margin: 0; padding: 0; accent-color: var(--sun-deep); }
 .check-count { margin-left: auto; padding: 0 .45rem; border-radius: 999px; background: #fbf3dc; color: var(--muted); font-size: var(--fs-xs); font-weight: 650; font-variant-numeric: tabular-nums; }
 
 @media (max-width: 620px) {
@@ -474,6 +476,7 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
   .methods::after { width: 220px; height: 138px; }
   #facets, #sample-facets { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: 0 .6rem; }
   #facets > *, #sample-facets > * { display: flex; flex-direction: column; justify-content: flex-end; min-width: 0; }
+  #facets > .all-assays { grid-column: 1 / -1; flex-direction: row; justify-content: flex-start; }
   dialog { width: calc(100% - 16px); max-height: 92vh; padding: 0 1rem 1rem; }
   .dialog-head { margin-inline: -1rem; padding-inline: 1rem; }
 }
@@ -773,6 +776,8 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
           <div class="filter-heading"><h3>Filters</h3><button class="text-button" id="clear-all" type="button">Clear all</button></div>
           <label for="search">Search</label><input id="search" name="q" type="search" placeholder="e.g. Xenium or GSE274673" autocomplete="off">
           <div id="facets"></div>
+          <div id="sample-facets" hidden></div>
+          <div id="leave-out-field"></div>
           <div id="catalog-extras">
             <fieldset class="year-filter" id="year-filter">
               <legend>Year made public</legend>
@@ -789,8 +794,7 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
               <legend>Must include</legend>
             </fieldset>
           </div>
-          <div id="sample-facets" hidden></div>
-          <p class="filter-note" id="filter-note">All active filters must match the same record or the same GEO sample. Several values in one filter match any of them. The Samples tab uses the same filters.</p>
+          <p class="filter-note" id="filter-note">All active filters must match the same record or the same GEO sample. Several values in one filter match any of them. Leave out hides the matching records. The Samples tab uses the same filters.</p>
         </form>
         <div class="result-area">
           <div id="result-extra"></div>
@@ -822,8 +826,9 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
           <p>Open values are never left unexplained. "To check" means nobody has settled it yet. "Needs your help" means a source could not be opened; the sample or entry says what to look for. "Waiting for second check" means one reader proposed an answer and a second reader has not confirmed it. "Not reported by authors" is used only after the sources were read. "Complete" on a sample means both treatment fields, tissue, technology, genome assembly and instrument are filled.</p>
           <p>The Samples tab lists the pancreas sample records of the stored GEO series: single-cell, single-nucleus, spatial and ATAC-seq samples, with the TCR/BCR and hashtag libraries of single-cell runs. Bulk RNA-seq and other bulk assays are left out. Samples of other organs, other cancers, non-pancreatic cell lines and multi-organ atlases are left out; blood, spleen, bone marrow, lymph node and liver from pancreatic cancer patients or animals stay. Assay, technology, material, tissue group, treatment and genome assembly are first read from the GEO text by simple rules, so confirm important ones in the original text shown with each sample. Datasets from other repositories have no sample records.</p>
           <p>Each dataset card shows four facts. Year is the year GEO made the series public. GEO records is the number of pancreas sample records in GEO, with what one record stands for (a library, a cell, a tissue section or a tissue region), read from the technology. It is not the number of patients. With a search or filter, the card also shows how many of these records match. Files lists the file formats in the GEO supplementary files ("Archive" is a packed file whose contents are not listed). Access summarises the access label: Open, Controlled, Restricted or To check. Datasets outside GEO have no year or sample count yet.</p>
+          <p>"Leave out" hides records and samples with the chosen values; a dataset stays when it has other records. With two or more assays chosen, "All chosen assays in the same dataset" keeps only datasets that have every one of them. "Public raw data" includes GEO series with public files and raw reads in SRA. The access of each run was not opened one by one.</p>
           <p>"Must include" filters look at the whole dataset. "Raw reads deposited" is yes for GEO series linked to SRA, for raw-read repositories (BioProject/SRA, ENA, GSA, dbGaP, EGA, JGA, CNGBdb) and for access labels that name raw data; controlled data count. "Processed data files" is yes when GEO lists matrices, objects or tables, for file repositories (Zenodo, figshare, Mendeley Data, Dryad, STOmicsDB, OMIX) and for access labels that name processed data. "Primary tumour and metastasis" means both are in the dataset, not always from the same patients. "New in Dec 2026" marks datasets added by the systematic search closed on 6 December 2026.</p>
-          <p>"Ask in plain words" runs inside the page, with no AI, no internet and no API key. It looks for fixed words and phrases (species, assay, technology, tissue, model, treatment, data files and years) and sets the matching filters; other words go to the search box. Words that find nothing together with those filters are left out, and the page says so. The filters it sets can be changed or undone. Results show 20 per page by default; choose 10, 20, 30, 50 or 100 under the results.</p>
+          <p>"Ask in plain words" runs inside the page, with no AI, no internet and no API key. It looks for fixed words and phrases (species, assay, technology, tissue, model, treatment, data files and years) and sets the matching filters; other words go to the search box. Words that find nothing together with those filters are left out, and the page says so. After "without", "excluding" or "not", the words that follow go to the Leave out filter, or to the search box with a minus sign (-word). The filters it sets can be changed or undone. Results show 20 per page by default; choose 10, 20, 30, 50 or 100 under the results.</p>
           <p>The study total groups linked accessions from the same publication. A study group may overlap with another publication's cohort. The access label describes the listed deposit. Linked records may provide an additional route to raw or processed data.</p>
         </div>
       </div>
@@ -5617,6 +5622,16 @@ function accessGroup(access) {
   if (access.startsWith('Restricted')) return 'Restricted';
   return 'To check';
 }
+// The access label names one kind of data. GEO also says whether the raw reads are in SRA and which files
+// are on the GEO page, so the Data access filter answers for raw and processed data separately.
+function accessKinds(entry, fact) {
+  const kinds = [entry.access];
+  const add = kind => { if (!kinds.includes(kind)) kinds.push(kind); };
+  if (entry.access === 'Public processed data' && fact?.raw) add('Public raw data');
+  if (entry.access === 'Public' && RAW_REPOSITORIES.has(entry.repo)) add('Public raw data');
+  if (entry.access === 'Controlled raw data' && entry.formats.some(format => !RAW_FORMATS.has(format))) add('Public processed data');
+  return kinds;
+}
 function addFacts(entry) {
   const fact = entryFacts[entry.id];
   entry.year = fact?.year || null;
@@ -5624,6 +5639,7 @@ function addFacts(entry) {
   entry.formats = fact?.formats || [];
   entry.place = fact ? [fact.institute, fact.country].filter(Boolean).join(' · ') : '';
   entry.accessGroup = accessGroup(entry.access);
+  entry.accessKinds = accessKinds(entry, fact);
   entry.raw = Boolean(fact?.raw) || /raw/i.test(entry.access) || RAW_REPOSITORIES.has(entry.repo);
   entry.processed = entry.formats.some(format => !RAW_FORMATS.has(format)) || /processed/i.test(entry.access) ||
     FILE_REPOSITORIES.has(entry.repo);
@@ -5690,7 +5706,7 @@ const facets = {
   treatment: { label: 'Treatment', order: TREATMENT_ORDER },
   tissue: { label: 'Tissue' },
   model: { label: 'Model', always: ['Cell line'] },
-  access: { label: 'Data access', entry: true },
+  access: { label: 'Data access', entry: 'accessKinds' },
 };
 
 // What one GEO sample record stands for. GEO does not say it in one field, so it is read from the
@@ -5744,6 +5760,15 @@ const PER_PAGE = [10, 20, 30, 50, 100];
 const DEFAULT_PER_PAGE = 20;
 const SEARCH_DELAY = 120;
 
+// Leave out: values such as "Model: Cell line". A record or sample with one of them is not shown;
+// a dataset stays while it has other records.
+const labelToField = new Map(Object.keys(SHARED).map(field => [facets[field].label, field]));
+function leftOut(value) {
+  const at = value.indexOf(': ');
+  return { field: labelToField.get(value.slice(0, at)), value: value.slice(at + 2) };
+}
+const isLeftOut = (item, wanted, names) => wanted.some(({ field, value }) => matchesOne(field, item[names ? names[field] : field], value));
+
 function entriesForView(entries, view) {
   return entries.filter(entry => (entry.status === 'Catalog') === (view === 'catalog'));
 }
@@ -5751,7 +5776,7 @@ function entriesForView(entries, view) {
 function optionsForFacet(entries, field) {
   const { always = [], missing, entry: perEntry, order } = facets[field];
   const values = entries.flatMap(entry => perEntry
-    ? [entry[field]]
+    ? entry[perEntry]
     : entry.records.flatMap(record => Array.isArray(record[field]) ? record[field] : [record[field] || missing]));
   // A record that covers both answers is found by choosing either one.
   const hidden = field === 'experiment' ? 'Treated and untreated' : '';
@@ -5797,19 +5822,41 @@ const SYNONYMS = [
   ['ipmn', 'intraductal papillary mucinous neoplasm'],
   ['panin', 'pancreatic intraepithelial neoplasia'],
   ['caf', 'cancer associated fibroblast'],
+  // A leading "^" means: only at the start of a word, so "t cell" is not found in "adult cell".
+  ['^t cell', '^t lymphocyte', '^tcell'],
+  ['^b cell', '^b lymphocyte'],
+  ['^nk cell', '^natural killer'],
 ];
 // One-way: "spatial" also finds the spatial platforms, but "Visium" does not find every spatial assay.
 const WIDER = { spatial: ['spatial', 'visium', 'xenium', 'cosmx', 'geomx', 'merfish', 'stereo seq', 'slide seq'] };
 const synonymOf = new Map();
-for (const group of SYNONYMS) for (const term of group) synonymOf.set(term, group);
+for (const group of SYNONYMS) for (const term of group) {
+  synonymOf.set(term.replace('^', ''), group);
+  if (term[0] === '^') synonymOf.set(term.slice(1) + 's', group);
+}
 for (const [term, group] of Object.entries(WIDER)) synonymOf.set(term, group);
 
 // "PMID 123", "doi:10.1/x" and "https://doi.org/10.1/x" search for the bare identifier.
 const stripIdPrefix = query => query.trim().replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi\s*:?\s*(?=10\.)|pmid\s*:?\s*|pubmed\s*:?\s*)/i, '');
 
 // A query is a list of terms; a term is a list of folded alternatives, and one of them must be in the text.
+// "-word" leaves out what has the word: its term is marked with not. A single letter is matched as a whole word.
+const LEFT_OUT_WORD = /(^|\s)-([a-z][^\s]*)/gi;
 function parseQuery(query) {
-  const units = stripIdPrefix(query).split(/\s+/).map(word => fold(word).trim()).filter(Boolean);
+  const leftOut = [];
+  const kept = stripIdPrefix(query).replace(LEFT_OUT_WORD, (match, space, word) => {
+    leftOut.push(word);
+    return ' ';
+  });
+  const terms = queryTerms(kept);
+  for (const word of leftOut) {
+    const key = fold(word).trim();
+    if (key) terms.push(Object.assign([...(synonymOf.get(key) || [key.length === 1 ? '^' + key + '$' : key])], { not: true }));
+  }
+  return terms;
+}
+function queryTerms(query) {
+  const units = query.split(/\s+/).map(word => fold(word).trim()).filter(Boolean);
   const terms = [];
   for (let i = 0; i < units.length;) {
     let length = Math.min(4, units.length - i);
@@ -5821,16 +5868,28 @@ function parseQuery(query) {
       }
     }
     if (length) i += length;
-    else terms.push([units[i++]]);
+    else {
+      const unit = units[i++];
+      terms.push([/^[a-z]$/.test(unit) ? '^' + unit + '$' : unit]);
+    }
   }
   return terms;
 }
 
-const matchesTerms = (terms, ...texts) => terms.every(term => term.some(alt => texts.some(text => text.includes(alt))));
+function hasTerm(text, alt) {
+  if (alt[0] !== '^') return text.includes(alt);
+  const whole = alt.endsWith('$');
+  const word = alt.slice(1, whole ? -1 : undefined);
+  for (let at = text.indexOf(word); at >= 0; at = text.indexOf(word, at + 1)) {
+    if (!/[a-z0-9]/.test(text[at - 1] || '') && !(whole && /[a-z0-9]/.test(text[at + word.length] || ''))) return true;
+  }
+  return false;
+}
+const matchesTerms = (terms, ...texts) => terms.every(term => term.some(alt => texts.some(text => hasTerm(text, alt))) !== Boolean(term.not));
 
 // The folded identifier when the query looks like one (has a digit, at most two words), else ''.
 function idQuery(query) {
-  const bare = stripIdPrefix(query).trim();
+  const bare = stripIdPrefix(query).replace(LEFT_OUT_WORD, ' ').trim();
   return /\d/.test(bare) && bare.split(/\s+/).length <= 2 ? fold(bare).trim() : '';
 }
 
@@ -5910,6 +5969,7 @@ const matchMemo = new Map();
 function matchingSamples(query, selections) {
   if (sampleState !== 'ready') return null;
   const wanted = Object.fromEntries(Object.entries(SHARED).map(([field, sampleField]) => [sampleField, picks(selections[field])]));
+  wanted.not = picks(selections.not);
   if (!query.trim() && !Object.values(wanted).some(values => values.length)) return null;
   const key = query.trim() + '\u0000' + JSON.stringify(wanted);
   let found = matchMemo.get(key);
@@ -5944,14 +6004,34 @@ function recordsFromSamples(entry, members) {
   });
 }
 
+// Keeps the datasets that have every chosen assay. The search needs to match the dataset once; the other
+// filters must match for each assay. A chosen technology counts only for the assays that it belongs to
+// (Visium says nothing about the scRNA-seq part). Shows the matching records of all these assays.
+function withAllAssays(results, options) {
+  const { selections } = options;
+  const perAssay = picks(selections.modality).map(assay => {
+    const known = catalogTechnology?.get(assay);
+    const platform = picks(selections.platform).filter(value => known?.has(value));
+    return new Map(filterEntries(results.map(({ entry }) => entry), { ...options, selections: { ...selections, modality: [assay], platform, allAssays: false } })
+      .map(result => [result.entry, result]));
+  });
+  return results.filter(({ entry }) => perAssay.every(found => found.has(entry))).map(({ entry }) => {
+    const parts = perAssay.map(found => found.get(entry));
+    return { entry, records: parts.flatMap(part => part.records), members: parts[0].members && parts.flatMap(part => part.members) };
+  });
+}
+
 function filterEntries(entries, { view = 'catalog', query = '', selections = {}, sort = 'curated', flags = [], years = {} } = {}) {
   const terms = parseQuery(query);
   const entryFields = Object.keys(facets).filter(field => facets[field].entry);
   const recordFields = Object.keys(facets).filter(field => !facets[field].entry && picks(selections[field]).length);
+  const without = picks(selections.not).map(leftOut);
+  const leftOutWords = terms.filter(term => term.not);
   const matched = view === 'catalog' ? matchingSamples(query, selections) : null;
-  const results = entriesForView(entries, view).flatMap(entry => {
-    if (!entryFields.every(field => matchesField(field, entry[field], selections[field]))) return [];
+  let results = entriesForView(entries, view).flatMap(entry => {
+    if (!entryFields.every(field => matchesField(field, entry[facets[field].entry], selections[field]))) return [];
     if (!flags.every(flag => entry.flags.has(flag)) || !inYears(entry, years)) return [];
+    if (leftOutWords.length && !matchesTerms(leftOutWords, entryHay(entry), descriptionHay(entry))) return [];
     const matchesText = text => !terms.length || matchesTerms(terms, entryHay(entry), text());
 
     const members = matched ? matched.get(entry.id) || [] : null;
@@ -5961,11 +6041,17 @@ function filterEntries(entries, { view = 'catalog', query = '', selections = {},
       return !recordFields.length && matchesText(() => descriptionHay(entry)) ? [{ entry, records: [], members }] : fromSamples();
     }
 
-    const records = entry.records.filter(record =>
+    // A word to leave out that is in every record also rules out the samples of the dataset.
+    const allowed = leftOutWords.length ? entry.records.filter(record => matchesTerms(leftOutWords, recordHay(record))) : entry.records;
+    if (!allowed.length) return [];
+    const records = allowed.filter(record =>
       recordFields.every(field => matchesField(field, record[field], selections[field])) &&
+      !isLeftOut(record, without) &&
       matchesText(() => recordHay(record)));
     return records.length ? [{ entry, records, members }] : fromSamples();
   });
+  if (selections.allAssays && picks(selections.modality).length > 1) results = withAllAssays(results, { view, selections, flags, years,
+    query: (query.match(LEFT_OUT_WORD) || []).join(' ') });
 
   const key = { accession: 'id', title: 'title' }[sort];
   if (key) results.sort((a, b) => a.entry[key].localeCompare(b.entry[key], undefined, { numeric: true }));
@@ -5988,7 +6074,9 @@ function filterSamples(samples, { query = '', selections = {}, sort = 'curated' 
   if (terms.length) indexSamples();
   const fields = Object.keys(sampleFacets).filter(field => picks(selections[field]).length);
   const wanted = Object.fromEntries(fields.map(field => [field, picks(selections[field])]));
+  const without = picks(selections.not).map(leftOut);
   const found = samples.filter(sample =>
+    !isLeftOut(sample, without, SHARED) &&
     fields.every(field => {
       const values = sampleValues(sample, field);
       // As in the Catalog: 'Metastatic PDAC' finds any metastasis.
@@ -6019,7 +6107,7 @@ function toCsv(results) {
   const rows = results.flatMap(({ entry, records, members }) => (records.length ? records : [{}]).map(record => [
     entry.id, entry.study, entry.title, entry.repo, entry.status, record.label, record.level,
     record.species, record.modality, record.platform, record.tissue, record.model,
-    record.therapy, record.experiment, record.check || entry.check, entry.access, entry.url,
+    record.therapy, record.experiment, record.check || entry.check, entry.accessKinds.join('; '), entry.url,
     record.source || entry.url,
     record.detail, entry.description,
     entry.year ?? '', entry.sampleCount ?? '', entry.formats.join('; '), entry.raw ? 'Yes' : 'No', entry.processed ? 'Yes' : 'No', entry.place,
@@ -6211,8 +6299,8 @@ const DD_TIPS = {
   'model|Patient specimen': 'Tumour, precursor and normal tissue from patients.',
   'model|PDX / xenograft': 'Patient tumours grown in mice.',
   'platform|Not applicable (no single-cell platform)': 'No single-cell platform applies to the sample.',
-  'access|Public raw data': 'Raw reads can be downloaded without a request.',
-  'access|Public processed data': 'Processed files can be downloaded without a request.',
+  'access|Public raw data': 'Raw reads can be downloaded without a request. Includes GEO series with raw reads in SRA.',
+  'access|Public processed data': 'Processed files can be downloaded without a request. The raw reads may still be controlled.',
   'access|Controlled raw data': 'Raw reads need an access request.',
   'access|Controlled processed data': 'Processed files need an access request.',
   'list|Catalog': 'Samples of datasets in the Catalog tab.',
@@ -6291,6 +6379,14 @@ function ddCounts(select) {
   }
   const field = select.id;
   if (!(field in facets)) return null;
+  // All chosen assays in one dataset: what is left when this assay is also asked for.
+  if (field === 'modality' && needsAllAssays()) {
+    const now = selectionsFor(facets, '');
+    const left = filterEntries(allDatasets, { query, selections: now, flags: selectedFlags(), years: selectedYears() }).map(({ entry }) => entry);
+    const values = [...select.options].map(option => option.value).filter(Boolean);
+    return { noun: 'dataset', counts: new Map(values.map(value => [value, now.modality.includes(value) ? left.length
+      : filterEntries(left, { query, selections: { ...now, modality: [...now.modality, value] }, flags: selectedFlags(), years: selectedYears() }).length])) };
+  }
   const selections = { ...selectionsFor(facets, ''), [field]: [] };
   const base = filterEntries(allDatasets, { view: 'catalog', query, selections, flags: selectedFlags(), years: selectedYears() });
   const values = [...select.options].map(option => option.value).filter(Boolean);
@@ -6301,7 +6397,7 @@ function ddCounts(select) {
     const sampleHas = new Set(own.flatMap(sample => sample[SHARED[field]]));
     if (field === 'tissue' && [...metastaticTissues].some(value => sampleHas.has(value))) sampleHas.add('Metastatic PDAC');
     for (const value of values) {
-      const hit = facets[field].entry ? matchesField(field, entry[field], value)
+      const hit = facets[field].entry ? matchesField(field, entry[facets[field].entry], value)
         : sampleHas.has(value) || records.some(record => matchesField(field, record[field], value));
       if (hit) counts.set(value, counts.get(value) + 1);
     }
@@ -6309,6 +6405,7 @@ function ddCounts(select) {
   return { counts, noun: 'dataset' };
 }
 
+const noneLabel = select => select.id === 'leave-out' ? 'Nothing' : 'All';
 function enhanceSelect(select) {
   if (!select || select.dd) return;
   const multi = select.multiple;
@@ -6356,7 +6453,7 @@ function enhanceSelect(select) {
       if (multi) {
         // One value: its full name. Several: the first one's short name, and the badge gives the number.
         const short = values.length > 1 ? ddItems(select).find(item => item.value === values[0])?.label : '';
-        summary.textContent = !values.length ? 'All' : short || values[0];
+        summary.textContent = !values.length ? noneLabel(select) : short || values[0];
         badge.textContent = values.length > 1 ? String(values.length) : '';
         wrap.classList.toggle('dd-has', values.length > 0);
         trigger.title = values.length ? values.join('\n') : '';
@@ -6491,7 +6588,7 @@ function enhanceSelect(select) {
         return el;
       };
       if (multi && [...select.options].some(option => !option.value)) {
-        parts.push(row({ value: '', label: 'All', group: '', tip: '' }));
+        parts.push(row({ value: '', label: noneLabel(select), group: '', tip: '' }));
       }
       let group = null;
       for (const item of items) {
@@ -6533,7 +6630,7 @@ function enhanceSelect(select) {
         row.el.classList.toggle('dd-zero', n === 0 && !on);
       }
       if (dd.foot) {
-        const chosen = node('span', values.size ? number(values.size) + ' chosen · any can match' : 'Pick one or more', 'dd-foot-note');
+        const chosen = node('span', values.size ? number(values.size) + ' chosen · ' + (select.id === 'leave-out' ? 'none is shown' : select.id === 'modality' && needsAllAssays() ? 'all must be there' : 'any can match') : 'Pick one or more', 'dd-foot-note');
         const reset = textButton('Clear', () => dd.choose([]), 'text-button dd-reset');
         reset.disabled = !values.size;
         dd.foot.replaceChildren(chosen, reset);
@@ -6703,8 +6800,28 @@ function buildFacets() {
   for (const [key, { label }] of Object.entries(facets)) {
     selectField(facetPanel, key, label, optionsForFacet(catalogEntries, key).map(option => [option, option]));
   }
+  selectField(byId('leave-out-field'), 'leave-out', 'Leave out', leaveOutOptions());
+  const row = node('label', null, 'check-row all-assays');
+  const box = node('input');
+  box.type = 'checkbox';
+  box.id = 'all-assays';
+  row.title = 'Shows only datasets that have every chosen assay. Without it, any one of them is enough.';
+  row.hidden = true;
+  row.append(box, node('span', 'All chosen assays in the same dataset'));
+  byId('modality').closest('#facets > div').after(row);
   buildYearFilter();
   buildFlags();
+}
+// Every settled value of the shared filters, named by its filter: "Model: Cell line".
+function leaveOutOptions() {
+  return Object.keys(SHARED).flatMap(field => (byId(field).allOptions?.map(([, value]) => value) || [...byId(field).options].map(option => option.value))
+    .filter(value => value && !DD_OPEN_VALUES.has(value)).map(value => facets[field].label + ': ' + value)).map(value => [value, value]);
+}
+function refreshLeaveOut() {
+  const select = byId('leave-out');
+  const chosen = new Set(picked(select));
+  select.length = 1;
+  for (const [text, value] of leaveOutOptions()) select.add(new Option(text, value, false, chosen.has(value)));
 }
 
 const years = catalogEntries.map(entry => entry.year).filter(Boolean);
@@ -6812,7 +6929,7 @@ function showTotals() {
 // A card is marked while its filters, and nothing else, are active.
 function showCategory() {
   const selections = selectionsFor(facets, '');
-  const plain = view === 'catalog' && !search.value.trim() && !selectedFlags().length &&
+  const plain = view === 'catalog' && !selections.not.length && !search.value.trim() && !selectedFlags().length &&
     !selectedYears().from && !selectedYears().to;
   const key = categoryKey(selections);
   for (const card of byId('categories').children) card.setAttribute('aria-pressed', String(plain && card.dataset.key === key));
@@ -6877,7 +6994,7 @@ function factRow(entry, matching) {
     const item = node('div');
     item.append(node('dt', label), node('dd', value, className || null));
     if (label === 'Files' && entry.formats.length) item.title = 'Files: ' + entry.formats.join(', ') + (entry.raw ? '; raw reads deposited' : '');
-    if (label === 'Access') item.title = entry.access;
+    if (label === 'Access') item.title = entry.accessKinds.join('; ');
     if (label === 'GEO records' && own) {
       item.append(node('dd', unitText(some ? matching : own), 'fact-note'));
       item.title = 'A GEO record is not always one patient or one specimen. Read from the technology; not hand-checked.';
@@ -7047,8 +7164,12 @@ function showSample(sample, back) {
 // Each filter can hold several values; a record matches when it has any of them.
 const picked = select => select ? [...select.selectedOptions].map(option => option.value).filter(Boolean) : [];
 function selectionsFor(fields, prefix) {
-  return Object.fromEntries(Object.keys(fields).map(key => [key, picked(byId(prefix + key))]));
+  return { ...Object.fromEntries(Object.keys(fields).map(key => [key, picked(byId(prefix + key))])),
+    not: picked(byId('leave-out')), allAssays: !prefix && needsAllAssays() };
 }
+
+// "In the same dataset" under Assay: shown once two or more assays are chosen.
+const needsAllAssays = () => byId('all-assays').checked && picked(byId('modality')).length > 1;
 
 function emptyState(message, action) {
   const empty = node('div', null, 'empty');
@@ -7061,7 +7182,9 @@ function emptyState(message, action) {
 function noResults(noun, query, fields, prefix, extra) {
   const active = Object.keys(fields).map(key => byId(prefix + key)).filter(select => picked(select).length)
     .map(select => form.querySelector('label[for="' + select.id + '"]')?.textContent + ': ' + picked(select).join(' or '));
+  if (picked(byId('leave-out')).length) active.push('Leave out: ' + picked(byId('leave-out')).join(' or '));
   if (prefix === '' && view === 'catalog') {
+    if (needsAllAssays()) active.push('all chosen assays in one dataset');
     active.push(...selectedFlags().map(key => FLAGS[key].label));
     const { from, to } = selectedYears();
     if (from || to) active.push('Year: ' + (from || FIRST_YEAR) + '–' + (to || LAST_YEAR));
@@ -7088,7 +7211,7 @@ function otherFilters() {
   const named = (fields, prefix, skip) => Object.keys(fields).filter(key => !skip.includes(key) && picked(byId(prefix + key)).length).map(key => fields[key].label);
   if (view === 'samples') {
     const { from, to } = selectedYears();
-    return [...named(facets, '', Object.keys(SHARED)), ...(from || to ? ['Year made public'] : []), ...selectedFlags().map(key => FLAGS[key].label)];
+    return [...named(facets, '', Object.keys(SHARED)), ...(needsAllAssays() ? ['All assays in one dataset'] : []), ...(from || to ? ['Year made public'] : []), ...selectedFlags().map(key => FLAGS[key].label)];
   }
   return samplePanel.childElementCount ? named(sampleFacets, 's-', Object.values(SHARED)) : [];
 }
@@ -7199,6 +7322,7 @@ function render() {
   showViewCounts();
   showYears();
   showCategory();
+  form.querySelector('.all-assays').hidden = picked(byId('modality')).length < 2;
   writeHash();
   syncDropdowns();
 }
@@ -7229,7 +7353,8 @@ function renderView() {
   const unused = catalog ? otherFilters() : [];
   byId('result-extra').replaceChildren(...(matching
     ? [textButton('View ' + plural(matching, 'GEO sample record') + ' matching this search' + (filtered ? ' and these filters' : ''), () => switchView('samples', true)),
-      node('span', ' From ' + datasetsText(results.map(result => result.entry)) + '.' + (unused.length ? ' The Samples tab also uses: ' + unused.join(', ') + '.' : ''))]
+      node('span', (needsAllAssays() ? ' These have any of the chosen assays: the Samples tab cannot ask for all of them in one dataset.'
+        : ' From ' + datasetsText(results.map(result => result.entry)) + '.') + (unused.length ? ' The Samples tab also uses: ' + unused.join(', ') + '.' : ''))]
     : []));
 
   if (results.length) {
@@ -7258,7 +7383,7 @@ function renderCards(list) {
 }
 
 const viewNotes = {
-  catalog: ['All active filters must match the same record or the same GEO sample. Several values in one filter match any of them. The Samples tab uses the same filters.', 'e.g. Xenium, mouse organoid or GSE274673'],
+  catalog: ['All active filters must match the same record or the same GEO sample. Several values in one filter match any of them. Leave out hides the matching records. The Samples tab uses the same filters.', 'e.g. Xenium, mouse organoid or GSE274673'],
   samples: ['All active filters and search words must match the same sample. Several values in one filter match any of them.', 'e.g. GSM6210835 or naive NextSeq 550'],
   review: ['Search by accession or resource name.', 'Accession or name'],
 };
@@ -7410,7 +7535,7 @@ byId('explore').addEventListener('click', event => {
 // Keyboard: "/" moves to the search box, Esc empties it.
 const search = byId('search');
 search.setAttribute('aria-keyshortcuts', '/');
-search.title = 'Press / to search from anywhere on the page, Esc to clear';
+search.title = 'Press / to search from anywhere on the page, Esc to clear. Put - before a word to leave it out, for example -neuroendocrine.';
 document.addEventListener('keydown', event => {
   if (event.key !== '/' || event.ctrlKey || event.metaKey || event.altKey || dialog.open) return;
   const target = event.target;
@@ -7438,6 +7563,8 @@ function stateParams() {
   // A shared filter is written once, under the name of the open view.
   const shared = new Set(view === 'samples' && samplePanel.childElementCount ? Object.keys(SHARED) : Object.values(SHARED).map(key => 's-' + key));
   for (const key of Object.keys(facets)) if (!shared.has(key)) for (const value of picked(byId(key))) params.append(key, value);
+  for (const value of picked(byId('leave-out'))) params.append('not', value);
+  if (needsAllAssays()) params.set('assays', 'all');
   if (selectedFlags().length) params.set('has', selectedFlags().join(','));
   if (selectedYears().from) params.set('yf', String(selectedYears().from));
   if (selectedYears().to) params.set('yt', String(selectedYears().to));
@@ -7503,6 +7630,7 @@ function shareOptions() {
       delete select.dataset.shown;
     }
   }
+  refreshLeaveOut();
 }
 // Copies the shared filters of one view to the other.
 function copyFilters(from) {
@@ -7527,6 +7655,7 @@ function applySampleFilters() {
   setSelect(byId('s-assay'), pendingSampleState.getAll('s-assay'));
   narrowAll();
   for (const key of new Set(pendingSampleState.keys())) if (key.startsWith('s-')) setSelect(byId(key), pendingSampleState.getAll(key));
+  setSelect(byId('leave-out'), [...picked(byId('leave-out')), ...pendingSampleState.getAll('not')]);
   if (view === 'samples') page = Math.max(0, (parseInt(pendingSampleState.get('page'), 10) || 1) - 1);
   pendingSampleState = null;
 }
@@ -7541,6 +7670,8 @@ function applyState(params) {
     setSelect(byId(key), params.getAll(key));
     if (key === 'modality') narrowAll();
   }
+  setSelect(byId('leave-out'), params.getAll('not'));
+  byId('all-assays').checked = params.get('assays') === 'all';
   for (const key of (params.get('has') || '').split(',')) if (byId('flag-' + key)) byId('flag-' + key).checked = true;
   byId('year-from').value = params.get('yf') || '';
   byId('year-to').value = params.get('yt') || '';
@@ -7571,13 +7702,38 @@ const ASK_STOP = new Set(('a about after all also an and any are as at available
   'contain contains containing is it its list look looking made me my need of on only or other our please profiled ' +
   'profiling public published records released search see sequenced sequencing set sets show some studies study ' +
   'such that following followed received receiving given got underwent the their them there these they this those to used using want was we were what where which who whose ' +
-  'will with would you your pdac pancreas pancreatic cancer cancers ductal adenocarcinoma tumor tumors tumour tumours ' +
+  'will with without would did not no you your pdac pancreas pancreatic cancer cancers ductal adenocarcinoma tumor tumors tumour tumours ' +
   'tissue tissues sample samples gsm geo there any each from them per').split(' '));
+const SPATIAL_TECHNOLOGIES = new Set(['Visium HD', 'Visium', 'Xenium', 'CosMx', 'GeoMx', 'MERFISH', 'Stereo-seq', 'Slide-seq', 'Curio Seeker', 'Molecular Cartography']);
 const ASK_DRUGS = /\b(gemcitabine|folfirinox|nab paclitaxel|paclitaxel|irinotecan|oxaliplatin|5 fu|fluorouracil|capecitabine|losartan|nivolumab|pembrolizumab|sotorasib|adagrasib|mrtx\w*|trametinib|erlotinib|olaparib)\b/;
 
-function readQuestion(question) {
-  let text = ' ' + fold(question).replace(/[?!.,;()"'“”‘’\/]/g, ' ').replace(/\s+/g, ' ') + ' ';
-  const out = { view: 'catalog', set: {}, sample: {}, flags: [], years: {}, sort: '', words: [], notes: [] };
+// "without", "excluding", "not" and similar: what follows is left out, up to a comma, a stop or a word that
+// starts a new part. "Not treated" and "without chemotherapy" are treatment answers and are read later.
+const ASK_WITHOUT = new RegExp('\\b(?:' +
+  '(?:but )?(?:excluding|excludes?|except(?: for)?|leav(?:e|ing) out|minus|other than|rather than|instead of|apart from|ignor(?:e|ing))|' +
+  '(?:but |and |that (?:do|does|are|is) |which (?:do|does|are|is) |do |does |are |is )?(?:not|no|without|lacking|never)(?: (?:any|from|in|include|including|contain|containing|have|having|use|using|the|a))*' +
+  '(?! (?:only|just|reported|applicable|necessarily|(?:yet |been |previously |prior |neoadjuvant |receiv\\w* |giv\\w* |had |undergo\\w* )*(?:treat\\w*|therap\\w*|chemo\\w*|radio\\w*|neoadjuvant|receiv\\w*|cancer)\\b))|' +
+  'non(?= (?:mouse|mice|murine|human|metasta\\w+|organoids?|cell lines?|spatial|xenografts?|pdx)\\b)' +
+  ')(?= )');
+const ASK_NEXT_PART = / (?:but|with|that|which|who|since|from|between|before|after|published|released|made public|sorted|newest|latest|only|in the last|for|where|please|and (?:with|since|from|only|published|include|including|human|raw)) | [.,;] /;
+const ASK_FILLER = /\b(?:any|the|a|an|all|data|datasets?|samples?|studies|study|from|in|of|ones?|derived|based|models?(?= only))\b/g;
+
+function readQuestion(question, part = false) {
+  // Marks are kept as separate words at first, because they end what is left out.
+  let text = ' ' + fold(question).replace(/[?!.;()]/g, ' ; ').replace(/,/g, ' , ').replace(/["'“”‘’\/]/g, ' ').replace(/\s+/g, ' ') + ' ';
+  const out = { view: 'catalog', set: {}, sample: {}, flags: [], years: {}, sort: '', words: [], notes: [], not: [], notWords: [], notUsed: [], allAssays: false };
+  for (let found; !part && (found = text.match(ASK_WITHOUT));) {
+    const rest = text.slice(found.index + found[0].length);
+    // "a, b and c" is one list; another comma ends the part.
+    const list = /^(?: [a-z0-9]+){1,4}(?: ,(?: [a-z0-9]+){1,4})* ,? ?(?:and|or) /.exec(rest);
+    const listed = list && !ASK_NEXT_PART.test(list[0].replaceAll(' , ', ' ')) ? list[0].length - 1 : 0;
+    const end = rest.slice(listed).search(ASK_NEXT_PART);
+    // "non" is only about the next word ("non-metastatic scRNA-seq").
+    const cut = found[0] === 'non' ? /^ (?:cell lines?|\w+)/.exec(rest)[0].length : end < 0 ? rest.length : listed + end;
+    out.notUsed.push(...rest.slice(0, cut).split(/ (?:and|or|nor) | , | ; /).map(item => item.replace(ASK_FILLER, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean));
+    text = text.slice(0, found.index) + ' ; ' + rest.slice(cut);
+  }
+  text = text.replace(/ [,;](?= )/g, ' ').replace(/\s+/g, ' ');
   // take(pattern) removes the first match from the text and returns it (or null).
   const take = pattern => {
     const found = text.match(pattern);
@@ -7623,14 +7779,17 @@ function readQuestion(question) {
   if (take(/\bcontrolled(?: access)?(?: (?:raw|processed))?\b/)) out.set.access = wants(/\bprocessed\b/) ? 'Controlled processed data' : 'Controlled raw data';
   if (take(/\b(raw (?:reads?|data|sequencing|files?|fastq)|fastqs?|raw|bams?|sra)\b/)) flag('raw');
   if (take(/\b(processed(?: data| files?)?|count matri(?:x|ces)|matri(?:x|ces)|h5ad|rds|seurat(?: objects?)?|anndata|loom)\b/)) flag('processed');
-  take(/\b(open|public|publicly available|freely available)(?: access| data)?\b/);
+  if (take(/\b(open|public|publicly available|freely available)(?: access| data)?\b/) && out.flags.includes('raw') && !out.set.access) {
+    out.flags = out.flags.filter(key => key !== 'raw');
+    out.set.access = 'Public raw data';
+  }
 
   // Treatment
   const treatedBoth = take(/\b(treated (?:and|or|vs|versus) untreated|untreated (?:and|or|vs|versus) treated|before and after (?:treatment|therapy|chemo\w*)|pre and post (?:treatment|therapy))\b/);
   const drug = text.match(ASK_DRUGS);
   if (treatedBoth) flag('treatment');
   else if (take(/\b(sampled )?(during|on|under) (treatment|therapy|chemo\w*)\b/)) out.set.treatment = 'Patient: sampled during treatment';
-  else if (take(/\b(treatment|therapy|chemo(?:therapy)?|drug) ?naive\b|\bnaive\b|\buntreated\b|\bnot treated\b|\bno (?:prior )?(?:treatment|therapy|chemo\w*|neoadjuvant\w*)\b|\bwithout (?:treatment|therapy|chemo\w*)\b|\b(?:before|prior to|pre) ?(?:treatment|therapy)\b/)) {
+  else if (take(/\b(treatment|therapy|chemo(?:therapy)?|drug) ?naive\b|\bnaive\b|\buntreated\b|\bnot treated\b|\b(?:no|not|never|without)(?: (?:yet|been|any|previous|previously|prior|neoadjuvant|receiv\w*|given|had|undergo\w*))*(?: (?:treatment|treated|therapy|chemo\w*|radio\w*|neoadjuvant\w*))+\b|\b(?:before|prior to|pre) ?(?:treatment|therapy)\b/)) {
     out.set.treatment = labContext ? 'Lab model: untreated' : 'Patient: treatment-naive';
   } else if (take(/\b(healthy|non cancer|cancer free|without cancer|no cancer)? ?(donors?|controls?|healthy (?:people|individuals|volunteers|subjects))\b/)) {
     out.set.treatment = 'Donor or control (no cancer)';
@@ -7684,12 +7843,21 @@ function readQuestion(question) {
   } else if (take(/\bliver\b/)) both('tissue', 'Liver');
 
   // Assay and technology
-  if (take(/\bspatial(?:ly resolved)? atac(?: seq)?\b/)) both('modality', 'Spatial ATAC-seq');
-  else if (take(/\b(single cell atac(?: seq)?|scatac(?: seq)?)\b/)) both('modality', 'scATAC-seq');
-  else if (take(/\b(single (?:nucleus|nuclei|nuclear) atac(?: seq)?|snatac(?: seq)?)\b/)) both('modality', 'snATAC-seq');
-  else if (take(/\bbulk atac(?: seq)?\b/)) both('modality', 'ATAC-seq');
-  else if (take(/\b(single (?:nucleus|nuclei|nuclear)(?: rna)?(?: seq\w*)?|snrna(?: ?seq)?|snrnaseq|sn seq)\b/)) both('modality', 'snRNA-seq');
-  else if (take(/\b(single cell(?: rna| transcriptom\w*)?(?: seq\w*)?|scrna(?: ?seq)?|scrnaseq|sc seq)\b/)) both('modality', 'scRNA-seq');
+  // Every assay that is named counts. "Single cell" alone also describes other methods, so it is read last.
+  const assays = [];
+  const between = text;
+  const assay = (pattern, value) => {
+    const found = take(pattern);
+    if (found && !assays.includes(value)) assays.push(value);
+    return found;
+  };
+  assay(/\bspatial(?:ly resolved)? atac(?: seq)?\b/, 'Spatial ATAC-seq');
+  assay(/\b(single cell atac(?: seq)?|scatac(?: seq)?)\b/, 'scATAC-seq');
+  assay(/\b(single (?:nucleus|nuclei|nuclear) atac(?: seq)?|snatac(?: seq)?)\b/, 'snATAC-seq');
+  assay(/\bbulk atac(?: seq)?\b/, 'ATAC-seq');
+  assay(/\b(single (?:nucleus|nuclei|nuclear)(?: rna)?(?: seq\w*)?|snrna(?: ?seq)?|snrnaseq|sn seq)\b/, 'snRNA-seq');
+  if (take(/\bsingle cell (?=spatial|resolution)(?:resolution)?/)) assay(/\bspatial(?:ly resolved)?(?: transcriptom\w*| rna| gene expression)?\b/, 'Spatial transcriptomics');
+  assay(/\b(single cell(?: rna| transcriptom\w*)?(?: seq\w*)?|scrna(?: ?seq)?|scrnaseq|sc seq)\b/, 'scRNA-seq');
   // TCR/BCR and hashtag libraries are sample assays; in the catalog these words stay search words.
   const sampleTake = pattern => out.view === 'samples' ? take(pattern) : null;
   if (sampleTake(/\b(tcr|bcr|vdj|v d j|immune repertoire|repertoire)(?: seq\w*)?\b/)) out.sample.assay = 'TCR / BCR sequencing';
@@ -7707,11 +7875,47 @@ function readQuestion(question) {
     if (out.set.platform) take(pattern);
     else if (take(pattern)) both('platform', value);
   }
-  if (take(/\bspatial(?:ly resolved)?(?: transcriptom\w*| rna| gene expression)?\b/) && !out.set.modality) both('modality', 'Spatial transcriptomics');
+  if (!assays.includes('Spatial ATAC-seq')) assay(/\bspatial(?:ly resolved)?(?: transcriptom\w*| rna| gene expression)?\b/, 'Spatial transcriptomics');
+  // "scRNA-seq and Visium" names a second assay through its technology.
+  if (assays.length && !assays.some(value => value.startsWith('Spatial')) && SPATIAL_TECHNOLOGIES.has(out.set.platform)) assays.push('Spatial transcriptomics');
+  if (assays.length) {
+    out.set.modality = assays;
+    out.sample.assay ||= assays;
+    // "A or B" is either one; "A and B", "both A and B" or "A with B" is both in one dataset.
+    out.allAssays = assays.length > 1 && (/\bboth\b/.test(between) || !/\b(?:or|either|vs|versus)\b/.test(between));
+  }
 
   // The rest goes to the search box; generic words are dropped.
   out.words = text.split(' ').filter(word => word && !ASK_STOP.has(word) && !/^\d{1,3}$/.test(word));
+  if (!part) readLeftOut(out);
   return out;
+}
+
+// Each thing to leave out becomes a value of the "Leave out" filter, or a "-word" in the search box.
+// Two filters at once ("mouse organoids") cannot be left out as one group, so that is said, not guessed.
+function readLeftOut(out) {
+  const items = out.notUsed;
+  out.notUsed = [];
+  for (const item of items) {
+    const read = readQuestion(item, true);
+    const found = { ...read.set };
+    if (ASK_DRUGS.test(item)) delete found.treatment;
+    if (read.flags.includes('normal')) found.tissue = 'Non-malignant tissue';
+    if (found.model === 'Mouse model') delete found.species;
+    const lab = { 'Patient: treated before sampling': 'Lab model: treated', 'Patient: treatment-naive': 'Lab model: untreated' }[found.treatment];
+    if (lab && !/patient/.test(item) && out.set.model !== 'Patient specimen' && (out.set.model || out.set.species === 'Mouse')) found.treatment = lab;
+    if (SPATIAL_TECHNOLOGIES.has(found.platform)) delete found.modality;
+    // "human scRNA-seq without human cell lines": human is already asked for.
+    if (Object.keys(found).length > 1 && found.species && found.species === out.set.species) delete found.species;
+    const words = read.words.filter(word => word !== 'bulk' && /^[a-z]/.test(word));
+    const fields = Object.entries(found).filter(([field]) => field in SHARED);
+    if (fields.length + words.length !== 1 || fields.length !== Object.keys(found).length ||
+      read.flags.some(flag => flag !== 'normal') || read.years.from || read.years.to) {
+      if (!/^bulk\b/.test(item)) out.notUsed.push(item);
+    } else if (words.length) out.notWords.push(words[0]);
+    else for (const value of [].concat(fields[0][1])) out.not.push(facets[fields[0][0]].label + ': ' + value);
+  }
+  out.not = [...new Set(out.not)];
 }
 
 // Turns the reading into address parameters, so applyState sets every filter in one go.
@@ -7719,14 +7923,17 @@ function questionParams(reading) {
   const params = new URLSearchParams();
   if (reading.view === 'samples') {
     params.set('view', 'samples');
-    for (const [field, value] of Object.entries(reading.sample)) if (field in sampleFacets) params.set('s-' + field, value);
+    for (const [field, value] of Object.entries(reading.sample)) if (field in sampleFacets) for (const one of picks(value)) params.append('s-' + field, one);
   } else {
-    for (const [field, value] of Object.entries(reading.set)) if (field in facets) params.set(field, value);
+    for (const [field, value] of Object.entries(reading.set)) if (field in facets) for (const one of picks(value)) params.append(field, one);
+    if (reading.allAssays) params.set('assays', 'all');
     if (reading.flags.length) params.set('has', reading.flags.join(','));
     if (reading.years.from) params.set('yf', String(reading.years.from));
     if (reading.years.to) params.set('yt', String(reading.years.to));
   }
-  if (reading.words.length) params.set('q', reading.words.join(' '));
+  for (const value of reading.not) params.append('not', value);
+  const words = [...reading.words, ...reading.notWords.map(word => '-' + word)];
+  if (words.length) params.set('q', words.join(' '));
   if (reading.sort) params.set('sort', reading.sort);
   if (perPage !== DEFAULT_PER_PAGE) params.set('per', String(perPage));
   return params;
@@ -7762,10 +7969,11 @@ function askQuestion(question) {
   const fields = samplesView ? sampleFacets : facets;
   const wanted = samplesView ? reading.sample : reading.set;
   for (const field of Object.keys(fields).filter(key => wanted[key])) {
-    const value = wanted[field];
+    const values = picks(wanted[field]);
+    const value = values.join(!samplesView && reading.allAssays && field === 'modality' ? ' and ' : ' or ');
     const select = byId((samplesView ? 's-' : '') + field);
     // Before the samples load, the sample filters are set as soon as they appear.
-    if (!select || picked(select).includes(value) || (samplesView && !samplePanel.childElementCount)) chip(fields[field].label, value);
+    if (!select || values.every(one => picked(select).includes(one)) || (samplesView && !samplePanel.childElementCount)) chip(fields[field].label, value);
     else skipped.push(fields[field].label + ' “' + value + '” (not in this list)');
   }
   if (!samplesView) {
@@ -7776,6 +7984,10 @@ function askQuestion(question) {
     if (reading.flags.length) skipped.push('“Must include” filters work on datasets');
     if (reading.years.from || reading.years.to) skipped.push('the year filter works on datasets');
   }
+  if (samplesView && reading.allAssays) skipped.push('“all assays in one dataset” works on datasets');
+  const out = [...reading.not, ...reading.notWords.map(word => 'the word “' + word + '”')];
+  if (out.length) chip('Leave out', out.join(', '));
+  if (reading.notUsed.length) skipped.push('leaving out ' + reading.notUsed.map(item => '“' + item + '”').join(', '));
   if (reading.sort) chip('Sort', 'Newest first');
   const filters = used.length;
   // Nothing understood and nothing found: keep the visitor's own filters.
@@ -7786,11 +7998,13 @@ function askQuestion(question) {
     : 'No filter words were found, and the words found nothing; your filters are unchanged. Try words such as human, mouse, Xenium, organoid, treated patients, liver metastasis or since 2022.');
   first.append(...used);
   const lines = [first];
-  if (used.length) {
+  if (used.length || skipped.length) {
     const noun = samplesView ? 'sample' : 'dataset';
     const second = node('p', samplesView && sampleState !== 'ready' ? 'Samples are loading; the results follow. '
       : plural(count(), noun) + (count() === 1 ? ' matches. ' : ' match. '));
     if (dropped) second.append('“' + dropped + '” found nothing with these filters, so these words were left out. ');
+    if (!samplesView && reading.not.length) second.append('A dataset stays if it also has other records. ');
+    if (!samplesView && reading.allAssays) second.append('Each dataset has all these assays; untick “All chosen assays in the same dataset” to see any of them. ');
     if (skipped.length) second.append('Not used: ' + skipped.join('; ') + '. ');
     if (!count() && sampleState === 'ready') second.append('Try removing a filter. ');
     second.append('Change any filter below, or ', textButton('undo', () => {
