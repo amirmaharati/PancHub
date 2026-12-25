@@ -88,3 +88,29 @@ def apply(entries, path):
                                       entry["description"]).replace("  ", " ")
         entry["origin"] = "Search of 6 Dec 2026"
     print("entries outside GEO with values: %d of %d; assay checked: %d" % (len({r["id"] for r in rows}), len(entries), done))
+
+
+def apply_access(curated, imported, path):
+    """Access labels for the entries that outside_geo.csv cannot hold: hand-curated entries, GEO SuperSeries and
+    entries with several record groups. Read from curation/access_other.csv (same columns, field "access" only).
+    Only the access label changes, never the records. A hand-curated entry keeps its label in the HTML file, so
+    the build stops if that label differs from the checked one."""
+    if not os.path.exists(path):
+        return
+    with open(path, encoding="utf-8-sig", newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    by_hand, by_id, seen = {e["id"]: e for e in curated}, {e["id"]: e for e in imported}, set()
+    for number, row in enumerate(rows, 2):
+        entry_id, value = row["id"], row["value"].strip()
+        if row["field"] != "access" or not value or entry_id in seen or \
+                (entry_id not in by_hand and entry_id not in by_id):
+            raise SystemExit("access_other.csv line %d: unknown or repeated id, wrong field, or no value" % number)
+        seen.add(entry_id)
+        if not row["verified_by"].strip():
+            continue
+        if entry_id in by_hand:
+            if by_hand[entry_id]["access"] != value:
+                raise SystemExit('access_other.csv line %d: set "access" of %s to "%s" in the HTML file' %
+                                 (number, entry_id, value))
+        else:
+            by_id[entry_id]["access"] = value
