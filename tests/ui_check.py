@@ -797,6 +797,30 @@ with sync_playwright() as p:
         record('Remember keeps the key; Delete my key removes it', kept and not ai.evaluate("JSON.stringify(localStorage).includes('SECRET')"))
         ai.close()
 
+    # ---- The Ask box keeps the topic, short numbers, drugs and dataset IDs (Role 4), added 2026-12-25 ----
+    if pg.query_selector('#ask-input'):
+        qk = fresh(); samples_ready(qk); settle(qk, 1200)
+        def asked(text):
+            qk.fill('#ask-input', text); qk.click('#ask button[type=submit]'); settle(qk, 500)
+            ids = [e.inner_text() for e in qk.query_selector_all('#results .entry .accession')]
+            return count_in(qk)[0], qk.input_value('#search'), qk.inner_text('#ask-result'), ids
+        plain, same = asked('macrophages in human'), asked('What is known about macrophages in human tumors?')
+        lost = asked('macrophages in human zzqqxx')
+        record('question words and one unknown word do not remove the topic', 0 < plain[0] < 100 and same[0] == plain[0] == lost[0]
+               and 'zzqqxx' in lost[2] and lost[1] == 'macrophages', [plain[0], same[0], lost[0], lost[1]])
+        short = [asked(q)[1] for q in ('PD-1', 'PANC-1', 'PANC 1', 'IL-6')]
+        n_20 = asked('human scRNA-seq with 20 patients')
+        record('short numbers in names are kept, other numbers are not', short == ['pd-1', 'panc-1', 'panc-1', 'il-6'] and n_20[1] == '', [short, n_20[1]])
+        drugs = [asked('patients treated with ' + d) for d in ('losartan', 'FOLFIRINOX', 'chemotherapy')]
+        record('"treated with" keeps the drug name', drugs[0][1] == 'losartan' and drugs[1][1] == 'folfirinox' and drugs[2][1] == ''
+               and 0 < drugs[0][0] < drugs[2][0] and qk.input_value('#treatment') == 'Patient: treated before sampling', [d[:2] for d in drugs])
+        found = [asked(q)[3][:1] for q in ('Where can I download GSE140628?', 'Is GSE140628 human Xenium data?', 'data of phs003229.v1.p1?',
+                                           'paper PMID 36781852 data', 'doi 10.6084/m9.figshare.28299497')]
+        none = asked('Where can I download GSE999999999?')
+        record('an identifier inside a question is found', found == [['GSE140628'], ['GSE140628'], ['phs003229.v1.p1'], ['GSE205013'], ['10.6084/m9.figshare.28299497']]
+               and none[0] == 0 and 'not in PancHub' in none[2], [found, none[0]])
+        qk.close()
+
     record('no console errors after role 4 checks', not errors, errors[:5])
     b.close()
 

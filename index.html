@@ -949,7 +949,7 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
 <div><h3>Facts on each box</h3><p>Each dataset card shows four facts. Year is the year GEO made the series public. GEO records is the number of pancreas sample records in GEO, with what one record stands for (a library, a cell, a tissue section or a tissue region), read from the technology. It is not the number of patients. With a search or filter, the card also shows how many of these records match. Files lists the file formats in the GEO supplementary files ("Archive" is a packed file whose contents are not listed). Access summarises the access label: Open, Controlled, Restricted or To check. Datasets outside GEO have no year or sample count yet.</p></div>
 <div><h3>Leaving things out</h3><p>"Leave out" hides records and samples with the chosen values; a dataset stays when it has other records. With two or more assays chosen, "All chosen assays in the same dataset" keeps only datasets that have every one of them. "Public raw data" includes GEO series with public files and raw reads in SRA. The access of each run was not opened one by one.</p></div>
 <div><h3>Must include</h3><p>"Must include" filters look at the whole dataset. "Raw reads deposited" is yes for GEO series linked to SRA, for raw-read repositories (BioProject/SRA, ENA, GSA, dbGaP, EGA, JGA, CNGBdb) and for access labels that name raw data; controlled data count. "Processed data files" is yes when GEO lists matrices, objects or tables, for file repositories (Zenodo, figshare, Mendeley Data, Dryad, STOmicsDB, OMIX) and for access labels that name processed data. "Primary tumour and metastasis" means both are in the dataset, not always from the same patients. "New in Dec 2026" marks datasets added by the systematic search closed on 6 December 2026.</p></div>
-<div><h3>Ask in plain words</h3><p>"Ask in plain words" runs inside the page, with no AI, no internet and no API key. It looks for fixed words and phrases (species, assay, technology, tissue, model, treatment, data files and years) and sets the matching filters; other words go to the search box. Words that find nothing together with those filters are left out, and the page says so. After "without", "excluding" or "not", the words that follow go to the Leave out filter, or to the search box with a minus sign (-word). The filters it sets can be changed or undone. Results show 20 per page by default; choose 10, 20, 30, 50 or 100 beside Sort.</p></div>
+<div><h3>Ask in plain words</h3><p>"Ask in plain words" runs inside the page, with no AI, no internet and no API key. It looks for fixed words and phrases (species, assay, technology, tissue, model, treatment, data files and years) and sets the matching filters; other words go to the search box. Words that find nothing together with the filters and the other words are left out, and the page says so. A dataset identifier in the question is looked up directly. After "without", "excluding" or "not", the words that follow go to the Leave out filter, or to the search box with a minus sign (-word). The filters it sets can be changed or undone. Results show 20 per page by default; choose 10, 20, 30, 50 or 100 beside Sort.</p></div>
 <div><h3>Study groups</h3><p>The study total groups linked accessions from the same publication. A study group may overlap with another publication's cohort. The access label describes the listed deposit. Linked records may provide an additional route to raw or processed data.</p></div>
 <div><h3>Ask AI</h3><p>This uses the visitor's own API key. The key and the question go from the browser straight to the chosen AI provider, never to PancHub. The AI asks for searches, the page runs them, and the matching rows are sent back to the AI. Answers can be wrong and are not checked by a curator.</p></div></div>
           <button class="button secondary" id="methods-toggle" type="button" aria-expanded="false" aria-controls="methods-more">Show more</button>
@@ -8780,7 +8780,22 @@ const ASK_STOP = new Set(('a about after all also an and any are as at available
   'profiling public published records released search see sequenced sequencing set sets show some studies study ' +
   'such that following followed received receiving given got underwent the their them there these they this those to used using want was we were what where which who whose ' +
   'will with without would did not no you your pdac pancreas pancreatic cancer cancers ductal adenocarcinoma tumor tumors tumour tumours ' +
-  'tissue tissues sample samples gsm geo there any each from them per').split(' '));
+  'tissue tissues sample samples gsm geo there any each from them per ' +
+  // words of the question itself
+  'am know known role roles investigate investigating compare comparing comparison between change changes changed use uses ' +
+  'project projects phd thesis want interested learn understand explore download downloaded access').split(' '));
+// Words that say little without another one. When not all words fit together, these are given up first.
+const ASK_WEAK = new Set(('signaling signalling pathway pathways expression gene genes cell cells response responses resistance ' +
+  'resistant inhibitor inhibitors inhibition therapy therapies treatment loss mutation mutations mutant associated related driven ' +
+  'function functions mechanism mechanisms effect effects interaction interactions activity model models type types subtype subtypes ' +
+  'state states marker markers level levels development progression formation shape affect influence regulate drive promote ' +
+  'analysis profile atlas different new more most than same plus versus vs largest least non long early late high low ' +
+  'whole overall older younger matched paired joint reference head tail wild type images image imaging files arrays et al').split(' '));
+// Names with a short number: "PD-1", "PANC-1", "IL-6". With a space they are read only for these known names.
+const ASK_NUMBERED = /\b([a-z]+[a-z0-9]*)-(\d{1,3})\b/g;
+const ASK_NUMBERED_SPACE = /\b(pd|panc|il|paca|bxpc|aspc|capan|ctla|lag|tim|cd|suit|hpaf|cfpac|psn) (\d{1,3})\b/g;
+// Accessions, PubMed numbers and DOIs, in folded text ("E-MTAB-1" is "e mtab 1").
+const ASK_ID = /\b(?:(?:gse|gsm|prj[a-z]{2}|hra|cra|omix|phs|egas|egad|jgas|cnp|stds|stt|oep|scp|ppr)\d{3,}(?:\.v\d+(?:\.p\d+)?)?|e mtab \d+|(?:zenodo|pmid|pubmed) \d{5,9}|10\.\d{4,9} \S+)(?![a-z0-9])/;
 const SPATIAL_TECHNOLOGIES = new Set(['Visium HD', 'Visium', 'Xenium', 'CosMx', 'GeoMx', 'MERFISH', 'Stereo-seq', 'Slide-seq', 'Curio Seeker', 'Molecular Cartography']);
 const ASK_DRUGS = /\b(gemcitabine|folfirinox|nab paclitaxel|paclitaxel|irinotecan|oxaliplatin|5 fu|fluorouracil|capecitabine|losartan|nivolumab|pembrolizumab|sotorasib|adagrasib|mrtx\w*|trametinib|erlotinib|olaparib)\b/;
 
@@ -8797,7 +8812,7 @@ const ASK_FILLER = /\b(?:any|the|a|an|all|data|datasets?|samples?|studies|study|
 
 function readQuestion(question, part = false) {
   // Marks are kept as separate words at first, because they end what is left out.
-  let text = ' ' + fold(question).replace(/[?!.;()]/g, ' ; ').replace(/,/g, ' , ').replace(/["'“”‘’\/]/g, ' ').replace(/\s+/g, ' ') + ' ';
+  let text = ' ' + fold(question).replace(/[?!;()]|\.(?!\S)/g, ' ; ').replace(/,/g, ' , ').replace(/["'“”‘’\/]/g, ' ').replace(/\s+/g, ' ') + ' ';
   const out = { view: 'catalog', set: {}, sample: {}, flags: [], years: {}, sort: '', words: [], notes: [], not: [], notWords: [], notUsed: [], allAssays: false };
   for (let found; !part && (found = text.match(ASK_WITHOUT));) {
     const rest = text.slice(found.index + found[0].length);
@@ -8818,6 +8833,12 @@ function readQuestion(question, part = false) {
     return found;
   };
   const wants = pattern => pattern.test(text);
+  const id = !part && take(ASK_ID);
+  if (id) {
+    // Folding splits a DOI at its hyphens, so a DOI is read from the question as written.
+    const doi = id[0].startsWith('10.') && /10\.\d{4,9}\/[^\s"'<>?;,)]+/.exec(question.toLowerCase());
+    out.id = doi ? doi[0].replace(/\.$/, '') : id[0].replace(/^(?:pmid|pubmed) /, '');
+  }
   const both = (field, value) => {
     if (!out.set[field]) out.set[field] = value;
     const sampleField = { modality: 'assay', model: 'model', tissue: 'tissue' }[field] || field;
@@ -8862,7 +8883,7 @@ function readQuestion(question, part = false) {
   }
 
   // Treatment
-  const treatedBoth = take(/\b(treated (?:and|or|vs|versus) untreated|untreated (?:and|or|vs|versus) treated|before and after (?:treatment|therapy|chemo\w*)|pre and post (?:treatment|therapy))\b/);
+  const treatedBoth = take(/\b((?:chemo\w* )?treated (?:and|or|vs|versus) (?:untreated|(?:treatment )?naive)|untreated (?:and|or|vs|versus) treated|before and after (?:treatment|therapy|chemo\w*)|pre and post (?:treatment|therapy))\b/);
   const drug = text.match(ASK_DRUGS);
   if (treatedBoth) flag('treatment');
   else if (take(/\b(sampled )?(during|on|under) (treatment|therapy|chemo\w*)\b/)) out.set.treatment = 'Patient: sampled during treatment';
@@ -8870,7 +8891,7 @@ function readQuestion(question, part = false) {
     out.set.treatment = labContext ? 'Lab model: untreated' : 'Patient: treatment-naive';
   } else if (take(/\b(healthy|non cancer|cancer free|without cancer|no cancer)? ?(donors?|controls?|healthy (?:people|individuals|volunteers|subjects))\b/)) {
     out.set.treatment = 'Donor or control (no cancer)';
-  } else if (take(/\b(pre ?treated|treated(?: with \w+)?|after (?:treatment|therapy|chemo\w*)|post ?(?:treatment|therapy|chemo\w*|neoadjuvant)|neoadjuvant(?: \w*therapy)?|chemo ?radio\w*|chemo(?:therapy)?|radio(?:therapy|chemotherapy)|radiation|drug treated|received (?:treatment|therapy))\b/) || drug) {
+  } else if (take(/\b(pre ?treated|treated(?: with(?: (?:chemo\w*|radio\w*|radiation|drugs?|neoadjuvant(?: \w*therapy)?))?\b)?|after (?:treatment|therapy|chemo\w*)|post ?(?:treatment|therapy|chemo\w*|neoadjuvant)|neoadjuvant(?: \w*therapy)?|chemo ?radio\w*|chemo(?:therapy)?|radio(?:therapy|chemotherapy)|radiation|drug treated|received (?:treatment|therapy))\b/) || drug) {
     out.set.treatment = labContext ? 'Lab model: treated' : 'Patient: treated before sampling';
   }
   if (out.set.treatment) out.sample.treatment = out.set.treatment;
@@ -8963,7 +8984,16 @@ function readQuestion(question, part = false) {
   }
 
   // The rest goes to the search box; generic words are dropped.
-  out.words = text.split(' ').filter(word => word && !ASK_STOP.has(word) && !/^\d{1,3}$/.test(word));
+  const numbered = new Set();
+  const plain = question.toLowerCase();
+  for (const pattern of [ASK_NUMBERED, ASK_NUMBERED_SPACE]) for (const [, name, digits] of plain.matchAll(pattern)) numbered.add(name + ' ' + digits);
+  const all = text.replace(/\b5 fu\b/g, '5-fu').split(' ').filter(Boolean);
+  const joined = [];
+  for (const word of all) {
+    if (/^\d{1,3}$/.test(word) && numbered.has(joined.at(-1) + ' ' + word)) joined.push(joined.pop() + '-' + word);
+    else joined.push(word);
+  }
+  out.words = joined.filter(word => !ASK_STOP.has(word) && !/^\d{1,3}$/.test(word));
   if (!part) readLeftOut(out);
   return out;
 }
@@ -8995,6 +9025,34 @@ function readLeftOut(out) {
   out.not = [...new Set(out.not)];
 }
 
+// The words of a question in the groups that the search reads as one term ("t cell", "single nucleus rna").
+// A single letter stays with the word before it ("vitamin d").
+function wordGroups(words) {
+  const groups = [];
+  for (let i = 0; i < words.length;) {
+    let length = Math.min(4, words.length - i);
+    while (length > 1 && !synonymOf.has(fold(words.slice(i, i + length).join(' ')))) length--;
+    if (length === 1 && groups.length && /^[a-z]$/.test(words[i])) groups.at(-1).push(words[i]);
+    else groups.push(words.slice(i, i + length));
+    i += length;
+  }
+  return groups;
+}
+// When all words together find nothing: the words that still find something with the same filters.
+// The telling word with the most results is kept first, then each next one that fits with it. General words are
+// never kept alone: "overall" says nothing about a study.
+function wordsThatFit(words, countWith) {
+  const found = wordGroups(words).map((group, at) => ({ group, at, count: countWith(group), weak: group.every(word => ASK_WEAK.has(word) || /^[a-z]{1,2}$/.test(word)) && !synonymOf.has(fold(group.join(' '))) }))
+    .filter(({ count }) => count);
+  let kept = [];
+  for (const item of [...found].sort((a, b) => a.weak - b.weak || b.count - a.count)) {
+    const next = [...kept, item].sort((a, b) => a.at - b.at);
+    if (item.weak && !kept.length) break;
+    if (countWith(next.flatMap(({ group }) => group))) kept = next;
+  }
+  return kept.flatMap(({ group }) => group);
+}
+
 // Turns the reading into address parameters, so applyState sets every filter in one go.
 function questionParams(reading) {
   const params = new URLSearchParams();
@@ -9009,7 +9067,7 @@ function questionParams(reading) {
     if (reading.years.to) params.set('yt', String(reading.years.to));
   }
   for (const value of reading.not) params.append('not', value);
-  const words = [...reading.words, ...reading.notWords.map(word => '-' + word)];
+  const words = reading.id ? [reading.id] : [...reading.words, ...reading.notWords.map(word => '-' + word)];
   if (words.length) params.set('q', words.join(' '));
   if (reading.sort) params.set('sort', reading.sort);
   if (perPage !== DEFAULT_PER_PAGE) params.set('per', String(perPage));
@@ -9033,11 +9091,29 @@ function askQuestion(question) {
   };
   show(questionParams(reading));
   const count = () => samplesView ? sampleResults.length : results.length;
-  // Words that find nothing are dropped, so the filters still give an answer.
   let dropped = '';
-  if (!count() && reading.words.length && (!samplesView || sampleState === 'ready')) {
-    dropped = reading.words.join(' ');
-    reading.words = [];
+  let idNote = '';
+  if (reading.id) {
+    // A named dataset is what the visitor wants. Other words, and filters that do not fit it, are left out.
+    // An identifier that is not in PancHub gives no results, not the whole catalog.
+    if (!count() && (!samplesView || sampleState === 'ready')) {
+      Object.assign(reading, { set: {}, sample: {}, flags: [], years: {}, not: [], notWords: [], notUsed: [], allAssays: false });
+      show(questionParams(reading));
+      idNote = count() ? 'Only the identifier was used, because it does not match the rest of the question. ' : 'This identifier is not in PancHub. ';
+    }
+  } else if (!count() && reading.words.length && (!samplesView || sampleState === 'ready')) {
+    // Only the words that find nothing are dropped, so the topic and the filters still give an answer.
+    const without = reading.notWords.map(word => '-' + word);
+    const selections = samplesView ? selectionsFor(sampleFacets, 's-') : selectionsFor(facets, '');
+    const countWith = words => {
+      const query = [...words, ...without].join(' ');
+      return samplesView ? filterSamples(samples, { query, selections }).length
+        : filterEntries(allDatasets, { query, selections, flags: selectedFlags(), years: selectedYears() }).length;
+    };
+    const kept = wordsThatFit(reading.words, countWith);
+    const left = [...kept];
+    dropped = reading.words.filter(word => left[0] === word ? !left.shift() : true).join(' ');
+    reading.words = kept;
     show(questionParams(reading));
   }
   const used = [];
@@ -9068,9 +9144,10 @@ function askQuestion(question) {
   if (reading.sort) chip('Sort', 'Newest first');
   const filters = used.length;
   // Nothing understood and nothing found: keep the visitor's own filters.
-  if (!filters && !reading.words.length) show(new URLSearchParams(before));
-  if (reading.words.length) chip('Search words', reading.words.join(' '));
-  const first = node('p', filters ? 'Read as: ' : reading.words.length
+  if (!filters && !reading.words.length && !reading.id) show(new URLSearchParams(before));
+  if (reading.id) chip('Identifier', reading.id);
+  else if (reading.words.length) chip('Search words', reading.words.join(' '));
+  const first = node('p', filters || reading.id ? 'Read as: ' : reading.words.length
     ? 'No filter words were found, so the question is searched as text: '
     : 'No filter words were found, and the words found nothing; your filters are unchanged. Try words such as human, mouse, Xenium, organoid, treated patients, liver metastasis or since 2022.');
   first.append(...used);
@@ -9079,11 +9156,12 @@ function askQuestion(question) {
     const noun = samplesView ? 'sample' : 'dataset';
     const second = node('p', samplesView && sampleState !== 'ready' ? 'Samples are loading; the results follow. '
       : plural(count(), noun) + (count() === 1 ? ' matches. ' : ' match. '));
-    if (dropped) second.append('“' + dropped + '” found nothing with these filters, so these words were left out. ');
+    if (idNote) second.append(idNote);
+    if (dropped) second.append('“' + dropped + '” found nothing with ' + (reading.words.length ? 'the other words' : 'these filters') + ', so ' + (dropped.includes(' ') ? 'these words were' : 'this word was') + ' left out. ');
     if (!samplesView && reading.not.length) second.append('A dataset stays if it also has other records. ');
     if (!samplesView && reading.allAssays) second.append('Each dataset has all these assays; untick “All chosen assays in the same dataset” to see any of them. ');
     if (skipped.length) second.append('Not used: ' + skipped.join('; ') + '. ');
-    if (!count() && sampleState === 'ready') second.append('Try removing a filter. ');
+    if (!count() && !reading.id && sampleState === 'ready') second.append('Try removing a filter. ');
     second.append('Change any filter below, or ', textButton('undo', () => {
       show(new URLSearchParams(before));
       box.replaceChildren();
