@@ -949,7 +949,7 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
 <div><h3>Facts on each box</h3><p>Each dataset card shows four facts. Year is the year GEO made the series public. GEO records is the number of pancreas sample records in GEO, with what one record stands for (a library, a cell, a tissue section or a tissue region), read from the technology. It is not the number of patients. With a search or filter, the card also shows how many of these records match. Files lists the file formats in the GEO supplementary files ("Archive" is a packed file whose contents are not listed). Access summarises the access label: Open, Controlled, Restricted or To check. Datasets outside GEO have no year or sample count yet.</p></div>
 <div><h3>Leaving things out</h3><p>"Leave out" hides records and samples with the chosen values; a dataset stays when it has other records. With two or more assays chosen, "All chosen assays in the same dataset" keeps only datasets that have every one of them. "Public raw data" includes GEO series with public files and raw reads in SRA. The access of each run was not opened one by one.</p></div>
 <div><h3>Must include</h3><p>"Must include" filters look at the whole dataset. "Raw reads deposited" is yes for GEO series linked to SRA, for raw-read repositories (BioProject/SRA, ENA, GSA, dbGaP, EGA, JGA, CNGBdb) and for access labels that name raw data; controlled data count. "Processed data files" is yes when GEO lists matrices, objects or tables, for file repositories (Zenodo, figshare, Mendeley Data, Dryad, STOmicsDB, OMIX) and for access labels that name processed data. "Primary tumour and metastasis" means both are in the dataset, not always from the same patients. "New in Dec 2026" marks datasets added by the systematic search closed on 6 December 2026.</p></div>
-<div><h3>Ask in plain words</h3><p>"Ask in plain words" runs inside the page, with no AI, no internet and no API key. It looks for fixed words and phrases (species, assay, technology, tissue, model, treatment, data files and years) and sets the matching filters; other words go to the search box. Words that find nothing together with the filters and the other words are left out, and the page says so. A dataset identifier in the question is looked up directly. After "without", "excluding" or "not", the words that follow go to the Leave out filter, or to the search box with a minus sign (-word). The filters it sets can be changed or undone. Results show 20 per page by default; choose 10, 20, 30, 50 or 100 beside Sort.</p></div>
+<div><h3>Ask in plain words</h3><p>"Ask in plain words" runs inside the page, with no AI, no internet and no API key. It looks for fixed words and phrases (species, assay, technology, tissue, model, treatment, data files and years) and sets the matching filters; other words go to the search box. Words that find nothing together with the filters and the other words are left out, and the page says so. A dataset identifier in the question is looked up directly. After "without", "excluding" or "not", the words that follow go to the Leave out filter, or to the search box with a minus sign (-word). The filters it sets can be changed or undone. The search knows common spellings: plurals, PANC-1 and PANC1, tumour and tumor, and short names such as CAF, TAM, EMT and Treg. Results show 20 per page by default; choose 10, 20, 30, 50 or 100 beside Sort.</p></div>
 <div><h3>Study groups</h3><p>The study total groups linked accessions from the same publication. A study group may overlap with another publication's cohort. The access label describes the listed deposit. Linked records may provide an additional route to raw or processed data.</p></div>
 <div><h3>Ask AI</h3><p>This uses the visitor's own API key. The key and the question go from the browser straight to the chosen AI provider, never to PancHub. The AI asks for searches, the page runs them, and the matching rows are sent back to the AI. Answers can be wrong and are not checked by a curator.</p></div></div>
           <button class="button secondary" id="methods-toggle" type="button" aria-expanded="false" aria-controls="methods-more">Show more</button>
@@ -6865,14 +6865,17 @@ function matchesOne(field, actual, selected) {
 // so "scRNA-seq" finds "scRNA seq" and "naive" finds "naïve".
 function fold(text) {
   return String(text ?? '').toLowerCase().normalize('NFD').replace(/[̀-ͯ]/g, '')
-    .replace(/[\s\-_:]+/g, ' ');
+    .replace(/[\s\-_:]+/g, ' ')
+    // British and American spelling
+    .replace(/tumour/g, 'tumor').replace(/ageing/g, 'aging').replace(/signalling/g, 'signaling').replace(/caerulein/g, 'cerulein');
 }
 
 // Words in one group find each other. Keep every entry folded (see fold).
 const SYNONYMS = [
   ['pdac', 'pancreatic ductal adenocarcinoma'],
-  ['scrna seq', 'scrnaseq', 'scrna', 'single cell rna', 'single cell transcriptom'],
-  ['snrna seq', 'snrnaseq', 'snrna', 'single nucleus rna', 'single nuclei rna', 'single nuclear rna'],
+  ['scrna seq', 'scrnaseq', 'scrna', 'single cell rna', 'single cell rna seq', 'single cell rna sequencing', 'single cell transcriptom'],
+  ['snrna seq', 'snrnaseq', 'snrna', 'single nucleus rna', 'single nuclei rna', 'single nuclear rna',
+    'single nucleus rna seq', 'single nuclei rna seq', 'single nucleus rna sequencing', 'single nuclei rna sequencing'],
   ['scatac seq', 'scatac', 'single cell atac'],
   ['snatac seq', 'snatac', 'single nucleus atac', 'single nuclei atac'],
   ['atac', 'chromatin accessibility'],
@@ -6882,20 +6885,57 @@ const SYNONYMS = [
   ['xenograft', 'pdx', 'patient derived xenograft'],
   ['ipmn', 'intraductal papillary mucinous neoplasm'],
   ['panin', 'pancreatic intraepithelial neoplasia'],
-  ['caf', 'cancer associated fibroblast'],
+  ['caf', 'cancer associated fibroblast', 'carcinoma associated fibroblast'],
+  ['metastasis', 'metastases', 'metastatic'],
+  ['p53', 'tp53', 'trp53'],
+  ['g12d', 'kras g12d', 'krasg12d'],
+  ['g12c', 'kras g12c', 'krasg12c'],
+  ['mia paca', 'miapaca', 'mia paca 2', 'mia paca2', 'miapaca 2', 'miapaca2'],
+  ['tgf beta', 'tgfbeta', 'tgfb', 'tgf b', 'tgf β', 'tgfβ', 'transforming growth factor beta'],
+  ['pd l1', 'pdl1', 'cd274'],
+  ['mdsc', 'myeloid derived suppressor', 'myeloid derived suppressor cell'],
+  ['chemoresistance', 'chemo resistance', 'chemoresistant', 'chemo resistant'],
   // A leading "^" means: only at the start of a word, so "t cell" is not found in "adult cell".
+  // A "$" at the end means: only at the end of a word, so "TAM" is not found in "tamoxifen".
+  ['^treg', 'regulatory t cell', 'regulatory t lymphocyte'],
+  ['^tam$', '^tams$', 'tumor associated macrophage'],
+  ['^emt', 'epithelial mesenchymal transition', 'epithelial to mesenchymal transition'],
+  ['^adm$', 'acinar ductal metaplasia', 'acinar to ductal metaplasia'],
+  ['^pnet', '^pannet', 'pancreatic neuroendocrine', 'pancreatic neuroendocrine tumor', 'pancreatic neuroendocrine neoplasm'],
   ['^t cell', '^t lymphocyte', '^tcell'],
   ['^b cell', '^b lymphocyte'],
   ['^nk cell', '^natural killer'],
 ];
 // One-way: "spatial" also finds the spatial platforms, but "Visium" does not find every spatial assay.
-const WIDER = { spatial: ['spatial', 'visium', 'xenium', 'cosmx', 'geomx', 'merfish', 'stereo seq', 'slide seq'] };
+// Studies often write only "stellate cells" for the pancreatic ones; a search for hepatic ones does not find "PSC".
+const STELLATE = ['^psc$', '^pscs$', 'stellate cell'];
+const WIDER = { psc: STELLATE, 'pancreatic stellate': STELLATE, 'pancreatic stellate cell': STELLATE,
+  spatial: ['spatial', 'visium', 'xenium', 'cosmx', 'geomx', 'merfish', 'stereo seq', 'slide seq'] };
 const synonymOf = new Map();
 for (const group of SYNONYMS) for (const term of group) {
-  synonymOf.set(term.replace('^', ''), group);
-  if (term[0] === '^') synonymOf.set(term.slice(1) + 's', group);
+  synonymOf.set(term.replace(/[\^$]/g, ''), group);
 }
 for (const [term, group] of Object.entries(WIDER)) synonymOf.set(term, group);
+
+// The group of a word or phrase; a plural finds the group of its singular ("IPMNs", "T cells").
+const singular = word => /[^siu]s$/.test(word) ? word.slice(0, -1) : word;
+const groupOf = phrase => synonymOf.get(phrase) || synonymOf.get(singular(phrase));
+// Names that are also written with a space before their number.
+const NUMBERED_NAMES = /^(?:pd|panc|il|interleukin|paca|bxpc|aspc|capan|ctla|lag|tim|cd|suit|hpaf|cfpac|psn)$/;
+// Other ways to write one word that is in no group.
+const ID_START = /^(?:gse|gsm|prj[a-z]+|hra|cra|omix|phs|egas|egad|jgas|cnp|stds|stt|oep|scp|ppr|pmid|srr|srx|srp|samn)$/;
+function spellings(unit) {
+  if (/^[a-z]$/.test(unit)) return ['^' + unit + '$'];
+  // "PANC-1" and "PANC1". "#" at the end means: no other digit follows, so "IL-1" is not found in "IL-10".
+  const name = /^([a-z]+) ?(\d{1,3})$/.exec(unit);
+  if (name && !ID_START.test(name[1])) {
+    const words = /^(?:il|interleukin)$/.test(name[1]) ? ['il', 'interleukin'] : [name[1]];
+    return words.flatMap(word => [word + ' ' + name[2] + '#', word + name[2] + '#']);
+  }
+  if (/^[a-z]{4,}ies$/.test(unit) && unit !== 'species' && unit !== 'series') return [unit, unit.slice(0, -3) + 'y'];
+  if (/^[a-z]{4,}[^aeiou]y$/.test(unit)) return [unit, unit.slice(0, -1) + 'ies'];
+  return [unit.length > 4 ? singular(unit) : unit];
+}
 
 // "PMID 123", "doi:10.1/x" and "https://doi.org/10.1/x" search for the bare identifier.
 const stripIdPrefix = query => query.trim().replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi\s*:?\s*(?=10\.)|pmid\s*:?\s*|pubmed\s*:?\s*)/i, '');
@@ -6912,17 +6952,20 @@ function parseQuery(query) {
   const terms = queryTerms(kept);
   for (const word of leftOut) {
     const key = fold(word).trim();
-    if (key) terms.push(Object.assign([...(synonymOf.get(key) || [key.length === 1 ? '^' + key + '$' : key])], { not: true }));
+    if (key) terms.push(Object.assign([...(groupOf(key) || spellings(key))], { not: true }));
   }
   return terms;
 }
 function queryTerms(query) {
-  const units = query.split(/\s+/).map(word => fold(word).trim()).filter(Boolean);
+  // "CD8+" is searched as "CD8".
+  const units = query.split(/\s+/).map(word => fold(word).replace(/([a-z0-9])\++$/, '$1').trim()).filter(Boolean);
+  // "PANC 1" and "interleukin 6" are one name.
+  for (let i = units.length - 1; i > 0; i--) if (/^\d{1,3}$/.test(units[i]) && NUMBERED_NAMES.test(units[i - 1])) units.splice(i - 1, 2, units[i - 1] + ' ' + units[i]);
   const terms = [];
   for (let i = 0; i < units.length;) {
     let length = Math.min(4, units.length - i);
     for (; length > 0; length--) {
-      const group = synonymOf.get(units.slice(i, i + length).join(' '));
+      const group = groupOf(units.slice(i, i + length).join(' '));
       if (group) {
         terms.push(group);
         break;
@@ -6930,19 +6973,19 @@ function queryTerms(query) {
     }
     if (length) i += length;
     else {
-      const unit = units[i++];
-      terms.push([/^[a-z]$/.test(unit) ? '^' + unit + '$' : unit]);
+      terms.push(spellings(units[i++]));
     }
   }
   return terms;
 }
 
 function hasTerm(text, alt) {
-  if (alt[0] !== '^') return text.includes(alt);
-  const whole = alt.endsWith('$');
-  const word = alt.slice(1, whole ? -1 : undefined);
+  const start = alt[0] === '^';
+  const end = alt.endsWith('$') ? /[a-z0-9]/ : alt.endsWith('#') ? /\d/ : null;
+  if (!start && !end) return text.includes(alt);
+  const word = alt.slice(start ? 1 : 0, end ? -1 : undefined);
   for (let at = text.indexOf(word); at >= 0; at = text.indexOf(word, at + 1)) {
-    if (!/[a-z0-9]/.test(text[at - 1] || '') && !(whole && /[a-z0-9]/.test(text[at + word.length] || ''))) return true;
+    if (!(start && /[a-z0-9]/.test(text[at - 1] || '')) && !end?.test(text[at + word.length] || '')) return true;
   }
   return false;
 }
@@ -8791,9 +8834,17 @@ const ASK_WEAK = new Set(('signaling signalling pathway pathways expression gene
   'state states marker markers level levels development progression formation shape affect influence regulate drive promote ' +
   'analysis profile atlas different new more most than same plus versus vs largest least non long early late high low ' +
   'whole overall older younger matched paired joint reference head tail wild type images image imaging files arrays et al').split(' '));
+// Names that hold a word that is dropped or read as a filter below ("cancer", "chemo"); the search knows the short form.
+const ASK_NAMES = [
+  [/\btumor associated macrophages?\b/g, 'tam'],
+  [/\b(?:cancer|carcinoma) associated fibroblasts?\b/g, 'caf'],
+  [/\bpancreatic neuroendocrine(?: (?:tumors?|neoplasms?))?\b/g, 'pnet'],
+  [/\bpancreatic stellate(?: cells?)?\b/g, 'psc'],
+  [/\bchemo ?resistan(?:ce|t)\b/g, 'chemoresistance'],
+];
 // Names with a short number: "PD-1", "PANC-1", "IL-6". With a space they are read only for these known names.
 const ASK_NUMBERED = /\b([a-z]+[a-z0-9]*)-(\d{1,3})\b/g;
-const ASK_NUMBERED_SPACE = /\b(pd|panc|il|paca|bxpc|aspc|capan|ctla|lag|tim|cd|suit|hpaf|cfpac|psn) (\d{1,3})\b/g;
+const ASK_NUMBERED_SPACE = /\b([a-z]+) (\d{1,3})\b/g;
 // Accessions, PubMed numbers and DOIs, in folded text ("E-MTAB-1" is "e mtab 1").
 const ASK_ID = /\b(?:(?:gse|gsm|prj[a-z]{2}|hra|cra|omix|phs|egas|egad|jgas|cnp|stds|stt|oep|scp|ppr)\d{3,}(?:\.v\d+(?:\.p\d+)?)?|e mtab \d+|(?:zenodo|pmid|pubmed) \d{5,9}|10\.\d{4,9} \S+)(?![a-z0-9])/;
 const SPATIAL_TECHNOLOGIES = new Set(['Visium HD', 'Visium', 'Xenium', 'CosMx', 'GeoMx', 'MERFISH', 'Stereo-seq', 'Slide-seq', 'Curio Seeker', 'Molecular Cartography']);
@@ -8814,6 +8865,7 @@ function readQuestion(question, part = false) {
   // Marks are kept as separate words at first, because they end what is left out.
   let text = ' ' + fold(question).replace(/[?!;()]|\.(?!\S)/g, ' ; ').replace(/,/g, ' , ').replace(/["'“”‘’\/]/g, ' ').replace(/\s+/g, ' ') + ' ';
   const out = { view: 'catalog', set: {}, sample: {}, flags: [], years: {}, sort: '', words: [], notes: [], not: [], notWords: [], notUsed: [], allAssays: false };
+  for (const [pattern, short] of ASK_NAMES) text = text.replace(pattern, short);
   for (let found; !part && (found = text.match(ASK_WITHOUT));) {
     const rest = text.slice(found.index + found[0].length);
     // "a, b and c" is one list; another comma ends the part.
@@ -8986,7 +9038,9 @@ function readQuestion(question, part = false) {
   // The rest goes to the search box; generic words are dropped.
   const numbered = new Set();
   const plain = question.toLowerCase();
-  for (const pattern of [ASK_NUMBERED, ASK_NUMBERED_SPACE]) for (const [, name, digits] of plain.matchAll(pattern)) numbered.add(name + ' ' + digits);
+  for (const pattern of [ASK_NUMBERED, ASK_NUMBERED_SPACE]) for (const [, name, digits] of plain.matchAll(pattern)) {
+    if (pattern === ASK_NUMBERED || NUMBERED_NAMES.test(name)) numbered.add(name + ' ' + digits);
+  }
   const all = text.replace(/\b5 fu\b/g, '5-fu').split(' ').filter(Boolean);
   const joined = [];
   for (const word of all) {
@@ -9031,7 +9085,7 @@ function wordGroups(words) {
   const groups = [];
   for (let i = 0; i < words.length;) {
     let length = Math.min(4, words.length - i);
-    while (length > 1 && !synonymOf.has(fold(words.slice(i, i + length).join(' ')))) length--;
+    while (length > 1 && !groupOf(fold(words.slice(i, i + length).join(' ')))) length--;
     if (length === 1 && groups.length && /^[a-z]$/.test(words[i])) groups.at(-1).push(words[i]);
     else groups.push(words.slice(i, i + length));
     i += length;
@@ -9042,7 +9096,7 @@ function wordGroups(words) {
 // The telling word with the most results is kept first, then each next one that fits with it. General words are
 // never kept alone: "overall" says nothing about a study.
 function wordsThatFit(words, countWith) {
-  const found = wordGroups(words).map((group, at) => ({ group, at, count: countWith(group), weak: group.every(word => ASK_WEAK.has(word) || /^[a-z]{1,2}$/.test(word)) && !synonymOf.has(fold(group.join(' '))) }))
+  const found = wordGroups(words).map((group, at) => ({ group, at, count: countWith(group), weak: group.every(word => ASK_WEAK.has(word) || /^[a-z]{1,2}$/.test(word)) && !groupOf(fold(group.join(' '))) }))
     .filter(({ count }) => count);
   let kept = [];
   for (const item of [...found].sort((a, b) => a.weak - b.weak || b.count - a.count)) {

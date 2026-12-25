@@ -821,6 +821,26 @@ with sync_playwright() as p:
                and none[0] == 0 and 'not in PancHub' in none[2], [found, none[0]])
         qk.close()
 
+    # ---- Two spellings, one answer (Role 4), added 2026-12-25 ----
+    if pg.query_selector('#ask-input'):
+        qs = fresh(); samples_ready(qs); settle(qs, 1200)
+        def boxed(text):
+            qs.fill('#search', text); settle(qs, 250)
+            return count_in(qs)[0]
+        def asked_n(text):
+            qs.fill('#ask-input', text); qs.click('#ask button[type=submit]'); settle(qs, 250)
+            n = count_in(qs)[0]; qs.click('#clear-all'); settle(qs, 100)
+            return n
+        pairs = [('IPMN', 'IPMNs'), ('CD8 T cell', 'CD8+ T cells'), ('Treg', 'regulatory T cells'), ('PANC-1', 'PANC1'), ('MIA PaCa-2', 'MiaPaCa2'),
+                 ('PD-L1', 'PDL1'), ('IL-6', 'interleukin 6'), ('TP53', 'p53'), ('TGF-beta', 'TGFb'), ('tumor microenvironment', 'tumour microenvironment'),
+                 ('cerulein', 'caerulein'), ('macrophage', 'macrophages'), ('CAF', 'cancer-associated fibroblasts'), ('TAM', 'tumor-associated macrophages'),
+                 ('EMT', 'epithelial-to-mesenchymal transition'), ('PNET', 'pancreatic neuroendocrine tumors'), ('chemoresistance', 'chemo-resistance'), ('PSC', 'pancreatic stellate cells')]
+        uneven = [[a, b, how.__name__, x, y] for a, b in pairs for how in (boxed, asked_n) for x, y in [(how(a), how(b))] if x != y or not x]
+        record('two spellings of one name find the same datasets', not uneven, uneven)
+        apart = [boxed(q) for q in ('IL-1', 'IL-10', 'CD4', 'CD45')]
+        record('a short number is not found inside a longer one', apart[1] < apart[0] and apart[2] < apart[3], apart)
+        qs.close()
+
     record('no console errors after role 4 checks', not errors, errors[:5])
     b.close()
 
