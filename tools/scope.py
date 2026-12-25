@@ -82,7 +82,6 @@ KEEP = {
 # Entries outside GEO taken out of PancHub, with the reason (Amir, 25 Dec 2026). They stay in
 # data/search_datasets.json and curation/outside_geo.csv; the build leaves them off the page.
 ENTRIES_LEFT_OUT = {
-    "PRJCA025850": "bulk RNA-seq of HPNE cells (R7); the archive lists bulkRNA-Seq for HRA007360",
     "PRJNA851257": "bulk RNA-seq of PANC-1 cells with or without RSL3 (R7)",
 }
 
