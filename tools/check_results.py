@@ -25,7 +25,7 @@ VALUES = {
     "disease": None, "sex": None, "age": None,
 }
 SOURCE_TYPES = ["GEO series", "GEO sample", "paper", "supplement", "preprint", "project page", "cell line database",
-                "author reply"]
+                "author reply", "published atlas"]
 AGENTS = ["Claude", "ChatGPT", "user"]
 
 
