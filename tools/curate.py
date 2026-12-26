@@ -8,7 +8,8 @@ Order of work, applied by tools/build_catalog.py:
   5. curation/lab_treatment.csv "Treated" or "Untreated" for cells, organoids and animals
   6. curation/results/*.csv     findings; only rows checked by a second reader are used as answers
   7. curation/needs_you.csv     things the agents could not open
-  8. one "check status" per sample
+  8. curation/inferred_therapy.csv  patient therapy that the authors did not state; shown as "inferred"
+  9. one "check status" per sample
 
 Experimental treatment has two answers. "Treated": something was applied to the sample (drug, knockdown,
 knockout, overexpression, injury, radiation, low oxygen, co-culture, ...). "Untreated": nothing was applied,
@@ -299,6 +300,20 @@ def apply_needs(rows, members, needs):
     return outside
 
 
+def mark_inferred(rows, members, items):
+    """Adds the reason to `ptx_basis` of samples whose therapy is a conclusion, not a statement of the authors."""
+    for row in rows.values():
+        row["ptx_basis"] = ""
+    for number, item in enumerate(items, 2):
+        wanted = check.expand(item["samples"], series_table(members, item["series"]))
+        if not wanted or not item["reason"].strip():
+            raise SystemExit("inferred_therapy.csv line %d (%s): no sample matches, or no reason" % (number, item["series"]))
+        for gsm in wanted:
+            if rows[gsm]["ptx"] in OPEN or rows[gsm]["ptx"] == check.NOT_REPORTED:
+                raise SystemExit("inferred_therapy.csv line %d: %s has no therapy value to mark" % (number, gsm))
+            rows[gsm]["ptx_basis"] = item["reason"].strip()
+
+
 def finish(rows):
     for row in rows.values():
         row["check"] = worst((key, row[key]) for key in MAIN_FIELDS)
@@ -320,6 +335,7 @@ def run(rows, samples, members, cur, hand_labels):
     apply_lab_treatment(rows, members, labels)
     apply_results(rows, members, cur)
     outside = apply_needs(rows, members, needs)
+    mark_inferred(rows, members, check.read(cur + "/inferred_therapy.csv"))
     finish(rows)
     for row in rows.values():
         row.pop("lab_read", None)
@@ -404,6 +420,10 @@ def curated_values(entry, record, rows, members, outside):
             wanted = {n["fields"].strip().lower() for n in outside[entry["id"]]}
             if value == TODO and ("all" in wanted or (key == "therapy" and "patient_therapy" in wanted)):
                 values[key] = HELP
+    # Only when every sample behind the record is inferred and gives the same value.
+    reasons = {r.get("ptx_basis", "") for r in matched if r["ptx"] == therapy}
+    if patient and len(reasons) == 1 and "" not in reasons:
+        values["inferred"] = reasons.pop()
     pairs = [("ptx", values["therapy"]), ("exp", values["experiment"]), ("tissue", values["tissue"]),
              ("platform", values["platform"])]
     pairs += [(key, r[key]) for r in matched for key in ("assembly", "instrument")]

@@ -781,3 +781,4 @@ GSE246459,title~-2D$,Untreated,condition: baseline; no agent named,Claude,2026-1
 GSE191204,GSM5741574;GSM5741575;GSM5741576;GSM5741577,Untreated,S2-VP10 2D culture profiled as grown; GEO names no agent,Claude,2026-12-11
 GSE253561,title~_Mixed,Treated,patient organoids co-cultured with CAFs (co-culture),Claude,2026-12-11
 GSE179249,ALL,Treated,ASPC-1 xenografts given CAR-T cells (M5BBz or RN7SL1),Claude,2026-12-11
+GSE276061,GSM8490507;GSM8490508;GSM8490509,Treated,mice with tumors were given CAR T cells,Claude,2026-12-26

@@ -4,6 +4,7 @@ Inputs   data/geo_raw/*.soft.txt     GEO series and sample records, as downloade
          data/new_datasets.json      GEO series to import automatically
          data/search_datasets.json   entries outside GEO from the search of 6 Dec 2026 (tools/search_import.py)
          curation/                   corrections, findings and the help list (see tools/curate.py)
+         curation/patient_annotations.csv  study facts of the human patient studies (see tools/patient_annotations.py)
          curation/outside_geo.csv    checked values for the entries outside GEO (see tools/outside_geo.py)
          index.html
 Outputs  data/samples.csv            one row per GEO sample
@@ -50,6 +51,7 @@ import outside_geo  # noqa: E402
 import linked_geo  # noqa: E402
 import curate  # noqa: E402
 import geo_parse as geo  # noqa: E402
+import patient_annotations  # noqa: E402
 import scope  # noqa: E402
 
 HTML = os.path.join(ROOT, "index.html")
@@ -76,7 +78,8 @@ GEO_URL = "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc="
 IMPORTED_ORIGIN = "Auto-imported from GEO"
 
 EMBEDDED = ["gsm", "series", "title", "species", "source_name", "assay", "platform", "model", "tissue",
-            "tissue_written", "ptx", "ptx_detail", "exp", "exp_detail", "check", "check_notes", "treatment_written", "treatment_protocol", "characteristics",
+            "tissue_written", "ptx", "ptx_detail", "ptx_basis", "exp", "exp_detail", "check", "check_notes",
+            "treatment_written", "treatment_protocol", "characteristics",
             "description", "instrument", "assembly", "assembly_written", "library_strategy", "library_source",
             "library_selection", "molecule", "gpl", "growth_protocol", "submitted", "public", "files"]
 
@@ -111,10 +114,11 @@ def grouped_records(members):
     for row in members:
         if row["assay"] not in geo.TARGET_ASSAYS or row["model"] == curate.NTC:
             continue
-        key = (row["species"], row["assay"], row["platform"], row["tissue"], row["model"], row["ptx"], row["exp"])
+        key = (row["species"], row["assay"], row["platform"], row["tissue"], row["model"], row["ptx"], row["exp"],
+               row["ptx_basis"])
         groups.setdefault(key, []).append(row)
     records = []
-    for (species, assay, platform, tissue, model, therapy, test), rows in groups.items():
+    for (species, assay, platform, tissue, model, therapy, test, inferred), rows in groups.items():
         detail = "Read automatically from GEO sample records."
         for title, key, field in (("Treatment as written", "treatment_written", ""),
                                   ("Patient therapy", "ptx_detail", "ptx"), ("Experiment", "exp_detail", "exp")):
@@ -140,6 +144,8 @@ def grouped_records(members):
             "level": "Sample" if single else "Sample group",
             "source": GEO_URL + rows[0]["gsm"] if single else "", "detail": detail,
         })
+        if inferred:
+            records[-1]["inferred"] = inferred
     return records
 
 
@@ -429,6 +435,8 @@ def main():
 
     html = replace_block(html, FACTS_START, FACTS_END, facts_block(series, samples, members))
     html = replace_block(html, SUMMARY_START, SUMMARY_END, summaries_block([e["id"] for e in curated + imported]))
+    html = replace_block(html, patient_annotations.START, patient_annotations.END,
+                         patient_annotations.block(CURATION, {e["id"] for e in curated + imported}))
     html = replace_block(html, CURATED_START, CURATED_END, "const curatedValues = " +
                          json.dumps(values, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/") + ";")
 

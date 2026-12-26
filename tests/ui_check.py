@@ -730,6 +730,22 @@ with sync_playwright() as p:
         record('details show the summary first and the curation note last', summaries['GSE205013'] in text
                and text.index(summaries['GSE205013']) < text.lower().index('curation note'), text[-200:])
         sm.keyboard.press('Escape')
+        # Patient study facts: shown in the details and the CSV, with a label on values the authors did not state.
+        def facts(accession):
+            find(accession); sm.locator('#results .entry h3 button').first.click(); sm.wait_for_selector('dialog[open]')
+            tables = sm.locator('.patient-facts')
+            text = tables.first.inner_text() if tables.count() else ''
+            chips = sm.locator('#detail-content .chip.inferred').count()
+            sm.keyboard.press('Escape')
+            return text, chips
+        inferred, stated, mouse = facts('GSE233293'), facts('GSE205013'), facts('GSE207938')
+        record('patient studies show their facts, and only inferred values have the label',
+               'inferred' in inferred[0] and inferred[1] > 1 and 'Biopsy or resection' in stated[0] and stated[1] == 0 and mouse == ('', 0),
+               [inferred[1], stated[1], mouse])
+        find('GSE233293'); one = download_rows(sm); row = dict(zip(one[0], one[1]))
+        record('the CSV has the patient study facts and says what is inferred', row.get('Patient study: Treatment before sampling') == 'Untreated (inferred)'
+               and row.get('Patient therapy inferred, not stated by authors', '').startswith('Inferred. ')
+               and row.get('Patient study: People or donors') == '13', [row.get('Patient study: Treatment before sampling'), row.get('Patient study: People or donors')])
         # 'tadalafil' is in the summary of a dataset and not in its title.
         only = [a for a, t in summaries.items() if 'tadalafil' in t.lower()]
         titles = {r[acc_at]: r[title_at] for r in rows[1:]}
