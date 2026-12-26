@@ -6951,6 +6951,7 @@ const SYNONYMS = [
   ['^t cell', '^t lymphocyte', '^tcell'],
   ['^b cell', '^b lymphocyte'],
   ['^nk cell', '^natural killer'],
+  ['obesity', 'obese'],
 ];
 // One-way: "spatial" also finds the spatial platforms, but "Visium" does not find every spatial assay.
 // Studies often write only "stellate cells" for the pancreatic ones; a search for hepatic ones does not find "PSC".
@@ -6969,7 +6970,7 @@ const groupOf = phrase => synonymOf.get(phrase) || synonymOf.get(singular(phrase
 // Names that are also written with a space before their number.
 const NUMBERED_NAMES = /^(?:pd|panc|il|interleukin|paca|bxpc|aspc|capan|ctla|lag|tim|cd|suit|hpaf|cfpac|psn)$/;
 // Other ways to write one word that is in no group.
-const LISTED_ID = /^(?:gse|gsm|prj[a-z]{2}|hra|cra|omix|phs|egas|egad|jgas|cnp|stds|stt|oep|scp)\d{3,}(?:\.[\w.]+)?$/;
+const LISTED_ID = /^(?:gse|gsm|prj[a-z]{2}|hra|cra|omix|phs|egas|egad|jgas|cnp|stds|stt|oep|scp)\d{3,}(?:\.[\w.]+)?$|^\d{7,8}$|^e mtab \d+$/;
 const ID_START = /^(?:gse|gsm|prj[a-z]+|hra|cra|omix|phs|egas|egad|jgas|cnp|stds|stt|oep|scp|ppr|pmid|srr|srx|srp|samn)$/;
 const WORD_ENDS = new Set('rna dna seq omic omics kras kpc virus blast mab tumor cell cells nuclei alpha beta gamma'.split(' '));
 function spellings(unit) {
@@ -7009,11 +7010,12 @@ function parseQuery(query) {
 }
 function queryTerms(query) {
   // "CD8+" is searched as "CD8".
-  const units = query.split(/[\s,;]+/).map(word => fold(word).replace(/([a-z0-9])\++$/, '$1').trim()).filter(Boolean);
+  const units = query.split(/[\s,;]+/).map(word => fold(word).replace(/([a-z0-9])\++$/, '$1').trim()).filter(unit => /[\p{L}\p{N}]/u.test(unit));
   // "PANC 1" and "interleukin 6" are one name.
   for (let i = units.length - 1; i > 0; i--) if (/^\d{1,3}$/.test(units[i]) && NUMBERED_NAMES.test(units[i - 1])) units.splice(i - 1, 2, units[i - 1] + ' ' + units[i]);
   // Several identifiers are a list: every dataset that has one of them is found.
-  if (units.length > 1 && units.every(unit => LISTED_ID.test(unit))) return [units];
+  const ids = units.filter((unit, i) => !(/^(?:pmid|pubmed)$/.test(unit) && /^\d+$/.test(units[i + 1] || '')));
+  if (ids.length > 1 && ids.every(id => LISTED_ID.test(id))) return [ids];
   const terms = [];
   for (let i = 0; i < units.length;) {
     let length = Math.min(4, units.length - i);
@@ -8893,7 +8895,7 @@ const ASK_STOP = new Set(('a about after all also an and any are as at available
   // words of the question itself
   'am know known role roles investigate investigating compare comparing comparison between change changes changed use uses ' +
   'project projects phd thesis want interested learn understand explore download downloaded access ' +
-  'never more less fewer than least plus same versus vs several multiple many').split(' '));
+  'come comes came coming bearing never more less fewer than least plus same versus vs several multiple many').split(' '));
 // Words that say little without another one. When not all words fit together, these are given up first.
 const ASK_WEAK = new Set(('signaling signalling pathway pathways expression gene genes cell cells response responses resistance ' +
   'resistant inhibitor inhibitors inhibition therapy therapies treatment loss mutation mutations mutant associated related driven ' +
@@ -8932,6 +8934,8 @@ const ASK_WITHOUT = new RegExp('\\b(?:' +
 const ASK_NEXT_PART = / (?:but|with|that|which|who|since|from|between|before|after|published|released|made public|sorted|newest|latest|only|in the last|for|where|please|and (?:with|since|from|only|published|include|including|human|raw)) | [.,;] /;
 const ASK_FILLER = /\b(?:any|the|a|an|all|data|datasets?|samples?|studies|study|from|in|of|ones?|derived|based|models?(?= only))\b/g;
 
+const plainId = text => text.replace(/^(?:pmid|pubmed) /, '').replace(/^e mtab /, 'e-mtab-');
+
 function readQuestion(question, part = false) {
   // Marks are kept as separate words at first, because they end what is left out.
   let text = ' ' + fold(question).replace(/[?!;()]|\.(?!\S)/g, ' ; ').replace(/,/g, ' , ').replace(/["'“”‘’\/–—]/g, ' ').replace(/\s+/g, ' ') + ' ';
@@ -8944,7 +8948,9 @@ function readQuestion(question, part = false) {
     const listed = list && !ASK_NEXT_PART.test(list[0].replaceAll(' , ', ' ')) ? list[0].length - 1 : 0;
     const end = rest.slice(listed).search(ASK_NEXT_PART);
     // "non" is only about the next word ("non-metastatic scRNA-seq").
-    const cut = found[0] === 'non' ? /^ (?:cell lines?|\w+)/.exec(rest)[0].length : end < 0 ? rest.length : listed + end;
+    // "Neuroendocrine tumors, not PDAC, human": only PDAC is left out, not the species that follows.
+    const cancer = /^ (?:pdac|pancreatic (?:cancer|ductal adenocarcinoma))(?= (?:humans?|mouse|mice|murine|rats?)\b)/.exec(rest);
+    const cut = cancer ? cancer[0].length : found[0] === 'non' ? /^ (?:cell lines?|\w+)/.exec(rest)[0].length : end < 0 ? rest.length : listed + end;
     out.notUsed.push(...rest.slice(0, cut).split(/ (?:and|or|nor) | , | ; /).map(item => item.replace(ASK_FILLER, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean));
     text = text.slice(0, found.index) + ' ; ' + rest.slice(cut);
   }
@@ -8965,12 +8971,16 @@ function readQuestion(question, part = false) {
   if (id) {
     // Folding splits a DOI at its hyphens, so a DOI is read from the question as written.
     const doi = id[0].startsWith('10.') && /10\.\d{4,9}\/[^\s"'<>?;,)]+/.exec(question.toLowerCase());
-    out.id = doi ? doi[0].replace(/\.$/, '') : id[0].replace(/^(?:pmid|pubmed) /, '');
+    out.id = doi ? doi[0].replace(/\.$/, '') : plainId(id[0]);
   }
-  // More identifiers in one question are looked up together.
-  if (out.id && LISTED_ID.test(out.id)) {
+  // More identifiers in one question are looked up together. One that cannot be added to the list is named.
+  if (out.id) {
     const more = [out.id];
-    for (let next; (next = text.match(ASK_ID)) && LISTED_ID.test(next[0]);) more.push(take(ASK_ID)[0]);
+    for (let next; (next = take(ASK_ID));) {
+      const other = plainId(next[0]);
+      if (LISTED_ID.test(fold(out.id)) && LISTED_ID.test(fold(other))) more.push(other);
+      else out.notes.push('the identifier ' + other);
+    }
     out.id = [...new Set(more)].join(' ');
   }
   const both = (field, value) => {
@@ -9031,12 +9041,16 @@ function readQuestion(question, part = false) {
   take(/\bquality controls?\b/);
   const treatedBoth = take(/\b((?:chemo\w* )?treated (?:and|or|vs|versus) (?:untreated|(?:treatment )?naive|controls?)|controls? (?:and|or|vs|versus) treated|untreated (?:and|or|vs|versus) treated|before and after (?:treatment|therapy|chemo\w*)|pre and post (?:treatment|therapy))\b/);
   const drug = text.match(ASK_DRUGS);
-  if (treatedBoth) flag('treatment');
+  // "Treated with X versus control" asks for both groups. Healthy controls are read below.
+  const againstControl = !treatedBoth && (drug || wants(/\btreated\b/)) && take(/\b(?:and|or|vs|versus|compared (?:to|with)) (?:the )?(?:vehicle |untreated )?controls?\b/);
+  if (againstControl) take(/\btreated(?: with)?\b/);
+  if (treatedBoth || againstControl) flag('treatment');
   else if (take(/\b(sampled )?(during|on|under) (treatment|therapy|chemo\w*)\b/)) out.set.treatment = 'Patient: sampled during treatment';
   else if (take(new RegExp('(?:' + ASK_NAIVE.source + ')(?: with (?:any |prior |previous )?(?:chemo\\w*|radio\\w*|drugs?|therapy|treatment|' + ASK_DRUGS.source.slice(2, -2) + '))?'))) {
     out.set.treatment = labContext ? 'Lab model: untreated' : 'Patient: treatment-naive';
   } else if (take(/\b(healthy|non cancer|cancer free|without cancer|no cancer)? ?(donors?|(?:healthy|normal) controls?|healthy (?:people|individuals|volunteers|subjects))\b/)) {
-    out.set.treatment = 'Donor or control (no cancer)';
+    // "Treated patients versus healthy controls" names two groups.
+    out.set.treatment = patientContext && take(/\btreated(?: with)?\b/) ? ['Patient: treated before sampling', 'Donor or control (no cancer)'] : 'Donor or control (no cancer)';
   } else if (take(/\b(?:vehicle )?controls?\b/)) {
     // In mice and cell lines a control is the untreated group.
     out.set.treatment = labContext ? 'Lab model: untreated' : 'Donor or control (no cancer)';
@@ -9080,6 +9094,18 @@ function readQuestion(question, part = false) {
   const organs = [['liver|hepatic', 'Liver metastasis'], ['lung|pulmonary', 'Lung metastasis'], ['lymph node|nodal', 'Lymph node metastasis']];
   for (const [first, one] of organs) for (const [second, other] of organs) {
     if (one !== other && take(new RegExp('\\b(?:' + first + ')(?: (?:' + metastasis + '))? (?:and|or|vs|versus) (?=(?:' + second + ') (?:' + metastasis + ')\\b)'))) also('tissue', one);
+  }
+  // "Spleen and blood"
+  const sites = [['(?:peripheral )?blood|pbmcs?', 'Blood / PBMC'], ['spleens?', 'Spleen'], ['livers?', 'Liver'], ['lymph nodes?', 'Lymph node'], ['bone marrow', 'Bone marrow'], ['ascites', 'Peritoneum / ascites'], ['islets?', 'Pancreatic islets']];
+  for (let again = true; again;) {
+    again = false;
+    for (const [first, one] of sites) for (const [second, other] of sites) {
+      if (one !== other && take(new RegExp('\\b(?:' + first + ')(?: (?:and|or|vs|versus))? (?=(?:' + second + ')\\b(?! (?:' + metastasis + ')))'))) {
+        also('tissue', one);
+        also('tissue', other);
+        again = true;
+      }
+    }
   }
   if (take(new RegExp('\\bprimary (?:tumou?rs? |pdac |cancer )?(?:and|plus|with|vs|versus) (?:' + metastasis + ')\\b'))) flag('metastasis');
   else if (take(new RegExp('\\bperitoneal (?:' + metastasis + '|carcinomatosis|dissemination|seeding)\\b|\\b(?:' + metastasis + ') (?:to|in) (?:the )?peritoneum\\b'))) both('tissue', 'Peritoneum / ascites');
@@ -9159,7 +9185,7 @@ function readQuestion(question, part = false) {
     if (/^\d{1,3}$/.test(word) && numbered.has(joined.at(-1) + ' ' + word)) joined.push(joined.pop() + '-' + word);
     else joined.push(word);
   }
-  out.words = joined.filter(word => !ASK_STOP.has(word) && !/^\d{1,3}$/.test(word));
+  out.words = joined.filter(word => /[\p{L}\p{N}]/u.test(word) && !ASK_STOP.has(word) && !/^\d{1,3}$/.test(word));
   if (!part) readLeftOut(out);
   return out;
 }
@@ -9779,7 +9805,7 @@ else loadSamples();
 </script>
 <!-- SAMPLE-DATA START (written by tools/build_catalog.py) -->
 <script type="application/octet-stream" id="sample-data">
-H4sIAAAAAAACA+y963ajypYm+iqM1WN3Z/a2ZAjuztOnh9POW2U605X2uuzd1YOBJWyzUhLagJz26tX9Gucxuv/Uv/Or6v95pjMjAhAgQCBLzhCeNXatlKUA4vJ935wxY0bwP366WviT+Kejn4hMjIFCBkT/6eCn
+H4sIAAAAAAACA+y963ajypYm+iqM1WN3Z/a2ZAjuztOnh9POW2U605X2uuzd1YOBJWyzUhLagJz26tX9Gucxuv/Uv/Or6v95pjMjAhAgQCBLzhCeNXatlKUA4vJ935wxY0bwP366WviT+Kejn4hMjIFCBsT46eCn
 UTBZTGfRT0f/7aebaApfRF7oexF8iP144tEv5t6IfxMFi3DkOTN3Sr93o8h9gH/nEze+DkJ67TQYexN2aRQtvOyD8z3049ib0cLxPf+vM/Zi16eFvfs5/+/yq9GtN/qW/uvMgphXKPTceOrN4tz9lt/NwyAOoDXs
 Mjd0RzE0JIr9Eb107EWj0J/HfkAv8mdRHC7oVbwZ3vRq8pD7mLv/xL8K3fDBgQvc2Lt5yH/FeiP/hTfxRskjpgF8XrD+u5nTOt2Ewff4Nl/LaHE1pY8Z0w5ZXE38EXy49ifQ1v8ON3WvvAkMy/9gw3L004U7nfPh
 4OMD3xQHKi0ilccNfqgcQfie/SUVxvPop2P6r/QCOnYsXYfBVAq9URCOX+aH+uinS290OwsmAesSPu5HP525tNPdSfXVCSrgWvZBgi5ZzFdBkv3uRlIROEc/nbuxD8Mmxbde6M4fpCsPquNJEW25P7spQmu1eAFz
@@ -14454,7 +14480,7 @@ H//4Kawp3cevMa++tv/y73be3919uP3zd9/9/PPPr69O356/vrq4fH11/v71u+u/ffducf3d/3u/uPn4
 AZAJkEEH5AxAAARAJkCKDsgCQAAEQCZAqg7ITwACIAAyATLqgLwDEAABkFRz9xSQxFEhhEDIJ0LCGkLY6IUQCFkSEnVCGEIABECWgCQdEEYQAAGQJSBZB4SjQgABkCUgvQ4IR4UAAiBLQAYdEI4KAQRAloAUHRCO
 CgEEQJaAVB0QjgoBBECWgChn6ZltXgABkAdA+k4HhG1eAAGQJSBBB4RtXgABkCUgUQeEbV4AAZAlIEkHhG1eAAGQJSBZB4RtXgABkCUgvQ4I27wAAiBLQAYdkPcAAiAAMgGinKQXzkEABEAeAak6IJyDAAiALAEZ
 dUA4BwEQAJkAGTodEM5BAARAloAEHRDOQQAEQJaARB0QzkEABECWgCQdEM5BAARAloBkHRDOQQAEQJaAfHWS/n/t7b8KT99Te/jwfn5/frfYeXtxfX22qq5fz8je6vf6bueHve/3N/jTXvpbaGu/Md81OCg12FGE
-FOHvWYRFKUKSkCL8XYuwKkUYKUKK8PcswvFpEVKD1ODvWYOle1qDiRqkBn/PGgxPazBTg9Tg71mD8WkN9tQgNfh71mB6WoMDNUgN/p41mJ/WYKEGqcHfswaVo5JKDVKDv2cNKkclIzVIDf7WNfhf/7//H6G7dxvq
+FOHvWYRFKUKSkCL8XYuwKkUYKUKK8PcswvFpEVKD1ODvWYOle1qDiRqkBn/PGgxPazBTg9Tg71mD8WkN9tQgNfh71mB6WoMDNUgN/p41mJ/WYKEGqcHfswaVo5JKDVKDv2cNKkclIzVIDf7WNfhf/7//H1xNUmvq
 ePgA
 </script>
 <!-- SAMPLE-DATA END -->

@@ -904,6 +904,15 @@ with sync_playwright() as p:
         record('country, institute and Greek letters can be searched', place[0] > 30 and 0 < place[1] < place[0] and place[2] > 10 and place[3] == place[4] > 0, place)
         neither, never = reply('neither human nor mouse'), reply('human smokers versus never smokers')
         record('"neither" leaves out both, "never" leaves out nothing', 'Species: Human, Species: Mouse' in neither[2] and 'Leave out' not in never[2], [neither[0], never[0]])
+        # Daily test of 26 Dec 2026
+        pdac = [reply(q)[2] for q in ('neuroendocrine tumors not PDAC human', 'human scRNA-seq not mouse')]
+        record('"not PDAC human" keeps human', 'Species: Human' in pdac[0] and 'Leave out: Species' not in pdac[0] and 'Leave out: Species: Mouse' in pdac[1], pdac[0][:120])
+        both = [reply(q) for q in ('KPC mice treated with anti-CTLA-4 versus control', 'mice treated with gemcitabine or control', 'control mice')]
+        record('"treated versus control" asks for both groups', all('Treated and untreated samples' in r[2] and 'Lab model' not in r[2] and r[0] > 0 for r in both[:2]) and 'Lab model: untreated' in both[2][2], [r[:2] for r in both])
+        sites = [reply(q) for q in ('spleen and blood of mice', 'blood, spleen and liver of mice', 'liver metastasis')]
+        record('two tissues in a question are both used', 'Blood / PBMC or Spleen' in sites[0][2].replace('Spleen or Blood / PBMC', 'Blood / PBMC or Spleen') and all(w in sites[1][2] for w in ('Spleen', 'Blood / PBMC', 'Liver')) and 'Tissue: Liver metastasis' in sites[2][2], [r[0] for r in sites])
+        mixed = [reply('GSE155698, PMID 36781852')[0], box_n('GSE155698 PMID 36781852'), reply('GSE155698')[0], reply('Which datasets come from Korea with Visium?')[1], reply('IL33 & PD1')[1], reply('come & go')[1]]
+        record('a PubMed number beside an accession is used; "&" and "come" are not search words', mixed[0] == mixed[1] > mixed[2] and mixed[3] == 'korea' and '&' not in mixed[4] + mixed[5], mixed)
         q2.close()
 
     record('no console errors after role 4 checks', not errors, errors[:5])
