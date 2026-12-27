@@ -67,6 +67,7 @@ PANCREATIC_DISEASE_WORDS = re.compile(
 # Pan-cancer series: a regular expression on the sample title that marks the pancreatic samples.
 PAN_CANCER = {
     "GSE212890": r"^PACA-",
+    "GSE211895": r"^Donor[ABC],",  # three human PDAC sections; also B16 melanoma, MC38 colon and rat tissue
     "GSE256014": r"^pancreas",   # USPPAR methods paper: also liver, spleen, PBMC, maize and cell lines
 }
 
