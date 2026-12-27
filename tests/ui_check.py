@@ -929,6 +929,17 @@ with sync_playwright() as p:
         record('two tissues in a question are both used', 'Blood / PBMC or Spleen' in sites[0][2].replace('Spleen or Blood / PBMC', 'Blood / PBMC or Spleen') and all(w in sites[1][2] for w in ('Spleen', 'Blood / PBMC', 'Liver')) and 'Tissue: Liver metastasis' in sites[2][2], [r[0] for r in sites])
         mixed = [reply('GSE155698, PMID 36781852')[0], box_n('GSE155698 PMID 36781852'), reply('GSE155698')[0], reply('Which datasets come from Korea with Visium?')[1], reply('IL33 & PD1')[1], reply('come & go')[1]]
         record('a PubMed number beside an accession is used; "&" and "come" are not search words', mixed[0] == mixed[1] > mixed[2] and mixed[3] == 'korea' and '&' not in mixed[4] + mixed[5], mixed)
+        # Daily test of 27 Dec 2026
+        studies = [json.loads(line.rstrip(',')) for line in html.read_text().split('const patientStudies = [')[1].split('\n];')[0].splitlines() if line.startswith('{')]
+        missed = []
+        for word in ('Frozen', 'FFPE'):
+            kept_so = [s['series'][0] for s in studies if word in s['preservation']][::4]
+            missed += [word + ' ' + i for i in kept_so if box_n(i) and not box_n(word + ' ' + i)]
+        record('the search finds the patient facts', len(studies) > 100 and not missed and reply('author cell labels human')[0] >= 30, missed)
+        either = [reply(q) for q in ('human scRNA-seq or Visium', 'human scRNA-seq', 'human Visium', 'human Visium and scRNA-seq', 'Visium or Xenium human')]
+        record('"scRNA-seq or Visium" keeps all scRNA-seq datasets', either[0][0] > either[1][0] and 'all spatial data is shown' in either[0][2] and 'Technology: Visium' in either[3][2] and 'Visium or Xenium' in either[4][2], [r[0] for r in either])
+        noted = [reply(i)[2] for i in ('GSE226829', 'GSE99999999')]
+        record('an accession of the curation notes is not called missing', 'curation notes' in noted[0] and 'not in PancHub' not in noted[0] and 'not in PancHub' in noted[1], [n[:140] for n in noted])
         q2.close()
 
     record('no console errors after role 4 checks', not errors, errors[:5])
