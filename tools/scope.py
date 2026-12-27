@@ -68,6 +68,7 @@ PANCREATIC_DISEASE_WORDS = re.compile(
 PAN_CANCER = {
     "GSE212890": r"^PACA-",
     "GSE211895": r"^Donor[ABC],",  # three human PDAC sections; also B16 melanoma, MC38 colon and rat tissue
+    "GSE206256": r"^Pancrea(tic cancer|s) 3D in vitro vascular network$",  # also marrow, heart, skin and lung cultures
     "GSE256014": r"^pancreas",   # USPPAR methods paper: also liver, spleen, PBMC, maize and cell lines
 }
 

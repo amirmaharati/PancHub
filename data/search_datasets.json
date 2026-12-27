@@ -6853,5 +6853,70 @@
     "https://zenodo.org/records/15786116"
    ]
   ]
- }
+ },
+  {
+    "id": "10.5281/zenodo.22970036",
+    "study": "search-10.5281/zenodo.22970036",
+    "title": "Integrated Human and Mouse PDAC single-cell atlases (Lucarelli et al.)",
+    "description": "Two processed atlases in one deposit. Mouse: 101 tumors, new in-house data joined with public data. Human: 16 published studies joined together, so do not count it as a separate cohort. Literature record: PPR1218644, doi 10.64898/2026.03.19.712924. Added on 27 Dec 2026 after two reviewers found that it holds new mouse data.",
+    "records": [
+      {
+        "label": "Human atlas · scRNA-seq",
+        "species": "Human",
+        "modality": "scRNA-seq",
+        "platform": "To check",
+        "tissue": "Mixed or pooled",
+        "model": "Patient specimen",
+        "therapy": "Mixed or pooled",
+        "experiment": "Not applicable",
+        "check": "To check",
+        "level": "Sample group",
+        "source": "https://zenodo.org/records/25539026",
+        "detail": "Integrated from 16 published studies (257 samples), scRNA-seq and snRNA-seq together. This is reused public data, not a new cohort. Tissue: primary tumors, adjacent normal pancreas and metastases. The preprint text does not name the platforms of the 16 studies."
+      },
+      {
+        "label": "Human atlas · snRNA-seq",
+        "species": "Human",
+        "modality": "snRNA-seq",
+        "platform": "To check",
+        "tissue": "Mixed or pooled",
+        "model": "Patient specimen",
+        "therapy": "Mixed or pooled",
+        "experiment": "Not applicable",
+        "check": "To check",
+        "level": "Sample group",
+        "source": "https://zenodo.org/records/25539026",
+        "detail": "Integrated from 16 published studies (257 samples), scRNA-seq and snRNA-seq together. This is reused public data, not a new cohort. Tissue: primary tumors, adjacent normal pancreas and metastases. The preprint text does not name the platforms of the 16 studies."
+      },
+      {
+        "label": "Mouse atlas · 101 tumors",
+        "species": "Mouse",
+        "modality": "scRNA-seq",
+        "platform": "10x Chromium",
+        "tissue": "Primary PDAC",
+        "model": "Mouse model",
+        "therapy": "Not applicable",
+        "experiment": "Treated and untreated",
+        "check": "Complete",
+        "level": "Sample group",
+        "source": "https://zenodo.org/records/25539026",
+        "detail": "Engineered mouse models and orthotopic grafts, new and public data together. The technology is the one stated for the in-house data (10x Chromium 3′ v3.1). Some tumors got trametinib, nintedanib or anti-PD-L1."
+      }
+    ],
+    "status": "Catalog",
+    "repo": "Zenodo",
+    "url": "https://doi.org/10.5281/zenodo.22970036",
+    "access": "Public processed data",
+    "links": [
+      [
+        "Zenodo version 2",
+        "https://zenodo.org/records/25539026"
+      ],
+      [
+        "Preprint",
+        "https://www.biorxiv.org/content/10.64898/2026.03.19.712924v1"
+      ]
+    ],
+    "origin": "Added after human review, 27 Dec 2026"
+  }
 ]

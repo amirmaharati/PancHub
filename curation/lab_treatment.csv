@@ -733,7 +733,7 @@ GSE207718,char~treatment: RT,Treated,radiation [A6 pass],Claude,2026-12-07
 GSE207644,ALL,Untreated,normal goats (10 days and 6 months) [A6 pass],Claude,2026-12-07
 GSE207612,char~treatment: control,Untreated,untreated control [A6 pass],Claude,2026-12-07
 GSE207612,char~treatment: treated,Treated,cisplatin 3 uM [A6 pass],Claude,2026-12-07
-GSE206256,ALL,Treated,endothelial cells co-cultured with organotypic stromal cells (co-culture) [A6 pass],Claude,2026-12-07
+GSE206256,GSM6248745;GSM6248746,Treated,endothelial cells co-cultured with organotypic stromal cells (co-culture) [A6 pass],Claude,2026-12-07
 GSE203026,title~Normal_pancreas,Untreated,"steady-state, no treatment [A6 pass]",Claude,2026-12-07
 GSE203026,title~(p21WT|p21CE|KPC_Immune$|VehImm),Untreated,tumour-bearing mice without chemotherapy (or vehicle) [A6 pass],Claude,2026-12-07
 GSE203026,title~Chemo,Treated,chemotherapy [A6 pass],Claude,2026-12-07
@@ -782,3 +782,5 @@ GSE191204,GSM5741574;GSM5741575;GSM5741576;GSM5741577,Untreated,S2-VP10 2D cultu
 GSE253561,title~_Mixed,Treated,patient organoids co-cultured with CAFs (co-culture),Claude,2026-12-11
 GSE179249,ALL,Treated,ASPC-1 xenografts given CAR-T cells (M5BBz or RN7SL1),Claude,2026-12-11
 GSE276061,GSM8490507;GSM8490508;GSM8490509,Treated,mice with tumors were given CAR T cells,Claude,2026-12-26
+GSE165534,GSM5035507;GSM5035508;GSM5035509;GSM5035510;GSM5035511;GSM5035512;GSM5035513;GSM5035514;GSM5035515;GSM5035516;GSM5035517;GSM5035518;GSM5035519;GSM5035520;GSM5035521;GSM5035522,Treated,Snail and Twist knocked out in the cancer cells; no drug given (two human reviewers),Curator,2026-12-27
+GSE348038,GSM10065573;GSM10065575,Mixed or pooled,pool of ARID1A knockdown and control cells (two human reviewers),Curator,2026-12-27
