@@ -940,6 +940,11 @@ with sync_playwright() as p:
         record('"scRNA-seq or Visium" keeps all scRNA-seq datasets', either[0][0] > either[1][0] and 'all spatial data is shown' in either[0][2] and 'Technology: Visium' in either[3][2] and 'Visium or Xenium' in either[4][2], [r[0] for r in either])
         noted = [reply(i)[2] for i in ('GSE226829', 'GSE99999999')]
         record('an accession of the curation notes is not called missing', 'curation notes' in noted[0] and 'not in PancHub' not in noted[0] and 'not in PancHub' in noted[1], [n[:140] for n in noted])
+        # Daily test of 28 Dec 2026
+        topic = [reply(q) for q in ('human IPMN spatial and scRNA-seq', 'human IPMN Visium and scRNA-seq', 'cachexia snRNA-seq and scRNA-seq', 'human spatial and scRNA-seq')]
+        record('two assays do not push the topic out of the question', all('any of them are shown' in r[2] and r[0] > 0 for r in topic[:3]) and [r[1] for r in topic[:3]] == ['ipmn', 'ipmn', 'cachexia'] and 'Each dataset has all these assays' in topic[3][2], [r[:2] for r in topic])
+        atac = [reply(q) for q in ('organoids scRNA-seq and ATAC-seq gemcitabine', 'mouse scRNA-seq or ATAC-seq', 'mouse scRNA-seq', 'mouse scRNA-seq and ATAC-seq')]
+        record('"ATAC-seq" beside another assay is kept', 'or ATAC-seq' in atac[0][2] and atac[0][0] > 0 and atac[1][0] > atac[2][0] > atac[3][0] > 0 and 'seq' not in atac[0][1], [r[:2] for r in atac])
         q2.close()
 
     record('no console errors after role 4 checks', not errors, errors[:5])
