@@ -945,6 +945,11 @@ with sync_playwright() as p:
         record('two assays do not push the topic out of the question', all('any of them are shown' in r[2] and r[0] > 0 for r in topic[:3]) and [r[1] for r in topic[:3]] == ['ipmn', 'ipmn', 'cachexia'] and 'Each dataset has all these assays' in topic[3][2], [r[:2] for r in topic])
         atac = [reply(q) for q in ('organoids scRNA-seq and ATAC-seq gemcitabine', 'mouse scRNA-seq or ATAC-seq', 'mouse scRNA-seq', 'mouse scRNA-seq and ATAC-seq')]
         record('"ATAC-seq" beside another assay is kept', 'or ATAC-seq' in atac[0][2] and atac[0][0] > 0 and atac[1][0] > atac[2][0] > atac[3][0] > 0 and 'seq' not in atac[0][1], [r[:2] for r in atac])
+        # Daily test of 29 Dec 2026
+        nots = [reply(q) for q in ('human scRNA-seq but not with Xenium', 'treated human but not with chemotherapy', 'patients without chemotherapy', 'mice not treated with gemcitabine')]
+        record('"not with" leaves out what follows', 'Leave out: Technology: Xenium' in nots[0][2] and nots[1][1] == '-chemotherapy' and 'treated before sampling' in nots[1][2] and 'treatment-naive' in nots[2][2] and 'Lab model: untreated' in nots[3][2] and all(r[0] > 0 for r in nots), [r[:2] for r in nots])
+        general = [reply(q) for q in ('human tumors processed matrix', 'human tumors processed data', 'extracellular matrix human', 'patients under 50')]
+        record('"matrix" is a file, "under 50" is an age', general[0][0] == general[1][0] > 100 and general[2][1] == 'extracellular matrix' and general[3][1] == '' and 'the age of the patients' in general[3][2], [r[:2] for r in general])
         q2.close()
 
     record('no console errors after role 4 checks', not errors, errors[:5])
