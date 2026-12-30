@@ -945,7 +945,7 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
         <div><p class="eyebrow"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pancreas"/></svg>About the data</p><h2 id="methods-title">Methods and coverage</h2></div>
         <div>
           <p>PancHub covers pancreatic cancer and precursor lesions in patients, mice and other animals, organoids, cell lines and xenografts. Hand-curated records were identified through PubMed and repository searches, then checked against the data deposit and study methods. Other entries come from automatic GEO imports and from the systematic dataset search closed on 6 December 2026, and not all of them are hand-checked yet: GEO series show values read by rules from the GEO records, and entries from other repositories have values for the whole deposit, and a value that only one reader found shows "Waiting for second check". The check status of each record says how far it has been checked.</p>
-          <div class="methods-more" id="methods-more" hidden><div><h3>Study summaries</h3><p>The summary under each title says what the study is about. It was written by an AI model from the text of the repository record and, where one was found, the abstract of the paper, and was not checked by the authors. Check the source record before you rely on a finding. The search box also looks in the summaries; datasets found only this way are listed last. Words to leave out ("-word") are not looked up in them. For human patient records the search also uses the study facts: fresh, frozen or FFPE tissue, biopsy, resection or autopsy, paired specimens, and cell labels from the authors. These facts are about a whole study, so the Samples tab does not use them.</p></div>
+          <div class="methods-more" id="methods-more" hidden><div><h3>Study summaries</h3><p>The summary under each title says what the study is about. It was written by an AI model from the text of the repository record and, where one was found, the abstract of the paper, and was not checked by the authors. Check the source record before you rely on a finding. The search box also looks in the summaries; datasets found only this way are listed last. Words to leave out ("-word") are not looked up in them. "macrophages|neutrophils" finds either word. For human patient records the search also uses the study facts: fresh, frozen or FFPE tissue, biopsy, resection or autopsy, paired specimens, and cell labels from the authors. These facts are about a whole study, so the Samples tab does not use them.</p></div>
 <div><h3>The Treatment filter</h3><p>Each dataset filter matches a single sample record or a group with shared attributes. Treatment has two fields, shown together in one Treatment filter ("Patient: ..." and "Lab model: ..."). "Patient therapy before sampling" is what the patient received before the material was taken. "Experimental treatment" is for cells, organoids and animals, and has two answers: "Treated" and "Untreated".</p></div>
 <div><h3>What "treated" means</h3><p>"Treated" means the researchers applied something to the sample, such as a drug, a knockdown, knockout or overexpression, an induced injury, radiation, low oxygen or a co-culture. "Untreated" means nothing was applied, or only a control (vehicle, DMSO, saline, control siRNA or empty vector). A genetically engineered mouse strain alone counts as untreated. A control that also got what every sample in the study got, such as pancreatitis or low oxygen, counts as treated. Samples that pool both kinds are tagged "Mixed or pooled", and a dataset record that covers both is tagged "Treated and untreated". Many "Untreated" answers rest on GEO describing no treatment; each sample page gives the reason.</p></div>
 <div><h3>Open labels</h3><p>Open values are never left unexplained. "To check" means nobody has settled it yet. "Needs your help" means a source could not be opened; the sample or entry says what to look for. "Waiting for second check" means one reader proposed an answer and a second reader has not confirmed it. "Not reported by authors" is used only after the sources were read. "Complete" on a sample means both treatment fields, tissue, technology, genome assembly and instrument are filled.</p></div>
@@ -7168,6 +7168,13 @@ function parseQuery(query) {
   return terms;
 }
 function queryTerms(query) {
+  // "macrophages|t-cells" finds one or the other: the spellings of all choices make one term.
+  const choices = [];
+  query = query.replace(/\s*\|\s*/g, '|').replace(/[^\s,;|]+(?:\|[^\s,;|]+)+/g, choice => {
+    choices.push([...new Set(choice.split('|').map(one => fold(one).trim()).filter(Boolean).flatMap(one => groupOf(one) || spellings(one)))]);
+    return ' ';
+  });
+  if (choices.length) return [...choices, ...queryTerms(query.replaceAll('|', ' '))];
   // "CD8+" is searched as "CD8".
   const units = query.split(/[\s,;]+/).map(word => fold(word).replace(/([a-z0-9])\++$/, '$1').trim()).filter(unit => /[\p{L}\p{N}]/u.test(unit));
   // "PANC 1" and "interleukin 6" are one name.
@@ -9117,7 +9124,7 @@ const ASK_STOP = new Set(('a about after all also an and any are as at available
   // words of the question itself
   'am know known role roles investigate investigating compare comparing comparison between change changes changed use uses ' +
   'project projects phd thesis want interested learn understand explore download downloaded access ' +
-  'come comes came coming bearing under over never more less fewer than least plus same versus vs several multiple many').split(' '));
+  'come comes came coming bearing under over either never more less fewer than least plus same versus vs several multiple many').split(' '));
 // Words that say little without another one. When not all words fit together, these are given up first.
 const ASK_WEAK = new Set(('validation independent signaling signalling pathway pathways expression gene genes cell cells response responses resistance ' +
   'resistant inhibitor inhibitors inhibition therapy therapies treatment loss mutation mutations mutant associated related driven ' +
@@ -9195,6 +9202,11 @@ function readQuestion(question, part = false) {
     const cut = cancer ? cancer[0].length : found[0] === 'non' ? /^ (?:cell lines?|\w+)/.exec(rest)[0].length : end < 0 ? rest.length : listed + end;
     out.notUsed.push(...rest.slice(0, cut).split(/ (?:and|or|nor) | , | ; /).map(item => item.replace(ASK_FILLER, ' ').replace(/\s+/g, ' ').trim()).filter(Boolean));
     text = text.slice(0, found.index) + ' ; ' + rest.slice(cut);
+  }
+  // "Macrophages, neutrophils or T cells" is one list.
+  for (let before = ''; before !== text;) {
+    before = text;
+    text = text.replace(/( [a-z0-9]+)(?: ,)((?: [a-z0-9]+){1,3})(?: ,)? or /, '$1 or$2 or ');
   }
   text = text.replace(/ [,;](?= )/g, ' ').replace(/\s+/g, ' ');
   // take(pattern) removes the first match from the text and returns it (or null).
@@ -9320,6 +9332,7 @@ function readQuestion(question, part = false) {
   else if (take(/\b(gemms?|kpc|kc|kpfc|kras(?: ?g12d)? mice|genetically engineered(?: mouse| mice)?(?: models?)?|transgenic(?: mice)?|mouse models?|mice models?)\b/)) {
     both('model', 'Mouse model');
     both('species', 'Mouse');
+    while (take(/\b(?:or|and) (?:kpc|kc|kpfc)\b/));
   }
   if (take(patientWords) && !out.set.model && !String(out.set.treatment || '').startsWith('Patient') && !out.set.treatment?.startsWith('Donor')) {
     both('model', 'Patient specimen');
@@ -9353,12 +9366,21 @@ function readQuestion(question, part = false) {
       }
     }
   }
-  if (take(new RegExp('\\bprimary (?:tumou?rs? |pdac |cancer )?(?:and|plus|with|vs|versus) (?:' + metastasis + ')\\b'))) flag('metastasis');
+  // Both orders: "primary and metastatic tumors", "liver metastases and primary tumors". "Or" is a choice of two tissues.
+  const primary = 'primary(?: (?:tumou?rs?|pdac|cancers?|sites?|lesions?))?';
+  const organ = '(?:(?:liver|hepatic|lung|pulmonary|lymph node|nodal) )?';
+  const pair = (link) => take(new RegExp('\\b' + primary + ' (?:' + link + ') (?:matched |paired )?(?=' + organ + '(?:' + metastasis + ')\\b)'))
+    || take(new RegExp('(?<=\\b(?:' + metastasis + ')(?: (?:tumou?rs?|pdac|cancers?|sites?|lesions?))?) (?:' + link + ') (?:matched |paired )?' + primary + '\\b'));
+  const pairBoth = pair('and|plus|with|vs|versus');
+  if (pairBoth) flag('metastasis');
+  else if (pair('or')) also('tissue', 'Primary PDAC');
+  const generalMetastasis = !wants(new RegExp('\\b(?:liver|hepatic|lung|pulmonary|lymph node|nodal|peritoneal) (?:' + metastasis + ')\\b'));
+  if (pairBoth && generalMetastasis && take(new RegExp('\\b(?:' + metastasis + ')\\b')));
   else if (take(new RegExp('\\bperitoneal (?:' + metastasis + '|carcinomatosis|dissemination|seeding)\\b|\\b(?:' + metastasis + ') (?:to|in) (?:the )?peritoneum\\b'))) both('tissue', 'Peritoneum / ascites');
   else if (take(new RegExp('\\b(?:liver|hepatic) (?:' + metastasis + ')\\b|\\b(?:' + metastasis + ') (?:to|in) (?:the )?liver\\b'))) also('tissue', 'Liver metastasis');
   else if (take(new RegExp('\\b(?:lymph node|nodal) (?:' + metastasis + ')\\b'))) also('tissue', 'Lymph node metastasis');
   else if (take(new RegExp('\\b(?:lung|pulmonary) (?:' + metastasis + ')\\b'))) also('tissue', 'Lung metastasis');
-  else if (take(new RegExp('\\b(?:' + metastasis + ')\\b'))) both('tissue', 'Metastatic PDAC');
+  else if (take(new RegExp('\\b(?:' + metastasis + ')\\b'))) also('tissue', 'Metastatic PDAC');
   else if (take(/\bprimary (?:tumou?rs?|pdac|cancers?|sites?|lesions?)\b/)) both('tissue', 'Primary PDAC');
   else if (take(/\b(panins?|precursors?(?: lesions?)?|pre ?neoplastic|pre ?malignant)\b/)) both('tissue', 'PanIN / precursor lesion');
   else if (take(/\b(acinar (?:to )?ductal metaplasia|adm)\b/)) both('tissue', 'Acinar ductal metaplasia');
@@ -9440,9 +9462,37 @@ function readQuestion(question, part = false) {
     if (/^\d{1,3}$/.test(word) && numbered.has(joined.at(-1) + ' ' + word)) joined.push(joined.pop() + '-' + word);
     else joined.push(word);
   }
-  out.words = joined.filter(word => /[\p{L}\p{N}]/u.test(word) && !ASK_STOP.has(word) && !/^\d{1,3}$/.test(word));
+  const searched = word => /[\p{L}\p{N}]/u.test(word) && !ASK_STOP.has(word) && !/^\d{1,3}$/.test(word);
+  out.words = part ? joined.filter(searched) : joinChoices(joined, searched);
   if (!part) readLeftOut(out);
   return out;
+}
+
+// "macrophages or t cells" becomes "macrophages|t-cells", which finds either one. An "or" beside a filter
+// or a general word joins nothing.
+function joinChoices(words, searched) {
+  const out = [];
+  for (let at = 0; at < words.length;) {
+    if (words[at] !== 'or') {
+      if (searched(words[at])) out.push({ word: words[at], at });
+      at++;
+      continue;
+    }
+    let end = at + 1;
+    while (end < words.length && end < at + 5 && searched(words[end])) end++;
+    const right = wordGroups(words.slice(at + 1, end))[0];
+    // The words just before "or", without a word between that is not searched.
+    let start = out.length;
+    while (start > 0 && out.length - start < 4 && out[start - 1].at === at - 1 - (out.length - start)) start--;
+    const before = out.slice(start).map(({ word }) => word);
+    const left = before.at(-1)?.includes('|') ? before.slice(-1) : wordGroups(before).at(-1);
+    at++;
+    if (!right || !left) continue;
+    out.splice(out.length - left.length);
+    at += right.length;
+    out.push({ word: left.join('-') + '|' + right.join('-'), at: at - 1 });
+  }
+  return out.map(({ word }) => word);
 }
 
 // Each thing to leave out becomes a value of the "Leave out" filter, or a "-word" in the search box.
@@ -9695,7 +9745,7 @@ function askQuestion(question) {
   // Nothing understood and nothing found: keep the visitor's own filters.
   if (!filters && !reading.words.length && !reading.id) show(new URLSearchParams(before));
   if (reading.id) chip('Identifier', reading.id);
-  else if (reading.words.length) chip('Search words', reading.words.join(' '));
+  else if (reading.words.length) chip('Search words', reading.words.map(word => word.includes('|') ? word.split('|').map(one => one.replaceAll('-', ' ')).join(' or ') : word).join(' '));
   const first = node('p', filters || reading.id ? 'Read as: ' : reading.words.length
     ? 'No filter words were found, so the question is searched as text: '
     : 'No filter words were found, and the words found nothing; your filters are unchanged. Try words such as human, mouse, Xenium, organoid, treated patients, liver metastasis or since 2022.');

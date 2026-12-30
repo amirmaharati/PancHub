@@ -950,6 +950,12 @@ with sync_playwright() as p:
         record('"not with" leaves out what follows', 'Leave out: Technology: Xenium' in nots[0][2] and nots[1][1] == '-chemotherapy' and 'treated before sampling' in nots[1][2] and 'treatment-naive' in nots[2][2] and 'Lab model: untreated' in nots[3][2] and all(r[0] > 0 for r in nots), [r[:2] for r in nots])
         general = [reply(q) for q in ('human tumors processed matrix', 'human tumors processed data', 'extracellular matrix human', 'patients under 50')]
         record('"matrix" is a file, "under 50" is an age', general[0][0] == general[1][0] > 100 and general[2][1] == 'extracellular matrix' and general[3][1] == '' and 'the age of the patients' in general[3][2], [r[:2] for r in general])
+        # Daily test of 30 Dec 2026
+        either = [reply(q) for q in ('either macrophages or neutrophils mouse', 'macrophages mouse', 'neutrophils mouse', 'macrophages and neutrophils mouse', 'T cells or B cells human Visium')]
+        record('"or" between two topics finds either one', either[0][1] == 'macrophages|neutrophils' and either[4][1] == 't-cells|b-cells'
+               and either[0][0] == either[1][0] + either[2][0] - either[3][0] and box_n('macrophages|neutrophils') > either[0][0], [r[:2] for r in either])
+        order = [reply(q) for q in ('primary and metastatic tumors human', 'metastatic and primary tumors human', 'primary or metastatic tumors human', 'liver metastases and primary tumors human')]
+        record('the order of "primary" and "metastatic" does not matter', order[0][0] == order[1][0] > 0 and 'Primary tumour and metastasis' in order[1][2] and 'Primary PDAC or Metastatic PDAC' in order[2][2] and 'Liver metastasis' in order[3][2] and not any(r[1] for r in order), [r[:2] for r in order])
         q2.close()
 
     record('no console errors after role 4 checks', not errors, errors[:5])
