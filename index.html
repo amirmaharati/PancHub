@@ -945,7 +945,7 @@ tbody tr:nth-child(even) { background: var(--surface-2); }
         <div><p class="eyebrow"><svg class="icon" aria-hidden="true" focusable="false"><use href="#i-pancreas"/></svg>About the data</p><h2 id="methods-title">Methods and coverage</h2></div>
         <div>
           <p>PancHub covers pancreatic cancer and precursor lesions in patients, mice and other animals, organoids, cell lines and xenografts. Hand-curated records were identified through PubMed and repository searches, then checked against the data deposit and study methods. Other entries come from automatic GEO imports and from the systematic dataset search closed on 6 December 2026, and not all of them are hand-checked yet: GEO series show values read by rules from the GEO records, and entries from other repositories have values for the whole deposit, and a value that only one reader found shows "Waiting for second check". The check status of each record says how far it has been checked.</p>
-          <div class="methods-more" id="methods-more" hidden><div><h3>Study summaries</h3><p>The summary under each title says what the study is about. It was written by an AI model from the text of the repository record and, where one was found, the abstract of the paper, and was not checked by the authors. Check the source record before you rely on a finding. The search box also looks in the summaries; datasets found only this way are listed last. Words to leave out ("-word") are not looked up in them. "macrophages|neutrophils" finds either word. For human patient records the search also uses the study facts: fresh, frozen or FFPE tissue, biopsy, resection or autopsy, paired specimens, and cell labels from the authors. These facts are about a whole study, so the Samples tab does not use them.</p></div>
+          <div class="methods-more" id="methods-more" hidden><div><h3>AND, OR, NOT and quotes in the search box</h3><p>All words must be found, so AND is not needed: "macrophages neutrophils" is the same as "macrophages AND neutrophils". "macrophages OR neutrophils" finds either word, and "macrophages NOT neutrophils" leaves out the second one. Quotes find the exact words, without other spellings: "regulatory T cells". Brackets make groups: "(KRAS AND mouse) OR organoid". Without brackets, OR is read before AND and NOT. Small letters work too, and "|" and "-word" are short forms of OR and NOT.</p></div><div><h3>Study summaries</h3><p>The summary under each title says what the study is about. It was written by an AI model from the text of the repository record and, where one was found, the abstract of the paper, and was not checked by the authors. Check the source record before you rely on a finding. The search box also looks in the summaries; datasets found only this way are listed last. Words to leave out are not looked up in them. For human patient records the search also uses the study facts: fresh, frozen or FFPE tissue, biopsy, resection or autopsy, paired specimens, and cell labels from the authors. These facts are about a whole study, so the Samples tab does not use them.</p></div>
 <div><h3>The Treatment filter</h3><p>Each dataset filter matches a single sample record or a group with shared attributes. Treatment has two fields, shown together in one Treatment filter ("Patient: ..." and "Lab model: ..."). "Patient therapy before sampling" is what the patient received before the material was taken. "Experimental treatment" is for cells, organoids and animals, and has two answers: "Treated" and "Untreated".</p></div>
 <div><h3>What "treated" means</h3><p>"Treated" means the researchers applied something to the sample, such as a drug, a knockdown, knockout or overexpression, an induced injury, radiation, low oxygen or a co-culture. "Untreated" means nothing was applied, or only a control (vehicle, DMSO, saline, control siRNA or empty vector). A genetically engineered mouse strain alone counts as untreated. A control that also got what every sample in the study got, such as pancreatitis or low oxygen, counts as treated. Samples that pool both kinds are tagged "Mixed or pooled", and a dataset record that covers both is tagged "Treated and untreated". Many "Untreated" answers rest on GEO describing no treatment; each sample page gives the reason.</p></div>
 <div><h3>Open labels</h3><p>Open values are never left unexplained. "To check" means nobody has settled it yet. "Needs your help" means a source could not be opened; the sample or entry says what to look for. "Waiting for second check" means one reader proposed an answer and a second reader has not confirmed it. "Not reported by authors" is used only after the sources were read. "Complete" on a sample means both treatment fields, tissue, technology, genome assembly and instrument are filled.</p></div>
@@ -7151,21 +7151,152 @@ function spellings(unit) {
 // "PMID 123", "doi:10.1/x" and "https://doi.org/10.1/x" search for the bare identifier.
 const stripIdPrefix = query => query.trim().replace(/^(?:https?:\/\/(?:dx\.)?doi\.org\/|doi\s*:?\s*(?=10\.)|pmid\s*:?\s*|pubmed\s*:?\s*)/i, '');
 
-// A query is a list of terms; a term is a list of folded alternatives, and one of them must be in the text.
-// "-word" leaves out what has the word: its term is marked with not. A single letter is matched as a whole word.
+// A query is a list of terms, and all must fit. A term is a list of alternatives, and one of them must fit: a folded
+// text, or a list of terms for a group such as "(KRAS AND mouse) OR organoid". A term marked with not must not fit.
+// AND, OR and NOT work in capitals or small letters. Words side by side belong together, then OR, then AND and NOT:
+// "fibroblasts AND macrophages OR neutrophils" is fibroblasts with either cell type. "|" is an OR without spaces,
+// "-word" leaves out a word, and a text in quotes is searched exactly as written.
 const LEFT_OUT_WORD = /(^|\s)-([a-z][^\s]*)/gi;
-function parseQuery(query) {
-  const leftOut = [];
-  const kept = stripIdPrefix(query).replace(LEFT_OUT_WORD, (match, space, word) => {
-    leftOut.push(word);
-    return ' ';
+// "not treated" and "not reported" are values of the catalog; only NOT in capitals leaves out these words.
+const NOT_VALUE = /^(?:treated|applicable|reported|stated|found|for|given|specified|known|available|determined|recorded|clear)\b/i;
+let titles = null;
+// A pasted study title is searched as plain words, also when it has "or" or "not".
+function isTitle(query) {
+  const text = fold(query).trim();
+  if (text.split(' ').length < 5) return false;
+  titles ||= allDatasets.map(entry => fold(entry.title));
+  return titles.some(title => title.includes(text));
+}
+function queryTokens(query) {
+  const plain = /\b(?:or|not)\b/.test(query) && isTitle(query);
+  const tokens = [];
+  let open = 0;
+  const text = query.replace(/[“”„‟″]/g, '"').replace(/\s*\|\s*/g, '|');
+  const parts = [...text.matchAll(/-?"[^"]*"|[^\s"]+/g)].map(([part]) => part);
+  const operator = type => tokens.push({ type });
+  parts.forEach((part, at) => {
+    if (/^-?"/.test(part)) {
+      const phrase = fold(part.slice(part.indexOf('"') + 1, -1)).trim();
+      if (phrase) tokens.push({ type: part[0] === '-' ? 'leave' : 'terms', source: part, terms: [['^' + phrase + '$']] });
+      return;
+    }
+    // A bracket counts only at the start or end of a word, so "S0092-8674(00)81683" stays whole.
+    let word = part;
+    for (; word[0] === '('; word = word.slice(1)) { open++; operator('('); }
+    let close = 0;
+    while (word.endsWith(')') && word.split(')').length > word.split('(').length) { word = word.slice(0, -1); close++; }
+    if (word[0] === '|') { operator('|'); word = word.slice(1); }
+    const joins = word.endsWith('|');
+    if (joins) word = word.slice(0, -1);
+    const name = word.toUpperCase();
+    if (!plain && (name === 'AND' || name === 'OR')) operator(name);
+    else if (!plain && name === 'NOT' && (word === 'NOT' || !NOT_VALUE.test(parts[at + 1] || ''))) {
+      if (tokens.at(-1)?.type === 'word' && tokens.at(-1).word === 'but') tokens.pop();
+      operator('NOT');
+    } else if (/^-[a-z]/i.test(word)) {
+      const key = fold(word.slice(1)).trim();
+      if (key) tokens.push({ type: 'leave', source: word, terms: [groupOf(key) || spellings(key)] });
+    } else if (word) tokens.push({ type: 'word', word });
+    if (joins) operator('|');
+    for (; close > 0 && open > 0; close--) { open--; operator(')'); }
   });
-  const terms = queryTerms(kept);
-  for (const word of leftOut) {
-    const key = fold(word).trim();
-    if (key) terms.push(Object.assign([...(groupOf(key) || spellings(key))], { not: true }));
+  return tokens;
+}
+const queryMemo = new Map();
+function parseQuery(query) {
+  let terms = queryMemo.get(query);
+  if (!terms) {
+    if (queryMemo.size >= 50) queryMemo.clear();
+    queryMemo.set(query, terms = readQuery(query));
   }
   return terms;
+}
+function readQuery(query) {
+  const bare = stripIdPrefix(query);
+  // "GSE1 or GSE2" and "GSE1 and GSE2" are lists of identifiers.
+  const ids = queryTerms(bare.replace(/\b(?:and|or)\b|[()"]/gi, ' '));
+  if (ids.length === 1 && ids[0].length > 1 && ids[0].every(id => LISTED_ID.test(id))) return ids;
+  const tokens = queryTokens(bare);
+  let at = 0;
+  const type = () => tokens[at]?.type;
+  const leftOut = [];
+  const without = terms => terms.length === 1 && !terms[0].not ? Object.assign([...terms[0]], { not: true }) : Object.assign([terms], { not: true });
+  const either = sides => sides.length === 1 ? sides[0]
+    : [[...new Set(sides.flatMap(terms => terms.length === 1 && !terms[0].not ? terms[0] : [terms]))]];
+  // One word, a text in quotes or a group in brackets.
+  function part() {
+    if (type() === '(') {
+      at++;
+      const terms = all();
+      if (type() === ')') at++;
+      return terms;
+    }
+    return tokens[at++].terms;
+  }
+  // Words side by side. Each run of plain words is read together, for names such as "T cells".
+  function together() {
+    const terms = [];
+    const lists = [];
+    while (['word', 'terms', 'leave', '(', '|'].includes(type())) {
+      if (type() === '|') at++;
+      else if (type() === 'leave') leftOut.push(without(tokens[at++].terms));
+      else if (type() === 'word') {
+        const words = [];
+        while (type() === 'word' || type() === 'leave') {
+          if (type() === 'leave') leftOut.push(without(tokens[at].terms));
+          else words.push(tokens[at].word);
+          at++;
+        }
+        const items = words.join(' ').split(/[,;](?=\s|$)/).map(queryTerms).filter(item => item.length);
+        lists.push(...items);
+        terms.push(...queryTerms(words.join(' ')));
+      } else {
+        const sides = [part()];
+        while (type() === '|' && ['terms', '('].includes(tokens[at + 1]?.type)) { at++; sides.push(part()); }
+        const found = sides.filter(side => side.length);
+        if (found.length) terms.push(...either(found));
+        lists.push(terms);
+      }
+    }
+    return { terms, items: terms.length && lists.length > 1 && !lists.includes(terms) ? lists : [terms] };
+  }
+  function choice() {
+    const sides = [];
+    let joined = false;
+    for (;;) {
+      const not = type() === 'NOT';
+      if (not) at++;
+      const { terms, items } = together();
+      if (terms.length) {
+        // "macrophages, neutrophils or T cells" is a list of three.
+        if (!not && (joined || type() === 'OR')) sides.push(...items);
+        else sides.push(not ? [without(terms)] : terms);
+      }
+      if (type() !== 'OR') break;
+      at++;
+      joined = true;
+    }
+    return sides.length ? either(sides) : [];
+  }
+  function all() {
+    const terms = [];
+    while (at < tokens.length && type() !== ')') {
+      if (type() === 'AND') { at++; continue; }
+      const start = at;
+      const not = type() === 'NOT';
+      if (not) at++;
+      const found = choice();
+      if (found.length) terms.push(...(not ? [without(found)] : found));
+      if (at === start) at++;
+    }
+    return terms;
+  }
+  const terms = [];
+  while (at < tokens.length) {
+    terms.push(...all());
+    if (type() === ')') at++;
+  }
+  return [...terms, ...leftOut];
 }
 function queryTerms(query) {
   // "macrophages|t-cells" finds one or the other: the spellings of all choices make one term.
@@ -7210,11 +7341,12 @@ function hasTerm(text, alt) {
   }
   return false;
 }
-const matchesTerms = (terms, ...texts) => terms.every(term => term.some(alt => texts.some(text => hasTerm(text, alt))) !== Boolean(term.not));
+const matchesTerms = (terms, ...texts) => terms.every(term => term.some(alt => Array.isArray(alt) ? matchesTerms(alt, ...texts)
+  : texts.some(text => hasTerm(text, alt))) !== Boolean(term.not));
 
 // The folded identifier when the query looks like one (has a digit, at most two words), else ''.
 function idQuery(query) {
-  const bare = stripIdPrefix(query).replace(LEFT_OUT_WORD, ' ').trim();
+  const bare = stripIdPrefix(query).replace(LEFT_OUT_WORD, ' ').replace(/["“”]/g, '').trim();
   return /\d/.test(bare) && bare.split(/\s+/).length <= 2 ? fold(bare).trim() : '';
 }
 
@@ -7305,16 +7437,16 @@ const inYears = (entry, { from, to } = {}) => (!from && !to) ||
 // The samples of each dataset that match a search with the shared filters, as the Samples view finds them.
 // null: samples not loaded yet, or nothing to match. Recent answers are kept, because one page asks several times.
 const matchMemo = new Map();
-function matchingSamples(query, selections) {
+function matchingSamples(query, selections, terms = parseQuery(query)) {
   if (sampleState !== 'ready') return null;
   const wanted = Object.fromEntries(Object.entries(SHARED).map(([field, sampleField]) => [sampleField, picks(selections[field])]));
   wanted.not = picks(selections.not);
-  if (!query.trim() && !Object.values(wanted).some(values => values.length)) return null;
+  if (!terms.length && !Object.values(wanted).some(values => values.length)) return null;
   const key = query.trim() + '\u0000' + JSON.stringify(wanted);
   let found = matchMemo.get(key);
   if (!found) {
     found = new Map();
-    for (const sample of filterSamples(samples, { query, selections: wanted })) {
+    for (const sample of filterSamples(samples, { terms, selections: wanted })) {
       for (const id of sample.datasets) {
         if (!found.has(id)) found.set(id, []);
         found.get(id).push(sample);
@@ -7360,8 +7492,7 @@ function withAllAssays(results, options) {
   });
 }
 
-function filterEntries(entries, { view = 'catalog', query = '', selections = {}, sort = 'curated', flags = [], years = {} } = {}) {
-  const terms = parseQuery(query);
+function filterEntries(entries, { view = 'catalog', query = '', terms = parseQuery(query), selections = {}, sort = 'curated', flags = [], years = {} } = {}) {
   const entryFields = Object.keys(facets).filter(field => facets[field].entry);
   const recordFields = Object.keys(facets).filter(field => !facets[field].entry && picks(selections[field]).length);
   const without = picks(selections.not).map(leftOut);
@@ -7369,7 +7500,7 @@ function filterEntries(entries, { view = 'catalog', query = '', selections = {},
   const wantedWords = terms.filter(term => !term.not);
   // Datasets found only through their study summary; they are listed after the others.
   const bySummary = new Set();
-  const matched = view === 'catalog' ? matchingSamples(query, selections) : null;
+  const matched = view === 'catalog' ? matchingSamples(query, selections, terms) : null;
   let results = entriesForView(entries, view).flatMap(entry => {
     if (!entryFields.every(field => matchesField(field, entry[facets[field].entry], selections[field]))) return [];
     if (!flags.every(flag => entry.flags.has(flag)) || !inYears(entry, years)) return [];
@@ -7403,7 +7534,7 @@ function filterEntries(entries, { view = 'catalog', query = '', selections = {},
     return [{ entry, records: summarized, members }];
   });
   if (selections.allAssays && picks(selections.modality).length > 1) results = withAllAssays(results, { view, selections, flags, years,
-    query: (query.match(LEFT_OUT_WORD) || []).join(' ') });
+    query: '\u0001' + query, terms: leftOutWords });
 
   const key = { accession: 'id', title: 'title' }[sort];
   if (sort === 'curated' && bySummary.size) results = [...results.filter(({ entry }) => !bySummary.has(entry)), ...results.filter(({ entry }) => bySummary.has(entry))];
@@ -7422,8 +7553,7 @@ function sampleValues(sample, field) {
   return split ? value.split(split) : [value];
 }
 
-function filterSamples(samples, { query = '', selections = {}, sort = 'curated' } = {}) {
-  const terms = parseQuery(query);
+function filterSamples(samples, { query = '', terms = parseQuery(query), selections = {}, sort = 'curated' } = {}) {
   if (terms.length) indexSamples();
   const fields = Object.keys(sampleFacets).filter(field => picks(selections[field]).length);
   const wanted = Object.fromEntries(fields.map(field => [field, picks(selections[field])]));

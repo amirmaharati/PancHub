@@ -956,6 +956,16 @@ with sync_playwright() as p:
                and either[0][0] == either[1][0] + either[2][0] - either[3][0] and box_n('macrophages|neutrophils') > either[0][0], [r[:2] for r in either])
         order = [reply(q) for q in ('primary and metastatic tumors human', 'metastatic and primary tumors human', 'primary or metastatic tumors human', 'liver metastases and primary tumors human')]
         record('the order of "primary" and "metastatic" does not matter', order[0][0] == order[1][0] > 0 and 'Primary tumour and metastasis' in order[1][2] and 'Primary PDAC or Metastatic PDAC' in order[2][2] and 'Liver metastasis' in order[3][2] and not any(r[1] for r in order), [r[:2] for r in order])
+        # AND, OR, NOT, quotes and brackets in the search box, 30 Dec 2026
+        both, either, first, second, minus = [box_n(q) for q in ('macrophages neutrophils', 'macrophages|neutrophils', 'macrophages', 'neutrophils', 'macrophages -neutrophils')]
+        words = [box_n(q) for q in ('macrophages AND neutrophils', 'macrophages and neutrophils', 'macrophages OR neutrophils', 'macrophages or neutrophils', 'macrophages NOT neutrophils', 'macrophages but not neutrophils')]
+        record('the search box reads AND, OR and NOT', words == [both, both, either, either, minus, minus] and first + second - both == either and 0 < both < minus < first, [both, either, first, second, minus, words])
+        groups = [box_n(q) for q in ('(macrophages OR neutrophils) AND fibroblasts', 'fibroblasts AND macrophages OR neutrophils', '(fibroblasts AND macrophages) OR neutrophils', 'fibroblasts NOT (macrophages OR neutrophils)', 'fibroblasts -macrophages -neutrophils')]
+        record('brackets in the search box make groups', groups[0] == groups[1] < groups[2] and groups[3] == groups[4] > 0 and groups[0] > 0, groups)
+        exact = [box_n(q) for q in ('"single cell atlas"', 'single cell atlas', '"atlas single cell"', '\u201csingle cell atlas\u201d', '"T cells" OR "B cells"', '"T cells"')]
+        record('quotes in the search box find the exact words', 0 < exact[0] < exact[1] and exact[2] < exact[0] == exact[3] and exact[4] > exact[5] > 0, exact)
+        odd = [box_n(q) for q in ('macrophages OR', '(macrophages', 'macrophages)', 'NOT', '"macrophages', '()', 'GSE205013 or GSE155698', 'GSE205013 GSE155698')]
+        record('unfinished searches still work', odd[0] == odd[1] == odd[2] == odd[4] == first and odd[3] == odd[5] > 800 and odd[6] == odd[7] > 0, odd)
         q2.close()
 
     record('no console errors after role 4 checks', not errors, errors[:5])
