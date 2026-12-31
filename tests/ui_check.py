@@ -956,6 +956,17 @@ with sync_playwright() as p:
                and either[0][0] == either[1][0] + either[2][0] - either[3][0] and box_n('macrophages|neutrophils') > either[0][0], [r[:2] for r in either])
         order = [reply(q) for q in ('primary and metastatic tumors human', 'metastatic and primary tumors human', 'primary or metastatic tumors human', 'liver metastases and primary tumors human')]
         record('the order of "primary" and "metastatic" does not matter', order[0][0] == order[1][0] > 0 and 'Primary tumour and metastasis' in order[1][2] and 'Primary PDAC or Metastatic PDAC' in order[2][2] and 'Liver metastasis' in order[3][2] and not any(r[1] for r in order), [r[:2] for r in order])
+        # Daily test of 31 Dec 2026
+        before = [reply(q) for q in ('patients before chemotherapy', 'patients before treatment', 'patients after chemotherapy', 'patients before and after chemotherapy')]
+        record('"before chemotherapy" means untreated', before[0][0] == before[1][0] > 0 and 'treatment-naive' in before[0][2] and 'treated before sampling' in before[2][2] and 'Treated and untreated' in before[3][2] and not any(r[1] for r in before), [r[:2] for r in before])
+        ductal = [reply(q) for q in ('ductal cells', 'ductal cells mouse', 'pancreatic ductal adenocarcinoma human', 'human')]
+        record('"ductal cells" is a cell type', ductal[0][1] == 'ductal-cells' and 0 < ductal[1][0] < ductal[0][0] < 100 and ductal[2][0] == ductal[3][0], [r[:2] for r in ductal])
+        year = [reply(q) for q in ('human tumors published in 2024', 'human tumors published in 2025', 'human tumors published in 2024 or 2025', 'human tumors 2025 or 2024')]
+        record('"2024 or 2025" is both years', year[0][0] + year[1][0] == year[2][0] == year[3][0] and not year[2][1], [r[:2] for r in year])
+        raw = [reply(q) for q in ('human scRNA-seq with raw FASTQ files', 'human scRNA-seq raw data')]
+        record('"raw FASTQ files" are raw reads', raw[0][0] == raw[1][0] > 100 and not raw[0][1], [r[:2] for r in raw])
+        lesion = [reply(q) for q in ('IPMN or PanIN spatial', 'PanIN and IPMN human', 'PanIN or ADM mouse', 'liver metastases or primary tumors')]
+        record('"or" between a tissue and a topic finds either one', lesion[0][1] == 'ipmn|panin' and lesion[1][1] == 'ipmn' and 'or Acinar ductal metaplasia' in lesion[2][2] and 'Primary PDAC or Liver metastasis' in lesion[3][2], [r[:2] for r in lesion])
         # AND, OR, NOT, quotes and brackets in the search box, 30 Dec 2026
         both, either, first, second, minus = [box_n(q) for q in ('macrophages neutrophils', 'macrophages|neutrophils', 'macrophages', 'neutrophils', 'macrophages -neutrophils')]
         words = [box_n(q) for q in ('macrophages AND neutrophils', 'macrophages and neutrophils', 'macrophages OR neutrophils', 'macrophages or neutrophils', 'macrophages NOT neutrophils', 'macrophages but not neutrophils')]
