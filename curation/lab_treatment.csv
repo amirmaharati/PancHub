@@ -468,7 +468,7 @@ GSE166510,title~Dox0h,Untreated,before doxycycline,Claude,2026-12-03
 GSE114263,ALL,Treated,"doxycycline on or withdrawn, with alpha-ketoglutarate or DMSO",Claude,2026-12-03
 GSE207878,title~shp53-NT,Treated,p53 knockdown,Claude,2026-12-03
 GSE197908,ALL,Treated,caerulein-type pancreatitis was induced,Claude,2026-12-03
-GSE202051,title~orgCRT,Untreated,organoid not treated; the patient had chemoradiation before,Claude,2026-12-03
+GSE202051,title~orgCRT,Treated,"organoid treated with 5-FU, SN-38 and oxaliplatin, then radiation, in the laboratory",Claude,2027-01-01
 GSE275596,title~ Control$,Untreated,isotype antibody control,Claude,2026-12-03
 GSE274557,title~_PDX$,Untreated,xenograft not treated; the source patient had chemotherapy,Claude,2026-12-03
 GSE263536,ALL,Mixed or pooled,vehicle and inhibitor tumors on one array,Claude,2026-12-03

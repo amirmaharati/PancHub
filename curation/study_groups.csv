@@ -1,0 +1,50 @@
+﻿accession,study,reason,link
+GSE202740,GSE202742,"Same title, authors and institute (scRNA-seq and Visium parts); one paper",https://pmc.ncbi.nlm.nih.gov/articles/PMC10390497/
+GSE288067,GSE285264,"Same title, authors and institute",https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE288067
+PMID 41995689,GSE285264,The paper of these deposits; it names GSE285264,https://pubmed.ncbi.nlm.nih.gov/41995689/
+GSE343070,GSE304841,Same title and contact (scRNA-seq and Xenium parts); one paper,https://doi.org/10.1016/j.cell.2026.09.012
+GSE179705,pmid-36270275,"Same laboratory, first authors, tumor types and protocol as GSE212461; earlier deposit of the same project (Curator, 2027-01-01)",https://pubmed.ncbi.nlm.nih.gov/36270275/
+GSE134230,GSE147726,Parts of SuperSeries GSE134236,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE134236
+GSE334159,GSE334158,Same title and same submitting group,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE334159
+GSE334315,GSE334158,Same title and same submitting group,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE334315
+GSE330681,GSE315716,Same title and same submitting group,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE330681
+GSE326455,GSE326447,Same title and same submitting group,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326455
+GSE326458,GSE326447,Same title and same submitting group,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326458
+GSE326466,GSE326447,Same title and same submitting group,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE326466
+GSE309560,GSE309537,Same title and same submitting group (scRNA-seq and spatial parts),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE309560
+GSE305316,pmid-40966362,Same title; deposits of one paper,https://pubmed.ncbi.nlm.nih.gov/40966362/
+10.17632/d9jr8tth8v,pmid-40966362,Same title; deposits of one paper,https://pubmed.ncbi.nlm.nih.gov/40966362/
+phs004509.v1.p1,GSE307192,Same title; raw data of the same study in dbGaP,
+GSE289401,GSE289400,Same title and same submitting group,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE289401
+10.5281/zenodo.18882156,pmid-42717081,Same title; processed data of the same paper,https://pubmed.ncbi.nlm.nih.gov/42717081/
+GSE286264,pmid-42207977,Same title; deposits of one paper,https://pubmed.ncbi.nlm.nih.gov/42207977/
+GSE269182,pmid-42207977,Same title; deposits of one paper,https://pubmed.ncbi.nlm.nih.gov/42207977/
+GSE284696,GSE284695,Same title and same submitting group,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE284696
+GSE281084,pmid-40924501,Same title and same submitting group,https://pubmed.ncbi.nlm.nih.gov/40924501/
+GSE276212,GSE276211,Same title and same submitting group (RNA and DNA parts),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276212
+GSE276213,GSE276211,Same title and same submitting group (RNA and DNA parts),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE276213
+GSE263536,pmid-40901924,Same title; deposits of one paper,https://pubmed.ncbi.nlm.nih.gov/40901924/
+GSE254921,GSE254919,Same title and same submitting group,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE254921
+GSE248584,GSE248583,Same title and same submitting group (ATAC-seq and scRNA-seq parts),https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE248584
+GSE278990,GSE278983,Same title and same submitting group,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE278990
+GSE313761,GSE278983,Same title and same submitting group,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE313761
+10.5281/zenodo.13145220,GSE281518,Same title; data of the same study in Zenodo,
+GSE348038,GSE348275,Same laboratory and project; samples shared with GSE348275,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE348275
+GSE347847,GSE348275,Same laboratory and project; samples shared with GSE348275,https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE348275
+HRA019223,GSE335777,Same title; raw data of the same study in GSA-Human,
+phs004497.v1.p1,pmid-41638478,Same title; raw data of the same paper in dbGaP,https://pubmed.ncbi.nlm.nih.gov/41638478/
+phs003229.v1.p1,pmid-37021392,Same title; raw data of the same paper in dbGaP,https://pubmed.ncbi.nlm.nih.gov/37021392/
+10.17632/t98pjcd7t6,GSE173958,Same title; processed data of the same paper,
+PRJNA701168,GSE166510,Same title; BioProject of the same study,
+PRJNA698630,pmid-35568393,Same title; BioProject of the same study,
+PRJNA692718,pmid-35982980,Same title; BioProject of the same study,
+PRJNA548087,pmid-33536616,Same title; BioProject of the same study,
+PRJNA655483,pmid-34903606,Same title; BioProject of the same study,
+PRJNA623922,GSE148335,Same title; BioProject of the same study,
+PRJNA605101,pmid-33653947,Same title; BioProject of the same study,
+PRJNA600959,pmid-32928922,Same title; BioProject of the same study,
+PRJNA565772,pmid-32188706,Same title; BioProject of the same study,
+PRJNA526454,pmid-31531882,Same title; BioProject of the same study,
+PRJNA747000,pmid-34529467,Same title; BioProject of the same study,
+10.17632/r9m66rjtxy,search-41794038,Same title; count matrices of the same paper,https://pubmed.ncbi.nlm.nih.gov/41794038/
+10.6084/m9.figshare.28618349,search-10.6084/m9.figshare.28299497,Second file deposit of the same dataset,

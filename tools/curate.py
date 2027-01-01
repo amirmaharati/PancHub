@@ -8,7 +8,10 @@ Order of work, applied by tools/build_catalog.py:
   5. curation/lab_treatment.csv "Treated" or "Untreated" for cells, organoids and animals
   6. curation/results/*.csv     findings; only rows checked by a second reader are used as answers
   7. curation/needs_you.csv     things the agents could not open
-  8. curation/inferred_therapy.csv  patient therapy that the authors did not state; shown as "inferred"
+  8. curation/inferred_therapy.csv  patient therapy that the authors did not state; shown as "inferred",
+                                     with a confidence level and a link
+  9. curation/regimens.csv          the drugs that treated patients had, and if the source names them for the
+                                     patient or sample, or only for the study as a whole
   9. one "check status" per sample
 
 Experimental treatment has two answers. "Treated": something was applied to the sample (drug, knockdown,
@@ -65,6 +68,14 @@ FIELD_COLUMN = {"patient_therapy": "ptx", "experimental_treatment": "exp", "tiss
                 "technology": "platform", "genome_assembly": "assembly", "instrument": "instrument",
                 "disease": "disease", "sex": "sex", "age": "age"}
 DETAIL_COLUMNS = ("ptx", "exp")
+# Where a therapy value comes from, by the source_type of the finding.
+EVIDENCE = {"GEO sample": "Stated in the GEO sample record", "GEO series": "Stated on the GEO series page",
+            "paper": "Stated in the paper or its supplement", "supplement": "Stated in the paper or its supplement",
+            "preprint": "Stated in the paper or its supplement", "published atlas": "Stated in a published atlas",
+            "project page": "Stated in another source", "author reply": "Stated in an answer from the authors"}
+INFERRED = "Inferred, not stated by the authors"
+REGIMEN_LEVELS = {"Patient or sample": "Confirmed for the patient or sample",
+                  "Study only": "Reported for the study only"}
 MAIN_FIELDS = ("ptx", "exp", "tissue", "platform", "assembly", "instrument")
 
 
@@ -250,6 +261,10 @@ def apply_results(rows, members, cur):
                         differences[(accession, row[key], written)] += 1
                         row[key + "_detail"] += ' A finding with the older wording says "%s".' % written
                         continue
+                if key == "ptx" and checked and not conflict:
+                    row["ptx_evidence"] = EVIDENCE.get(item["source_type"].strip(), "Stated in another source")
+                    row["ptx_confidence"] = item["confidence"].strip().capitalize()
+                    row["ptx_source"] = item["source_url"].strip().split()[0] if item["source_url"].strip() else ""
                 if conflict:
                     if key == "exp" and row[key] == value:
                         continue
@@ -308,10 +323,57 @@ def mark_inferred(rows, members, items):
         wanted = check.expand(item["samples"], series_table(members, item["series"]))
         if not wanted or not item["reason"].strip():
             raise SystemExit("inferred_therapy.csv line %d (%s): no sample matches, or no reason" % (number, item["series"]))
+        if item["confidence"] not in ("High", "Medium", "Low") or not item["source_url"].strip():
+            raise SystemExit("inferred_therapy.csv line %d: needs a confidence (High, Medium, Low) and a link" % number)
         for gsm in wanted:
             if rows[gsm]["ptx"] in OPEN or rows[gsm]["ptx"] == check.NOT_REPORTED:
                 raise SystemExit("inferred_therapy.csv line %d: %s has no therapy value to mark" % (number, gsm))
-            rows[gsm]["ptx_basis"] = item["reason"].strip()
+            row = rows[gsm]
+            row["ptx_basis"] = item["reason"].strip()
+            row["ptx_evidence"], row["ptx_confidence"] = INFERRED, item["confidence"]
+            row["ptx_source"] = item["source_url"].strip()
+
+
+def is_known_therapy(row):
+    return human_patient(row) and row["ptx"] not in OPEN and row["ptx"] not in (NA, check.NOT_REPORTED)
+
+
+def fill_evidence(rows):
+    """Where the therapy value of each patient sample comes from. A value read from the GEO sample record
+    links to that record. Samples without a therapy value get no evidence."""
+    for row in rows.values():
+        if not is_known_therapy(row):
+            row["ptx_evidence"] = row["ptx_confidence"] = row["ptx_source"] = ""
+        elif not row.get("ptx_evidence"):
+            row["ptx_evidence"], row["ptx_confidence"] = EVIDENCE["GEO sample"], "High"
+            row["ptx_source"] = row["url"]
+        elif not row["ptx_source"]:
+            row["ptx_source"] = row["url"]
+
+
+def add_regimens(rows, members, items):
+    """Names the drugs of treated patients. curation/regimens.csv wins; else the GEO sample record names them."""
+    for row in rows.values():
+        row["ptx_regimen"] = row["ptx_regimen_level"] = ""
+        written = re.sub(r"^treatment[^:;]*: ", "", row["treatment_written"]).strip()
+        if (human_patient(row) and row["ptx"] in (BEFORE_SAMPLING, DURING) and
+                row["ptx_detail"].startswith("GEO sample record:") and geo.DRUG_NAME.search(written) and
+                not written.lower().startswith("neoadjuvant therapy")):
+            row["ptx_regimen"], row["ptx_regimen_level"] = written, REGIMEN_LEVELS["Patient or sample"]
+    for number, item in enumerate(items, 2):
+        where = "regimens.csv line %d (%s): " % (number, item["series"])
+        if item["level"] not in REGIMEN_LEVELS or not item["regimen"].strip() or not item["source_url"].strip():
+            raise SystemExit(where + "needs a regimen, a source and a level (%s)" % " or ".join(REGIMEN_LEVELS))
+        treated = [g for g in check.expand(item["samples"], series_table(members, item["series"]))
+                   if human_patient(rows[g]) and rows[g]["ptx"] in (BEFORE_SAMPLING, DURING, MIXED)]
+        if not treated:
+            raise SystemExit(where + "no treated patient sample matches " + item["samples"])
+        for gsm in treated:
+            # A regimen in the GEO sample record is about this sample, so a study-wide line does not replace it.
+            if item["level"] == "Study only" and rows[gsm]["ptx_regimen"]:
+                continue
+            rows[gsm]["ptx_regimen"] = item["regimen"].strip()
+            rows[gsm]["ptx_regimen_level"] = REGIMEN_LEVELS[item["level"]]
 
 
 def finish(rows):
@@ -336,6 +398,8 @@ def run(rows, samples, members, cur, hand_labels):
     apply_results(rows, members, cur)
     outside = apply_needs(rows, members, needs)
     mark_inferred(rows, members, check.read(cur + "/inferred_therapy.csv"))
+    fill_evidence(rows)
+    add_regimens(rows, members, check.read(cur + "/regimens.csv"))
     finish(rows)
     for row in rows.values():
         row.pop("lab_read", None)

@@ -78,7 +78,8 @@ GEO_URL = "https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc="
 IMPORTED_ORIGIN = "Auto-imported from GEO"
 
 EMBEDDED = ["gsm", "series", "title", "species", "source_name", "assay", "platform", "model", "tissue",
-            "tissue_written", "ptx", "ptx_detail", "ptx_basis", "exp", "exp_detail", "check", "check_notes",
+            "tissue_written", "ptx", "ptx_detail", "ptx_basis", "ptx_evidence", "ptx_confidence",
+            "ptx_source", "ptx_regimen", "ptx_regimen_level", "exp", "exp_detail", "check", "check_notes",
             "treatment_written", "treatment_protocol", "characteristics",
             "description", "instrument", "assembly", "assembly_written", "library_strategy", "library_source",
             "library_selection", "molecule", "gpl", "growth_protocol", "submitted", "public", "files"]
@@ -159,6 +160,27 @@ def access_of(record, members):
     if record.get("Series_supplementary_file") not in (None, ["NONE"]) or any(m["files"] for m in members):
         return "Public processed data"
     return curate.TODO
+
+
+def study_groups(ids):
+    """{accession: study key} from curation/study_groups.csv: deposits of one study under several accessions."""
+    groups = {}
+    for number, item in enumerate(check.read(os.path.join(CURATION, "study_groups.csv")), 2):
+        acc, study = item["accession"].strip(), item["study"].strip()
+        if acc not in ids or not study or not item["reason"].strip() or acc in groups:
+            raise SystemExit("study_groups.csv line %d (%s): unknown or repeated accession, or an empty cell" %
+                             (number, acc))
+        groups[acc] = study
+    return groups
+
+
+def set_curated_study(html, acc, old, new):
+    """Writes the study key of one hand-curated entry into the page."""
+    start = html.index('"id": "%s"' % acc)
+    place = html.index('"study": "%s"' % old, start)
+    if html.index('"records":', start) < place:
+        raise SystemExit("study key not found for " + acc)
+    return html[:place] + '"study": "%s"' % new + html[place + len('"study": "%s"' % old):]
 
 
 def imported_entry(item, series, members, study_of_pmid):
@@ -377,6 +399,12 @@ def main():
         outside_geo.apply(found, os.path.join(CURATION, "outside_geo.csv"),
                           os.path.join(CURATION, "assay_values.csv"))
         imported += [e for e in found if e["id"] not in scope.ENTRIES_LEFT_OUT]
+    groups = study_groups(curated_ids | {e["id"] for e in imported})
+    for entry in curated + imported:
+        new = groups.get(entry["id"], entry["study"])
+        if new != entry["study"] and entry["id"] in curated_ids:
+            html = set_curated_study(html, entry["id"], entry["study"], new)
+        entry["study"] = new
     outside_geo.apply_access(curated, imported, os.path.join(CURATION, "access_other.csv"))
     parent_rows = name_superseries(parents, curated + imported, {e["id"] for e in imported},
                                    series, samples, all_rows)

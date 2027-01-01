@@ -32,6 +32,10 @@ A curator checks each report against the original record before anything changes
 | `curation/lab_treatment.csv` | Treated or untreated, for cell, organoid and animal samples. |
 | `curation/results/` | Findings with their proof. A finding is used only after a second reader confirms it. |
 | `curation/outside_geo.csv` | Values for the datasets outside GEO, with their source. A value without a second check is marked as waiting. |
+| `curation/patient_annotations.csv` | Treatment, collection, preservation, people and overlap of the human patient studies. |
+| `curation/inferred_therapy.csv` | Therapy values that the authors did not state, with their basis, confidence and source. |
+| `curation/regimens.csv` | Therapy regimens, and if the source gives them for the patient or only for the study. |
+| `curation/study_groups.csv` | Accessions of one paper or project that are counted as one study. |
 | `curation/needs_you.csv` | Facts that could not be checked because the source was not open. |
 | `tools/` | The Python scripts that read GEO records, apply curation and build the page. |
 | `tests/ui_check.py` | Browser checks of the page (needs `pip install playwright`). |

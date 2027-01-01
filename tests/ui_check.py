@@ -475,7 +475,7 @@ with sync_playwright() as p:
         release = q9.inner_text('#release')
         record('first version: no "new" badge or count, month-only date',
                not q9.query_selector('.badge-new') and 'new in' not in release.lower()
-               and 'December 2026' in release and not re.search(r'\d+ December', release), release)
+               and 'January 2027' in release and not re.search(r'\d+ January', release), release)
         def ask(text):
             q9.fill('#ask-input', text); q9.click('#ask button[type=submit]'); settle(q9, 500)
             return q9.inner_text('#ask-result')
@@ -533,8 +533,12 @@ with sync_playwright() as p:
         kept = {key: val('#s-' + other) for key, (_, other) in shared.items()}
         qa.screenshot(path=str(out / 'same-search-samples.png'))
         record('filters move from Catalog to Samples', all(kept[k] == [v] for k, (v, _) in shared.items()), kept)
+        # Added 2027-01-01 after the review by Dr. Moaven: curated regimens, in two groups.
+        split = qa.inner_text('.regimen-split') if qa.query_selector('.regimen-split') else ''
+        record('FOLFIRINOX spatial search: confirmed and study-level regimens are counted apart',
+               '155 sample records confirmed for the patient or sample' in split and '316 sample records reported for the study only' in split, split)
         record('FOLFIRINOX spatial search: both views give the same datasets and records',
-               m_l and int(m_l.group(2)) == n_ds == 8 and 'in 6 study groups' in line and n_btn == n_sm == 128, [n_ds, n_btn, n_sm, line[:120], with_rec])
+               m_l and int(m_l.group(2)) == n_ds == 10 and 'in 8 study groups' in line and n_btn == n_sm == 471, [n_ds, n_btn, n_sm, line[:120], with_rec])
         record('cards show how many records match', dict(with_rec).get('GSE274557') == '6 of 57 match', with_rec)
         qa.select_option('#s-species', 'Mouse'); settle(qa); qa.click('#catalog-view'); settle(qa)
         record('filters move from Samples to Catalog', val('#species') == ['Mouse'], val('#species'))
@@ -564,7 +568,7 @@ with sync_playwright() as p:
         qa.fill('#ask-input', 'human primary PDAC spatial transcriptomics datasets following neoadjuvant FOLFIRINOX')
         qa.click('#ask button[type=submit]'); settle(qa, 600)
         n_ask, _ = count_in(qa)
-        record('a question in plain words gives the same 8 datasets', n_ask == 8, [n_ask, qa.inner_text('#ask-result')[:200]])
+        record('a question in plain words gives the same 10 datasets', n_ask == 10, [n_ask, qa.inner_text('#ask-result')[:200]])
         qa.close()
 
     # Linked raw deposit: reuse the existing GEO sample rows instead of counting them twice.
@@ -743,7 +747,7 @@ with sync_playwright() as p:
                'inferred' in inferred[0] and inferred[1] > 1 and 'Biopsy or resection' in stated[0] and stated[1] == 0 and mouse == ('', 0),
                [inferred[1], stated[1], mouse])
         find('GSE233293'); one = download_rows(sm); row = dict(zip(one[0], one[1]))
-        record('the CSV has the patient study facts and says what is inferred', row.get('Patient study: Treatment before sampling') == 'Untreated (inferred)'
+        record('the CSV has the patient study facts and says what is inferred', row.get('Patient study: Treatment before sampling') == 'Untreated (inferred, low confidence)'
                and row.get('Patient therapy inferred, not stated by authors', '').startswith('Inferred. ')
                and row.get('Patient study: People or donors') == '13', [row.get('Patient study: Treatment before sampling'), row.get('Patient study: People or donors')])
         # 'tadalafil' is in the summary of a dataset and not in its title.

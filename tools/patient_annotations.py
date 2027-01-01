@@ -3,6 +3,7 @@
 Source   curation/patient_annotations.csv   one row per study; `series` lists its GEO series, separated by ";"
 Column   `inferred`   "field: reason" pairs, separated by " | ". These values are not stated by the authors,
                       so the page shows them with an "inferred" label (Amir, 26 Dec 2026).
+Column   `inferred_confidence`   "field: High, Medium or Low" for each inferred field, separated by " | ".
 Called by tools/build_catalog.py, which writes the rows into the page as `patientStudies`.
 """
 import csv
@@ -35,7 +36,12 @@ def load(cur):
             if field not in CAN_BE_INFERRED or not reason or not row[field].strip():
                 raise SystemExit(where + "write inferred as \"field: reason\": " + part)
             inferred[field] = reason
+        confidence = dict(p.split(": ") for p in row["inferred_confidence"].split(" | ") if p)
+        if set(confidence) != set(inferred) or not set(confidence.values()) <= {"High", "Medium", "Low"}:
+            raise SystemExit(where + "inferred_confidence needs High, Medium or Low for each inferred field")
         study = {"series": series, "inferred": inferred}
+        if confidence:
+            study["inferred_confidence"] = confidence
         study.update((key, row[key].strip()) for key in SHOWN if row[key].strip())
         seen.setdefault(series[0], []).append(number)
         studies.append(study)
