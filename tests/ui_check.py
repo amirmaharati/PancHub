@@ -967,6 +967,16 @@ with sync_playwright() as p:
         record('"raw FASTQ files" are raw reads', raw[0][0] == raw[1][0] > 100 and not raw[0][1], [r[:2] for r in raw])
         lesion = [reply(q) for q in ('IPMN or PanIN spatial', 'PanIN and IPMN human', 'PanIN or ADM mouse', 'liver metastases or primary tumors')]
         record('"or" between a tissue and a topic finds either one', lesion[0][1] == 'ipmn|panin' and lesion[1][1] == 'ipmn' and 'or Acinar ductal metaplasia' in lesion[2][2] and 'Primary PDAC or Liver metastasis' in lesion[3][2], [r[:2] for r in lesion])
+        # Daily test of 1 Jan 2027
+        liver = [reply(q) for q in ('non-liver metastases', 'metastases but not liver', 'metastases without liver metastases', 'metastases', 'human tissue but not liver')]
+        record('"not liver" beside metastases means liver metastases', liver[0][0] == liver[1][0] == liver[2][0] > 0 and liver[0][0] < liver[3][0] and all('Leave out: Tissue: Liver metastasis' in r[2] for r in liver[:3]) and 'Liver metastasis' not in liver[4][2], [r[:2] for r in liver])
+        now = q2.evaluate('new Date().getFullYear()')
+        when = [reply(q)[2] for q in ('human data from this year', 'human data from last year', 'human data in the last year')]
+        record('"this year" follows the calendar', f'{now} or later' in when[0] and f'public: {now - 1} ' in when[1] + ' ' and 'or later' not in when[1] and f'{now - 1} or later' in when[2], [w[:120] for w in when])
+        cells = [reply(q) for q in ('macrophages but no T cells mouse', 'macrophages mouse', 'macrophages without T cells', 'organoids without cell lines human')]
+        record('a cell type can be left out, and the species after it stays', cells[0][1] == 'macrophages -t-cells' and 'Species: Mouse' in cells[0][2] and 0 < cells[0][0] < cells[1][0] and cells[2][1] == 'macrophages -t-cells' and 'Species: Human' in cells[3][2] and 'Not used' not in cells[0][2], [r[:2] for r in cells])
+        graft = [reply(q)[2] for q in ('orthotopic tumors treated with anti-PD-1', 'syngeneic tumors treated with gemcitabine', 'patients treated with gemcitabine')]
+        record('orthotopic tumors are a lab model', all('Lab model: treated' in g for g in graft[:2]) and 'Patient: treated' in graft[2], [g[:120] for g in graft])
         # AND, OR, NOT, quotes and brackets in the search box, 30 Dec 2026
         both, either, first, second, minus = [box_n(q) for q in ('macrophages neutrophils', 'macrophages|neutrophils', 'macrophages', 'neutrophils', 'macrophages -neutrophils')]
         words = [box_n(q) for q in ('macrophages AND neutrophils', 'macrophages and neutrophils', 'macrophages OR neutrophils', 'macrophages or neutrophils', 'macrophages NOT neutrophils', 'macrophages but not neutrophils')]
