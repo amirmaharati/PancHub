@@ -116,8 +116,11 @@ def apply(entries, path, assay_path=""):
                 proof.append("Proposed %s: %s." % (NAMES[field], value))
         values = [record[f] for f in FIELDS if f != "modality"] + assays
         record["check"] = WAIT if WAIT in values else TODO if TODO in values else "Complete"
-        record["label"] = "Whole deposit"
-        record["detail"] = " ".join(["Values for the whole deposit, not for single samples."] + proof)
+        # An entry that holds only a part of a deposit names that part itself (see EGAS00001007070).
+        if record["label"].startswith("Whole deposit"):
+            record["label"] = "Whole deposit"
+            record["detail"] = "Values for the whole deposit, not for single samples."
+        record["detail"] = " ".join([record["detail"]] + proof)
         entry["records"], seen = [], set()
         for assay, species in ((a, s.strip()) for a in assays for s in record["species"].split(";")):
             one = copy.deepcopy(record)
@@ -140,7 +143,7 @@ def apply(entries, path, assay_path=""):
         text = ("Open values: %s." % ", ".join(open_fields)) if open_fields else ""
         entry["description"] = re.sub(r'Not curated yet: assay, species, tissue, model and treatment are "To check"\.', text,
                                       entry["description"]).replace("  ", " ")
-        entry["origin"] = "Search of 6 Dec 2026"
+        entry["origin"] = entry["origin"].replace(" (not yet curated)", "")
     print("entries outside GEO with values: %d of %d; assay checked: %d" % (len({r["id"] for r in rows}), len(entries), done))
 
 
